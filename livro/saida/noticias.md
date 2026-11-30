@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 11h05
+NOTÍCIAS E FATOS · 30/11 12h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 419 veículo fora da lista, 34 sem ativo, 2 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 384 veículo fora da lista, 36 sem ativo, 7 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -30,7 +30,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 30/11 09h00
-id: E05-BABA-0007637490-2026-11-30 · status: pendente · íntegra disponível
+id: E05-BABA-0007637490-2026-11-30 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75%
 InfoMoney · 30/11 08h31 · fonte única · licença: resumo
@@ -46,7 +46,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: DI
 Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75%; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 30/11 08h31
-id: E05-DI-02a662606a-2026-11-30 · status: pendente
+id: E05-DI-02a662606a-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week
 Yahoo Finance · 30/11 08h28 · + TradingView (Reuters) · licença: resumo
@@ -62,7 +62,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: NVDA · BTC
 Como falar: 'saiu no Yahoo Finance: Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Fac…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 30/11 08h28
-id: E05-NVDA-df722270af-2026-11-30 · status: pendente
+id: E05-NVDA-df722270af-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Weekly Recap: Q3 earnings outlook and NVIDIA data-center partnership
 TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
@@ -147,8 +147,22 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (45)
+## OUTRAS NOTÍCIAS (só manchete) (59)
 
+· USDBRL Dólar abre a R$ 5,55 depois de queda na última semana (Poder360) https://www.poder360.com.br/poder-economia/dolar-abre-a-r-555-depois-de-queda-na-ultima-semana/
+· GOOGL Check Point launches cloud firewall service on AWS, Azure, Google (Investing.com) https://www.investing.com/news/company-news/check-point-launches-cloud-firewall-service-on-aws-azure-google-93CH-5056161
+· BTC Strategy Buys $71.5 Million Of Bitcoin As Price Slips (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5-million-144800097.html
+· NVDA Nvidia Stock: The Selloff Is Overdone - Above-Average Gains Ahead (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4973087-nvidia-stock-the-selloff-is-overdone-above-average-gains-ahead?source=generic_rss
+· MRVL Marvell earnings in focus as AI chip wins and Lumentum deal loom (Investing.com) https://www.investing.com/news/earnings/marvell-earnings-in-focus-as-ai-chip-wins-and-lumentum-deal-loom-93CH-5056257
+· MU Micron: 10 Reasons To Be Bearish, Yet I'm Still Bullish (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4973083-micron-10-reasons-to-be-bearish-yet-im-still-bullish
+· BTC MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor’s Strategy Adds Bitcoin Amid $14B Paper Loss (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:ef23719d6094b:0-mstr-stock-drops-ahead-of-msci-exit-while-michael-saylor-s-strategy-adds-bitcoin-amid-14b-paper-loss/
+· BTC Current price of Bitcoin for November 30, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-11-30-2026/
+· NVDA NVIDIA Announces Expanded National Security and Export Controls Compliance Programs (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-announces-expanded-national-security-140000899.html
+· NVDA Trump Adviser Drops Surprising Take on Nvidia Chip Fears (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:422b8f5d0094b:0-trump-adviser-drops-surprising-take-on-nvidia-chip-fears/
+· USDBRL Ibovespa sobe após semana positiva; dólar reage e se reaproxima de R$ 5,60 (Exame) https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/
+· NVDA U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus (The Wall Street Journal) https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68
+· BTC Strive adds 48 Bitcoin, lifting treasury to 43,452 BTC (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:455add54b094b:0-strive-adds-48-bitcoin-lifting-treasury-to-43-452-btc/
+· AVGO Can Broadcom Sustain Its AI Semiconductor Revenue Momentum Now? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-sustain-ai-semiconductor-revenue-131900206.html
 · AMZN Fortinet Advances AI and Cloud Security at AWS re:Invent 2026 (GlobeNewswire) https://www.globenewswire.com/news-release/2026/11/30/3411968/0/en/fortinet-advances-ai-and-cloud-security-at-aws-re-invent-2026.html
 · CVX Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4973073-chevron-profit-levels-likely-peaking-despite-strong-production-numbers?source=generic_rss
 · PETR4 Ágora escolhe Petrobras (PETR4), Vale (VALE3) e mais 8 ações para dezembro; veja carteira recomendada (Money Times) https://www.moneytimes.com.br/agora-escolhe-petrobras-petr4-vale-vale3-e-mais-8-acoes-para-dezembro-veja-carteira-recomendada/
