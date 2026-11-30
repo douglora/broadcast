@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 15h05
+NOTÍCIAS E FATOS · 30/11 16h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 423 veículo fora da lista, 35 sem ativo, 12 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 399 veículo fora da lista, 32 sem ativo, 5 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,64 @@ Fonte: CVM 30/11
 id: E03-ITUB4-1594666-2026-11-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro
+Money Times · 30/11 15h44 · fonte única · licença: integral
+Do texto:
+  – Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro A Ágora Investimentos promoveu apenas uma alteração em sua carteira recomendada de small caps para dezembro de 20…
+  – A casa retirou as ações do Banco Pine (PINE4) para incluir os papéis da Yduqs (YDUQ3).
+  – Com a atualização, a carteira passa a ser composta por Alupar (ALUP11), Copasa (CSMG3), JHSF (JHSF3), Smart Fit (SMFT3) e Yduqs (YDUQ3).
+  – Todos os ativos têm peso de 20% na composição.
+  – Na avaliação da corretora, a operação deve acelerar a transformação do portfólio da empresa, elevando a participação dos segmentos premium para mais de 70% do Ebitda (lucro antes dos juros, impostos, depreciação e amort…
+  – Outro ponto ressaltado pela Ágora é a expectativa de dividend yield próximo de 30% em 2027, um dos maiores entre as empresas acompanhadas pela instituição.
+Link: https://www.moneytimes.com.br/dividendos-de-12-agora-aposta-em-copasa-csmg3-smart-fit-smft3-e-mais-tres-small-caps-para-dezembro-mlem/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: SMAL11
+Como falar: 'saiu no Money Times: Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small ca…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 30/11 15h44
+id: E05-SMAL11-5486d967d1-2026-11-30 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement
+Yahoo Finance · 30/11 15h08 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - JPMorgan Chase (NYSE:JPM) and several other Wall Street banks agreed to pay more than US$400 million to settle allegations of rigging interest rates on municipal bonds.
+  – Ask Charlie which of the 3 other big wins could soften the $400m settlement.
+  – For more context around this development, consider exploring other large US banking stocks alongside our screener containing 21 high quality undiscovered gems.
+  – The more than US$400 million settlement is shared across several banks, so only a portion relates to JPMorgan Chase, and it is a one off legal cost rather than an ongoing charge.
+  – For a group that regularly raises multi million and multi billion funding in the bond market, the financial hit looks manageable in absolute terms, though it still adds to the legal and compliance bill for 2026.
+  – The Narrative focuses on turning heavy technology and AI spending, plus growth in CIB and Payments, into fee and deposit growth that can offset a 2026 expense outlook of about US$107.5b.
+Link: https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-joins-400-180842426.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 30/11 15h08
+id: E05-JPM-c382af2754-2026-11-30 · status: pendente
+
+[ATENÇÃO] E05 · GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026
+GlobeNewswire · 30/11 14h54 · fonte única · licença: integral
+Link: https://www.globenewswire.com/news-release/2026/11/30/3412362/0/en/googl-shareholder-notice-faruqi-faruqi-llp-reminds-alphabet-investors-of-securities-class-action-lawsuit-deadline-on-december-1-2026.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: GOOGL
+Como falar: 'saiu no GlobeNewswire: GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities C…; confirmar o número no texto antes de repassar'
+Fonte: GlobeNewswire 30/11 14h54
+id: E05-GOOGL-569b6feba5-2026-11-30 · status: pendente
+
+[ATENÇÃO] E05 · USDBRL · Boletim Focus eleva projeção para cotação do dólar em 2026
+Suno Noticias · 30/11 09h55 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Negócios Boletim Focus eleva projeção para cotação do dólar em 2026 A mediana do Boletim Focus para a cotação do dólar no fim de 2026 aumentou de R$ 5,55 para R$ 5,60.
+  – Considerando apenas as 42 estimativas atualizadas nos últimos cinco dias úteis, mais sensíveis a novidades, a estimativa intermediária caiu de R$ 5,65 para R$ 5,60.
+  – A mediana para a cotação do dólar no fim de 2027 ficou estável em R$ 5,50.
+  – Há quatro semanas, era de R$ 5,40.
+  – A projeção para o fim de 2028 passou de R$ 5,50 para R$ 5,51.
+  – A estimativa para 2029 seguiu em R$ 5,55.
+Link: https://www.suno.com.br/noticias/dolar-no-fim-de-2026-boletim-focus-30112026-go/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: USDBRL
+Como falar: 'saiu no Suno Noticias: Boletim Focus eleva projeção para cotação do dólar em 2026; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 30/11 09h55
+id: E05-USDBRL-0fea12be63-2026-11-30 · status: linha
 
 [ATENÇÃO] E05 · CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX)
 Seeking Alpha · 30/11 14h51 · fonte única · licença: manchete
@@ -36,7 +93,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4
 Como falar: 'saiu no Valor Economico: Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027; confirmar o número no texto antes de repassar'
 Fonte: Valor Economico 30/11 10h23
-id: E05-ITUB4-83da4953a1-2026-11-30 · status: pendente
+id: E05-ITUB4-83da4953a1-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
 Estadao · 30/11 12h15 · fonte única · licença: manchete
@@ -178,8 +235,21 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (90)
+## OUTRAS NOTÍCIAS (só manchete) (103)
 
+· TSLA Tesla’s Cybertruck is now the fastest-selling used truck in the country as Elon Musk ends its production (Fortune) https://fortune.com/2026/11/30/used-tesla-cybertrucks-selling-fast-usa-car-market-ford-f150-evs-gas-prices-inflation/
+· NVDA Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html
+· PETR4 JPMorgan rebaixa Petrobras e reduz preços-alvo após rever riscos dos investimentos (ADVFN) https://br.advfn.com/jornal/2026/11/jpmorgan-rebaixa-petrobras-e-reduz-precos-alvo-apos-rever-riscos-dos-investimentos
+· PETR4 De favorita a fonte de preocupação: o que fez o JP Morgan mudar de ideia sobre a Petrobras (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/de-favorita-a-fonte-de-preocupacao-o-que-fez-o-jp-morgan-mudar-de-ideia-sobre-a-petrobras/
+· MRVL Marvell Q3 preview: What to expect (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:fcdff2e54094b:0-marvell-q3-preview-what-to-expect/
+· TSLA Nio stock has crashed: Will this week’s earnings turn the tide of this Tesla rival? (TradingView (Reuters)) https://www.tradingview.com/news/invezz:a8cfc099e094b:0-nio-stock-has-crashed-will-this-week-s-earnings-turn-the-tide-of-this-tesla-rival/
+· JPM JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still Undervalued? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-issues-fresh-171224607.html
+· COHR Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/surging-earnings-estimates-signal-upside-162002278.html
+· MRVL Marvell Technology And 2 AI Stocks To Own (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/marvell-technology-2-ai-stocks-160937423.html
+· COHR COHR vs. ARM: Which Tech Stock Offers More Upside Now? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWM3OF80bXRUQkw5LTVmZU9BeHVlNlQ0bnBUTXdXa3I5T0QwRjBETmpLQ2pqdzRHbzJ1Y2JISFJZZXdqUXRWaFd0bXlNa3pFcUppTlZwcEJISi0zemJjcDRKX0NIdjVJcmVRV3ItS1M5aDNkbHN1VFVTYkV6WGlYdDhQTE9CX1lMX20tbEVxSXZHUVJjNzVMSUNTREtaeWlwMy1YSVhpWHhfRkE?oc=5
+· JPM Basic earnings per share (basic EPS) of JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1 Sh – BMFBOVESPA:JIVE39 (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGtzS1laZTF6eVNnTk5tcTE5b01kanhqOC1WVkJPUmdLeV9hT2liMEtVM1lWTURhMHF2cUpJWW1aUmhhamVfZzZyOHZSTjBfYjZkZmh2ZzBva1h0S1cydUtYWmk2TzRxQTRGNWZuWjJ1ekR6ZEYyYUk5STVQQUNBbGZRenJrQ0Q2OHB6VlE2bERRUlFPLXhfS1RSam9uSFNJcXVNTURzNlNrRjg?oc=5
+· NVDA Nvidia Enhances National Security, Export Control Compliance (Bloomberg) https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG1iOWh5YVFLZEVqNk0tcGE0MWduTWxma3hXMDFsVVROME5MQ0xYc3c0VVhkNlhLNnUwZlVSMVhtUjYzaHFOMFdlRWtUa2JNdU13UXl5eHBSbmY4ZHBNcDItUE1fdExZRUZFSjFYZnZMZXRXTG90eGY4NEtNVUE2b29RZlAtcmtOTlZnal83WEtOSEd6bDhkdkhaX0k2M1VOZzQxMER6b3dmai0xY3o5Ng?oc=5
+· COHR Should You Buy COHR as AI Growth Surges Despite Premium Valuation? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFZfS2xMSjEzUVpZSGZhazFubG1kWmhQbnllYjIyTVlmeHU0elg2OXRJRm85anlMb013NW9MSU1uc3BISTFWQ3NPNXpCS2dpMW56S1E3QWxKU09lYi1WS21mS1RLODhOUm9GSUMyTG85al92RmUtak9iY1ZmeGRudEtmcFo0ZXpRQmJQUURiNkZMUWs5ZEpKQ1RMU0RCR080Ul84dFRCdER2YkM4LW5hZV82bGh3NWtXWVlqRFV3?oc=5
 · PETR4 Petrobras (PETR4): ações estão ficando para trás na preferência do mercado? (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr3-petr4-acoes-estao-ficando-para-tras-na-preferencia-do-mercado/
 · NVDA Nvidia puts new compliance chief under CEO Huang, raising governance concerns (Reuters) https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/
 · MMM Honeywell and 3M Both Raised Their 2026 Outlooks, but Their Dividends Are Heading in Opposite Directions (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/honeywell-3m-both-raised-2026-174704704.html
@@ -227,17 +297,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · AVGO Can Broadcom Sustain Its AI Semiconductor Revenue Momentum Now? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-sustain-ai-semiconductor-revenue-131900206.html
 · AMZN Fortinet Advances AI and Cloud Security at AWS re:Invent 2026 (GlobeNewswire) https://www.globenewswire.com/news-release/2026/11/30/3411968/0/en/fortinet-advances-ai-and-cloud-security-at-aws-re-invent-2026.html
 · CVX Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4973073-chevron-profit-levels-likely-peaking-despite-strong-production-numbers?source=generic_rss
-· PETR4 Ágora escolhe Petrobras (PETR4), Vale (VALE3) e mais 8 ações para dezembro; veja carteira recomendada (Money Times) https://www.moneytimes.com.br/agora-escolhe-petrobras-petr4-vale-vale3-e-mais-8-acoes-para-dezembro-veja-carteira-recomendada/
-· PETR4 Ágora e BBI elevam recomendação da Prio e incluem ação entre favoritas no lugar da Petrobras (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/agora-e-bbi-elevam-recomendacao-da-prio-e-incluem-acao-entre-favoritas-no-lugar-da-petrobras/
-· ETH Current price of Ethereum for Nov. 30, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-11-30-2026/
-· BTC Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC (CoinDesk) https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc
-· BTC Strategy purchases 1,195 Bitcoin, extending its long-running buying streak (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:18818c876094b:0-strategy-purchases-1-195-bitcoin-extending-its-long-running-buying-streak/
-· BTC Strategy Buys 1,195 Bitcoin, Repurchases $227.1 Million of STRC (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:0dcf50f49cbe1:0-strategy-buys-1-195-bitcoin-repurchases-227-1-million-of-strc/
-· AMZN Endava signs strategic deal with AWS for AI and cloud services (Investing.com) https://www.investing.com/news/company-news/endava-signs-strategic-deal-with-aws-for-ai-and-cloud-services-93CH-5055599
-· AVGO Broadcom’s AI Revenue Jumped 221%, but Its Backstop Ceiling Reached $43 Billion (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-ai-revenue-jumped-221-125610877.html
-· BTC Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-says-bitcoin-probably-124226727.html
-· NVDA Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/five-market-events-watch-week-114753282.html
-· USDBRL Dólar sobe e vai a R$ 5,55; Ibovespa enfrenta teste de fôlego após ‘efeito Trabuco’ (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-enfrenta-teste-de-folego-com-novos-numeros-das-contas-publicas/
-· JPM ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says (Yahoo Finance) https://finance.yahoo.com/technology/articles/asml-2028-sales-face-10-110122354.html
-· JPM Here’s what JPMorgan says would make it more confident in a stock market rally (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-more-confident-stock-110931992.html
-· (+30 manchetes; lista completa em eventos/noticias.json)
+· (+43 manchetes; lista completa em eventos/noticias.json)
