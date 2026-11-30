@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 12h05
+NOTÍCIAS E FATOS · 30/11 13h53
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 384 veículo fora da lista, 36 sem ativo, 7 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 418 veículo fora da lista, 36 sem ativo, 29 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,16 @@ Fonte: CVM 30/11
 id: E03-ITUB4-1594666-2026-11-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
+Estadao · 30/11 12h15 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/itau-divulga-calendario-de-jcp-para-2027-veja-datas-e-valores-por-acao/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4
+Como falar: 'saiu no Estadao: Itaú divulga calendário de JCP para 2027; veja datas e valores por ação; confirmar o número no texto antes de repassar'
+Fonte: Estadao 30/11 12h15
+id: E05-ITUB4-244317c9d9-2026-11-30 · status: pendente
 
 [ATENÇÃO] E05 · BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadlin…
 PR Newswire · 30/11 09h00 · fonte única · licença: integral
@@ -147,8 +156,22 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (59)
+## OUTRAS NOTÍCIAS (só manchete) (73)
 
+· NVDA Watch Could Export Controls Slow Nvidia? (Bloomberg) https://www.bloomberg.com/news/videos/2026-11-30/could-export-controls-slow-nvidia-video
+· NVDA Nvidia tightens chip controls with new hires and tracking requirements (TechCrunch) https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+· VALE3 O que a Vale (VALE3) deve dizer ao mercado no Vale Day, nesta terça? (InfoMoney) https://www.infomoney.com.br/mercados/o-que-a-vale-vale3-deve-dizer-ao-mercado-no-vale-day-nesta-terca/
+· NVDA A Nvidia Blackwell Rack Turns Up in Shanghai as Collateral for a $14 Million Loan. Huang Faces Congress Next Week (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-blackwell-rack-turns-shanghai-160845351.html
+· LITE Applied Digital, Flex, Lumentum, Cipher Digital, and IREN shares are soaring, what you need to know (TradingView (Reuters)) https://www.tradingview.com/news/stockstory:90529040d094b:0-applied-digital-flex-lumentum-cipher-digital-and-iren-shares-are-soaring-what-you-need-to-know/
+· AMZN PwC to Establish New Intelligent Cloud Group with AWS Through Expanded Three-Year Collaboration (PR Newswire) https://www.prnewswire.com/news-releases/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration-302950864.html
+· PETR4 Ação da Petrobras (PETR4) chega a cair mais de 2% após rebaixamento do J.P. Morgan (Money Times) https://www.moneytimes.com.br/acao-da-petrobras-petr4-chega-a-cair-mais-de-2-apos-rebaixamento-do-j-p-morgan-ccgg/
+· ITUB4 Itaú BBA sobe a RD Saúde de prateleira com caixa forte e potencial das canetas emagrecedoras (NeoFeed) https://neofeed.com.br/negocios/itau-bba-sobe-a-rd-saude-de-prateleira-com-caixa-forte-e-potencial-das-canetas-emagrecedoras/
+· NVDA Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress (CNBC) https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html
+· NVDA Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia (TechCrunch) https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/
+· USDBRL Ibovespa sobe puxado por Embraer e dólar oscila perto da estabilidade em dia de Ptax (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47B0MX:0/
+· NVDA Nvidia and Big Tech face crucial week as Jensen Huang prepares for US hearings (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-big-tech-face-crucial-153000597.html
+· BRENT Iraq Weighs Freezing OPEC Membership After Saudi Snub (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html
+· MINERIO Preço do minério de ferro: entenda o que faz a cotação subir ou cair (Suno Noticias) https://news.google.com/rss/articles/CBMiggFBVV95cUxQdDhzNWZTQTd1T3Z5NzM1YW1PUkVrMng3Y19Wa0pnU2liVGsyc01UdG1vTEFUTDRkRVhlZ0dyak9lTDBCU25pTWM3eVFCa1BZLVBVazB0Z3Z0djZ4bkY5d0RFSlhWaHBBMnBENmhSRnFTdlI0V1dQZ2dkZDZxSmZjZXR30gGHAUFVX3lxTFA2RjI5VlJJMS1GbDNuRFdRWmNrSW92OV9rTEFMNng0dVJtZFdyZkx1QWFjTjVKWjJHc2RadTJ6VHNSTXRDRjEwQTlnRDZrQWJ2MDFSWTR6d2VWcDI2TjMzYXpmN0xaUm5leG1FcFZTaXlrYzB3aWtYMGRnM0JlWXdFWWg3cXpEbw?oc=5
 · USDBRL Dólar abre a R$ 5,55 depois de queda na última semana (Poder360) https://www.poder360.com.br/poder-economia/dolar-abre-a-r-555-depois-de-queda-na-ultima-semana/
 · GOOGL Check Point launches cloud firewall service on AWS, Azure, Google (Investing.com) https://www.investing.com/news/company-news/check-point-launches-cloud-firewall-service-on-aws-azure-google-93CH-5056161
 · BTC Strategy Buys $71.5 Million Of Bitcoin As Price Slips (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5-million-144800097.html
@@ -195,16 +218,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · NVDA Weekly Recap: Outlook gains, debt concerns and Nvidia capacity access (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUgxNUpuaWZsUXpOWlAwbjBjME45Z2ptclRRekhfbE1oYV9DSkVhRWltUEJIeFVBTHcwRnBkUnk2QUswT3pjaWJGOEFfRXZpNE9GcTVFTTd0RjBZNnBOaUZzWHktd192bmQweU5mbENLa2hWRTR3eGZvcGd4UnhXTlp5czRfelRNMjlRMkhKSnQ5NkJ6dDJRY202YTFucnN0bEVtUV9BTTBsb1RIODF0RERZYWJhRFVQbmQ5VUhxNS02ZUd0aFJsQw?oc=5
 · TSLA Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-25c333ef
 · BAC Broadcom stock Buy rating reiterated by BofA on AI spending outlook (Investing.com) https://in.investing.com/news/stock-market-news/broadcom-stock-buy-rating-reiterated-by-bofa-on-ai-spending-outlook-93CH-5729761
-· BBDC4 Governo precisa cortar gastos obrigatórios para evitar “erro da era Dilma”, defende CEO da Bradesco Asset (NeoFeed) https://neofeed.com.br/economia/governo-precisa-cortar-gastos-obrigatorios-para-evitar-erro-da-era-dilma-defende-ceo-da-bradesco-asset/
-· AXIA3 Axia, Isa Energia, GPA, BTG, Kepler Weber e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/axia-isa-energia-gpa-btg-kepler-weber-e-mais-acoes-para-acompanhar-hoje/
-· BABA BABA Class Reminder: Alibaba Securities Class Action Deadline is Imminent – Contact BFA Law by January 19 (GlobeNewswire) https://www.globenewswire.com/news-release/2026/11/30/3411729/0/en/baba-class-reminder-alibaba-securities-class-action-deadline-is-imminent-contact-bfa-law-by-january-19.html
-· AXIA3 Axia (AXIA3) vende fatia minoritária na ISA Energia (ISAE3) e levanta R$ 2,1 bi (InfoMoney) https://www.infomoney.com.br/mercados/axia-axia3-vende-fatia-minoritaria-na-isa-energia-isae3-e-levanta-r-21-bi/
-· NVDA Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&P, Wall Street (Yahoo Finance) https://uk.finance.yahoo.com/news/nasdaq-futures-gain-1-1-102252801.html
-· UST Treasury, Eurozone Bond Yields Trade Mixed (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2
-· UST Treasury yields mixed on final November trading day as markets await jobs data (CNBC) https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html
-· USDBRL Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda-feira (30) (Money Times) https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmVwYk5PZVBoQkhlTUxtUDdqT2ZlOGxMQ2lRbXZKNkxCRm5oYlRTOWtIdGxnRzVSN2tSdFNudnBOZUxxcUJuOF9uSjFDWEs5NVVtWHhBWVY0SS1KLUFzRmFiNUZZbVhVSE5xbnNRZWlyYjFIdFZFTGM0R1h6MnBRRzhBUDVYVUM4Vm5DOERnZTBCcGUxMTlLVkFtTExXUzRyWFpXNUJlUko0cXluSW9jYjZZY2NDaHdvTjVIRkp2VmFpcnRaRTNZTlpuZ1Z1UFhTZzFZd3FralBEZFJuV2l3eVk5NmhoWmFPTm9j?oc=5
-· GOOGL Is Now the Perfect Time to Buy Alphabet Stock? Here’s What History Says (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0NfZWpkekM0T2ljVVhCTGQtdVVrcGVVaTZ4eUVoUmVMMnl3Rm43SE5YZHAxalFiMEJ4VXNoNzh0QVJsUU9SWDFMMU5zejVSS0RoM1pRTElrOXIzZXVDam9uSHY0QlNSWGlOeUFNNVZ6MWtEQzFRTWJha1ZlejdpZTdiVUJOVlZXY0tvWVZVRFFFMWlaU2JOeHVB?oc=5
-· USDBRL Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida (InfoMoney) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXy1vdnNYVndHVGlWTEM0TnlFeGdQamNaa3dCSUJtcFd4OEpvVk5zWkhQX004cm1sQUwtaWJ5dDgxTE02VjBqcS1YVldKR2VVWGNzQS1zWWtuSnhuMXZhVGQyODhYZl83WkRPbTNEakllWHJIY2UzcV80N2U2RUtQRFQ2cTgtRjkw0gGOAUFVX3lxTFBaTUVKNlU5RzVpOHpBVi05MGtka3EtLWx2cUY2U1ZjT2pJaXBtVEpKdEI0WEE2ZVBFVE9SZ1BYQXlFZkhKSTRkSGFWUndfNGNaNUlnRllUdmRncVV4RUdaUXg1eFN1ODFGRlZnUmlwT1RxQ2hIdElOcGJXb0hva0txajNtWDdHYUVBdVJEbkE?oc=5
-· BTC Bitcoin hovers near $60,000 as bearish sentiment refuses to leave (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnRRbTBOYzMyNGYzeGtlcjNiQ3pZRFYxYW1CdExpSmFfT3NMb2xJbWhBOUE5cjNza05PWl9VYUZ5d2E5Qk5XTzZ4RmxkTXhpdVJtMXpXZW9ldnNILUN0YXB3MXdIYjJrRHNQRVlRTXRjZjVHVE1Qd3FvZjg3ZVplSVBmZVdGTms2Z2lZT0E4YlB3M3RkOHB2OXIzLUY3Rmw5MUdZTmphZzRpUXV6aFJqQUNOS0xEanlBaTliUk1ob1QtamxhV2lHcA?oc=5
-· USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30) (Money Times) https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lxc3JvSGVCTjlaV2ZobmFaSkU0U0ZSY0oyUERjUjFyOWJmcWZjOW1YdWU2cGhIQ0hqRC1XOF9kQkNRUjBsYXdTcTFOM3FlTTI2dnNSSnRNYkVxNkVaS3RabnRJc2ctaFJnNUtFc2s2ZnJncjlpWlp4ajBHdFhXV1VoUGt5Tm13Z0NNVGhCYXBQcV9nd0l0Vy1uZGhUMlVaWEpRMGlrSnVKQS0zd05lNDUwTQ?oc=5
-· NVDA Nvidia: Why Jensen's Return Isn't Even The Best Reason To Buy The Dip (NASDAQ:NVDA) (Seeking Alpha) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWl9OQ3NsaEp2WGdJM0FkeVhWQmo2UlVzUkZZRGNKUGZITVBKaXdPdFl2OW02OUMxNzM2OWNFS3pPczVIX0VrcXpWcG5BTG1iM2VyRDRjeFE1UFJVSEY4ZDgtWUFWVElHY1IwVjE1dnhYT1dOZThYYmZVZURvRW1Dd055aFpBYkJRRlMyZ25OUXJUZm9hSEZmS2V6d3JCM3duVWZxckxYa2VMNzQ?oc=5
+· (+13 manchetes; lista completa em eventos/noticias.json)
