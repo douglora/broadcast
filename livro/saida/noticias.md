@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 14h05
+NOTÍCIAS E FATOS · 30/11 15h05
 
-Pernas: noticias ok 5 novas (18 consultas; descartadas: 439 veículo fora da lista, 38 sem ativo, 0 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 423 veículo fora da lista, 35 sem ativo, 12 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,16 @@ Fonte: CVM 30/11
 id: E03-ITUB4-1594666-2026-11-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX)
+Seeking Alpha · 30/11 14h51 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4973167-chevron-t-bills-out-yield-this-dividend-and-they-dont-need-90-oil
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: CVX
+Como falar: 'saiu no Seeking Alpha: Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 30/11 14h51
+id: E05-CVX-f2d71490b1-2026-11-30 · status: pendente
 
 [ATENÇÃO] E05 · ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027
 Valor Economico · 30/11 10h23 · fonte única · licença: resumo
@@ -36,7 +45,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4
 Como falar: 'saiu no Estadao: Itaú divulga calendário de JCP para 2027; veja datas e valores por ação; confirmar o número no texto antes de repassar'
 Fonte: Estadao 30/11 12h15
-id: E05-ITUB4-244317c9d9-2026-11-30 · status: pendente
+id: E05-ITUB4-244317c9d9-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadlin…
 PR Newswire · 30/11 09h00 · fonte única · licença: integral
@@ -169,8 +178,21 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (77)
+## OUTRAS NOTÍCIAS (só manchete) (90)
 
+· PETR4 Petrobras (PETR4): ações estão ficando para trás na preferência do mercado? (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr3-petr4-acoes-estao-ficando-para-tras-na-preferencia-do-mercado/
+· NVDA Nvidia puts new compliance chief under CEO Huang, raising governance concerns (Reuters) https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/
+· MMM Honeywell and 3M Both Raised Their 2026 Outlooks, but Their Dividends Are Heading in Opposite Directions (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/honeywell-3m-both-raised-2026-174704704.html
+· ITUB4 Itaú (ITUB4) revela quando acionistas receberão dinheiro em 2027; veja as 12 datas (Suno Noticias) https://www.suno.com.br/noticias/itau-itub4-calendario-jcp-2027-datas-pagamento/
+· PETR4 Cerradinho prevê R$ 1,2 bi para expansão da Neomille após acordo com Petrobras (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/30/cerradinho-preve-r-12-bi-para-expansao-da-neomille-apos-acordo-com-petrobras.htm
+· BTC Bitcoin misses tech rally as Anthropic reclaims $100 (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:85666e7ee094b:0-bitcoin-misses-tech-rally-as-anthropic-reclaims-100/
+· AMD The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amdl-2x-amd-etf-doubled-170451266.html
+· BTC CryptoQuant data shows Bitcoin whales buying into a 29.5% drawdown (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:aac80fe80094b:0-cryptoquant-data-shows-bitcoin-whales-buying-into-a-29-5-drawdown/
+· BTC What Bitcoin Did the Last Time It Fell Below $60,000 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-did-last-time-fell-164901026.html
+· AMZN Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B0NS:0-amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say/
+· MRVL Marvell Technology stock nears death cross: will it crash after earnings? (TradingView (Reuters)) https://www.tradingview.com/news/invezz:c9639e632094b:0-marvell-technology-stock-nears-death-cross-will-it-crash-after-earnings/
+· NVDA Could Export Controls Slow Nvidia? (Yahoo Finance) https://finance.yahoo.com/video/could-export-controls-slow-nvidia-161803414.html
+· BTC BlackRock Dumps $325 Million of Bitcoin on Coinbase (TradingView (Reuters)) https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGloaFJEVlJtcGItZ3FBNGtvMWVueWZFRHd2dVdZU2JSVzRGYmllNDZSc01Wb2F2Tl9QV01Uak1uZWhMbG9JNTNmbUhaUThsTm5SRHdqTlpJUnltQjlUMElPSTdpR0xKemZ3U0lGclBINUVoQnBHUHowRWxqUW9tcFpLa2VDNkcxU2ZBeUZKcVJtOF93b29hNHpFRkVtTU1aXzgtSDJVenVpN1FK?oc=5
 · PETR4 Petrobras (PETR4) vai para o banco de reservas do JP Morgan e Moody's mostra cartão amarelo; ações caem forte (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/petrobras-petr4-vai-para-o-banco-de-reservas-do-jp-morgan-e-moodys-mostra-cartao-amarelo-acoes-caem-forte-ccgg/
 · JPM JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1 Sh (TradingView (Reuters)) https://www.tradingview.com/symbols/BMFBOVESPA-JIVE39/financials-earnings/?earnings-period=FQ&revenues-period=FQ
 · BTC Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:cc173320d094b:0-hacking-group-whitearmor-demands-15-million-in-bitcoin-from-foxconn/
@@ -218,17 +240,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · USDBRL Dólar sobe e vai a R$ 5,55; Ibovespa enfrenta teste de fôlego após ‘efeito Trabuco’ (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-enfrenta-teste-de-folego-com-novos-numeros-das-contas-publicas/
 · JPM ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says (Yahoo Finance) https://finance.yahoo.com/technology/articles/asml-2028-sales-face-10-110122354.html
 · JPM Here’s what JPMorgan says would make it more confident in a stock market rally (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-more-confident-stock-110931992.html
-· BAC BofA downgrades Coca-Cola Femsa to Neutral, sees limited upside after rally (KOF:NYSE) (Seeking Alpha) https://seekingalpha.com/news/4677240-bofa-downgrades-coca-cola-femsa-to-neutral-sees-limited-upside-after-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
-· AMZN Endava signs strategic deal with AWS for AI and cloud services (Investing.com) https://in.investing.com/news/stock-market-news/endava-signs-strategic-deal-with-aws-for-ai-and-cloud-services-93CH-5730036
-· MRVL Marvell stock price target cut to $300 from $375 by StoneX ahead of earnings (Investing.com) https://www.investing.com/news/analyst-ratings/marvell-stock-price-target-cut-to-300-from-375-by-stonex-ahead-of-earnings-93CH-5055580
-· USDBRL Mercado eleva projeções de inflação e dólar para 2026 (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026
-· AMZN Endava and AWS Expand Strategic Partnership to Accelerate AI-Enabled Transformation across Financial Services and Other Regulated Industries (Business Wire) https://www.businesswire.com/news/home/20261130109590/en/Endava-and-AWS-Expand-Strategic-Partnership-to-Accelerate-AI-Enabled-Transformation-across-Financial-Services-and-Other-Regulated-Industries
-· JPM JPMorgan Watching These 4 Signals To Gauge Whether Stock Market Rally Can Last (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-watching-4-signals-gauge-122809530.html
-· USDBRL Dólar abre semana em alta, a R$ 5,55 após recuar 4% na sexta-feira (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/30/dolar-abertura-30-de-novembro-de-2026.ghtm
-· USDBRL Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/
-· USDBRL Dólar abre em alta com avanço no exterior e correção após efeito Trabuco (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/11/dolar-abre-em-alta-com-avanco-no-exterior-e-correcao-apos-efeito-trabuco.shtml
-· USDBRL Dólar sobe no exterior se aproxima de máxima em 20 meses com IA e Fed no radar (Valor Economico) https://valor.globo.com/financas/noticia/2026/11/30/dlar-sobe-no-exterior-se-aproxima-de-mxima-em-20-meses-com-ia-e-fed-no-radar.ghtml
-· USDBRL Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco (g1) https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml
-· AVGO Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixgFBVV95cUxQNHpka3hMMG9uNkpqcGdINkdpODRxeGVQRkpQQm1WejNnNTNQbU9EcE5reTA2T0JvY01lNFJYcUU5RWJ3Smp0X0xIOEs3ajZQai1aaFV6SnRteVM5UTBQcjQtRC1NZUlkQW1ILXdYOWs0bWlDTWFfSVpIUVZhY0p4RUtPb1l1VkZ3X05HYjFJc1VmTWJ1Nk1OWVoxNzVhdUl0V3hnc2dyNDFUYU5zaDh0QjVxYldkazNXNHFXY2JqQXBDRGViX0E?oc=5
-· PETR4 JPMorgan rebaixa Petrobras para neutra: “relação risco-retorno menos convincente” (InfoMoney) https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUgwRDRaVml6Rko1TUgxamhsZXV0ZmU1OHhJYW9QWjRXS0NXdE5FdU1uYzlfRWZIQ3dnUDVHaXVLSE82YXdwSUVyaXNwUkVZVU4xV1cyZmUwT0pSMzFxTFIxVV9tVWk2eEFsd3hzOU5zbGZjeVBHWjhpN2FtNjlJX2JmTlItM1lVdHBhUlJSRVBEcTVIWFVfTnJyeEFLdWx0RUZ4MTlGX3ZveS1MbWpCMTh3cWVyOHpwb3JEeEdpVVQ2XzNUOHlNdmt1RjVKYnE5UUxqbk1wMXpYdXJ5NGdz0gHkAUFVX3lxTE9tQ19PdTJ5ekZKcHVEbWMxZkQ5cjE2ZTZIWENpcnh5NFRUMjNmUVNnSFNTTEhzVmJVazhzOGNfMWJSOHpGLTRSTEZibDJqalBVaDdraFZwOXJFOFNxX2hxTG1EZmpXS1pwWWstZGRfa2pENmlYQmM3OUFZSTdrY2FfZ0l5VEZuVnVJcVFjNGFlYjk5bkxnclgyZ1BwNnRMRlNWQkFFeC03TlpOMkdyV2RuRGROaVRNZXJ1WHMtSXFjTF9yUFVScmlYb0lsYXdaaDJkS0ltSExveE1CY3dTa0o2S19JaQ?oc=5
-· (+17 manchetes; lista completa em eventos/noticias.json)
+· (+30 manchetes; lista completa em eventos/noticias.json)
