@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 28/11 00h13
+NOTÍCIAS E FATOS · 30/11 08h20
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 449 veículo fora da lista, 33 sem ativo, 5 teto) · cvm ok 0 novos de 10 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 21 novas (18 consultas; descartadas: 430 veículo fora da lista, 35 sem ativo, 36 teto) · cvm ok 0 novos de 3 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
 [ATENÇÃO] E03 · AXIA3 · Fato Relevante: Centro Corporativo Portinari, SEPN 504, Bloco D Brasília | DF - Brasil | 70730- Descruzamento de Participações de Transmissão Rio de Janeiro, 27 de n…
 CVM · entregue 27/11/2026 08:45
@@ -45,26 +45,81 @@ Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 1 Banco Brade
 Fonte: CVM 26/11
 id: E03-BBDC4-1594285-2026-11-26 · status: expirado · íntegra disponível
 
-[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 27/11/2026 18:48 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594553
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: AXIA3
-Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 27/11
-id: E03-AXIA3-1594553-2026-11-27 · status: linha
 
-[INFO] E03 · BBAS3 · Comunicado ao Mercado: Esclarecimentos sobre questionamentos da CVM/B3
-CVM · entregue 26/11/2026 21:04 · Esclarecimentos sobre questionamentos da CVM/B3
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594275
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: BBAS3
-Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Esclarecimentos sobre questionamentos da CVM/B3'
-Fonte: CVM 26/11
-id: E03-BBAS3-1594275-2026-11-26 · status: linha
+## NOTÍCIAS COM MATERIALIDADE (19)
 
+[ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
+TradingView (Reuters) · 30/11 02h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:209f8d6783932:0-weekly-recap-jpmorgan-downgrade-and-moody-s-positive-outlook/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan downgrade and Moody’s positive outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/11 02h00
+id: E05-JPM-bf7b258e3b-2026-11-30 · status: pendente
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
+PR Newswire · 30/11 00h00 · fonte única · licença: integral
+Do texto:
+  – Get Help Alibaba investors should visit us at https://claimsfiler.com/cases/nyse-baba-3/ or call toll-free (833) 538-3604.
+  – Alibaba Group Holding Limited et al., No. 26-cv-10158.
+  – About ClaimsFiler ClaimsFiler has a single mission: to serve as the information source to help retail investors recover their share of billions of dollars from securities class action settlements.
+  – (833) 538-3604 SOURCE ClaimsFiler
+Link: https://www.prnewswire.com/news-releases/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limited---baba-302951976.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 30/11 00h00
+id: E05-BABA-dfb7e61230-2026-11-30 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms
+Yahoo Finance · 29/11 22h22 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms - An all-stock agreement could come by year-end or shortly afterward.
+  – - Some negotiators hoped to have terms ready for Tesla's Dec.3 annual meeting.
+  – Five days later, up to 797.6 million SpaceX shares could become eligible for sale.
+  – Elon Musk's potential Tesla-SpaceX merger has a timing problem that could prove just as crucial as the price tag, with negotiators reportedly eyeing a year-end agreement just days before additional SpaceX shares could b…
+  – At Tesla's $1.6 trillion market value, a 20% premium would add about $320 billion to the price.
+  – This would imply an equity value for the automaker at $1.92 trillion, more than SpaceX's own $1.8 trillion valuation, in the largest merger in corporate history.
+Link: https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-could-reportedly-012243086.html
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: TSLA
+Como falar: 'saiu no Yahoo Finance: Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 29/11 22h22
+id: E05-TSLA-65658b69bd-2026-11-30 · status: pendente
+
+[ATENÇÃO] E05 · ITUB4 · Banco regional paga R$ 2,38 por ação e puxa calendário de dividendos com Itaú e Bradesco
+Estadao · 29/11 17h00 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/einvestidor/onde-investir/banco-regional-paga-r-238-por-acao-e-puxa-calendario-de-dividendos-com-itau-e-bradesco/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4 · BBDC4
+Como falar: 'saiu no Estadao: Banco regional paga R$ 2,38 por ação e puxa calendário de dividendos com Itaú e Bradesco; confirmar o número no texto antes de repassar'
+Fonte: Estadao 29/11 17h00
+id: E05-ITUB4-2fe8903ba4-2026-11-29 · status: linha
+
+[ATENÇÃO] E05 · BTC · Bitcoin Whale Flips Bullish With $75 Million Bet
+TradingView (Reuters) · 29/11 16h01 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/u_today:78efaf28f094b:0-bitcoin-whale-flips-bullish-with-75-million-bet/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): Bitcoin Whale Flips Bullish With $75 Million Bet; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 29/11 16h01
+id: E05-BTC-94769d640e-2026-11-29 · status: linha
+
+[ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) e Rumo (RAIL3): veja quem paga dividendos na semana
+Suno Noticias · 29/11 10h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Esta semana começa com mais uma rodada de dividendos caindo na conta dos investidores, com destaque para a distribuição de proventos do Bradesco (BBDC4).
+  – Eles receberão R$ 0,0172 por ação em dividendos, que serão pagos em 1 de dezembro.
+  – Esta companhia fará uma distribuição de R$ 0,1084 por ação aos acionistas em 30 de novembro.
+  – Agenda de dividendos da semana Segunda-feira, 30/11: Bemobi (BMOB3), Cury Construtora (CURY3), Log (LOGG3) e Rumo (RAIL3).
+  – Terça-feira, 1/12: Banco Banestes (BEES3), Bradesco (BBDC4) e Raia Drogasil (RADL3).
+  – Sexta-feira, 4/12: Banco BMG (BMGB4).
+Link: https://www.suno.com.br/noticias/bradesco-bbdc4-rumo-rail3-agenda-dividendos-27112026/amp/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBDC4
+Como falar: 'saiu no Suno Noticias: Bradesco (BBDC4) e Rumo (RAIL3): veja quem paga dividendos na semana; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 29/11 10h00
+id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 [ATENÇÃO] E05 · SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verão em Santos
 g1 · 27/11 16h17 · fonte única · licença: resumo
@@ -80,7 +135,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: SBSP3
 Como falar: 'saiu no g1: Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verão em Santos; confirmar o número no texto antes de repassar'
 Fonte: g1 27/11 16h17
-id: E05-SBSP3-b7850b1aa9-2026-11-27 · status: pendente
+id: E05-SBSP3-b7850b1aa9-2026-11-27 · status: expirado
 
 [ATENÇÃO] E05 · PLTR · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?
 Yahoo Finance · 27/11 14h33 · fonte única · licença: resumo
@@ -247,12 +302,23 @@ Fonte: Estadao 27/11 00h48
 id: E05-PETR4-9c68b29b5f-2026-11-27 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (139)
+## OUTRAS NOTÍCIAS (só manchete) (23)
 
-· BTC CryptoStar USA shuts down its last Bitcoin miners in Utah (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:c7539dd83094b:0-cryptostar-usa-shuts-down-its-last-bitcoin-miners-in-utah/
-· MRVL Marvell's ASIC Boom Stalled, Yet Lumentum Changes The Game (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4972668-marvell-technology-stock-asic-boom-stalled-yet-lumentum-changes-game
-· BTC Veteran economist says Bitcoin holders have little to brag about this Thanksgiving (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/veteran-economist-says-bitcoin-holders-003000524.html
-· TSLA Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:8cd9f5c56094b:0-zero-to-sixty-tesla-cybercab-fleet-tops-1-000-in-texas-lucid-starts-fully-driverless-tests-and-chinese-ev-maker-posts-stronger-margins/
+· TSLA Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-25c333ef
+· BAC Broadcom stock Buy rating reiterated by BofA on AI spending outlook (Investing.com) https://in.investing.com/news/stock-market-news/broadcom-stock-buy-rating-reiterated-by-bofa-on-ai-spending-outlook-93CH-5729761
+· BBDC4 Governo precisa cortar gastos obrigatórios para evitar “erro da era Dilma”, defende CEO da Bradesco Asset (NeoFeed) https://neofeed.com.br/economia/governo-precisa-cortar-gastos-obrigatorios-para-evitar-erro-da-era-dilma-defende-ceo-da-bradesco-asset/
+· AXIA3 Axia, Isa Energia, GPA, BTG, Kepler Weber e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/axia-isa-energia-gpa-btg-kepler-weber-e-mais-acoes-para-acompanhar-hoje/
+· BABA BABA Class Reminder: Alibaba Securities Class Action Deadline is Imminent – Contact BFA Law by January 19 (GlobeNewswire) https://www.globenewswire.com/news-release/2026/11/30/3411729/0/en/baba-class-reminder-alibaba-securities-class-action-deadline-is-imminent-contact-bfa-law-by-january-19.html
+· AXIA3 Axia (AXIA3) vende fatia minoritária na ISA Energia (ISAE3) e levanta R$ 2,1 bi (InfoMoney) https://www.infomoney.com.br/mercados/axia-axia3-vende-fatia-minoritaria-na-isa-energia-isae3-e-levanta-r-21-bi/
+· NVDA Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&P, Wall Street (Yahoo Finance) https://uk.finance.yahoo.com/news/nasdaq-futures-gain-1-1-102252801.html
+· UST Treasury, Eurozone Bond Yields Trade Mixed (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2
+· UST Treasury yields mixed on final November trading day as markets await jobs data (CNBC) https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html
+· USDBRL Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda-feira (30) (Money Times) https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTmVwYk5PZVBoQkhlTUxtUDdqT2ZlOGxMQ2lRbXZKNkxCRm5oYlRTOWtIdGxnRzVSN2tSdFNudnBOZUxxcUJuOF9uSjFDWEs5NVVtWHhBWVY0SS1KLUFzRmFiNUZZbVhVSE5xbnNRZWlyYjFIdFZFTGM0R1h6MnBRRzhBUDVYVUM4Vm5DOERnZTBCcGUxMTlLVkFtTExXUzRyWFpXNUJlUko0cXluSW9jYjZZY2NDaHdvTjVIRkp2VmFpcnRaRTNZTlpuZ1Z1UFhTZzFZd3FralBEZFJuV2l3eVk5NmhoWmFPTm9j?oc=5
+· GOOGL Is Now the Perfect Time to Buy Alphabet Stock? Here’s What History Says (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0NfZWpkekM0T2ljVVhCTGQtdVVrcGVVaTZ4eUVoUmVMMnl3Rm43SE5YZHAxalFiMEJ4VXNoNzh0QVJsUU9SWDFMMU5zejVSS0RoM1pRTElrOXIzZXVDam9uSHY0QlNSWGlOeUFNNVZ6MWtEQzFRTWJha1ZlejdpZTdiVUJOVlZXY0tvWVZVRFFFMWlaU2JOeHVB?oc=5
+· USDBRL Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida (InfoMoney) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXy1vdnNYVndHVGlWTEM0TnlFeGdQamNaa3dCSUJtcFd4OEpvVk5zWkhQX004cm1sQUwtaWJ5dDgxTE02VjBqcS1YVldKR2VVWGNzQS1zWWtuSnhuMXZhVGQyODhYZl83WkRPbTNEakllWHJIY2UzcV80N2U2RUtQRFQ2cTgtRjkw0gGOAUFVX3lxTFBaTUVKNlU5RzVpOHpBVi05MGtka3EtLWx2cUY2U1ZjT2pJaXBtVEpKdEI0WEE2ZVBFVE9SZ1BYQXlFZkhKSTRkSGFWUndfNGNaNUlnRllUdmRncVV4RUdaUXg1eFN1ODFGRlZnUmlwT1RxQ2hIdElOcGJXb0hva0txajNtWDdHYUVBdVJEbkE?oc=5
+· BTC Bitcoin hovers near $60,000 as bearish sentiment refuses to leave (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnRRbTBOYzMyNGYzeGtlcjNiQ3pZRFYxYW1CdExpSmFfT3NMb2xJbWhBOUE5cjNza05PWl9VYUZ5d2E5Qk5XTzZ4RmxkTXhpdVJtMXpXZW9ldnNILUN0YXB3MXdIYjJrRHNQRVlRTXRjZjVHVE1Qd3FvZjg3ZVplSVBmZVdGTms2Z2lZT0E4YlB3M3RkOHB2OXIzLUY3Rmw5MUdZTmphZzRpUXV6aFJqQUNOS0xEanlBaTliUk1ob1QtamxhV2lHcA?oc=5
+· USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30) (Money Times) https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lxc3JvSGVCTjlaV2ZobmFaSkU0U0ZSY0oyUERjUjFyOWJmcWZjOW1YdWU2cGhIQ0hqRC1XOF9kQkNRUjBsYXdTcTFOM3FlTTI2dnNSSnRNYkVxNkVaS3RabnRJc2ctaFJnNUtFc2s2ZnJncjlpWlp4ajBHdFhXV1VoUGt5Tm13Z0NNVGhCYXBQcV9nd0l0Vy1uZGhUMlVaWEpRMGlrSnVKQS0zd05lNDUwTQ?oc=5
+· NVDA Nvidia: Why Jensen's Return Isn't Even The Best Reason To Buy The Dip (NASDAQ:NVDA) (Seeking Alpha) https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWl9OQ3NsaEp2WGdJM0FkeVhWQmo2UlVzUkZZRGNKUGZITVBKaXdPdFl2OW02OUMxNzM2OWNFS3pPczVIX0VrcXpWcG5BTG1iM2VyRDRjeFE1UFJVSEY4ZDgtWUFWVElHY1IwVjE1dnhYT1dOZThYYmZVZURvRW1Dd055aFpBYkJRRlMyZ25OUXJUZm9hSEZmS2V6d3JCM3duVWZxckxYa2VMNzQ?oc=5
 · AMZN Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-hits-lowest-p-e-232241068.html
 · USDBRL Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco
 · USDBRL Dólar despenca 4%, Magalu (MGLU3) dispara e Ibovespa tem melhor semana desde o primeiro turno (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/
@@ -261,52 +327,3 @@ id: E05-PETR4-9c68b29b5f-2026-11-27 · status: expirado
 · NVDA Should You Buy Nvidia Stock Before CEO Jensen Huang Testifies in Front of Congress on Dec. 1 and Dec. 3? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-ceo-jensen-194809414.html
 · TSM TSMC: Starting To Look Like A Buy Again (Rating Upgrade) (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4972639-tsmc-starting-to-look-like-a-buy-again-upgrade
 · PLTR Poland Signs $300 Million Palantir Deal to Use AI for Defense (Bloomberg) https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHNjNXhjcl81Z3N5aTFkZV9HcXgtcEZkclJXUXRoNE0tSFNEWjJ6TXFEVnFWWExOTDExUURUajlPUmxGN2dNeWlYVnBRcFVTSE0wYUxzWlg5S040alZSZ3dqOXlETDR0dG96VDljQndPWGNEXzUtS1Q2SHgzRklwbXEwN2dSQm9mY1NoYldyVWgxUTUyYlpfSno3YzN4T0RhWkFvR29yU1dsQjVUTWRrNw?oc=5
-· TSLA Tesla Needs Over $20 Billion In Operating Profit To Earn Its Share Price (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4972601-tesla-needs-over-20-billion-in-operating-profit-to-earn-its-share-price
-· NVDA Fire Sale: Here's Why Now May Be the Perfect Time to Buy Nvidia Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/fire-sale-heres-why-now-143802605.html
-· TESOURO Vendas do Tesouro Direto registram melhor outubro da história (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia
-· USDBRL Dólar cai 7,07% na semana com indicação de Trabuco para a Fazenda e alívio fiscal (ADVFN) https://br.advfn.com/jornal/2026/11/dolar-cai-7-07-na-semana-com-indicacao-de-trabuco-para-a-fazenda-e-alivio-fiscal
-· PETR4 Dólar cai 3,97% com Trabuco na Fazenda; Petrobras limita alta do Ibovespa (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/27/dolar-ibovespa-fechamento-27-novembro-2026.htm
-· USDBRL Dólar fecha em queda de 4% aos R$ 5,515 após anúncio de Trabuco (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-de-4-aos-r-5515-apos-anuncio-de-trabuco/
-· USDBRL Soja sobe em Chicago com influência do câmbio no Brasil e ganhos no farelo de soja (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N4780XN:0/
-· UST Nasdaq Leads Market Rebound as Treasury Yields Hit 5.29% at the Long End (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bdc525a39094b:0-nasdaq-leads-market-rebound-as-treasury-yields-hit-5-29-at-the-long-end/
-· MU Micron Stocks Climb 4.29% as Chip Rebound Meets Tight 2027 Memory Supply (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:88efe1ecd094b:0-micron-stocks-climb-4-29-as-chip-rebound-meets-tight-2027-memory-supply/
-· AMD AMD Stocks Rise Despite Erste Group Downgrade on Valuation (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:6c393ccf8094b:0-amd-stocks-rise-despite-erste-group-downgrade-on-valuation/
-· ALUP4 A ALUPAR E A AXIA ENERGIA ASSINAM ACORDO PARA DESCRUZAR AS PARTICIPAÇÕES EM ATIVOS DE TRANSMISSÃO NO NORTE E NO NORDESTE. (Petronoticias) https://petronoticias.com.br/a-alupar-e-a-axia-energia-assinam-acordo-para-descruzar-as-participacoes-em-ativos-de-transmissao-no-norte-e-no-nordeste/
-· AMD Dual AI Growth Catalysts Position Advanced Micro Devices (AMD) for Revenue Acceleration (Yahoo Finance) https://ca.finance.yahoo.com/news/dual-ai-growth-catalysts-position-164930131.html
-· AXIA3 Axia Energia fecha descruzamento de participações em transmissão por R$ 367,1 mi (UOL Economia) https://www.bol.uol.com.br/economia/2026/11/27/axia-energia-fecha-descruzamento-de-participacoes-em-transmissao-por-r-3671-milhoes.amp.htm
-· AXIA3 Axia Energia, antiga Eletrobras, aprova resgate de R$ 6 bi de ações preferenciais (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/11/27/axia-energia-aprova-resgate-de-acoes-pnc-de-r-6-bilhoes.ghtm
-· UST U.S. Treasury yields tick up, snapping eight-day rally as bond bulls pause (Investing.com) https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmNBNU9iZG40dTJmb0IzVFVBTjZRZWJzRXFkai03Zkt4T3FidVd6Mm5JbE1zemVuVjQtdHNLRGVUQ2gzWVpTX181cmh0aTRNaE5TdV96ZlE3YmtfeHVkNUxyTnh5NzVCNlRiM1BydlRfUWxZb2V4WVJ2UnpXNUlQYVlSR0w1am5mZFg5emt0Mk8zNVR4RElkXzNzOHNSOUtMNS1YVWx6Q2h0TUVrMmE2cDA1czgySnVDYWc?oc=5
-· NVDA Nvidia: If You Didn't Sell Before The Jensen Huang Drama, It's Too Late Now (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4972640-nvidia-if-you-didnt-sell-before-the-jensen-huang-drama-its-too-late-now?source=feed_symbol_NVDA
-· ALUP4 Axia tem espaço para novas trocas de ativos após acordo com Alupar (Valor Economico) https://valor.globo.com/empresas/noticia/2026/11/27/axia-tem-espao-para-novas-trocas-de-ativos-aps-acordo-com-alupar.ghtml
-· ITUB4 Auren Energia colhe ganhos acima do esperado com aquisição bilionária, aponta Itaú BBA (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/auren-energia-colhe-ganhos-acima-do-esperado-com-aquisicao-bilionaria-aponta-itau-bba/
-· NVDA Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang (Bloomberg) https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang
-· BBAS3 O que a CEO do Banco do Brasil (BBAS3) disse sobre Trabuco após escolha para a Fazenda (Money Times) https://www.moneytimes.com.br/o-que-a-ceo-do-banco-do-brasil-bbas3-disse-sobre-trabuco-apos-escolha-para-a-fazenda-miql/
-· PLTR PLTR Stock Sees Best Week In 4 Months: Palantir Bags Reported $300M Defense Deal With Poland (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:23f622a62094b:0-pltr-stock-sees-best-week-in-4-months-palantir-bags-reported-300m-defense-deal-with-poland/
-· MRVL MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/mrvl-post-q3-earnings-time-142700413.html
-· BBAS3 Depois da renovação, a separação: FII embolsa R$ 14 milhões com venda de agência do Banco do Brasil (BBAS3) (Seu Dinheiro) https://www.seudinheiro.com/2026/bolsa-dolar/depois-da-renovacao-a-separacao-fii-embolsa-r-14-milhoes-com-venda-de-agencia-do-banco-do-brasil-bbas3-igdl/
-· BBAS3 FII vende imóvel locado ao Banco do Brasil por R$ 14 milhões; veja lucro (InfoMoney) https://www.infomoney.com.br/onde-investir/fii-vende-imovel-locado-ao-banco-do-brasil-por-r-14-milhoes-veja-lucro/
-· NVDA Nasdaq rises 7% on Thanksgiving week, bolstered by Jensen Huang's return as Nvidia CEO (Seeking Alpha) https://seekingalpha.com/news/4677087-nasdaq-rises-7-on-thanksgiving-week-bolstered-by-jensen-huangs-return-as-nvidia-ceo
-· BTC $7 Billion in Bitcoin Options Just Expired: Here’s What It Means (Yahoo Finance) https://finance.yahoo.com/markets/options/articles/7-billion-bitcoin-options-just-181603422.html
-· BTC CryptoQuant says bitcoin price recovery needs USDT supply growth (The Block) https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560
-· GOOGL What Does Alphabet (GOOGL) Need To Prove After The Air Force Cloud Breach? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/does-alphabet-googl-prove-air-181025421.html
-· USDBRL Ibovespa perde fôlego enquanto dólar cai até 3% com anúncio de Trabuco (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-27-novembro-2026/
-· USDBRL Dólar chega a ficar abaixo de R$ 5,50, após anúncio de Trabuco para Fazenda (O Globo) https://oglobo.globo.com/economia/noticia/2026/11/27/dolar-e-bolsa-reagem-ao-anuncio-de-trabuco-do-bradesco-no-ministerio-da-fazenda-de-lula-4.ghtml
-· USDBRL Dólar hoje despenca até 4,6% e toca R$ 5,48 com ‘efeito Trabuco’; entenda a reação (Suno Noticias) https://www.suno.com.br/noticias/dolar-hoje-queda-trabuco-fazenda/
-· NVDA Nvidia's server shipment halt amid uncertainty over U.S. export rules (Reuters) https://www.reuters.com/video/watch/idRCV00H0RV/
-· PLTR Palantir’s Polish AI Deal Comes as Peter Thiel Buys Shares and Cathie Wood Sells (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:af990783d094b:0-palantir-s-polish-ai-deal-comes-as-peter-thiel-buys-shares-and-cathie-wood-sells/
-· NVDA Dan Ives Calls Nvidia's China Risk 'Containable', While Gene Munster Says AI Trade Is In The 'Penalty Box' (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYWp6TV9aZEdLNjdzZ2ttQkVvaHpkQjhQTlRxa19oeWJGSy1WUWMtbkVyNjJOaXAybVM3UDRiM09EQWtsWWIwdUQyelBVTmRMNDdMMmQ2Q1gzWGdGaDNheFRBOC1vMnk2eHd3eEh6REFCcUFTYktLZ3F5UTJUcUtiWFd0ZGdKVGxhUTJyZ2hDOF9BX20tWnNTVUVlU1hLRHpjaVpGaWc4QUpfdHphY290cmVMb0ZFTVE4b2NsU0JrNzM2c2ZzV3NMY05NRTFOXzQ5dktmREJ2WlV4NlVSaVViYnZPUUZ3cVJneXBJVWYzUjVXN2tk?oc=5
-· NOK Nokia Oyj (NOK) stock price, news, quote and history (Yahoo Finance) https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zU3FWSmZ3US1ZMzI5TnJET1BPcnhySkJ3N0VtT1JvMWcyd01vR0Q5OXcyTkRuNXpFaHNXRnJwVUpQQUhobXRuREdVaVRFOWZw?oc=5
-· AXIA3 Axia Energia, antiga Eletrobras, aprova resgate de R$ 6 bi de ações preferenciais (UOL Economia) https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU25MdHUzNnM5UEVoLS1ERlhLTTFLWGRSSDk5ZDdKaU1HTHdvNHlIZGNuR1NIdk5nQXZfbktaYnppSTBMUmt2RDgwMVIzMHp3R29UX2xVS2hydzRPQXJBZGs0TWI3cnZZWlFGTjJ3U0VDRVdGMl96ckJaQjFyVzdUU1BjRy1uZmJvV053amIwb1o0c29rNk9yaVpFc05ZWW90amkzcUp1aDNteVnSAa8BQVVfeXFMTnd3ZklxRFd5MXlPeF9wOTdlY01YZ0wxMWVKaDkyMzJtbWFvSEd2SFgxaTc4RHRJUnZWaHdGd2J3RDRaY3ZaeUxKMTY2eDd0MmlFVXdRUGs2dkM5aXdHZ0JBR3VBb0I2bmN3b0NWajNRYW5Xd2JmNWJGS2U0QzVSMW1XYmM5Q1JfdjFiMEljUWJHMmdxdHdhbkpjUVV4YVFLbXpGY0JSNFBnbnM3UlRrQQ?oc=5
-· GOOGL Tech Stock Sell-Off: Down 32%, Is Alphabet a Buy Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tech-stock-sell-off-down-175102945.html
-· MU Micron Faces New AI Memory Threat as Huawei Develops HBM Chip (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:37caf3e53094b:0-micron-faces-new-ai-memory-threat-as-huawei-develops-hbm-chip/
-· NVDA Here’s Why I’d Still Buy Nvidia Over AMD With or Without Jensen Huang at CEO. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-d-still-buy-nvidia-160502455.html
-· NVDA Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4972568-nvidia-valuing-the-jensen-sized-void
-· MU Down 50%, is Micron stock a bargain buy or a value trap? (Yahoo Finance) https://au.finance.yahoo.com/news/down-50-micron-stock-bargain-153700233.html
-· BBDC4 Como fica o Bradesco sem Trabuco (Brazil Journal) https://braziljournal.com/como-fica-o-bradesco-sem-trabuco
-· UST Treasury yields are higher as investors look ahead to payroll data (CNBC) https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html
-· MCHI China stocks surge most in two years as Beijing vows stronger market support (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/china-stocks-surge-most-two-081045333.html
-· BTC How Much Will 1 Bitcoin Be Worth in 2035? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/much-1-bitcoin-worth-2035-171222471.html
-· BTC Gold Suffers Worst 60-Day Loss Since the 1980s. Bitcoin’s Collapse Exposes an Even Bigger Problem. (Yahoo Finance) https://finance.yahoo.com/markets/commodities/articles/gold-suffers-worst-60-day-170525230.html
-· MU Micron: 3.9x Earnings Is Insane (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4972595-micron-3-9x-earnings-is-insane
-· BTC Bitcoin price drops below $59K as Anthropic joins tech stock rebound (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:456e18aab094b:0-bitcoin-price-drops-below-59k-as-anthropic-joins-tech-stock-rebound/
-· (+79 manchetes; lista completa em eventos/noticias.json)

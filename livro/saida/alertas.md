@@ -1,39 +1,4 @@
-ALERTAS · Fechamento 18h
-
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F28 -51 bps no dia · F28 -116 bps em 5 pregões · F28 5 pregões seguidos (-116 bps) (ajuste B3 27/11) / C04 IPCA+ 2032 volta abaixo de 7,50% real: 7,35% (-34 bps), base 27/11 / C05 Pre 2029 FECHA 67 bps (PU +1,3%) · IPCA+ 2032 FECHA 34 bps (PU +1,9%) · IPCA+ 2040 FECHA 26 bps (PU +3,4%) (base 27/11)
-DI F28 13,67 (-51) · F29 13,68 (-77) · F30 13,79 (-78) · F32 13,99 (-71) · F35 14,13 (-64)
-Inclinação F35-F28 +46 bps (-13)
-PU R$ 3.196,07; cada 10 bps move ~0,5% do PU
-Desde 2010, 93% dos dias tiveram taxa maior neste título
-TD Pre 2029 13,80 (-67) PU +1,3% · IPCA+ 2032 7,35 (-34) PU +1,9% · IPCA+ 2040 7,15 (-26) PU +3,4% · IPCA+ 2050 7,19 (-24) PU +5,5% · Pre 2032 14,17 (-65) PU +3,0%
-F35-F28 +46 bps (-13 dia · -21 5 pregões)
-F30-F28 +12 bps (-27 dia · -50 5 pregões)
-F30 cruzou 14,50% (para baixo, agora 13,79%)
-F32 cruzou 14,50% (para baixo, agora 13,99%)
-F35 cruzou 14,50% (para baixo, agora 14,13%)
-Implícita 2029: 6,92% (-4 bps na semana) vs Focus IPCA 2029 4,00% (+292 bps)
-Implícita 2032: 6,35% (-70 bps na semana) vs Focus IPCA 2030 3,95% (+240 bps)
-Implícita 2031/32 (descasado): 6,83% (-12 bps na semana) vs Focus IPCA 2030 3,95% (+288 bps)
-Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
-Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
-Fonte: B3 ajuste 27/11 · Tesouro Transparente base 27/11; BCB Focus · Tesouro Transparente, base 27/11 · ajuste B3 27/11
-ids: C01-DI-fechou-2026-11-27, C04-IPCA2032-baixo_7.5-2026-11-27, C05-TESOURO-fechou-2026-11-27, C02-DI-inclinacao-2026-11-27, C03-DI-di-2026-11-27, C03-TESOURO-td-2026-11-27, C06-TESOURO-implicita-2026-11-27
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?
-Yahoo Finance · 27/11 14h33 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - Palantir (PLTR) posted record 96% revenue growth and raised its 2026 outlook, yet the stock sank 22% in a month before bouncing.
-  – - Palantir outgrows Snowflake (SNOW) and CrowdStrike (CRWD) with 96% growth and a 62% operating margin, though it trades at a premium.
-  – - At about 65x forward earnings, Palantir leaves little room for error, and contract value grew just 6% as deals shortened.
-  – Shares trade at $157.83, up 10% today.
-  – price target for Palantir is $180.52.
-  – That implies 14.4% upside over the next 12 months and earns a buy rating with a high degree of confidence.
-Link: https://finance.yahoo.com/markets/stocks/articles/palantir-raised-2026-growth-outlook-173336289.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PLTR
-Como falar: 'saiu no Yahoo Finance: Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 27/11 14h33
-ids: E05-PLTR-ca2aded611-2026-11-27
+ALERTAS · Manhã 08h30
 
 (pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verão em Santos
 g1 · 27/11 16h17 · fonte única · licença: resumo
@@ -51,32 +16,99 @@ Como falar: 'saiu no g1: Justiça dá 72h para Sabesp apresentar plano de abaste
 Fonte: g1 27/11 16h17
 ids: E05-SBSP3-b7850b1aa9-2026-11-27
 
-Info (só linha no Fechamento):
-· E05 BTC · CryptoStar USA shuts down its last Bitcoin miners in Utah
-· E05 MRVL · Marvell's ASIC Boom Stalled, Yet Lumentum Changes The Game (NASDAQ:MRVL)
-· E05 BTC · Veteran economist says Bitcoin holders have little to brag about this Thanksgiving
-· E05 TSLA · Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins
-· E05 AMZN · Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”
-· E05 USDBRL · Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco
-· E05 USDBRL · Dólar despenca 4%, Magalu (MGLU3) dispara e Ibovespa tem melhor semana desde o primeiro turno
-· E05 PETR4 · Por que Petrobras caiu mais de 2% e pressionou o Ibovespa nesta sexta?
-· E05 NVDA · Opinion | Nvidia and Failing U.S. Export Controls
-· E05 NVDA · Should You Buy Nvidia Stock Before CEO Jensen Huang Testifies in Front of Congress on Dec. 1 and Dec. 3?
-· E05 TSM · TSMC: Starting To Look Like A Buy Again (Rating Upgrade) (NYSE:TSM)
-· E05 PLTR · Poland Signs $300 Million Palantir Deal to Use AI for Defense
-· T05 USDBRL -4,0% no dia a R$ 5,5142: movimento de 4,2 desvios para uma vol de 20 dias de 15% a.a.
-· T06 USDBRL -7,3% em 5 sessões a R$ 5,5142: movimento de 3,5 desvios para a vol de 20 dias
-· T09 QNTM +4,4% com volume 2,6x a mediana de 20 sessões, a US$ 22,57
-· T10 PETR4 no mínimo de força relativa em 63 sessões contra IBOV: -20% vs +3,3% em 20 sessões (-22% relativo)
+[ATENÇÃO] T10 · BTC no mínimo de força relativa em 63 sessões contra CNDX: -20% vs -6,7% em 20 sessões (-17% relativo)
+Benchmark: iShares NASDAQ 100 UCITS ETF USD (Acc)
+1m -22% · 6m -19% · YTD -31%
+Por que importa: no mínimo relativo, o papel é o pior do grupo: ou há fato próprio ou o mercado o elegeu como funding
+Como falar: 'o papel fica para trás do CNDX; o problema é específico, não de mercado'
+Fonte: Yahoo Finance fech. 29/11
+Push: Manhã 08h30: 5 alertas de atenção — T10 BTC, E01 MRVL, E05 JPM, E05 BABA, E05 TSLA · detalhe na sessão
+ids: T10-BTC-mínimo-2026-11-29
 
-Suprimidos pelo teto (viram linha do Fechamento): T05-USDBRL-queda-2026-11-27 (teto diário de críticos), T06-USDBRL-queda-2026-11-27 (teto de atenção), T09-QNTM-alta-2026-11-27 (teto de atenção), T10-PETR4-mínimo-2026-11-27 (teto de atenção)
+[ATENÇÃO] E01 · MRVL: resultado sai na próxima sessão (01/12)
+ter 01/12 · horário não confirmado · estimado (Yahoo)
+Vol de 20 dias +140% a.a. ⇒ movimento típico de 1 dia ±8,8%
+Chega ao resultado com 1m -44% · 6m -31% · YTD +66%
+Consenso: não disponível (sem fonte licenciada); usar o release e o guidance anterior
+Por que importa: resultado é o evento que mais move o papel em um dia; a vol implícita e o posicionamento sobem antes e caem depois
+Como falar: 'o resultado sai amanhã; o movimento típico do papel num dia é o da vol acima, e o mercado costuma exagerar na abertura'
+Fonte: Yahoo
+ids: E01-MRVL-D-1-2026-11-30
+
+[ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
+TradingView (Reuters) · 30/11 02h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:209f8d6783932:0-weekly-recap-jpmorgan-downgrade-and-moody-s-positive-outlook/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan downgrade and Moody’s positive outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/11 02h00
+ids: E05-JPM-bf7b258e3b-2026-11-30
+
+[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
+PR Newswire · 30/11 00h00 · fonte única · licença: integral
+Do texto:
+  – Get Help Alibaba investors should visit us at https://claimsfiler.com/cases/nyse-baba-3/ or call toll-free (833) 538-3604.
+  – Alibaba Group Holding Limited et al., No. 26-cv-10158.
+  – About ClaimsFiler ClaimsFiler has a single mission: to serve as the information source to help retail investors recover their share of billions of dollars from securities class action settlements.
+  – (833) 538-3604 SOURCE ClaimsFiler
+Link: https://www.prnewswire.com/news-releases/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limited---baba-302951976.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 30/11 00h00
+ids: E05-BABA-dfb7e61230-2026-11-30
+
+[ATENÇÃO] E05 · TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms
+Yahoo Finance · 29/11 22h22 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms - An all-stock agreement could come by year-end or shortly afterward.
+  – - Some negotiators hoped to have terms ready for Tesla's Dec.3 annual meeting.
+  – Five days later, up to 797.6 million SpaceX shares could become eligible for sale.
+  – Elon Musk's potential Tesla-SpaceX merger has a timing problem that could prove just as crucial as the price tag, with negotiators reportedly eyeing a year-end agreement just days before additional SpaceX shares could b…
+  – At Tesla's $1.6 trillion market value, a 20% premium would add about $320 billion to the price.
+  – This would imply an equity value for the automaker at $1.92 trillion, more than SpaceX's own $1.8 trillion valuation, in the largest merger in corporate history.
+Link: https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-could-reportedly-012243086.html
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: TSLA
+Como falar: 'saiu no Yahoo Finance: Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 29/11 22h22
+ids: E05-TSLA-65658b69bd-2026-11-30
+
+Info (só linha no Fechamento):
+· E02 KO fica ex-dividendo em 01/12: US$ 0,53 (0,54% do preço)
+· E02 ITUB4 fica ex-dividendo em 01/12: R$ 0,02 (0,04% do preço)
+· E02 ITSA4 fica ex-dividendo em 01/12: R$ 0,02 (0,17% do preço)
+· E05 TSLA · Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market
+· E05 BAC · Broadcom stock Buy rating reiterated by BofA on AI spending outlook
+· E05 BBDC4 · Governo precisa cortar gastos obrigatórios para evitar “erro da era Dilma”, defende CEO da Bradesco Asset
+· E05 AXIA3 · Axia, Isa Energia, GPA, BTG, Kepler Weber e mais ações para acompanhar hoje
+· E05 BABA · BABA Class Reminder: Alibaba Securities Class Action Deadline is Imminent – Contact BFA Law by January 19
+· E05 AXIA3 · Axia (AXIA3) vende fatia minoritária na ISA Energia (ISAE3) e levanta R$ 2,1 bi
+· E05 NVDA · Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&P, Wall Street
+· E05 UST · Treasury, Eurozone Bond Yields Trade Mixed
+· E05 UST · Treasury yields mixed on final November trading day as markets await jobs data
+· E05 USDBRL · Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda-feira (30)
+· E05 GOOGL · Is Now the Perfect Time to Buy Alphabet Stock? Here’s What History Says
+· E05 USDBRL · Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida
+· E05 BTC · Bitcoin hovers near $60,000 as bearish sentiment refuses to leave
+· E05 USDBRL · Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)
+· E05 NVDA · Nvidia: Why Jensen's Return Isn't Even The Best Reason To Buy The Dip (NASDAQ:NVDA)
+· E05 ITUB4 · Banco regional paga R$ 2,38 por ação e puxa calendário de dividendos com Itaú e Bradesco
+· E05 BTC · Bitcoin Whale Flips Bullish With $75 Million Bet
+· E05 BBDC4 · Bradesco (BBDC4) e Rumo (RAIL3): veja quem paga dividendos na semana
+
+Suprimidos pelo teto (viram linha do Fechamento): E05-ITUB4-2fe8903ba4-2026-11-29 (teto de noticias), E05-BTC-94769d640e-2026-11-29 (teto de noticias), E05-BBDC4-d0db8fe636-2026-11-29 (teto de noticias)
 
 Alertas do dia (todos, com status):
 · expirado  C01 DI — A curva FECHOU: F28 -51 bps no dia · F28 -116 bps em 5 pregões · F28 5 pregões s
 · expirado  C05 TESOURO — Pre 2029 FECHA 67 bps (PU +1,3%) · IPCA+ 2032 FECHA 34 bps (PU +1,9%) · IPCA+ 20
 · linha     T05 USDBRL — USDBRL -4,0% no dia a R$ 5,5142: movimento de 4,2 desvios para uma vol de 20 dia
 · expirado  F01 USDBRL — Real sobe: USD/BRL 5,5142 (-4,0% no dia · -7,3% em 5 sessões · 18 dias seguidos 
-· pendente  E05 SBSP3 — SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verã
+· pendente  E01 MRVL — MRVL: resultado sai na próxima sessão (01/12)
+· pendente  E05 JPM — JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
+· pendente  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
+· pendente  E05 TSLA — TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO 
+· expirado  E05 SBSP3 — SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verã
 · expirado  C04 IPCA2032 — IPCA+ 2032 volta abaixo de 7,50% real: 7,35% (-34 bps), base 27/11
 · expirado  C02 DI — Inclinação da curva DI: F35-F28 -13 bps no dia: bull flattening (longo fechou ma
 · expirado  C03 DI — DI em nível: F28 cruzou 14,00% (para baixo, agora 13,67%) · F29 cruzou 14,00% (p
@@ -109,4 +141,4 @@ Alertas do dia (todos, com status):
 · linha     T09 BBDC4 — BBDC4 +1,3% com volume 2,6x a mediana de 20 sessões, a R$ 16,04
 · linha     T09 SMAL11 — SMAL11 +1,6% com volume 2,9x a mediana de 20 sessões, a R$ 109,78
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) +3,2% na semana: 4.714 CNY/t (27/11)
-· (+141 notícias só manchete, em noticias.md)
+· (+29 notícias só manchete, em noticias.md)
