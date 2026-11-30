@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 13h53
+NOTÍCIAS E FATOS · 30/11 14h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 418 veículo fora da lista, 36 sem ativo, 29 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 5 novas (18 consultas; descartadas: 439 veículo fora da lista, 38 sem ativo, 0 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,20 @@ Fonte: CVM 30/11
 id: E03-ITUB4-1594666-2026-11-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027
+Valor Economico · 30/11 10h23 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O Itaú informou que o pagamento de juros sobre o capital próprio (JCP) mensais, relativos ao ano de 2027, será no valor bruto de R$ 0,018182 por ação.
+  – Esse valor sofrerá retenção de 17,5% de Imposto de Renda na fonte, resultando em juros líquidos de R$ 0,0150 por ação.
+  – Considerando o total de ações do banco, o Itaú distribuirá aproximadamente R$ 2,4 bilhões em JCP mensal bruto ao longo de 2027.
+Link: https://valor.globo.com/google/amp/financas/noticia/2026/11/30/itau-anuncia-juros-sobre-capital-proprio-mensal-de-r-0018182-por-acao-em-2027.ghtml
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4
+Como falar: 'saiu no Valor Economico: Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027; confirmar o número no texto antes de repassar'
+Fonte: Valor Economico 30/11 10h23
+id: E05-ITUB4-83da4953a1-2026-11-30 · status: pendente
 
 [ATENÇÃO] E05 · ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
 Estadao · 30/11 12h15 · fonte única · licença: manchete
@@ -156,8 +169,12 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (73)
+## OUTRAS NOTÍCIAS (só manchete) (77)
 
+· PETR4 Petrobras (PETR4) vai para o banco de reservas do JP Morgan e Moody's mostra cartão amarelo; ações caem forte (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/petrobras-petr4-vai-para-o-banco-de-reservas-do-jp-morgan-e-moodys-mostra-cartao-amarelo-acoes-caem-forte-ccgg/
+· JPM JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1 Sh (TradingView (Reuters)) https://www.tradingview.com/symbols/BMFBOVESPA-JIVE39/financials-earnings/?earnings-period=FQ&revenues-period=FQ
+· BTC Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:cc173320d094b:0-hacking-group-whitearmor-demands-15-million-in-bitcoin-from-foxconn/
+· NVDA Nvidia Tightens Export Controls Ahead Of Huang's Congress Grilling (Barron's) https://www.barrons.com/news/nvidia-tightens-export-controls-ahead-of-huang-s-congress-grilling-731b6e22
 · NVDA Watch Could Export Controls Slow Nvidia? (Bloomberg) https://www.bloomberg.com/news/videos/2026-11-30/could-export-controls-slow-nvidia-video
 · NVDA Nvidia tightens chip controls with new hires and tracking requirements (TechCrunch) https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
 · VALE3 O que a Vale (VALE3) deve dizer ao mercado no Vale Day, nesta terça? (InfoMoney) https://www.infomoney.com.br/mercados/o-que-a-vale-vale3-deve-dizer-ao-mercado-no-vale-day-nesta-terca/
@@ -214,8 +231,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · USDBRL Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco (g1) https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml
 · AVGO Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixgFBVV95cUxQNHpka3hMMG9uNkpqcGdINkdpODRxeGVQRkpQQm1WejNnNTNQbU9EcE5reTA2T0JvY01lNFJYcUU5RWJ3Smp0X0xIOEs3ajZQai1aaFV6SnRteVM5UTBQcjQtRC1NZUlkQW1ILXdYOWs0bWlDTWFfSVpIUVZhY0p4RUtPb1l1VkZ3X05HYjFJc1VmTWJ1Nk1OWVoxNzVhdUl0V3hnc2dyNDFUYU5zaDh0QjVxYldkazNXNHFXY2JqQXBDRGViX0E?oc=5
 · PETR4 JPMorgan rebaixa Petrobras para neutra: “relação risco-retorno menos convincente” (InfoMoney) https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUgwRDRaVml6Rko1TUgxamhsZXV0ZmU1OHhJYW9QWjRXS0NXdE5FdU1uYzlfRWZIQ3dnUDVHaXVLSE82YXdwSUVyaXNwUkVZVU4xV1cyZmUwT0pSMzFxTFIxVV9tVWk2eEFsd3hzOU5zbGZjeVBHWjhpN2FtNjlJX2JmTlItM1lVdHBhUlJSRVBEcTVIWFVfTnJyeEFLdWx0RUZ4MTlGX3ZveS1MbWpCMTh3cWVyOHpwb3JEeEdpVVQ2XzNUOHlNdmt1RjVKYnE5UUxqbk1wMXpYdXJ5NGdz0gHkAUFVX3lxTE9tQ19PdTJ5ekZKcHVEbWMxZkQ5cjE2ZTZIWENpcnh5NFRUMjNmUVNnSFNTTEhzVmJVazhzOGNfMWJSOHpGLTRSTEZibDJqalBVaDdraFZwOXJFOFNxX2hxTG1EZmpXS1pwWWstZGRfa2pENmlYQmM3OUFZSTdrY2FfZ0l5VEZuVnVJcVFjNGFlYjk5bkxnclgyZ1BwNnRMRlNWQkFFeC03TlpOMkdyV2RuRGROaVRNZXJ1WHMtSXFjTF9yUFVScmlYb0lsYXdaaDJkS0ltSExveE1CY3dTa0o2S19JaQ?oc=5
-· NVDA Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1ZMYXpVMU4xZGpsQVFadV9kclY4X0Nsa3BpNjY2dDB3M2V3ZXZibkQyUUdTa2t0azNuazlzMS1jWXlQOENVNkNfWkI4SzJBcS1DdGpkUmhKUUNLdkJQRDVXYm55UERBaV9LM3dDSFM4SjZTZzRTdlg2aGl4bENHbk1oeG1jZEl2N3JCcE54aDF5UFQ2WkVJai1rU28xZE1V?oc=5
-· NVDA Weekly Recap: Outlook gains, debt concerns and Nvidia capacity access (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUgxNUpuaWZsUXpOWlAwbjBjME45Z2ptclRRekhfbE1oYV9DSkVhRWltUEJIeFVBTHcwRnBkUnk2QUswT3pjaWJGOEFfRXZpNE9GcTVFTTd0RjBZNnBOaUZzWHktd192bmQweU5mbENLa2hWRTR3eGZvcGd4UnhXTlp5czRfelRNMjlRMkhKSnQ5NkJ6dDJRY202YTFucnN0bEVtUV9BTTBsb1RIODF0RERZYWJhRFVQbmQ5VUhxNS02ZUd0aFJsQw?oc=5
-· TSLA Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-25c333ef
-· BAC Broadcom stock Buy rating reiterated by BofA on AI spending outlook (Investing.com) https://in.investing.com/news/stock-market-news/broadcom-stock-buy-rating-reiterated-by-bofa-on-ai-spending-outlook-93CH-5729761
-· (+13 manchetes; lista completa em eventos/noticias.json)
+· (+17 manchetes; lista completa em eventos/noticias.json)
