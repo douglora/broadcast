@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 10h05
+NOTÍCIAS E FATOS · 30/11 11h05
 
-Pernas: noticias ok 19 novas (18 consultas; descartadas: 396 veículo fora da lista, 40 sem ativo, 9 teto) · cvm ok 1 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 419 veículo fora da lista, 34 sem ativo, 2 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -80,7 +80,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: JPM
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan downgrade and Moody’s positive outlook; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/11 02h00
-id: E05-JPM-bf7b258e3b-2026-11-30 · status: pendente
+id: E05-JPM-bf7b258e3b-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
 PR Newswire · 30/11 00h00 · fonte única · licença: integral
@@ -94,7 +94,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 30/11 00h00
-id: E05-BABA-dfb7e61230-2026-11-30 · status: pendente · íntegra disponível
+id: E05-BABA-dfb7e61230-2026-11-30 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms
 Yahoo Finance · 29/11 22h22 · fonte única · licença: resumo
@@ -110,7 +110,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: TSLA
 Como falar: 'saiu no Yahoo Finance: Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 29/11 22h22
-id: E05-TSLA-65658b69bd-2026-11-30 · status: pendente
+id: E05-TSLA-65658b69bd-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Banco regional paga R$ 2,38 por ação e puxa calendário de dividendos com Itaú e Bradesco
 Estadao · 29/11 17h00 · fonte única · licença: manchete
@@ -147,8 +147,23 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (45)
 
+· AMZN Fortinet Advances AI and Cloud Security at AWS re:Invent 2026 (GlobeNewswire) https://www.globenewswire.com/news-release/2026/11/30/3411968/0/en/fortinet-advances-ai-and-cloud-security-at-aws-re-invent-2026.html
+· CVX Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4973073-chevron-profit-levels-likely-peaking-despite-strong-production-numbers?source=generic_rss
+· PETR4 Ágora escolhe Petrobras (PETR4), Vale (VALE3) e mais 8 ações para dezembro; veja carteira recomendada (Money Times) https://www.moneytimes.com.br/agora-escolhe-petrobras-petr4-vale-vale3-e-mais-8-acoes-para-dezembro-veja-carteira-recomendada/
+· PETR4 Ágora e BBI elevam recomendação da Prio e incluem ação entre favoritas no lugar da Petrobras (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/agora-e-bbi-elevam-recomendacao-da-prio-e-incluem-acao-entre-favoritas-no-lugar-da-petrobras/
+· ETH Current price of Ethereum for Nov. 30, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-11-30-2026/
+· BTC Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC (CoinDesk) https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc
+· BTC Strategy purchases 1,195 Bitcoin, extending its long-running buying streak (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:18818c876094b:0-strategy-purchases-1-195-bitcoin-extending-its-long-running-buying-streak/
+· BTC Strategy Buys 1,195 Bitcoin, Repurchases $227.1 Million of STRC (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:0dcf50f49cbe1:0-strategy-buys-1-195-bitcoin-repurchases-227-1-million-of-strc/
+· AMZN Endava signs strategic deal with AWS for AI and cloud services (Investing.com) https://www.investing.com/news/company-news/endava-signs-strategic-deal-with-aws-for-ai-and-cloud-services-93CH-5055599
+· AVGO Broadcom’s AI Revenue Jumped 221%, but Its Backstop Ceiling Reached $43 Billion (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-ai-revenue-jumped-221-125610877.html
+· BTC Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-says-bitcoin-probably-124226727.html
+· NVDA Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/five-market-events-watch-week-114753282.html
+· USDBRL Dólar sobe e vai a R$ 5,55; Ibovespa enfrenta teste de fôlego após ‘efeito Trabuco’ (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-enfrenta-teste-de-folego-com-novos-numeros-das-contas-publicas/
+· JPM ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says (Yahoo Finance) https://finance.yahoo.com/technology/articles/asml-2028-sales-face-10-110122354.html
+· JPM Here’s what JPMorgan says would make it more confident in a stock market rally (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-says-more-confident-stock-110931992.html
 · BAC BofA downgrades Coca-Cola Femsa to Neutral, sees limited upside after rally (KOF:NYSE) (Seeking Alpha) https://seekingalpha.com/news/4677240-bofa-downgrades-coca-cola-femsa-to-neutral-sees-limited-upside-after-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news
 · AMZN Endava signs strategic deal with AWS for AI and cloud services (Investing.com) https://in.investing.com/news/stock-market-news/endava-signs-strategic-deal-with-aws-for-ai-and-cloud-services-93CH-5730036
 · MRVL Marvell stock price target cut to $300 from $375 by StoneX ahead of earnings (Investing.com) https://www.investing.com/news/analyst-ratings/marvell-stock-price-target-cut-to-300-from-375-by-stonex-ahead-of-earnings-93CH-5055580

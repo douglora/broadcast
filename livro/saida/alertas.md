@@ -57,7 +57,7 @@ Como falar: 'saiu no Yahoo Finance: Tesla-SpaceX Merger Could Reportedly Cost $3
 Fonte: Yahoo Finance 29/11 22h22
 ids: E05-TSLA-65658b69bd-2026-11-30
 
-[ATENÇÃO] E05 · BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadlin…
+(pendente de slot anterior) [ATENÇÃO] E05 · BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadlin…
 PR Newswire · 30/11 09h00 · fonte única · licença: integral
 Do texto:
   – Alibaba Group Holding Limited, No. 26-cv-10158 (S.D.N.Y.), the Alibaba class action lawsuit charges Alibaba and its CEO with violations of the Securities Exchange Act of 1934.
@@ -71,10 +71,9 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 30/11 09h00
-Push: intradia: 3 alertas de atenção — E05 BABA, E05 DI, E05 NVDA · detalhe na sessão
 ids: E05-BABA-0007637490-2026-11-30
 
-[ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75%
+(pendente de slot anterior) [ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75%
 InfoMoney · 30/11 08h31 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Publicidade O Relatório Focus divulgado pelo Banco Central nesta segunda-feira (30) mostrou alta nas projeções de inflação e câmbio para 2026, enquanto as estimativas para o PIB e a Selic permaneceram estáveis.
@@ -90,7 +89,7 @@ Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação pa
 Fonte: InfoMoney 30/11 08h31
 ids: E05-DI-02a662606a-2026-11-30
 
-[ATENÇÃO] E05 · NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week
 Yahoo Finance · 30/11 08h28 · + TradingView (Reuters) · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week - This week Nvidia CEO Jensen Huang faces congressional scrutiny over the company's China exposure and chip e…
@@ -107,34 +106,33 @@ Fonte: Yahoo Finance 30/11 08h28
 ids: E05-NVDA-df722270af-2026-11-30
 
 Info (só linha no Fechamento):
-· F01 Real cai: USD/BRL 5,5533 (-6,3% em 5 sessões) (parcial, intradia)
-· E03 ITUB4 · Aviso aos Acionistas: Outros avisos
-· E05 BAC · BofA downgrades Coca-Cola Femsa to Neutral, sees limited upside after rally (KOF:NYSE)
+· E05 AMZN · Fortinet Advances AI and Cloud Security at AWS re:Invent 2026
+· E05 CVX · Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade)
+· E05 PETR4 · Ágora escolhe Petrobras (PETR4), Vale (VALE3) e mais 8 ações para dezembro; veja carteira recomendada
+· E05 PETR4 · Ágora e BBI elevam recomendação da Prio e incluem ação entre favoritas no lugar da Petrobras
+· E05 ETH · Current price of Ethereum for Nov. 30, 2026
+· E05 BTC · Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC
+· E05 BTC · Strategy purchases 1,195 Bitcoin, extending its long-running buying streak
+· E05 BTC · Strategy Buys 1,195 Bitcoin, Repurchases $227.1 Million of STRC
 · E05 AMZN · Endava signs strategic deal with AWS for AI and cloud services
-· E05 MRVL · Marvell stock price target cut to $300 from $375 by StoneX ahead of earnings
-· E05 USDBRL · Mercado eleva projeções de inflação e dólar para 2026
-· E05 AMZN · Endava and AWS Expand Strategic Partnership to Accelerate AI-Enabled Transformation across Financial Services and Other Regulated Industries
-· E05 JPM · JPMorgan Watching These 4 Signals To Gauge Whether Stock Market Rally Can Last
-· E05 USDBRL · Dólar abre semana em alta, a R$ 5,55 após recuar 4% na sexta-feira
-· E05 USDBRL · Dólar hoje avança com exterior, Ptax e indicação de Trabuco no radar
-· E05 USDBRL · Dólar abre em alta com avanço no exterior e correção após efeito Trabuco
-· E05 USDBRL · Dólar sobe no exterior se aproxima de máxima em 20 meses com IA e Fed no radar
-· E05 USDBRL · Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco
-· E05 AVGO · Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating
-· E05 PETR4 · JPMorgan rebaixa Petrobras para neutra: “relação risco-retorno menos convincente”
-· E05 NVDA · Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months
-· E05 NVDA · Weekly Recap: Outlook gains, debt concerns and Nvidia capacity access
-· E05 NVDA · Weekly Recap: Q3 earnings outlook and NVIDIA data-center partnership
+· E05 AVGO · Broadcom’s AI Revenue Jumped 221%, but Its Backstop Ceiling Reached $43 Billion
+· E05 BTC · Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022
+· E05 NVDA · Five Market Events to Watch This Week: Nvidia CEO Hearings, US Jobs Report and AI Earnings
+· E05 USDBRL · Dólar sobe e vai a R$ 5,55; Ibovespa enfrenta teste de fôlego após ‘efeito Trabuco’
+· E05 JPM · ASML's 2028 Sales Face 10% Cut Under Match Act, JPMorgan Says
+· E05 JPM · Here’s what JPMorgan says would make it more confident in a stock market rally
+· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 3 de 5 séries (faltaram ptax_venda, ipca_mes)
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-NVDA-b7d8c78c38-2026-11-30 (teto de noticias)
+Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-11-30 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 3 de 5 séries (faltar
 · pendente  E05 BABA — BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial 
 · pendente  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75
 · pendente  E05 NVDA — NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Stre
-· pendente  E01 MRVL — MRVL: resultado sai na próxima sessão (01/12)
-· pendente  E05 JPM — JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
-· pendente  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
-· pendente  E05 TSLA — TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO 
-· linha     F01 USDBRL — Real cai: USD/BRL 5,5533 (-6,3% em 5 sessões) (parcial, intradia)
-· (+38 notícias só manchete, em noticias.md)
+· expirado  E01 MRVL — MRVL: resultado sai na próxima sessão (01/12)
+· expirado  E05 JPM — JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
+· expirado  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
+· expirado  E05 TSLA — TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO 
+· linha     F01 USDBRL — Real cai: USD/BRL 5,5538 (-6,3% em 5 sessões) (parcial, intradia)
+· (+53 notícias só manchete, em noticias.md)
