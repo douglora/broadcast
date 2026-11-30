@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 17h05
+NOTÍCIAS E FATOS · 30/11 18h05
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 431 veículo fora da lista, 33 sem ativo, 1 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 434 veículo fora da lista, 35 sem ativo, 3 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -48,7 +48,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: SMAL11
 Como falar: 'saiu no Money Times: Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small ca…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 30/11 15h44
-id: E05-SMAL11-5486d967d1-2026-11-30 · status: pendente · íntegra disponível
+id: E05-SMAL11-5486d967d1-2026-11-30 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement
 Yahoo Finance · 30/11 15h08 · fonte única · licença: resumo
@@ -64,7 +64,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: JPM
 Como falar: 'saiu no Yahoo Finance: JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 30/11 15h08
-id: E05-JPM-c382af2754-2026-11-30 · status: pendente
+id: E05-JPM-c382af2754-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026
 GlobeNewswire · 30/11 14h54 · fonte única · licença: integral
@@ -73,7 +73,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: GOOGL
 Como falar: 'saiu no GlobeNewswire: GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities C…; confirmar o número no texto antes de repassar'
 Fonte: GlobeNewswire 30/11 14h54
-id: E05-GOOGL-569b6feba5-2026-11-30 · status: pendente
+id: E05-GOOGL-569b6feba5-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · USDBRL · Boletim Focus eleva projeção para cotação do dólar em 2026
 Suno Noticias · 30/11 09h55 · fonte única · licença: resumo
@@ -253,8 +253,19 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (114)
+## OUTRAS NOTÍCIAS (só manchete) (125)
 
+· USDBRL Dólar termina novembro em R$ 5,56 e sobe 2,3% no mês; leilão do BC não deu alívio (Exame) https://exame.com/invest/mercados/dolar-termina-novembro-em-r-556-e-sobe-23-no-mes-leilao-do-bc-nao-deu-alivio/
+· BBAS3 O que explica a inadimplência recorde do agro no Banco do Brasil (UOL Economia) https://www.uol.com.br/flash/?c=6b0ddeadce07380e390b61f5
+· BTC Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe (CoinDesk) https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe
+· BTC Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-heads-worst-month-since-202602346.html
+· USDBRL Dólar sobe com força global e cautela fiscal após escolha de Trabuco para a Fazenda (ADVFN) https://br.advfn.com/jornal/2026/11/dolar-sobe-com-forca-global-e-cautela-fiscal-apos-escolha-de-trabuco-para-a-fazenda
+· USDBRL Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/30/dolar-ibovespa-fechamento-30-novembro-2026.htm
+· USDBRL Dólar fecha em alta em meio à pressão externa após euforia com Trabuco (Money Times) https://www.moneytimes.com.br/dolar-30-11-2026-davs/
+· NVDA Nvidia tightens export restrictions before Huang faces Congress (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-tightens-export-restrictions-huang-200335315.html
+· GOOGL Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4973177-alphabet-market-pricing-search-company-not-full-ai-stack
+· COHR Coherent (COHR) Stock Looks About Right On Fresh AI Optics News (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-stock-looks-fresh-180858390.html
+· LITE Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f2124c491094b:0-lumentum-stocks-jump-5-40-as-optical-networking-joins-ai-rebound/
 · TSLA A SpaceX-Tesla merger would finally give Musk the control he seeks (MarketWatch) https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6
 · BTC Trader who nailed 2018 Bitcoin crash admits his model is broken (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/trader-nailed-2018-bitcoin-crash-194642586.html
 · CVX Chevron Is Keeping Its Cash, And I Like It (NYSE:CVX) (Seeking Alpha) https://seekingalpha.com/article/4973196-chevron-is-keeping-its-cash-and-i-like-it
@@ -304,15 +315,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · AMZN PwC to Establish New Intelligent Cloud Group with AWS Through Expanded Three-Year Collaboration (PR Newswire) https://www.prnewswire.com/news-releases/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration-302950864.html
 · PETR4 Ação da Petrobras (PETR4) chega a cair mais de 2% após rebaixamento do J.P. Morgan (Money Times) https://www.moneytimes.com.br/acao-da-petrobras-petr4-chega-a-cair-mais-de-2-apos-rebaixamento-do-j-p-morgan-ccgg/
 · ITUB4 Itaú BBA sobe a RD Saúde de prateleira com caixa forte e potencial das canetas emagrecedoras (NeoFeed) https://neofeed.com.br/negocios/itau-bba-sobe-a-rd-saude-de-prateleira-com-caixa-forte-e-potencial-das-canetas-emagrecedoras/
-· NVDA Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress (CNBC) https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html
-· NVDA Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia (TechCrunch) https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/
-· USDBRL Ibovespa sobe puxado por Embraer e dólar oscila perto da estabilidade em dia de Ptax (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47B0MX:0/
-· NVDA Nvidia and Big Tech face crucial week as Jensen Huang prepares for US hearings (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-big-tech-face-crucial-153000597.html
-· BRENT Iraq Weighs Freezing OPEC Membership After Saudi Snub (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html
-· MINERIO Preço do minério de ferro: entenda o que faz a cotação subir ou cair (Suno Noticias) https://news.google.com/rss/articles/CBMiggFBVV95cUxQdDhzNWZTQTd1T3Z5NzM1YW1PUkVrMng3Y19Wa0pnU2liVGsyc01UdG1vTEFUTDRkRVhlZ0dyak9lTDBCU25pTWM3eVFCa1BZLVBVazB0Z3Z0djZ4bkY5d0RFSlhWaHBBMnBENmhSRnFTdlI0V1dQZ2dkZDZxSmZjZXR30gGHAUFVX3lxTFA2RjI5VlJJMS1GbDNuRFdRWmNrSW92OV9rTEFMNng0dVJtZFdyZkx1QWFjTjVKWjJHc2RadTJ6VHNSTXRDRjEwQTlnRDZrQWJ2MDFSWTR6d2VWcDI2TjMzYXpmN0xaUm5leG1FcFZTaXlrYzB3aWtYMGRnM0JlWXdFWWg3cXpEbw?oc=5
-· USDBRL Dólar abre a R$ 5,55 depois de queda na última semana (Poder360) https://www.poder360.com.br/poder-economia/dolar-abre-a-r-555-depois-de-queda-na-ultima-semana/
-· GOOGL Check Point launches cloud firewall service on AWS, Azure, Google (Investing.com) https://www.investing.com/news/company-news/check-point-launches-cloud-firewall-service-on-aws-azure-google-93CH-5056161
-· BTC Strategy Buys $71.5 Million Of Bitcoin As Price Slips (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5-million-144800097.html
-· NVDA Nvidia Stock: The Selloff Is Overdone - Above-Average Gains Ahead (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4973087-nvidia-stock-the-selloff-is-overdone-above-average-gains-ahead?source=generic_rss
-· MRVL Marvell earnings in focus as AI chip wins and Lumentum deal loom (Investing.com) https://www.investing.com/news/earnings/marvell-earnings-in-focus-as-ai-chip-wins-and-lumentum-deal-loom-93CH-5056257
-· (+54 manchetes; lista completa em eventos/noticias.json)
+· (+65 manchetes; lista completa em eventos/noticias.json)

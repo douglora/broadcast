@@ -1,13 +1,19 @@
-ALERTAS · intradia
+ALERTAS · Fechamento 18h
 
-(pendente de slot anterior) [ATENÇÃO] E05 · CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX)
-Seeking Alpha · 30/11 14h51 · fonte única · licença: manchete
-Link: https://seekingalpha.com/article/4973167-chevron-t-bills-out-yield-this-dividend-and-they-dont-need-90-oil
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CVX
-Como falar: 'saiu no Seeking Alpha: Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 30/11 14h51
-ids: E05-CVX-f2d71490b1-2026-11-30
+[CRÍTICO] CURVA · C01 A curva FECHOU: F28 -108 bps em 5 pregões · F28 6 pregões seguidos (-127 bps) · F29 -152 bps em 5 pregões (ajuste B3 30/11) / C05 Pre 2029 FECHA 17 bps (PU +0,4%) (base 30/11) / C02 Inclinação da curva DI: F30-F28 -45 bps em 5 pregões
+DI F28 13,56 (-11) · F29 13,55 (-13) · F30 13,71 (-9) · F32 13,93 (-6) · F35 14,07 (-6)
+Inclinação F35-F28 +51 bps (+6)
+TD Pre 2029 13,63 (-17) · IPCA+ 2032 7,47 (+12) PU -0,6% · IPCA+ 2040 7,20 (+5) PU -0,6% · IPCA+ 2050 7,19 (0) · Pre 2032 14,03 (-14) PU +0,7%
+F35-F28 +51 bps (+5 dia · -20 5 pregões)
+F30-F28 +15 bps (+2 dia · -45 5 pregões)
+Implícita 2029: 6,92% (-4 bps na semana) vs Focus IPCA 2029 4,00% (+292 bps)
+Implícita 2032: 6,10% (-104 bps na semana) vs Focus IPCA 2030 3,92% (+218 bps)
+Implícita 2031/32 (descasado): 6,83% (-12 bps na semana) vs Focus IPCA 2030 3,92% (+290 bps)
+Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
+Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
+Fonte: B3 ajuste 30/11 · Tesouro Transparente base 30/11; BCB Focus · Tesouro Transparente, base 30/11 · ajuste B3 30/11
+Push: [CRÍTICO] DI A curva FECHOU | TESOURO Pre 2029 FECHA 17 bps (PU +0,4%) (base 30/11) | DI Inclinação da curva DI +1 · detalhe na sessão
+ids: C01-DI-fechou-2026-11-30, C05-TESOURO-fechou-2026-11-30, C02-DI-inclinacao-2026-11-30, C06-TESOURO-implicita-2026-11-30
 
 (pendente de slot anterior) [ATENÇÃO] E05 · SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro
 Money Times · 30/11 15h44 · fonte única · licença: integral
@@ -50,17 +56,16 @@ Como falar: 'saiu no GlobeNewswire: GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, L
 Fonte: GlobeNewswire 30/11 14h54
 ids: E05-GOOGL-569b6feba5-2026-11-30
 
-[ATENÇÃO] E05 · BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
 TradingView (Reuters) · 30/11 13h39 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/financemagnates:94503e313094b:0-etf-investors-pull-5-8-billion-long-term-holders-capitulate-as-bitcoin-stalls-below-60k/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/11 13h39
-Push: intradia: 2 alertas de atenção — E05 BTC, E05 JPM · detalhe na sessão
 ids: E05-BTC-7149dd71a1-2026-11-30
 
-[ATENÇÃO] E05 · JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24
+(pendente de slot anterior) [ATENÇÃO] E05 · JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24
 TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:3ba3c48f554ac:0-weekly-recap-61st-annual-dividend-increase-and-jpmorgan-lifts-target-to-24/
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
@@ -70,25 +75,49 @@ Fonte: TradingView (Reuters) 30/11 08h00
 ids: E05-JPM-9a65a50cfc-2026-11-30
 
 Info (só linha no Fechamento):
-· E05 TSLA · A SpaceX-Tesla merger would finally give Musk the control he seeks
-· E05 BTC · Trader who nailed 2018 Bitcoin crash admits his model is broken
-· E05 CVX · Chevron Is Keeping Its Cash, And I Like It (NYSE:CVX)
-· E05 GOOGL · Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models
-· E05 ETH · Bitmine Buys 7,640 Ethereum, Portfolio Down $3.6 Billion in 4 Weeks
-· E05 NVDA · Nvidia expands national security, export control programs
+· T01 VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) retomou a média de 200 dias pela 2ª sessão: US$ 104,62 vs MM200 US$ 103,75 (+0,8%)
+· T01 ITUB4 retomou a média de 200 dias pela 2ª sessão: R$ 43,55 vs MM200 R$ 42,37 (+2,8%)
+· T02 ITUB4 retomou a MM100 pela 2ª sessão: R$ 43,55, acima da MM200 (tendência longa preservada)
+· T02 UGPA3 perdeu a MM100 pela 2ª sessão: R$ 32,44, ainda acima da MM200 (tendência longa preservada)
+· T02 SMAL11 retomou a MM100 pela 2ª sessão: R$ 111,51, ainda abaixo da MM200 (repique dentro da baixa)
+· T02 DIRR3 retomou a MM50 pela 2ª sessão: R$ 10,25, ainda abaixo da MM200 (repique dentro da baixa)
+· T09 QANT +1,7% com volume 4,8x a mediana de 20 sessões, a US$ 4,84
+· F05 Celulose (proxy SHFE, fibra longa) +3,0% na semana: 4.718 CNY/t (30/11)
+· M03 Focus de 27/11: IPCA: 2026 5,17% (-0 bps) · 2027 5,19% (+0 bps)
+· E05 USDBRL · Dólar termina novembro em R$ 5,56 e sobe 2,3% no mês; leilão do BC não deu alívio
+· E05 BBAS3 · O que explica a inadimplência recorde do agro no Banco do Brasil
+· E05 BTC · Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe
+· E05 BTC · Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November
+· E05 USDBRL · Dólar sobe com força global e cautela fiscal após escolha de Trabuco para a Fazenda
+· E05 USDBRL · Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança
+· E05 USDBRL · Dólar fecha em alta em meio à pressão externa após euforia com Trabuco
+· E05 NVDA · Nvidia tightens export restrictions before Huang faces Congress
+· E05 GOOGL · Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack (NASDAQ:GOOG)
 · E05 COHR · Coherent (COHR) Stock Looks About Right On Fresh AI Optics News
-· E05 NVDA · Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick
-· E05 COHR · Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock
-· E05 CVX · Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues
-· E05 PLTR · Palantir: Looking Beyond The Multiples (NASDAQ:PLTR)
+· E05 LITE · Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound
+· T03 NVDA formou death cross: MM50 US$ 200,88 cruzou abaixo da MM200 US$ 202,26 pela 2ª sessão; preço US$ 152,55, -25% da MM200, -14% em 12m
+· T03 INTC formou death cross: MM50 US$ 85,68 cruzou abaixo da MM200 US$ 87,77 pela 2ª sessão; preço US$ 59,20, -33% da MM200, +46% em 12m
+· T06 EQTL3 +19% em 5 sessões a R$ 39,00: movimento de 2,9 desvios para a vol de 20 dias
+· T06 SMAL11 +14% em 5 sessões a R$ 111,51: movimento de 2,6 desvios para a vol de 20 dias
+· T09 BOTZ +3,1% com volume 2,5x a mediana de 20 sessões, a US$ 31,20
 
+Suprimidos pelo teto (viram linha do Fechamento): T03-NVDA-death-2026-11-30 (teto de atenção), T03-INTC-death-2026-11-30 (teto de atenção), T06-EQTL3-alta-2026-11-30 (teto de atenção), T06-SMAL11-alta-2026-11-30 (teto de atenção), T09-BOTZ-alta-2026-11-30 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· pendente  C01 DI — A curva FECHOU: F28 -108 bps em 5 pregões · F28 6 pregões seguidos (-127 bps) · 
+· pendente  C05 TESOURO — Pre 2029 FECHA 17 bps (PU +0,4%) (base 30/11)
+· pendente  C02 DI — Inclinação da curva DI: F30-F28 -45 bps em 5 pregões
+· pendente  C06 TESOURO — Inflação implícita: implícita 2029 cruzou 7,00% · implícita 2032 -104 bps na sem
+· linha     T03 NVDA — NVDA formou death cross: MM50 US$ 200,88 cruzou abaixo da MM200 US$ 202,26 pela 
+· linha     T03 INTC — INTC formou death cross: MM50 US$ 85,68 cruzou abaixo da MM200 US$ 87,77 pela 2ª
+· linha     T06 EQTL3 — EQTL3 +19% em 5 sessões a R$ 39,00: movimento de 2,9 desvios para a vol de 20 di
+· linha     T06 SMAL11 — SMAL11 +14% em 5 sessões a R$ 111,51: movimento de 2,6 desvios para a vol de 20 
+· linha     T09 BOTZ — BOTZ +3,1% com volume 2,5x a mediana de 20 sessões, a US$ 31,20
 · pendente  E05 BTC — BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin S
 · pendente  E05 JPM — JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $
-· pendente  E05 SMAL11 — SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e 
-· pendente  E05 JPM — JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settle
-· pendente  E05 GOOGL — GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investor
+· expirado  E05 SMAL11 — SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e 
+· expirado  E05 JPM — JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settle
+· expirado  E05 GOOGL — GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investor
 · expirado  E05 CVX — CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYS
 · expirado  E05 ITUB4 — ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação 
 · expirado  E05 ITUB4 — ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
@@ -100,5 +129,13 @@ Alertas do dia (todos, com status):
 · expirado  E05 JPM — JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
 · expirado  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
 · expirado  E05 TSLA — TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO 
+· linha     T01 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) re
+· linha     T01 ITUB4 — ITUB4 retomou a média de 200 dias pela 2ª sessão: R$ 43,55 vs MM200 R$ 42,37 (+2
+· linha     T02 ITUB4 — ITUB4 retomou a MM100 pela 2ª sessão: R$ 43,55, acima da MM200 (tendência longa 
+· linha     T02 UGPA3 — UGPA3 perdeu a MM100 pela 2ª sessão: R$ 32,44, ainda acima da MM200 (tendência l
+· linha     T02 SMAL11 — SMAL11 retomou a MM100 pela 2ª sessão: R$ 111,51, ainda abaixo da MM200 (repique
+· linha     T02 DIRR3 — DIRR3 retomou a MM50 pela 2ª sessão: R$ 10,25, ainda abaixo da MM200 (repique de
+· linha     T09 QANT — QANT +1,7% com volume 4,8x a mediana de 20 sessões, a US$ 4,84
+· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) +3,0% na semana: 4.718 CNY/t (30/11)
 · linha     F01 USDBRL — Real cai: USD/BRL 5,5688 (-6,1% em 5 sessões) (parcial, intradia)
-· (+123 notícias só manchete, em noticias.md)
+· (+135 notícias só manchete, em noticias.md)
