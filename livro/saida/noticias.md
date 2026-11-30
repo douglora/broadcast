@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/11 16h05
+NOTÍCIAS E FATOS · 30/11 17h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 399 veículo fora da lista, 32 sem ativo, 5 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 431 veículo fora da lista, 33 sem ativo, 1 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,25 @@ Fonte: CVM 30/11
 id: E03-ITUB4-1594666-2026-11-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## NOTÍCIAS COM MATERIALIDADE (19)
+
+[ATENÇÃO] E05 · BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
+TradingView (Reuters) · 30/11 13h39 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/financemagnates:94503e313094b:0-etf-investors-pull-5-8-billion-long-term-holders-capitulate-as-bitcoin-stalls-below-60k/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/11 13h39
+id: E05-BTC-7149dd71a1-2026-11-30 · status: pendente
+
+[ATENÇÃO] E05 · JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24
+TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:3ba3c48f554ac:0-weekly-recap-61st-annual-dividend-increase-and-jpmorgan-lifts-target-to-24/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/11 08h00
+id: E05-JPM-9a65a50cfc-2026-11-30 · status: pendente
 
 [ATENÇÃO] E05 · SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro
 Money Times · 30/11 15h44 · fonte única · licença: integral
@@ -80,7 +98,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CVX
 Como falar: 'saiu no Seeking Alpha: Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX); confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 30/11 14h51
-id: E05-CVX-f2d71490b1-2026-11-30 · status: pendente
+id: E05-CVX-f2d71490b1-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027
 Valor Economico · 30/11 10h23 · fonte única · licença: resumo
@@ -235,8 +253,19 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (103)
+## OUTRAS NOTÍCIAS (só manchete) (114)
 
+· TSLA A SpaceX-Tesla merger would finally give Musk the control he seeks (MarketWatch) https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6
+· BTC Trader who nailed 2018 Bitcoin crash admits his model is broken (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/trader-nailed-2018-bitcoin-crash-194642586.html
+· CVX Chevron Is Keeping Its Cash, And I Like It (NYSE:CVX) (Seeking Alpha) https://seekingalpha.com/article/4973196-chevron-is-keeping-its-cash-and-i-like-it
+· GOOGL Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-googl-says-recursive-self-190936367.html
+· ETH Bitmine Buys 7,640 Ethereum, Portfolio Down $3.6 Billion in 4 Weeks (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:0d02710c1094b:0-bitmine-buys-7-640-ethereum-portfolio-down-3-6-billion-in-4-weeks/
+· NVDA Nvidia expands national security, export control programs (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-expands-national-security-export-190112334.html
+· COHR Coherent (COHR) Stock Looks About Right On Fresh AI Optics News (Yahoo Finance) https://sg.finance.yahoo.com/news/coherent-cohr-stock-looks-fresh-180858390.html
+· NVDA Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dc8cfd6f4094b:0-broadcom-replaces-nvidia-as-morgan-stanley-s-top-ai-chip-pick/
+· COHR Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock (Yahoo Finance) https://ca.finance.yahoo.com/news/surging-earnings-estimates-signal-upside-162002278.html
+· CVX Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1V1UmRiYi1NNHUyVVVNb2p3OHJoTHZBRU1QaURtbjFJc1lDV2MxTVVzNGhEZy1jUlo3VUlqRU9id2EydDhTZnl3SWZMbHZKNUV6a3NtNzdxa2Y4WUVwUHJVYTBHMG9zLWdvMjZ2M09FUUVrQ1lPQ05kX2oyVmNVUWJZZk9JbG1xUE5WZi1VbUlRNWpObUZnTnRJMmZzZ1E?oc=5
+· PLTR Palantir: Looking Beyond The Multiples (NASDAQ:PLTR) (Seeking Alpha) https://news.google.com/rss/articles/CBMihAFBVV95cUxObktuRElEVS0zTzlYMnBocWRNbVlhRDNqU1Q3M1RXMVU1UXN6bk5MZVRSR2lLYTF0cm0zUW9odFJ5THN4TjdkakQzWU9IaTNRejBOelBHYlhFSC1oaGVXYnhfRVRRSDdUN2NGdFpXay0zekFpQkhwY0xkSHVrM09sdjdxN04?oc=5
 · TSLA Tesla’s Cybertruck is now the fastest-selling used truck in the country as Elon Musk ends its production (Fortune) https://fortune.com/2026/11/30/used-tesla-cybertrucks-selling-fast-usa-car-market-ford-f150-evs-gas-prices-inflation/
 · NVDA Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html
 · PETR4 JPMorgan rebaixa Petrobras e reduz preços-alvo após rever riscos dos investimentos (ADVFN) https://br.advfn.com/jornal/2026/11/jpmorgan-rebaixa-petrobras-e-reduz-precos-alvo-apos-rever-riscos-dos-investimentos
@@ -286,15 +315,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · BTC Strategy Buys $71.5 Million Of Bitcoin As Price Slips (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5-million-144800097.html
 · NVDA Nvidia Stock: The Selloff Is Overdone - Above-Average Gains Ahead (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4973087-nvidia-stock-the-selloff-is-overdone-above-average-gains-ahead?source=generic_rss
 · MRVL Marvell earnings in focus as AI chip wins and Lumentum deal loom (Investing.com) https://www.investing.com/news/earnings/marvell-earnings-in-focus-as-ai-chip-wins-and-lumentum-deal-loom-93CH-5056257
-· MU Micron: 10 Reasons To Be Bearish, Yet I'm Still Bullish (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4973083-micron-10-reasons-to-be-bearish-yet-im-still-bullish
-· BTC MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylor’s Strategy Adds Bitcoin Amid $14B Paper Loss (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:ef23719d6094b:0-mstr-stock-drops-ahead-of-msci-exit-while-michael-saylor-s-strategy-adds-bitcoin-amid-14b-paper-loss/
-· BTC Current price of Bitcoin for November 30, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-11-30-2026/
-· NVDA NVIDIA Announces Expanded National Security and Export Controls Compliance Programs (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-announces-expanded-national-security-140000899.html
-· NVDA Trump Adviser Drops Surprising Take on Nvidia Chip Fears (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:422b8f5d0094b:0-trump-adviser-drops-surprising-take-on-nvidia-chip-fears/
-· USDBRL Ibovespa sobe após semana positiva; dólar reage e se reaproxima de R$ 5,60 (Exame) https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/
-· NVDA U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus (The Wall Street Journal) https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68
-· BTC Strive adds 48 Bitcoin, lifting treasury to 43,452 BTC (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:455add54b094b:0-strive-adds-48-bitcoin-lifting-treasury-to-43-452-btc/
-· AVGO Can Broadcom Sustain Its AI Semiconductor Revenue Momentum Now? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-sustain-ai-semiconductor-revenue-131900206.html
-· AMZN Fortinet Advances AI and Cloud Security at AWS re:Invent 2026 (GlobeNewswire) https://www.globenewswire.com/news-release/2026/11/30/3411968/0/en/fortinet-advances-ai-and-cloud-security-at-aws-re-invent-2026.html
-· CVX Chevron: Profit Levels Are Likely Peaking Despite Strong Production Numbers (Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4973073-chevron-profit-levels-likely-peaking-despite-strong-production-numbers?source=generic_rss
-· (+43 manchetes; lista completa em eventos/noticias.json)
+· (+54 manchetes; lista completa em eventos/noticias.json)
