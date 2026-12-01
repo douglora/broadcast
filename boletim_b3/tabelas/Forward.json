@@ -1,5 +1,5 @@
 {
- "pregao": "2026-11-26",
+ "pregao": "2026-11-30",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "publicado",
- "atualizado_em": "2026-11-26T18:51:12.623",
+ "atualizado_em": "2026-11-30T18:57:22.163",
  "truncada": false,
  "linhas": [
-  ["VALE        ON      NM", "ON      NM", 180, 61.9, 99000, 6128.1, 0.8285872303157802],
-  ["ENERGISA    UNT     N2", "UNT     N2", 90, 53.92, 370000, 19950.4, 3.0967401537054418],
-  ["TREND OURO  CI", "CI", 90, 22.3, 509440, 11360.512, 4.263792713253245],
-  ["VAMOS       ON      NM", "ON      NM", 90, 3.16, 2000000, 6320, 16.739135965975365],
-  ["MRV         ON      NM", "ON      NM", 180, 5.48, 4481500, 24558.620000000003, 37.50821891575929]
+  ["ISHARES BOVACI", "CI", 53, 180.92, 6896, 1247.62432, 0.3175453961903762],
+  ["SUZANO S.A. ON      NM", "ON      NM", 91, 54.95, 23000, 1263.85, 1.0590986241848395],
+  ["NVIDIA CORP DRN", "DRN", 91, 18.01, 114100, 2054.9410000000003, 5.254050131282181],
+  ["TRD SPX USD CI", "CI", 120, 18.21, 172911, 3148.70931, 7.962165313322816],
+  ["ASSAI       ON      NM", "ON      NM", 91, 11.68, 250000, 2920, 11.511941567226513]
  ]
 }

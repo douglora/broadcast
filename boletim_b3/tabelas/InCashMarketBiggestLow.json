@@ -1,5 +1,5 @@
 {
- "pregao": "2026-11-27",
+ "pregao": "2026-11-30",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-11-27T19:00:13.553",
+ "atualizado_em": "2026-11-30T18:55:13.16",
  "truncada": false,
  "linhas": [
-  ["KNRE11", "CI", 0.19, -29.62],
-  ["RAIZ14", "DIR PNB N2", 0.03, -25],
-  ["RBDS11", "CI", 1.5, -21.05],
-  ["FSRF11", "CI", 0.07, -12.5],
-  ["VVRI11", "CI  ER", 7.6, -12.44],
-  ["M2PR34", "DRN", 100, -11.5],
-  ["E2ST34", "DRN", 34.72, -10.69],
-  ["TOPY11", "CI  ER", 107.42, -10.66],
-  ["XRXB34", "DRN", 3.8, -10.58],
-  ["FASA3", "ON  EG", 5.77, -10.54]
+  ["VSUI39", "DRE", 3.53, -41.26],
+  ["RAIZ14", "DIR PNB N2", 0.02, -33.33],
+  ["MEAL3", "ON      NM", 0.63, -20.25],
+  ["PPLA11", "UNT", 38.1, -18.93],
+  ["HRDF11", "CI", 2.85, -18.8],
+  ["HMRN31", "DR1", 1.9, -17.03],
+  ["PRXB31", "DR1", 19.14, -16.05],
+  ["GFSA12", "BNS ORD NM", 0.06, -14.28],
+  ["T1OW34", "DRN", 43, -14],
+  ["EQIX34", "DRN", 69.64, -12.93]
  ]
 }

@@ -1,6 +1,6 @@
 {
  "pregao": "2026-11-27",
- "coletado_em": "2026-11-28T19:06:03Z",
+ "coletado_em": "2026-12-01T00:51:28Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-11-28T10:52:45.45",
+   "atualizado_em": "2026-11-30T10:54:25.237",
    "sla": "8:00:00",
    "linhas": 442,
    "truncada": false
@@ -132,10 +132,10 @@
   },
   "Forward": {
    "titulo": "Ações mais negociadas - a termo",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-11-27T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-11-30T00:03:06.61",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "OptionsPurshase": {
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-11-27T22:40:28.583",
+   "atualizado_em": "2026-11-30T10:42:05.167",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -165,9 +165,9 @@
   "DerivativesOperation2": {
    "titulo": "Derivativos - resumo das operações",
    "situacao": "republicado",
-   "atualizado_em": "2026-11-27T22:41:20.307",
+   "atualizado_em": "2026-11-30T00:42:45.667",
    "sla": "8:00:00",
-   "linhas": 109,
+   "linhas": 110,
    "truncada": false
   },
   "DerivativesMtM": {
@@ -316,8 +316,8 @@
   },
   "RepurchaseDealings": {
    "titulo": "Negociações compromissadas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-11-27T00:00:38.01",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-11-30T08:03:00.703",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
@@ -332,8 +332,8 @@
   },
   "BTBLendingOpenPosition": {
    "titulo": "Posições em aberto",
-   "situacao": "publicado",
-   "atualizado_em": "2026-11-28T02:43:20.473",
+   "situacao": "republicado",
+   "atualizado_em": "2026-11-30T00:54:27.92",
    "sla": "8:00:00",
    "linhas": 2889,
    "truncada": false
@@ -367,7 +367,7 @@
    "situacao": "republicado",
    "atualizado_em": "2026-11-27T20:20:53.013",
    "sla": "18:00:00",
-   "linhas": 31169,
+   "linhas": 0,
    "truncada": false
   },
   "BTBTrade": {
@@ -391,20 +391,16 @@
    "bytes": 3820,
    "linhas": 55,
    "estado": "Final"
+  },
+  "DerivativesOpenPosition": {
+   "arquivo": "DerivativesOpenPositionFile_20261127_1",
+   "bytes": 2970425,
+   "linhas": 37206,
+   "estado": null
   }
  },
  "falhas": {
-  "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
-  "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
- },
- "rf_cadastro": {
-  "papeis_no_dia": 1632,
-  "consultados": 0,
-  "achados": 0,
-  "sem_cadastro": 0,
-  "erros": 0,
-  "ficaram_para_depois": 0,
-  "no_cache": 3935
+  "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "anbima": {
   "situacao": "publicado",
