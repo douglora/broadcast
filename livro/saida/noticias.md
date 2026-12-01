@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 06h51
+NOTÍCIAS E FATOS · 01/12 08h20
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 414 veículo fora da lista, 33 sem ativo, 25 teto) · cvm ok 1 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 403 veículo fora da lista, 30 sem ativo, 9 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 1 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -44,7 +44,70 @@ Fonte: CVM 30/11
 id: E03-ITUB4-1594666-2026-11-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (21)
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+
+[INFO] E04 · NOK · 6-K: 6-K
+SEC EDGAR · aceito 01/12 08h00 · FORM 6-K
+Do documento:
+  – 6-K  1  tm2630981d1_6k.htm  FORM 6-K  UNITED STATES  SECURITIES AND EXCHANGE COMMISSION  Washington, D.C.
+  – Nokia’s Annual General Meeting   Nokia's Annual General Meeting 2027 is planned to be held on 6 April 2027.
+  – Date: December 1, 2026   Nokia Corporation   By:   /s/ Johanna Mandelin   Name:   Johanna Mandelin   Title:   Global Head of Corporate Legal
+Link: https://www.sec.gov/Archives/edgar/data/924613/000110465926132970/tm2630981d1_6k.htm
+Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
+Ativos: NOK
+Como falar: 'a NOK protocolou 6-K na SEC (6-K)'
+Fonte: SEC EDGAR 2026-12-01
+id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
+
+
+## NOTÍCIAS COM MATERIALIDADE (24)
+
+[ATENÇÃO] E05 · SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
+CNN Brasil · 01/12 07h45 · + O Globo · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A Sabesp anunciou nesta terça-feira (1º) o reajuste de 6,2% na conta de água e esgoto no estado de São Paulo.
+  – A medida passa a valer a partir de 1º de janeiro de 2027.
+  – A nova tarifa definida pela Arsesp (Agência Reguladora de Serviços Públicos do Estado de São Paulo), entra em vigor para 371 municípios atendidos pela Sabesp.
+  – Segundo o governo de São Paulo, o valor tem aumento real de 1,5%, com base na inflação acumulada de de 4,6% entre outurbro de 2025 e deste ano.
+  – Segundo o governo de São Paulo, a alta de 1,5% acima da inflação foi limitada pelo aporte de R$ 4 bilhões pelo Fausp (Fundo de Apoio à Universalização do Saneamento).
+Link: https://www.cnnbrasil.com.br/infra/sabesp-anuncia-aumento-de-62-na-tarifa-de-agua/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no CNN Brasil: Sabesp anuncia aumento de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 01/12 07h45
+id: E05-SBSP3-6635fd78c6-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
+Yahoo Finance · 01/12 07h24 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Fundstrat head of research Tom Lee's 2027 outlook sees the best odds of a double-digit S&P 500 gain since 2023, with 20% possible.
+  – He expects the Nasdaq and Bitcoin (BTC) to turn together, and sees Nvidia (NVDA) echoing a 1990s tech stock.
+  – Why Does Tom Lee's 2027 Outlook Echo 2023?
+  – Fundstrat's outlook says 2027 most resembles 2023, with pessimism high, positioning low, and a substantial decline behind it.
+  – The firm's start-of-2026 roadmap called for a 10% autumn decline, and it says the year largely tracked that path.
+  – https://www.youtube.com/watch?v=ZDxLU9gbQ1U Fundstrat's chart blends 12 years since 1928 that followed three straight 20% gains, per its label.
+Link: https://finance.yahoo.com/markets/stocks/articles/tom-lees-2027-outlook-nvidia-102432483.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 07h24
+id: E05-NVDA-bb2c51d733-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
+Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
+  – 2, 2026, total debt principal was $61.1 billion, down from $67.1 billion at the end of fiscal 2025, while cash and cash equivalents rose to $24 billion from $16.2 billion.
+  – In the first nine months of fiscal 2026, Broadcom repaid or repurchased $10.5 billion of senior notes while issuing only $4.5 billion.
+  – Third-quarter free cash flow of $13.7 billion, or 46% of revenues, dwarfed interest expense of $778 million, down from $807 million a year ago.
+  – After $2.3 billion due in the rest of fiscal 2026, no principal matures in fiscal 2027, with $5.1 billion scheduled for fiscal 2028.
+  – Broadcom has an undrawn $7.5 billion revolving credit facility and no commercial paper outstanding.
+Link: https://ca.finance.yahoo.com/news/does-broadcoms-debt-load-pose-085300569.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 05h53
+id: E05-AVGO-4c3b4c6d66-2026-12-01 · status: pendente
 
 [ATENÇÃO] E05 · TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Stake
 TradingView (Reuters) · 01/12 05h00 · fonte única · licença: manchete
@@ -301,8 +364,23 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (163)
+## OUTRAS NOTÍCIAS (só manchete) (178)
 
+· TSLA One roof for Elon Musk’s empire, and a bailout for Tesla shareholders (Fortune) https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/
+· MRVL Marvell Set to Report Earnings Tuesday (Barron's) https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806
+· SBSP3 Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/governo-de-sp-dar-subsdio-de-r-4-bi-para-reduzir-reajuste-de-tarifas-da-sabesp.ghtml
+· SBSP3 Sabesp está autorizada a aplicar reajuste nominal médio de 6,2% nas tarifas a partir de 2027 (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/sabesp-esta-autorizada-a-aplicar-reajuste-nominal-medio-de-62percent-nas-tarifas-a-partir-de-2027.ghtml
+· BTC Bitcoin price rebounds to $61K after worst monthly loss since June 2022 (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:d9c7d7579094b:0-bitcoin-price-rebounds-to-61k-after-worst-monthly-loss-since-june-2022/
+· SBSP3 Conta de água vai subir em 2027: Sabesp (SBSP3) anuncia reajuste, mas aumento poderia ser muito maior; veja (Money Times) https://www.moneytimes.com.br/conta-de-agua-vai-subir-em-2027-sabesp-sbsp3-anuncia-reajuste-mas-aumento-poderia-ser-muito-maior-veja-bdap/
+· UST Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery (Yahoo Finance) https://uk.finance.yahoo.com/news/gold-trades-mixed-rising-treasury-102643339.html
+· NVDA US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-101803668.html
+· USDBRL Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º) (Money Times) https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/
+· SBSP3 Gestão Tarcísio autoriza aumento de 6,2% nas contas de água da Sabesp em SP; alta começa a valer em 1° de janeiro de 2027 (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/gestao-tarcisio-autoriza-aumento-de-62percent-nas-contas-de-agua-da-sabesp-em-sp-alta-comeca-a-valer-em-1-de-janeiro-de-2027.ghtml
+· NVDA Nvidia debuts space-based AI server for orbital data centers at GTC DC event (Yahoo Finance) https://sg.finance.yahoo.com/news/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html
+· NVDA Nvidia to Tout Space Computers, US Production at Washington Expo (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo
+· USDBRL Libra sobe enquanto rali do dólar parece esticado (Investing.com) https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUZ4cENOVjlIbXNTRUdBVlhWckowajlDbF8wendsTVhvRUNJSFV6SXpQRHRpeGJZYzlwMERwSjFqZ193N1RqUWtVcDQyWGZBTzM0b2llcVJLN0FaSjhoWW1IcEJHM1JtYWNBSTFRRmNDN2F6a2gxbk9CajM4NGl1eUtpc0tPd0hnVEViYTV5R2t5VlhGZDJlVnBrZDRya0E?oc=5
+· BTC Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2NEaFZWY2NPNmpmbzFPNkFBVWd5WDR1Q3M0Qk1mOTdKRHBDQTBsVjJ2LTBhUnVjYng4VlhWYk5idGcxVkppZUlDYk9NRjdGRTE0OGdwSUtQa1kzdXNzNnJGS3pVc3B6bVRQYXg2UUd0NG00ZnRDQUQ1Mm85RS1YbTNIcUoyVGk4UTN5MTVPakN5aHZUTkp3M0tXc09DREJXcE9FRDBB?oc=5
+· NVDA Prediction: This Is Where Nvidia Stock Will Go From Here (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUFtbVNtNUVubkExTTlFTloyYV84SUJzVkFoOF9xYV9YUUVZbGZ0YWNkZ1hIQjRVaWYza3lqRndKalN5c1dwNVIzS2FJbVhoMDBmLXhrY0NsdGN1dU4ySXA5RXlNQWdoOGVSTEV2NzVtUlZtVzVXZmxMY2cyZGV2M3lnUzNIdjhNMHpUbFVUWGZmUFVMZUJyZ2lB?oc=5
 · SBSP3 Conta de água da Sabesp terá reajuste; veja valores (Estadao) https://www.estadao.com.br/sao-paulo/conta-de-agua-da-sabesp-tera-reajuste-em-sp-veja-valores/
 · SBSP3 Reajuste da conta de água em SP: ‘Tarifa atual é menor do que seria se a Sabesp fosse pública’ (Estadao) https://www.estadao.com.br/sao-paulo/reajuste-da-conta-de-agua-em-sp-tarifa-atual-e-menor-do-que-seria-se-a-sabesp-fosse-publica/
 · NVDA Malaysia asks US for list of Nvidia chip importers to enforce export controls (South China Morning Post) https://www.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls
@@ -348,19 +426,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · USDBRL Dólar sobe com força global e cautela fiscal após escolha de Trabuco para a Fazenda (ADVFN) https://br.advfn.com/jornal/2026/11/dolar-sobe-com-forca-global-e-cautela-fiscal-apos-escolha-de-trabuco-para-a-fazenda
 · USDBRL Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/30/dolar-ibovespa-fechamento-30-novembro-2026.htm
 · USDBRL Dólar fecha em alta em meio à pressão externa após euforia com Trabuco (Money Times) https://www.moneytimes.com.br/dolar-30-11-2026-davs/
-· NVDA Nvidia tightens export restrictions before Huang faces Congress (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-tightens-export-restrictions-huang-200335315.html
-· GOOGL Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4973177-alphabet-market-pricing-search-company-not-full-ai-stack
-· COHR Coherent (COHR) Stock Looks About Right On Fresh AI Optics News (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-stock-looks-fresh-180858390.html
-· LITE Lumentum Stocks Jump 5.40% as Optical Networking Joins AI Rebound (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f2124c491094b:0-lumentum-stocks-jump-5-40-as-optical-networking-joins-ai-rebound/
-· TSLA A SpaceX-Tesla merger would finally give Musk the control he seeks (MarketWatch) https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6
-· BTC Trader who nailed 2018 Bitcoin crash admits his model is broken (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/trader-nailed-2018-bitcoin-crash-194642586.html
-· CVX Chevron Is Keeping Its Cash, And I Like It (NYSE:CVX) (Seeking Alpha) https://seekingalpha.com/article/4973196-chevron-is-keeping-its-cash-and-i-like-it
-· GOOGL Alphabet (GOOGL) Says Recursive Self Improvement Is Shaping Its Newest AI Models (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-googl-says-recursive-self-190936367.html
-· ETH Bitmine Buys 7,640 Ethereum, Portfolio Down $3.6 Billion in 4 Weeks (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:0d02710c1094b:0-bitmine-buys-7-640-ethereum-portfolio-down-3-6-billion-in-4-weeks/
-· NVDA Nvidia expands national security, export control programs (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-expands-national-security-export-190112334.html
-· COHR Coherent (COHR) Stock Looks About Right On Fresh AI Optics News (Yahoo Finance) https://sg.finance.yahoo.com/news/coherent-cohr-stock-looks-fresh-180858390.html
-· NVDA Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dc8cfd6f4094b:0-broadcom-replaces-nvidia-as-morgan-stanley-s-top-ai-chip-pick/
-· COHR Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock (Yahoo Finance) https://ca.finance.yahoo.com/news/surging-earnings-estimates-signal-upside-162002278.html
-· CVX Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1V1UmRiYi1NNHUyVVVNb2p3OHJoTHZBRU1QaURtbjFJc1lDV2MxTVVzNGhEZy1jUlo3VUlqRU9id2EydDhTZnl3SWZMbHZKNUV6a3NtNzdxa2Y4WUVwUHJVYTBHMG9zLWdvMjZ2M09FUUVrQ1lPQ05kX2oyVmNVUWJZZk9JbG1xUE5WZi1VbUlRNWpObUZnTnRJMmZzZ1E?oc=5
-· PLTR Palantir: Looking Beyond The Multiples (NASDAQ:PLTR) (Seeking Alpha) https://news.google.com/rss/articles/CBMihAFBVV95cUxObktuRElEVS0zTzlYMnBocWRNbVlhRDNqU1Q3M1RXMVU1UXN6bk5MZVRSR2lLYTF0cm0zUW9odFJ5THN4TjdkakQzWU9IaTNRejBOelBHYlhFSC1oaGVXYnhfRVRRSDdUN2NGdFpXay0zekFpQkhwY0xkSHVrM09sdjdxN04?oc=5
-· (+103 manchetes; lista completa em eventos/noticias.json)
+· (+118 manchetes; lista completa em eventos/noticias.json)
