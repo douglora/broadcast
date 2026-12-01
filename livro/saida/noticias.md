@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 10h05
+NOTÍCIAS E FATOS · 01/12 11h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 411 veículo fora da lista, 28 sem ativo, 7 teto) · cvm ok 3 novos de 6 (4 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 429 veículo fora da lista, 27 sem ativo, 14 teto) · cvm ok 0 novos de 6 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
 
@@ -98,7 +98,71 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções
+Exame · 01/12 10h24 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Vale: mineradora pretende alcançar a produção de 1 milhão de toneladas de cobre em 2040.
+  – (Ricardo Teles/Divulgação) A Vale planeja investir entre US$ 5,3 e US$ 5,7 bilhões em 2027, com foco em expansão da produção de cobre e eficiência operacional.
+  – A Vale prevê investir entre US$ 5,3 bilhões e US$ 5,7 bilhões em 2027 e ampliar sua produção de cobre para um milhão de toneladas em 2040.
+  – As estimativas foram divulgadas em fato relevante nesta terça-feira, 1º, data do Vale Day, encontro anual da mineradora com investidores e analistas.
+  – As novas projeções também incluem a redução dos custos de produção de minério de ferro, ganhos de eficiência de US$ 1 bilhão no próximo ano e uma participação cada vez maior dos metais básicos nos resultados financeiros…
+  – A mineradora deve encerrar 2026 com investimentos de US$ 5,4 bilhões, no piso da faixa anunciada anteriormente, conforme já havia sinalizado na divulgação dos resultados do 3º trimestre.
+Link: https://exame.com/invest/mercados/vale-preve-investir-ate-us-57-bi-em-2027-com-aposta-no-cobre-veja-projecoes/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: VALE3
+Como falar: 'saiu no Exame: Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções; confirmar o número no texto antes de repassar'
+Fonte: Exame 01/12 10h24
+id: E05-VALE3-b2ea349631-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today
+Yahoo Finance · 01/12 08h57 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Nvidia (NASDAQ:NVDA) closed at $150.49 on Nov.
+  – 27, about 38% below its 52-week high.
+  – But for anyone who bought near the bottom of the 2022 bear market, the pullback is a small hiccup on the path to an enormous gain.
+  – What $10,000 at the 2022 low is worth now Nvidia's lowest close of 2022 came on Oct.
+  – 14, at about $11.23 per share, adjusted for its 2024 stock split.
+  – A $10,000 investment that day would have bought about 890 shares.
+Link: https://finance.yahoo.com/markets/stocks/articles/youd-invested-10-000-nvidia-115702778.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 08h57
+id: E05-NVDA-dea6a34884-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça
+Suno Noticias · 01/12 08h55 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Negócios Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça Os investidores que compraram ações do Bradesco (BBDC4) e da Raia Drogasil (RADL3) verão sua conta da corretora engordar com os dividendos q…
+  – O Bradesco distribuirá rendimentos de R$ 0,0172 por ação, enquanto a a Raia Drogasil pagará R$ 0,0272 por ação.
+  – Incluindo os dividendos do Bradesco e da a Raia Drogasil, três companhias vão distribuir proventos hoje, 01/12.
+  – Têm direito aos dividendos do Bradesco os investidores com ações BBDC4 no dia 03 de novembro.
+  – Já para receber os dividendos da Raia Drogasil, os acionistas tinham que deter papéis da empresa em 03 de julho.
+  – No caso dos JCP, os acionistas precisam pagar 15% de IR sobre o valor recebido da empresa.
+Link: https://www.suno.com.br/noticias/o-bradesco-bbdc4-agenda-dividendos-01122026/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBDC4
+Como falar: 'saiu no Suno Noticias: Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 01/12 08h55
+id: E05-BBDC4-1fc1d9c865-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
+Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
+  – 2, 2026, total debt principal was $61.1 billion, down from $67.1 billion at the end of fiscal 2025, while cash and cash equivalents rose to $24 billion from $16.2 billion.
+  – In the first nine months of fiscal 2026, Broadcom repaid or repurchased $10.5 billion of senior notes while issuing only $4.5 billion.
+  – Third-quarter free cash flow of $13.7 billion, or 46% of revenues, dwarfed interest expense of $778 million, down from $807 million a year ago.
+  – After $2.3 billion due in the rest of fiscal 2026, no principal matures in fiscal 2027, with $5.1 billion scheduled for fiscal 2028.
+  – Broadcom has an undrawn $7.5 billion revolving credit facility and no commercial paper outstanding.
+Link: https://sg.finance.yahoo.com/news/does-broadcoms-debt-load-pose-085300569.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 05h53
+id: E05-AVGO-c0a9a674bc-2026-12-01 · status: linha
 
 [ATENÇÃO] E05 · VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040; veja o que muda
 Money Times · 01/12 09h47 · fonte única · licença: integral
@@ -145,7 +209,7 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no CNN Brasil: Sabesp anuncia aumento de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 01/12 07h45
-id: E05-SBSP3-6635fd78c6-2026-12-01 · status: pendente
+id: E05-SBSP3-6635fd78c6-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
 Yahoo Finance · 01/12 07h24 · fonte única · licença: resumo
@@ -161,7 +225,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 01/12 07h24
-id: E05-NVDA-bb2c51d733-2026-12-01 · status: pendente
+id: E05-NVDA-bb2c51d733-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
 Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
@@ -177,7 +241,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 01/12 05h53
-id: E05-AVGO-4c3b4c6d66-2026-12-01 · status: pendente
+id: E05-AVGO-4c3b4c6d66-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Stake
 TradingView (Reuters) · 01/12 05h00 · fonte única · licença: manchete
@@ -198,8 +262,23 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (57)
+## OUTRAS NOTÍCIAS (só manchete) (72)
 
+· MRVL Marvell options chain leans defensive ahead of earnings (MRVL:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4677915-marvell-options-chain-leans-defensive-ahead-of-earnings
+· SBSP3 Sabesp (SBSP3): reajuste tarifário supera projeções e pode elevar Ebitda em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/sabesp-sbsp3-reajuste-tarifario-supera-projecoes-e-pode-elevar-ebitda-em-2027/
+· USDBRL Ibovespa e dólar rondam estabilidade à espera de falas de Trabuco (Exame) https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/
+· VALE3 O novo protagonista nos planos da Vale (VALE3): companhia atualiza projeções e minério de ferro perde ainda mais holofote; veja (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/tem-um-novo-protagonista-nos-planos-da-vale-vale3-mineradora-atualiza-projecoes-e-minerio-de-ferro-perde-ainda-mais-holofote-veja-bdap/
+· NVDA EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier (Reuters) https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/
+· PETR4 Petrobras reajusta preço médio do querosene de aviação em 0,8% (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08
+· SBSP3 Sabesp detalha reajuste tarifário de 6,2% para janeiro de 2027 (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/01/sabesp-detalha-reajuste-tarifario-de-62-para-janeiro-de-2027.htm
+· UST U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93
+· MINERIO Vale atualiza projeções de produção e prevê excedente de 335 mi de toneladas de minério de ferro em 2026 (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/vale-atualiza-projecoes-de-producao-e-preve-excedente-de-335-mi-de-toneladas-de-minerio-de-ferro-em-2026.ghtml
+· VALE3 Conta de água da Sabesp vai ficar 6,2% mais cara em 33 cidades do Vale e região a partir de janeiro; veja a lista (g1) https://g1.globo.com/google/amp/sp/vale-do-paraiba-regiao/noticia/2026/12/01/conta-de-agua-da-sabesp-vai-ficar-62percent-mais-cara-em-33-cidades-do-vale-e-regiao-a-partir-de-janeiro-veja-a-lista.ghtml
+· NVDA Nvidia is coming up on a key financial filing deadline that investors are watching closely (MarketWatch) https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171
+· BTC Bitcoin trades near $61,000 after 24% November slide as whales book $2.1 billion in losses (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXIteDctSFdQMGd4R2xFbkdLZ21feUdieUdLVk55R0l3SDBEZFdTUjVJUzdxblgycHpwVF9ReGpWWC1Zdmw2TVhsTXBURjRRam9fbFpLdWxLbHVZV1pmM0F3MWkzM0FWTEFUT3ZXSnZHdV9HRTlVaHMwQjZkWjV6cjVoUmFYTElzdUlCekhCVGFHVEQ2aDZsYmtmNm1JTTRneWVHNnVSZndQcUNaZGNNdzgwLU01T19kdksyN3l6MjdpYUlDSVVTbkNQSlZ4bEdmZ3RZa1hKYWJSNnhJaUxQR0xxWnBrSm8?oc=5
+· NVDA The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs (The Wall Street Journal) https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5
+· BTC Bitcoin investor’s Nevis project would bar traditional banks (CoinDesk) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2hCYVNvemFUV25BWEFLTGJvMG43ZW9STGtCc0xzR1plNlNWRjZuWjg2amp6Q3BTUVFGX1hybVB5VlNXeFJHOWN0STg0bjBpZjZXd2N2dnV6T0ducWo3OW1ROERDR1AzS3V5MVdQQ2FEZjFXbTJWcDY2SkRQNGhwX09XQkZUb3A3dHBVWC0yWlpJOHFWcEctNmZqd25TS0ZKTF9JamdKaFZlY0d3TXpBZEFTZVJfR3dsTldr?oc=5
+· BRENT Oil Rises After Steep November Decline, With Focus on Supply and OPEC (The Wall Street Journal) https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU?oc=5
 · PETR4 Petrobras mantém preço do QAV estável depois de altas expressivas (Poder360) https://www.poder360.com.br/poder-economia/petrobras-mantem-preco-do-qav-estavel-depois-de-altas-expressivas/
 · ITUB4 CEO do Itaú (ITUB4) elogia Trabuco para a Fazenda e diz o que falta para o Brasil voltar ao grau de investimento (Money Times) https://www.moneytimes.com.br/ceo-do-itau-itub4-elogia-trabuco-para-a-fazenda-e-diz-o-que-falta-para-o-brasil-voltar-ao-grau-de-investimento-miql/
 · USDBRL Dólar abre em queda com formação de novo governo Lula e dados dos EUA no radar (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml
@@ -245,15 +324,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · USDBRL Dólar recua após forte alta com recuperação das ações de IA (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dolar-recua-apos-forte-alta-com-recuperacao-das-acoes-de-ia/
 · BTC Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmVkandVdDc4eEVJeXMzczEydEdHWlF4UHZKNWdaR01RaWVGTkVZUkNQOVNlbkFJNDdjYlhGbzVCb08yUGJUVzhpeG15V0ZLeVBfck1YSE5FUVBSTlBXMUYxQW5DQTB1akhPeDREYzlOYjJnQXpVQnF1a3psazFDMjFaOGg4UHlZTXY2MmpVOU13MUt5Smc?oc=5
 · UST U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations (The Wall Street Journal) https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5
-· PLTR Palantir Gets Two Wall Street Buy Calls: Bernstein Sees $100B AI Opportunity, Stifel Bets On Sovereign AI (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:fb87a32e9094b:0-palantir-gets-two-wall-street-buy-calls-bernstein-sees-100b-ai-opportunity-stifel-bets-on-sovereign-ai/
-· NVDA Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/michael-burry-flags-nvidia-stock-024136128.html
-· NVDA Nvidia names new compliance chief role reporting to Jensen Huang (CNBC) https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html
-· JPM Price to earnings ratio of JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1 (TradingView (Reuters)) https://www.tradingview.com/symbols/BMFBOVESPA-JIVE39/financials-statistics-and-ratios/price-earnings/
-· EWY ASIA MARKET OPEN | KOSPI Opens Higher on Record Exports, Hong Kong Opens 261 Points Lower (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:432e84496094b:0-asia-market-open-kospi-opens-higher-on-record-exports-hong-kong-opens-261-points-lower/
-· BTC Bolsa lidera rentabilidade e bitcoin desaba em novembro; veja ranking (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/bolsa-lidera-rentabilidade-e-bitcoin-desaba-em-novembro-veja-ranking/
-· NVDA Nvidia CEO to Avoid Intelligence Committee Scrutiny in Hearing (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-to-avoid-intelligence-committee-scrutiny-in-hearing
-· NVDA Jensen Huang’s Return as Nvidia CEO Changes US-China Chip Trade Outlook Overnight, Says BofA — But a Bigger Chip Fight Could Be Coming (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jensen-huang-return-nvidia-ceo-003006984.html
-· NVDA U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus (Yahoo Finance) https://sg.finance.yahoo.com/news/u-stock-futures-rise-wall-002633603.html
-· USDBRL Ibovespa fecha em alta; dólar sobe 1% com Ptax, leilões do BC e avanço no exterior (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C000:0/
-· BBAS3 Porque o presidente Lula precisa dar uma geral na gestão do Banco do Brasil pela sua leniência com a inadimplência com o agro (UOL Economia) https://jc.uol.com.br/colunas/jc-negocios/2026/12/01/porque-o-presidente-lula-precisa-dar-uma-geral-na-gestao-do-banco-do-brasil-pela-sua-leniencia-com-a-inadimplencia-com-o-agro.html
-· PETR4 PETR4: JPMorgan coroa visão mais negativa com rebaixamento e ações da Petrobras caem (InfoMoney) https://www.infomoney.com.br/mercados/petr3-petr4-jpmorgan-rebaixa-petrobras-para-neutra-relacao-risco-retorno-menos-convincente-desempenho-acoes/
+· (+12 manchetes; lista completa em eventos/noticias.json)
