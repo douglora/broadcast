@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 30/11/2026 (segunda)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-01T11:55:31Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-01T16:38:22Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -274,9 +274,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - empréstimos do dia: ignorado
 - aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
-- Register: ignorado
 - RepurchaseDealings: ignorado
-- Stock: atrasado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.

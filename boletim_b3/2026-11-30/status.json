@@ -12,9 +12,9 @@
    "id": 1,
    "nome": "Renda fixa",
    "pai": null,
-   "situacao": "publicado",
-   "errata": false,
-   "atualizado_em": "2026-12-01T07:55:38.9",
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-01T09:05:39.113",
    "arquivo": "BDI_01_20261130.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_01_20261130.pdf"
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": true,
-   "atualizado_em": "2026-12-01T08:45:39.15",
+   "atualizado_em": "2026-12-01T10:55:38.323",
    "arquivo": "BDI_02_20261130.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_02_20261130.pdf"
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "republicado",
    "errata": true,
-   "atualizado_em": "2026-12-01T08:45:39.15",
+   "atualizado_em": "2026-12-01T09:55:45.897",
    "arquivo": "BDI_03-4_20261130.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_03-4_20261130.pdf"
   },
