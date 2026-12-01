@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 14h05
+NOTÍCIAS E FATOS · 01/12 15h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 443 veículo fora da lista, 21 sem ativo, 10 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 437 veículo fora da lista, 24 sem ativo, 20 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -107,7 +107,43 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (15)
+
+[ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
+CNN Brasil · 01/12 14h38 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O governo de SP utilizou R$ 4 bilhões para conter o reajuste tarifário na conta de água e esgoto no estado de São Paulo.
+  – O Fausp tinha em caixa cerca de R$ 8,7 bilhões, o que significa que 46% da poupança foi utilizada em apenas um ano para garantir que não houvesse alta tarifária de dois dígitos.
+  – Sem os recursos, o reajuste teria sido de 20,84%, ante os 6,2% anunciados.
+  – Segundo Resende, as projeções são feitas anualmente e as estimativas mais conservadoras garantem a viabilidade do fundo mesmo que necessários necessitados aportes semelhantes de R$ 4 bilhões para os próximos anos.
+  – A secretária da Semil afirmou que o fundo será mais requisitado entre 2027 e 2029, devido aos grandes investimentos realizados pela Sabesp para garantir a universalização nas áreas de cobertura em até três anos.
+  – A nova tarifa definida pela Arsesp (Agência Reguladora de Serviços Públicos do Estado de São Paulo) de 6,2% entra em vigor a partir de 1º de janeiro para os 371 municípios atendidos pela companhia.
+Link: https://www.cnnbrasil.com.br/blogs/fabricio-juliao/infra/sp-gasta-46-de-fundo-para-conter-alta-da-tarifa-da-sabesp-em-2027/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no CNN Brasil: SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 01/12 14h38
+id: E05-SBSP3-968cda8596-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
+g1 · 01/12 14h01 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Confira a matéria completa do Link Vanguarda.
+Link: https://g1.globo.com/sp/vale-do-paraiba-regiao/videos-link-vanguarda/video/sabesp-tera-reajuste-de-62-na-tarifa-de-agua-15297560.ghtml
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no g1: Sabesp terá reajuste de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
+Fonte: g1 01/12 14h01
+id: E05-SBSP3-2dcce1fad4-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
+TradingView (Reuters) · 01/12 13h29 · fonte única · licença: manchete
+Link: https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C0SD:0/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no TradingView (Reuters): Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 01/12 13h29
+id: E05-SBSP3-9d53894455-2026-12-01 · status: pendente
 
 [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
 Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
@@ -287,8 +323,22 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (115)
+## OUTRAS NOTÍCIAS (só manchete) (129)
 
+· ITUB4 Bancos querem retomar discussão para diminuir spread, diz CEO do Itaú (Poder360) https://www.poder360.com.br/poder-economia/bancos-querem-retomar-discussao-para-diminuir-spread-diz-ceo-do-itau/
+· AMD Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/mark-zuckerberg-wants-6-gigawatts-174523104.html
+· VALE3 Alguns produtores de minério de ferro interromperão atividades em breve por baixos preços, aponta Vale (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/alguns-produtores-de-minerio-de-ferro-interromperao-atividades-em-breve-por-baixos-precos-aponta-vale.htm
+· VALE3 Vale trims iron ore outlook as copper ambitions grow (Mining.com) https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/
+· VALE3 Metais básicos devem representar quase metade da geração de caixa da Vale (Bloomberg Linea) https://www.bloomberglinea.com.br/negocios/metais-basicos-devem-representar-quase-metade-da-geracao-de-caixa-da-vale/
+· BTC Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/wintermute-warns-bitcoin-could-drop-171900154.html
+· MRVL Marvell, Salesforce Face Major AI Earnings Tests This Week (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:01f68716f094b:0-marvell-salesforce-face-major-ai-earnings-tests-this-week/
+· DIRR3 Teto maior e juros por renda: as mudanças que a Direcional espera no Minha Casa Minha Vida (Exame) https://exame.com/mercado-imobiliario/teto-maior-e-juros-por-renda-as-mudancas-que-a-direcional-espera-no-minha-casa-minha-vida/
+· BRENT Dólar sobe após dados, enquanto os preços do petróleo saltam (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47C1RM:0/
+· NVDA Nvidia CEO Jensen Huang Arrives on Capitol Hill for Day One of Testimony (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-surveillance-12-1-2026-video?srnd=phx-markets
+· MRVL Marvell Earnings Preview: Can Strong AI Demand Offset a 26% Stock Decline? (Investing.com) https://www.investing.com/analysis/marvell-earnings-preview-can-strong-ai-demand-offset-a-26-stock-decline-200692638
+· BBAS3 Banco do Brasil (BBAS3) dispara 4% e ex-presidente volta ao radar; entenda (Suno Noticias) https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanhlRXFKUEZ3VWpyN2VaZFR3dmRPR2VwRWt2dXJhZXdqOEJ0YzZtTlJxRzFHbzc3U1RxMUtaNWFXYTNIYkZ6eHItRThpMm51alJpTW12ZUtDQURjLUVXRlNvX0hpSHdqWGtJaUUyaE1FaklYd1ZLdzhPaGE0N0R4VXBHNXRVU09ma09j0gGQAUFVX3lxTFBJQ0k5RjJRVVZRQ2VKaF81R21WTTRnOEN6U2I1WFVpejk2ODFKcmc4VGU1c2ZxazlzUlJFX0hNWm5XczgxWWtYNkFYNDNSLUl2cmNVWm1rOVRMZFpJdnlWWmtDdUw5OGZBT2g5TlNsTGZuRVJBcy0zekNSU0owejZUU29wSkdndTNMcGVxRFUzXw?oc=5
+· ITUB4 Todos aqui defendem programas sociais, não há qualquer dúvida em relação a isso, diz CEO do Itaú (Valor Economico) https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd1BzUFpCd2JPLWVJeV9mYWpENlNOOE9aVHd3c240VExCSnZaNWZ6bFcwNWFlWHA1cG56LURlbXFDRXYyVC1iWjNkZFl5enk0cHBFX2JoQ2RDdDdxUDVMNE1sNG5QSnlNYzZtRWZMSzEzbWxpTlRZdzlMQmxVVW9SRXl1VHZ6Q0twUHpibWlnOTlSVjljN3VfS0VqSkxyUHdxbDB1ZWd3MHVEZXJ5cEFBOTFRd0ZKRjZDeU9wcDAtcE81R0FucWpEcVZZM0p0eU9KV3ZJTGhsR01iR19ZVXJ4MTBsYUdkbmfSAfYBQVVfeXFMTkg5TmExUWJ0VUQ5b25aVTdqWEFSUFEtUlQxbVBXaTRKWUlPN0t5Q2VyWW9FcVVHdUFlQmFTNDlHTVg2TGVKTE5jMk5mYkRIMTJzeXlLMDF1T04xU2hINEVwa3pFRmtmdGRWemI4TmlwUDVLdUtPWGZHdDBLdXMwbjU0NlpRS2ZlX1NKSDlkbGozcjlKWVVHcG1SM1VnelppaUdhU0RreVgtV2d6NXdfTmwxUTZvRkNmT0NKdFFKX3ZHRzRaX21UdlBWSkNlS3hKdm9WMk0tSFZXOHBEb0cyMDBLaFZEai1pSjFQN0xpUWxKYmVXYVhn?oc=5
+· PETR4 Petrobras eleva produção da Revap em 7,5%, com foco no aumento de diesel e QAV (UOL Economia) https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2RfenBqcWlSdm5oSnZsdmpma0RSeDR1cHh0Rmo2eHZyTGowS3FBQ0d4cWI5cmctQkt6RVpDZ1kxUVdKX08tSVNnZkZTQXl4QlU0Q01DVjJmZmgzTjRCak5EOGhlNkN4S2R3dHVqdS1XZmZfbFlXaU5GX0l6UkIzTjFmdDR1T200Vm9icVoxSnJ6Vkd5V3Y5UUdsb2QwNUFhVXdFTGZPdk1xdGZJS0lkZU1Gblpyb0FQakNNTlRsQmZPVFZOLThVY0JWenR3WVh4VHMwNW9XWDk2TjQy?oc=5
 · VALE3 Vale Day: CEO apresenta estratégia para ampliar competitividade no minério de ferro (InfoMoney) https://www.infomoney.com.br/mercados/vale-day-ceo-apresenta-estrategia-para-ampliar-competitividade-no-minerio-de-ferro/
 · BRENT Dólar sobe após divulgação de dados, enquanto os preços do petróleo disparam (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C0S3:0/
 · ITUB4 Setor bancário quer retomar discussão sobre medidas para reduzir spread bancário, diz CEO do Itaú (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/01/setor-bancario-quer-retomar-discussao-sobre-medidas-para-reduzir-spread-bancario-diz-ceo-do-itau.ghtml
@@ -335,18 +385,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · MRVL Marvell options chain leans defensive ahead of earnings (MRVL:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4677915-marvell-options-chain-leans-defensive-ahead-of-earnings
 · SBSP3 Sabesp (SBSP3): reajuste tarifário supera projeções e pode elevar Ebitda em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/sabesp-sbsp3-reajuste-tarifario-supera-projecoes-e-pode-elevar-ebitda-em-2027/
 · USDBRL Ibovespa e dólar rondam estabilidade à espera de falas de Trabuco (Exame) https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/
-· VALE3 O novo protagonista nos planos da Vale (VALE3): companhia atualiza projeções e minério de ferro perde ainda mais holofote; veja (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/tem-um-novo-protagonista-nos-planos-da-vale-vale3-mineradora-atualiza-projecoes-e-minerio-de-ferro-perde-ainda-mais-holofote-veja-bdap/
-· NVDA EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier (Reuters) https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/
-· PETR4 Petrobras reajusta preço médio do querosene de aviação em 0,8% (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/petrobras-reajusta-preco-medio-do-querosene-de-aviacao-em-08
-· SBSP3 Sabesp detalha reajuste tarifário de 6,2% para janeiro de 2027 (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/01/sabesp-detalha-reajuste-tarifario-de-62-para-janeiro-de-2027.htm
-· UST U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93
-· MINERIO Vale atualiza projeções de produção e prevê excedente de 335 mi de toneladas de minério de ferro em 2026 (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/vale-atualiza-projecoes-de-producao-e-preve-excedente-de-335-mi-de-toneladas-de-minerio-de-ferro-em-2026.ghtml
-· VALE3 Conta de água da Sabesp vai ficar 6,2% mais cara em 33 cidades do Vale e região a partir de janeiro; veja a lista (g1) https://g1.globo.com/google/amp/sp/vale-do-paraiba-regiao/noticia/2026/12/01/conta-de-agua-da-sabesp-vai-ficar-62percent-mais-cara-em-33-cidades-do-vale-e-regiao-a-partir-de-janeiro-veja-a-lista.ghtml
-· NVDA Nvidia is coming up on a key financial filing deadline that investors are watching closely (MarketWatch) https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171
-· BTC Bitcoin trades near $61,000 after 24% November slide as whales book $2.1 billion in losses (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXIteDctSFdQMGd4R2xFbkdLZ21feUdieUdLVk55R0l3SDBEZFdTUjVJUzdxblgycHpwVF9ReGpWWC1Zdmw2TVhsTXBURjRRam9fbFpLdWxLbHVZV1pmM0F3MWkzM0FWTEFUT3ZXSnZHdV9HRTlVaHMwQjZkWjV6cjVoUmFYTElzdUlCekhCVGFHVEQ2aDZsYmtmNm1JTTRneWVHNnVSZndQcUNaZGNNdzgwLU01T19kdksyN3l6MjdpYUlDSVVTbkNQSlZ4bEdmZ3RZa1hKYWJSNnhJaUxQR0xxWnBrSm8?oc=5
-· NVDA The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs (The Wall Street Journal) https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5
-· BTC Bitcoin investor’s Nevis project would bar traditional banks (CoinDesk) https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2hCYVNvemFUV25BWEFLTGJvMG43ZW9STGtCc0xzR1plNlNWRjZuWjg2amp6Q3BTUVFGX1hybVB5VlNXeFJHOWN0STg0bjBpZjZXd2N2dnV6T0ducWo3OW1ROERDR1AzS3V5MVdQQ2FEZjFXbTJWcDY2SkRQNGhwX09XQkZUb3A3dHBVWC0yWlpJOHFWcEctNmZqd25TS0ZKTF9JamdKaFZlY0d3TXpBZEFTZVJfR3dsTldr?oc=5
-· BRENT Oil Rises After Steep November Decline, With Focus on Supply and OPEC (The Wall Street Journal) https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU?oc=5
-· PETR4 Petrobras mantém preço do QAV estável depois de altas expressivas (Poder360) https://www.poder360.com.br/poder-economia/petrobras-mantem-preco-do-qav-estavel-depois-de-altas-expressivas/
-· ITUB4 CEO do Itaú (ITUB4) elogia Trabuco para a Fazenda e diz o que falta para o Brasil voltar ao grau de investimento (Money Times) https://www.moneytimes.com.br/ceo-do-itau-itub4-elogia-trabuco-para-a-fazenda-e-diz-o-que-falta-para-o-brasil-voltar-ao-grau-de-investimento-miql/
-· (+55 manchetes; lista completa em eventos/noticias.json)
+· (+69 manchetes; lista completa em eventos/noticias.json)

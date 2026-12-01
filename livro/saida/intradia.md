@@ -1,39 +1,63 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
-Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
+[ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
+CNN Brasil · 01/12 14h38 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
-  – 2, 2026, total debt principal was $61.1 billion, down from $67.1 billion at the end of fiscal 2025, while cash and cash equivalents rose to $24 billion from $16.2 billion.
-  – In the first nine months of fiscal 2026, Broadcom repaid or repurchased $10.5 billion of senior notes while issuing only $4.5 billion.
-  – Third-quarter free cash flow of $13.7 billion, or 46% of revenues, dwarfed interest expense of $778 million, down from $807 million a year ago.
-  – After $2.3 billion due in the rest of fiscal 2026, no principal matures in fiscal 2027, with $5.1 billion scheduled for fiscal 2028.
-  – Broadcom has an undrawn $7.5 billion revolving credit facility and no commercial paper outstanding.
-Link: https://finance.yahoo.com/markets/stocks/articles/does-broadcoms-debt-load-pose-085300569.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 01/12 05h53
-ids: E05-AVGO-f197fa2252-2026-12-01
+  – O governo de SP utilizou R$ 4 bilhões para conter o reajuste tarifário na conta de água e esgoto no estado de São Paulo.
+  – O Fausp tinha em caixa cerca de R$ 8,7 bilhões, o que significa que 46% da poupança foi utilizada em apenas um ano para garantir que não houvesse alta tarifária de dois dígitos.
+  – Sem os recursos, o reajuste teria sido de 20,84%, ante os 6,2% anunciados.
+  – Segundo Resende, as projeções são feitas anualmente e as estimativas mais conservadoras garantem a viabilidade do fundo mesmo que necessários necessitados aportes semelhantes de R$ 4 bilhões para os próximos anos.
+  – A secretária da Semil afirmou que o fundo será mais requisitado entre 2027 e 2029, devido aos grandes investimentos realizados pela Sabesp para garantir a universalização nas áreas de cobertura em até três anos.
+  – A nova tarifa definida pela Arsesp (Agência Reguladora de Serviços Públicos do Estado de São Paulo) de 6,2% entra em vigor a partir de 1º de janeiro para os 371 municípios atendidos pela companhia.
+Link: https://www.cnnbrasil.com.br/blogs/fabricio-juliao/infra/sp-gasta-46-de-fundo-para-conter-alta-da-tarifa-da-sabesp-em-2027/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no CNN Brasil: SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 01/12 14h38
+Push: intradia: 3 alertas de atenção — E05 SBSP3, E05 SBSP3, E05 SBSP3 · detalhe na sessão
+ids: E05-SBSP3-968cda8596-2026-12-01
+
+[ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
+g1 · 01/12 14h01 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Confira a matéria completa do Link Vanguarda.
+Link: https://g1.globo.com/sp/vale-do-paraiba-regiao/videos-link-vanguarda/video/sabesp-tera-reajuste-de-62-na-tarifa-de-agua-15297560.ghtml
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no g1: Sabesp terá reajuste de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
+Fonte: g1 01/12 14h01
+ids: E05-SBSP3-2dcce1fad4-2026-12-01
+
+[ATENÇÃO] E05 · SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
+TradingView (Reuters) · 01/12 13h29 · fonte única · licença: manchete
+Link: https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C0SD:0/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no TradingView (Reuters): Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 01/12 13h29
+ids: E05-SBSP3-9d53894455-2026-12-01
 
 Info (só linha no Fechamento):
-· E05 VALE3 · Vale Day: CEO apresenta estratégia para ampliar competitividade no minério de ferro
-· E05 BRENT · Dólar sobe após divulgação de dados, enquanto os preços do petróleo disparam
-· E05 ITUB4 · Setor bancário quer retomar discussão sobre medidas para reduzir spread bancário, diz CEO do Itaú
-· E05 MRVL · Options Action: Marvell options pop into earnings
-· E05 BBDC4 · 'Sou otimista pé no chão', diz CEO do Bradesco sobre futuro da economia com Trabuco
-· E05 NVDA · Nvidia CEO Jensen Huang Faces Congress, Denies Company Violated Export Laws
-· E05 BTC · Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan
-· E05 AMZN · SUSE Announces Enterprise Virtualization Modernization Initiative in Collaboration with AWS and Kyndryl
-· E05 AMZN · AWS is making Anthropic Claude available on-premises for the first time
-· E05 AMZN · Amazon: It's Hard To Be Bearish Now (NASDAQ:AMZN)
-· E05 JPM · JPMorgan backs Sage and SAP as software sector eyes stronger growth in 2027
-· E05 NVDA · What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?
-· E05 AMZN · CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale
-· E05 VALE3 · Vale (VALE3) prevê produzir 325-340 mi t de minério de ferro em 2027
+· E05 ITUB4 · Bancos querem retomar discussão para diminuir spread, diz CEO do Itaú
+· E05 AMD · Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock
+· E05 VALE3 · Alguns produtores de minério de ferro interromperão atividades em breve por baixos preços, aponta Vale
+· E05 VALE3 · Vale trims iron ore outlook as copper ambitions grow
+· E05 VALE3 · Metais básicos devem representar quase metade da geração de caixa da Vale
+· E05 BTC · Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines
+· E05 MRVL · Marvell, Salesforce Face Major AI Earnings Tests This Week
+· E05 DIRR3 · Teto maior e juros por renda: as mudanças que a Direcional espera no Minha Casa Minha Vida
+· E05 BRENT · Dólar sobe após dados, enquanto os preços do petróleo saltam
+· E05 NVDA · Nvidia CEO Jensen Huang Arrives on Capitol Hill for Day One of Testimony
+· E05 MRVL · Marvell Earnings Preview: Can Strong AI Demand Offset a 26% Stock Decline?
+· E05 BBAS3 · Banco do Brasil (BBAS3) dispara 4% e ex-presidente volta ao radar; entenda
+· E05 ITUB4 · Todos aqui defendem programas sociais, não há qualquer dúvida em relação a isso, diz CEO do Itaú
+· E05 PETR4 · Petrobras eleva produção da Revap em 7,5%, com foco no aumento de diesel e QAV
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 SBSP3 — SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
+· pendente  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
+· pendente  E05 SBSP3 — SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
 · expirado  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
 · expirado  E05 VALE3 — VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja pro
 · expirado  E05 NVDA — NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'
@@ -50,9 +74,9 @@ Alertas do dia (todos, com status):
 · expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação 
 · expirado  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
 · expirado  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
-· linha     F01 USDBRL — Real cai: USD/BRL 5,5699 (-5,7% em 5 sessões) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 94,75 (+4,8% no dia) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,5785 (-5,6% em 5 sessões) (parcial, intradia)
+· linha     F03 BRENT — Brent sobe a US$ 94,27 (+4,2% no dia) (parcial, intradia)
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,5585 (-5,9% em 5 sessões) (parcial, intradia)
 · linha     F06 BTC — BTC sobe a US$ 60.693 (cruzou US$ 60.000) (parcial, intradia)
-· (+123 notícias só manchete, em noticias.md)
+· (+137 notícias só manchete, em noticias.md)
 
