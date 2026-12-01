@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 16h05
+NOTÍCIAS E FATOS · 01/12 17h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 391 veículo fora da lista, 21 sem ativo, 9 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 401 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -107,7 +107,23 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (16)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas
+Money Times · 01/12 16h30 · fonte única · licença: integral
+Do texto:
+  – O que a Vale projetou Para 2027, a companhia prevê produzir de 325 milhões a 340 milhões de toneladas de minério de ferro.
+  – O custo caixa C1, que considera os principais custos diretos de produção, deve ficar entre US$ 22 e US$ 23,5 por tonelada, e o custo total entre US$ 58 e US$ 64 por tonelada.
+  – Para 2030 em diante, a meta é baixar o custo total para cerca de US$ 50 por tonelada.
+  – O capex, que mede custos de investimento da companhia, para 2027 foi estimado entre US$ 5,3 bilhões e US$ 5,7 bilhões.
+  – A partir de 2028, deve subir para cerca de US$ 6 bilhões por ano.
+  – No cobre, a Vale prevê de 385 mil a 405 mil toneladas em 2027 e mantém a ambição de chegar a 700 mil toneladas em 2035 e a 1 milhão de toneladas em 2040.
+Link: https://www.moneytimes.com.br/vale-vale3-custo-menor-salva-guidance-mas-producao-de-minerio-decepciona-o-que-dizem-os-analistas/
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: VALE3
+Como falar: 'saiu no Money Times: Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 01/12 16h30
+id: E05-VALE3-d02c6f8390-2026-12-01 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
 Bloomberg · 01/12 15h22 · fonte única · licença: manchete
@@ -132,7 +148,7 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no CNN Brasil: SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027; confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 01/12 14h38
-id: E05-SBSP3-968cda8596-2026-12-01 · status: pendente
+id: E05-SBSP3-968cda8596-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
 g1 · 01/12 14h01 · fonte única · licença: resumo
@@ -143,7 +159,7 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no g1: Sabesp terá reajuste de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
 Fonte: g1 01/12 14h01
-id: E05-SBSP3-2dcce1fad4-2026-12-01 · status: pendente
+id: E05-SBSP3-2dcce1fad4-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
 TradingView (Reuters) · 01/12 13h29 · fonte única · licença: manchete
@@ -152,7 +168,7 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no TradingView (Reuters): Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 01/12 13h29
-id: E05-SBSP3-9d53894455-2026-12-01 · status: pendente
+id: E05-SBSP3-9d53894455-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
 Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
@@ -332,8 +348,19 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (142)
+## OUTRAS NOTÍCIAS (só manchete) (153)
 
+· ITUB4 Bancões sob pressão em 2027: BB inspira preocupação, mas Itaú segue como porto seguro (InfoMoney) https://www.infomoney.com.br/mercados/bancoes-sob-pressao-em-2027-bb-bbas3-inspira-preocupacao-mas-itau-itub4-segue-como-porto-seguro/
+· SBSP3 Entenda como subsídio estatal de R$ 4 bi limita a alta da conta da Sabesp para o consumidor a 6,2% (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/entenda-como-subsidio-estatal-de-r-4-bi-limita-a-alta-da-conta-da-sabesp-para-o-consumidor-a-62percent.ghtml
+· BTC Bitcoin whales reduce holdings as retail capitulation builds (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:7cce2f19f094b:0-bitcoin-whales-reduce-holdings-as-retail-capitulation-builds/
+· USDBRL Ouro fecha em queda com dólar forte e expectativas de alta dos juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-expectativas-de-alta-dos-juros-nos-eua-davs/
+· MRVL Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:24bfd58b3094b:0-marvell-stocks-jump-5-26-hours-before-q3-results-and-lumentum-update/
+· MRVL Why Marvell Stock Is Up Today (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-marvell-stock-today-185002252.html
+· BTC Bitcoin Rises From the Ashes on the Back of AI (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-ashes-back-ai-183712026.html
+· BRENT Oil Prices Soar Amid Persistent Middle East Attacks (The Wall Street Journal) https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e
+· TESOURO Tesouro Direto hoje: de olho em Trabuco e Galípolo, prefixado 2032 volta a 14,10%; confira as taxas (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/tesouro-fica-de-olho-em-trabuco-e-galipolo-prefixado-2032-volta-a-1410/
+· BABA Alibaba Group Holding Limited (BABA) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/BABA/
+· PLTR Palantir in focus as Bernstein sees potential for $100B in ARR (PLTR:NASDAQ) (Seeking Alpha) https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUthdDdVNGM1YjZIeUkwTDE2Ung4NWdHSU1rSlJRV25JWlhVTUt0akVXVld1ZndFekJoSDZ1YXd4cDVrblkxbmJ5MnJuXzE2NU1BTUZwNjdnSGpjTTBVeDNkR1laQjFQazZsZ3pWYWtnRHJmMHhJdzVkUDdRWVcxUkFIbnl3VEw0dkg5d0JfOGZyQ2tkTWNIRXRINUNLRFBz?oc=5
 · AVGO Broadcom: Priced Like A Cyclical, Built Like A Utility (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4973617-broadcom-priced-like-a-cyclical-built-like-a-utility
 · GOOGL Alphabet: If The AI Trade Cracks, You Still Own Search, YouTube, And Cloud (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4973616-alphabet-if-the-ai-trade-cracks-you-still-own-search-youtube-and-cloud
 · USDBRL Ouro fecha em queda, pressionado por dólar forte e expectativas de alta de juros pelo Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/ouro-fecha-em-queda-pressionado-por-dolar-forte-e-expectativas-de-alta-de-juros-pelo-fed.htm
@@ -383,15 +410,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · VALE3 Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-cobre-respondera-por-45-do-ebitda-em-2040-diz-ceo/
 · NVDA Nvidia CFO says export curbs, leadership turmoil have not dented growth plans (Reuters) https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/
 · VALE3 Vale projeta produzir 1 milhão de toneladas de cobre por ano até 2040 (CNN Brasil) https://www.cnnbrasil.com.br/infra/vale-projeta-produzir-1-milhao-de-toneladas-de-cobre-por-ano-ate-2040/
-· USDBRL Dólar ronda estabilidade com mercado de olho em encontro na Febraban (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-01122026/
-· BBAS3 BBAS3: ações do Banco do Brasil saltam 4% com especulações sobre nomes para CEO (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/
-· BTC Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/hut-8-takeover-american-bitcoin-143900094.html
-· GOOGL Prediction: Alphabet Stock Could Be One of 2027’s Biggest AI Winners (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/prediction-alphabet-stock-could-one-143324557.html
-· TSLA Tesla's Cybercab Fleet Is Growing Fast, but Top Analyst Says More Driverless Cars Won't Guarantee More Paying Riders: ‘It’s Demand That Drives Revenu… (Yahoo Finance) https://finance.yahoo.com/technology/articles/teslas-cybercab-fleet-growing-fast-143007082.html
-· USDBRL Dólar volta a cair; Ibovespa recua 1% à espera de falas de Trabuco na Febraban (Estadao) https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzNvMHAtbGRkWWJVWmg1U0FwT2cyY1p0eHdmSDNqZEVnWFJuWEd1YUlGbGExem5MQ0dSWTRJU2ZhbGEtbEUxOGJlTE5VVW1RWTNxYzVhaDVOZnUzaDA4SHZZS2dfTEFhRmV6TWFyYllFNGQybmpKWDRoLTFPU1ZieW92RjR6ajdOWFFfT2RTRlg4UHhqWXBZblpFdlJmcXotdFdPUVVvSmViZW1vTEJPTmJQTnRXdklrT2ZmeUNjRXl1Qml4VTV0QWgwSjNpTGwtRzM4bVNpY21CVGlZVGfSAeMBQVVfeXFMTWkyVy1DSTJrLUNNdl9lcnNOUXhTNVprQVpacFVVWlVzRmlza094SEVVZUVoeTZEZjJCSjl6QnZEd1lBOG5pa3Yza3FTVWxvc2F0NjJvQWRyWUFiYmJFSmhFMUlKeVRYV2VSUlYxU0VLT19JVUl2eXN0NmJlaXpOdnZvd1NRSURQSkU1TmhCamVlSTlhZVQ5WjNmZEhRU05DRUxRdlVvclNrS085d3RWRUpGOWhKSEt2Sm1zb2dRQ2pIam1xaTI5RVN2VnA3dDJkQnVPSm50MTBlOW12VUxUZ2xKVkU?oc=5
-· PETR4 Refinaria da Petrobras amplia capacidade e prevê mais diesel e querosene (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/01/refinaria-paulista-amplia-capacidade-e-preve-mais-diesel-e-querosene.ghtm
-· EQTL3 Aneel aprova reajuste médio de 6,7% nas tarifas da Equatorial Piauí (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/aneel-aprova-reajuste-medio-de-67-nas-tarifas-da-equatorial-piaui.htm
-· BRENT Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/iraq-signals-to-oil-majors-it-wants-output-boost-amid-opec-spat
-· INTC Intel: PCs Aren't Everything (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4973476-intel-pcs-arent-everything
-· VALE3 Vale (VALE3) divulga novas projeções de produção e custos (Suno Noticias) https://www.suno.com.br/noticias/vale3-atualiza-projecoes-producao-custos-2040/
-· (+82 manchetes; lista completa em eventos/noticias.json)
+· (+93 manchetes; lista completa em eventos/noticias.json)

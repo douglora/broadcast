@@ -1,5 +1,11 @@
 ALERTAS · intradia
 
+(pendente de slot anterior) [ATENÇÃO] S01 · coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
+Fonte: manifest do runner
+ids: S01-SISTEMA-intradia-2026-12-01
+
 (pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
 CNN Brasil · 01/12 14h38 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -36,37 +42,52 @@ Como falar: 'saiu no TradingView (Reuters): Arsesp autoriza aumento real de 1,5%
 Fonte: TradingView (Reuters) 01/12 13h29
 ids: E05-SBSP3-9d53894455-2026-12-01
 
-[ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
+(pendente de slot anterior) [ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
 Bloomberg · 01/12 15h22 · fonte única · licença: manchete
 Link: https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains
 Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
 Ativos: UST
 Como falar: 'saiu no Bloomberg: US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount; confirmar o número no texto antes de repassar'
 Fonte: Bloomberg 01/12 15h22
-Push: [ATENÇÃO] UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes M · detalhe na sessão
 ids: E05-UST-28f92cc631-2026-12-01
 
+[ATENÇÃO] E05 · VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas
+Money Times · 01/12 16h30 · fonte única · licença: integral
+Do texto:
+  – O que a Vale projetou Para 2027, a companhia prevê produzir de 325 milhões a 340 milhões de toneladas de minério de ferro.
+  – O custo caixa C1, que considera os principais custos diretos de produção, deve ficar entre US$ 22 e US$ 23,5 por tonelada, e o custo total entre US$ 58 e US$ 64 por tonelada.
+  – Para 2030 em diante, a meta é baixar o custo total para cerca de US$ 50 por tonelada.
+  – O capex, que mede custos de investimento da companhia, para 2027 foi estimado entre US$ 5,3 bilhões e US$ 5,7 bilhões.
+  – A partir de 2028, deve subir para cerca de US$ 6 bilhões por ano.
+  – No cobre, a Vale prevê de 385 mil a 405 mil toneladas em 2027 e mantém a ambição de chegar a 700 mil toneladas em 2035 e a 1 milhão de toneladas em 2040.
+Link: https://www.moneytimes.com.br/vale-vale3-custo-menor-salva-guidance-mas-producao-de-minerio-decepciona-o-que-dizem-os-analistas/
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: VALE3
+Como falar: 'saiu no Money Times: Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 01/12 16h30
+Push: [ATENÇÃO] VALE3 · Vale (VALE3) · detalhe na sessão
+ids: E05-VALE3-d02c6f8390-2026-12-01
+
 Info (só linha no Fechamento):
-· E05 AVGO · Broadcom: Priced Like A Cyclical, Built Like A Utility (NASDAQ:AVGO)
-· E05 GOOGL · Alphabet: If The AI Trade Cracks, You Still Own Search, YouTube, And Cloud (NASDAQ:GOOG)
-· E05 USDBRL · Ouro fecha em queda, pressionado por dólar forte e expectativas de alta de juros pelo Fed
-· E05 BTC · Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack
-· E05 ITUB4 · Trabuco senta com CEO do Itaú e de Lucília Diniz em evento da Febraban
-· E05 VALE3 · Vale não trabalha em IPO para Vale Base Metals, diz CEO
-· E05 JPM · BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan
-· E05 JPM · JPMorgan has bad news for Americans waiting to buy a home
-· E05 SBSP3 · Sabesp: conta de água terá reajuste de 6,13% em 2027, com aporte de R$ 4 bilhões do governo de SP
-· E05 AMD · AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
-· E05 VALE3 · Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale
-· E05 VALE3 · VALE3: Ações da Vale estão subestimadas, diz CEO
-· E05 ITUB4 · ‘Não estou otimista com a Bolsa’; veja as ações que ainda animam o estrategista do Itaú BBA
+· E05 ITUB4 · Bancões sob pressão em 2027: BB inspira preocupação, mas Itaú segue como porto seguro
+· E05 SBSP3 · Entenda como subsídio estatal de R$ 4 bi limita a alta da conta da Sabesp para o consumidor a 6,2%
+· E05 BTC · Bitcoin whales reduce holdings as retail capitulation builds
+· E05 USDBRL · Ouro fecha em queda com dólar forte e expectativas de alta dos juros nos EUA
+· E05 MRVL · Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update
+· E05 MRVL · Why Marvell Stock Is Up Today
+· E05 BTC · Bitcoin Rises From the Ashes on the Back of AI
+· E05 BRENT · Oil Prices Soar Amid Persistent Middle East Attacks
+· E05 TESOURO · Tesouro Direto hoje: de olho em Trabuco e Galípolo, prefixado 2032 volta a 14,10%; confira as taxas
+· E05 BABA · Alibaba Group Holding Limited (BABA) Stock Price, News, Quote & History
+· E05 PLTR · Palantir in focus as Bernstein sees potential for $100B in ARR (PLTR:NASDAQ)
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 VALE3 — VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepc
 · pendente  E05 UST — UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
-· pendente  E05 SBSP3 — SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
-· pendente  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
-· pendente  E05 SBSP3 — SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
+· expirado  E05 SBSP3 — SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
+· expirado  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
+· expirado  E05 SBSP3 — SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
 · expirado  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
 · expirado  E05 VALE3 — VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja pro
 · expirado  E05 NVDA — NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'
@@ -76,6 +97,7 @@ Alertas do dia (todos, com status):
 · expirado  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
 · expirado  E05 VALE3 — VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas 
 · expirado  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
+· pendente  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · expirado  E05 SBSP3 — SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
 · expirado  E05 NVDA — NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
 · expirado  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
@@ -83,8 +105,8 @@ Alertas do dia (todos, com status):
 · expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação 
 · expirado  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
 · expirado  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
-· linha     F01 USDBRL — Real cai: USD/BRL 5,5808 (-5,5% em 5 sessões) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 94,67 (+4,7% no dia) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,5855 (-5,5% em 5 sessões) (parcial, intradia)
+· linha     F03 BRENT — Brent sobe a US$ 94,64 (+4,6% no dia) (parcial, intradia)
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,5585 (-5,9% em 5 sessões) (parcial, intradia)
 · linha     F06 BTC — BTC sobe a US$ 60.716 (cruzou US$ 60.000) (parcial, intradia)
-· (+150 notícias só manchete, em noticias.md)
+· (+161 notícias só manchete, em noticias.md)
