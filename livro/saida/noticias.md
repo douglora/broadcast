@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 15h05
+NOTÍCIAS E FATOS · 01/12 16h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 437 veículo fora da lista, 24 sem ativo, 20 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 391 veículo fora da lista, 21 sem ativo, 9 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -107,7 +107,16 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (15)
+## NOTÍCIAS COM MATERIALIDADE (16)
+
+[ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
+Bloomberg · 01/12 15h22 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Bloomberg: US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 01/12 15h22
+id: E05-UST-28f92cc631-2026-12-01 · status: pendente
 
 [ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
 CNN Brasil · 01/12 14h38 · fonte única · licença: resumo
@@ -323,8 +332,21 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (129)
+## OUTRAS NOTÍCIAS (só manchete) (142)
 
+· AVGO Broadcom: Priced Like A Cyclical, Built Like A Utility (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4973617-broadcom-priced-like-a-cyclical-built-like-a-utility
+· GOOGL Alphabet: If The AI Trade Cracks, You Still Own Search, YouTube, And Cloud (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4973616-alphabet-if-the-ai-trade-cracks-you-still-own-search-youtube-and-cloud
+· USDBRL Ouro fecha em queda, pressionado por dólar forte e expectativas de alta de juros pelo Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/ouro-fecha-em-queda-pressionado-por-dolar-forte-e-expectativas-de-alta-de-juros-pelo-fed.htm
+· BTC Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack (The Block) https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314
+· ITUB4 Trabuco senta com CEO do Itaú e de Lucília Diniz em evento da Febraban (Poder360) https://www.poder360.com.br/poder-brasil/trabuco-senta-com-ceo-do-itau-e-de-lucilia-diniz-em-evento-da-febraban/
+· VALE3 Vale não trabalha em IPO para Vale Base Metals, diz CEO (InfoMoney) https://www.infomoney.com.br/mercados/vale-nao-trabalha-em-ipo-para-vale-base-metals-diz-ceo/
+· JPM BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e5318034f094b:0-bofa-drops-blunt-verdict-on-eli-lilly-tesla-jpmorgan/
+· JPM JPMorgan has bad news for Americans waiting to buy a home (Yahoo Finance) https://finance.yahoo.com/real-estate/articles/jpmorgan-bad-news-americans-waiting-181814434.html
+· SBSP3 Sabesp: conta de água terá reajuste de 6,13% em 2027, com aporte de R$ 4 bilhões do governo de SP (ADVFN) https://br.advfn.com/jornal/2026/12/sabesp-conta-de-agua-tera-reajuste-de-6-13-em-2027-com-aporte-de-r-4-bilhoes-do-governo-de-sp
+· AMD AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-had-negative-november-8-180735422.html
+· VALE3 Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale (InfoMoney) https://www.infomoney.com.br/mercados/parte-da-producao-de-minerio-de-ferro-sera-interrompida-por-baixos-precos-diz-vale/
+· VALE3 VALE3: Ações da Vale estão subestimadas, diz CEO (InfoMoney) https://www.infomoney.com.br/mercados/vale3-acoes-da-vale-estao-subestimadas-diz-ceo/
+· ITUB4 ‘Não estou otimista com a Bolsa’; veja as ações que ainda animam o estrategista do Itaú BBA (Estadao) https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVjY1YzJmWmRUSGtpOGhpS1lUU3EwV2RET2dYN0R6Z25UTEZTY3ZnNG1xdXp4QVl1czBtczhfekJSZk5WVlk2WG1IVjlFSktYT0lNNXRnbHFrbGNkcDhQaVlDT1JWYzBaZ0MtRnJxSDRUQmplZ3ZYQXhNR0gyaVpubGVrSEhBcVZ0dnRfd052NWl4dXRUMWIwMS1lSThDY1dkeFRHQjZLT1VSTTZvQlBtNlhNMU1mVm1PdmZVWjJIWXRqR3dqSlpzcVBWdDM5amJLSTJMTDJPNnRLbGdNUW50eEtIRzNqaTTSAewBQVVfeXFMUC03RElOVXVBZkNSb1N3Rm1WQzUwdlYxTVR0VkltQUxvazFTNTQzQ3c3Y293WW9PYlJGYmFnU2dWb2Rqb0FERm85VnpGOHFQVld0UUdyM2ZINkVublQwamloSnJBNWRDSEwtcTdsa2t3MUFZZURlLW9kNkpnLUNiUS1rN0FjSXI1c0tXeTVEcFZGWFBkRjU4LXlqeHplM1o5dmQwOURKVGx0X2kxR0JtT0ZmZXdNNm1GWVAyOVRqQXk2MlhLUVNTV1NUR3BWU25VZHRfNlQzdVBUWDVTanU2Vm1PTm93aXlmQWd1S2k?oc=5
 · ITUB4 Bancos querem retomar discussão para diminuir spread, diz CEO do Itaú (Poder360) https://www.poder360.com.br/poder-economia/bancos-querem-retomar-discussao-para-diminuir-spread-diz-ceo-do-itau/
 · AMD Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/mark-zuckerberg-wants-6-gigawatts-174523104.html
 · VALE3 Alguns produtores de minério de ferro interromperão atividades em breve por baixos preços, aponta Vale (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/alguns-produtores-de-minerio-de-ferro-interromperao-atividades-em-breve-por-baixos-precos-aponta-vale.htm
@@ -372,17 +394,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · BRENT Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/iraq-signals-to-oil-majors-it-wants-output-boost-amid-opec-spat
 · INTC Intel: PCs Aren't Everything (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4973476-intel-pcs-arent-everything
 · VALE3 Vale (VALE3) divulga novas projeções de produção e custos (Suno Noticias) https://www.suno.com.br/noticias/vale3-atualiza-projecoes-producao-custos-2040/
-· BTC Bitcoin ETF Outflows Hit A Record $6.2 Billion In November (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html
-· VALE3 Vale prevê US$ 2,2 bi em compromissos e até US$ 5,7 bi em aportes em 2027 (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/01/vale-preve-us-22-bi-em-compromissos-e-ate-us-57-bi-em-aportes-em-2027.ghtm
-· USDBRL Dólar inverte sinal e sobe a R$ 5,58; Ibovespa cai à espera de falas de Trabuco na Febraban (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-testa-folego-da-alta-em-dia-de-encontro-de-trabuco-e-galipolo-com-bancos/
-· NVDA Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy (CNBC) https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
-· AMZN CrowdStrike expands AWS partnership with multi-billion-dollar commitment (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:a68f626fa094b:0-crowdstrike-expands-aws-partnership-with-multi-billion-dollar-commitment/
-· BTC Bitcoin Bounces as Encryption Fears Fade, but Record ETF Outflows and Fed Hike Loom (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-bounces-encryption-fears-fade-131200727.html
-· ITUB4 Renda passiva: Itaú divulga calendário de pagamentos mensais a acionistas em 2027; confira os valore (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/itau-divulga-calendario-de-jcp-para-2027-veja-datas-e-valores-por-acao/
-· VALE3 Vale sees 2027 iron ore output broadly steady, lower cash costs (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C0FE:0-vale-sees-2027-iron-ore-output-broadly-steady-lower-cash-costs/
-· USDBRL Dólar cai com formação de novo governo Lula e dados dos EUA no radar; Bolsa sobe (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFdrRlEzSTUyU040eGQ2QlBhMVI3MEt3V1dxR092Sm9yTE11RldWcUZtdk1zWVVOb1NxWmJXSjlNR0lxN19pU3JFSXVXSHlJVUV4RWhvTDh2bW00eGY3dTFiclBROHdPVjlpQmpiMTdWeE9adVowUUVNYk50RUNUVmJRWXFrcG5pTDdNelpUZ2JPS2NmRFFkZV8xTUUtdXlEVU9oTXZKakZkQ0RNal9MMkxYcmdnbWFDTmFPc0Q5NllNaUhmSEtoQ1pB?oc=5
-· USDBRL Dólar cai diante de evento com Trabuco e dados dos EUA no radar (CNN Brasil) https://news.google.com/rss/articles/CBMipgFBVV95cUxOeml1dTFtbkttYUZqZHFqN3FveVJXM2dCYUtXSnNHSXNQZ2FQZkYyQWFON2p4aE8yWWUxSnFpYWROdGpQYkpvOXZtODNmQ2hDZko0S2hlWmxGSzVWNXVGaXd2amtMN2dURlFCdUNDS2gwb191TEhJcWc3V3FEb2ViR2NvQ1dFVVN6cVpHb0JxLWhjWFhHMzlyeEQ2M2hrTnUtamkxZHdR?oc=5
-· MRVL Marvell options chain leans defensive ahead of earnings (MRVL:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4677915-marvell-options-chain-leans-defensive-ahead-of-earnings
-· SBSP3 Sabesp (SBSP3): reajuste tarifário supera projeções e pode elevar Ebitda em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/sabesp-sbsp3-reajuste-tarifario-supera-projecoes-e-pode-elevar-ebitda-em-2027/
-· USDBRL Ibovespa e dólar rondam estabilidade à espera de falas de Trabuco (Exame) https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/
-· (+69 manchetes; lista completa em eventos/noticias.json)
+· (+82 manchetes; lista completa em eventos/noticias.json)

@@ -1,6 +1,6 @@
 ALERTAS · intradia
 
-[ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
+(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
 CNN Brasil · 01/12 14h38 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – O governo de SP utilizou R$ 4 bilhões para conter o reajuste tarifário na conta de água e esgoto no estado de São Paulo.
@@ -14,10 +14,9 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no CNN Brasil: SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027; confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 01/12 14h38
-Push: intradia: 3 alertas de atenção — E05 SBSP3, E05 SBSP3, E05 SBSP3 · detalhe na sessão
 ids: E05-SBSP3-968cda8596-2026-12-01
 
-[ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
+(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
 g1 · 01/12 14h01 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Confira a matéria completa do Link Vanguarda.
@@ -28,7 +27,7 @@ Como falar: 'saiu no g1: Sabesp terá reajuste de 6,2% na tarifa de água; confi
 Fonte: g1 01/12 14h01
 ids: E05-SBSP3-2dcce1fad4-2026-12-01
 
-[ATENÇÃO] E05 · SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
+(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
 TradingView (Reuters) · 01/12 13h29 · fonte única · licença: manchete
 Link: https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C0SD:0/
 Por que importa: tarifa ou sancao muda margem e acesso a mercado
@@ -37,24 +36,34 @@ Como falar: 'saiu no TradingView (Reuters): Arsesp autoriza aumento real de 1,5%
 Fonte: TradingView (Reuters) 01/12 13h29
 ids: E05-SBSP3-9d53894455-2026-12-01
 
+[ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
+Bloomberg · 01/12 15h22 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Bloomberg: US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 01/12 15h22
+Push: [ATENÇÃO] UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes M · detalhe na sessão
+ids: E05-UST-28f92cc631-2026-12-01
+
 Info (só linha no Fechamento):
-· E05 ITUB4 · Bancos querem retomar discussão para diminuir spread, diz CEO do Itaú
-· E05 AMD · Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock
-· E05 VALE3 · Alguns produtores de minério de ferro interromperão atividades em breve por baixos preços, aponta Vale
-· E05 VALE3 · Vale trims iron ore outlook as copper ambitions grow
-· E05 VALE3 · Metais básicos devem representar quase metade da geração de caixa da Vale
-· E05 BTC · Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines
-· E05 MRVL · Marvell, Salesforce Face Major AI Earnings Tests This Week
-· E05 DIRR3 · Teto maior e juros por renda: as mudanças que a Direcional espera no Minha Casa Minha Vida
-· E05 BRENT · Dólar sobe após dados, enquanto os preços do petróleo saltam
-· E05 NVDA · Nvidia CEO Jensen Huang Arrives on Capitol Hill for Day One of Testimony
-· E05 MRVL · Marvell Earnings Preview: Can Strong AI Demand Offset a 26% Stock Decline?
-· E05 BBAS3 · Banco do Brasil (BBAS3) dispara 4% e ex-presidente volta ao radar; entenda
-· E05 ITUB4 · Todos aqui defendem programas sociais, não há qualquer dúvida em relação a isso, diz CEO do Itaú
-· E05 PETR4 · Petrobras eleva produção da Revap em 7,5%, com foco no aumento de diesel e QAV
+· E05 AVGO · Broadcom: Priced Like A Cyclical, Built Like A Utility (NASDAQ:AVGO)
+· E05 GOOGL · Alphabet: If The AI Trade Cracks, You Still Own Search, YouTube, And Cloud (NASDAQ:GOOG)
+· E05 USDBRL · Ouro fecha em queda, pressionado por dólar forte e expectativas de alta de juros pelo Fed
+· E05 BTC · Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack
+· E05 ITUB4 · Trabuco senta com CEO do Itaú e de Lucília Diniz em evento da Febraban
+· E05 VALE3 · Vale não trabalha em IPO para Vale Base Metals, diz CEO
+· E05 JPM · BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan
+· E05 JPM · JPMorgan has bad news for Americans waiting to buy a home
+· E05 SBSP3 · Sabesp: conta de água terá reajuste de 6,13% em 2027, com aporte de R$ 4 bilhões do governo de SP
+· E05 AMD · AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+· E05 VALE3 · Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale
+· E05 VALE3 · VALE3: Ações da Vale estão subestimadas, diz CEO
+· E05 ITUB4 · ‘Não estou otimista com a Bolsa’; veja as ações que ainda animam o estrategista do Itaú BBA
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 UST — UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
 · pendente  E05 SBSP3 — SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
 · pendente  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
 · pendente  E05 SBSP3 — SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
@@ -74,9 +83,9 @@ Alertas do dia (todos, com status):
 · expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação 
 · expirado  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
 · expirado  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
-· linha     F01 USDBRL — Real cai: USD/BRL 5,5785 (-5,6% em 5 sessões) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 94,27 (+4,2% no dia) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,5808 (-5,5% em 5 sessões) (parcial, intradia)
+· linha     F03 BRENT — Brent sobe a US$ 94,67 (+4,7% no dia) (parcial, intradia)
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,5585 (-5,9% em 5 sessões) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 60.693 (cruzou US$ 60.000) (parcial, intradia)
-· (+137 notícias só manchete, em noticias.md)
+· linha     F06 BTC — BTC sobe a US$ 60.716 (cruzou US$ 60.000) (parcial, intradia)
+· (+150 notícias só manchete, em noticias.md)
 
