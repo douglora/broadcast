@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 12h05
+NOTÍCIAS E FATOS · 01/12 13h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 403 veículo fora da lista, 23 sem ativo, 1 teto) · cvm ok 1 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 424 veículo fora da lista, 20 sem ativo, 10 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -139,7 +139,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: VALE3
 Como falar: 'saiu no Exame: Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções; confirmar o número no texto antes de repassar'
 Fonte: Exame 01/12 10h24
-id: E05-VALE3-b2ea349631-2026-12-01 · status: pendente
+id: E05-VALE3-b2ea349631-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today
 Yahoo Finance · 01/12 08h57 · fonte única · licença: resumo
@@ -155,7 +155,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 01/12 08h57
-id: E05-NVDA-dea6a34884-2026-12-01 · status: pendente
+id: E05-NVDA-dea6a34884-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça
 Suno Noticias · 01/12 08h55 · fonte única · licença: resumo
@@ -171,7 +171,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBDC4
 Como falar: 'saiu no Suno Noticias: Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 01/12 08h55
-id: E05-BBDC4-1fc1d9c865-2026-12-01 · status: pendente
+id: E05-BBDC4-1fc1d9c865-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
 Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
@@ -287,8 +287,22 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (87)
+## OUTRAS NOTÍCIAS (só manchete) (101)
 
+· UST Treasury yields above 5% as ISM data keeps Fed hike bets alive (Investing.com) https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149
+· AMZN IBM and Red Hat Accelerate Cloud Security with Lightwell Network on AWS Marketplace (Business Wire) https://www.businesswire.com/news/home/20261201161116/en/IBM-and-Red-Hat-Accelerate-Cloud-Security-with-Lightwell-Network-on-AWS-Marketplace
+· BTC Bitcoin's bear market is now the longest ever — and by far the shallowest (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html
+· BBDC4 A reação do CEO Marcelo Noronha sobre a saída de Trabuco do Bradesco (BBDC4) (Money Times) https://www.moneytimes.com.br/a-reacao-do-ceo-marcelo-noronha-sobre-a-saida-de-trabuco-do-bradesco-bbdc4/
+· BBDC4 ‘Momento da economia é de prudência, mas sou otimista’, diz CEO do Bradesco (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/01/momento-da-economia-e-de-prudencia-mas-sou-otimista-diz-ceo-do-bradesco.ghtml
+· VALE3 Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-cobre-respondera-por-45-do-ebitda-em-2040-diz-ceo/
+· NVDA Nvidia CFO says export curbs, leadership turmoil have not dented growth plans (Reuters) https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/
+· VALE3 Vale projeta produzir 1 milhão de toneladas de cobre por ano até 2040 (CNN Brasil) https://www.cnnbrasil.com.br/infra/vale-projeta-produzir-1-milhao-de-toneladas-de-cobre-por-ano-ate-2040/
+· USDBRL Dólar ronda estabilidade com mercado de olho em encontro na Febraban (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-01122026/
+· BBAS3 BBAS3: ações do Banco do Brasil saltam 4% com especulações sobre nomes para CEO (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/
+· BTC Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/hut-8-takeover-american-bitcoin-143900094.html
+· GOOGL Prediction: Alphabet Stock Could Be One of 2027’s Biggest AI Winners (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/prediction-alphabet-stock-could-one-143324557.html
+· TSLA Tesla's Cybercab Fleet Is Growing Fast, but Top Analyst Says More Driverless Cars Won't Guarantee More Paying Riders: ‘It’s Demand That Drives Revenu… (Yahoo Finance) https://finance.yahoo.com/technology/articles/teslas-cybercab-fleet-growing-fast-143007082.html
+· USDBRL Dólar volta a cair; Ibovespa recua 1% à espera de falas de Trabuco na Febraban (Estadao) https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzNvMHAtbGRkWWJVWmg1U0FwT2cyY1p0eHdmSDNqZEVnWFJuWEd1YUlGbGExem5MQ0dSWTRJU2ZhbGEtbEUxOGJlTE5VVW1RWTNxYzVhaDVOZnUzaDA4SHZZS2dfTEFhRmV6TWFyYllFNGQybmpKWDRoLTFPU1ZieW92RjR6ajdOWFFfT2RTRlg4UHhqWXBZblpFdlJmcXotdFdPUVVvSmViZW1vTEJPTmJQTnRXdklrT2ZmeUNjRXl1Qml4VTV0QWgwSjNpTGwtRzM4bVNpY21CVGlZVGfSAeMBQVVfeXFMTWkyVy1DSTJrLUNNdl9lcnNOUXhTNVprQVpacFVVWlVzRmlza094SEVVZUVoeTZEZjJCSjl6QnZEd1lBOG5pa3Yza3FTVWxvc2F0NjJvQWRyWUFiYmJFSmhFMUlKeVRYV2VSUlYxU0VLT19JVUl2eXN0NmJlaXpOdnZvd1NRSURQSkU1TmhCamVlSTlhZVQ5WjNmZEhRU05DRUxRdlVvclNrS085d3RWRUpGOWhKSEt2Sm1zb2dRQ2pIam1xaTI5RVN2VnA3dDJkQnVPSm50MTBlOW12VUxUZ2xKVkU?oc=5
 · PETR4 Refinaria da Petrobras amplia capacidade e prevê mais diesel e querosene (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/01/refinaria-paulista-amplia-capacidade-e-preve-mais-diesel-e-querosene.ghtm
 · EQTL3 Aneel aprova reajuste médio de 6,7% nas tarifas da Equatorial Piauí (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/aneel-aprova-reajuste-medio-de-67-nas-tarifas-da-equatorial-piaui.htm
 · BRENT Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/iraq-signals-to-oil-majors-it-wants-output-boost-amid-opec-spat
@@ -335,18 +349,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · SBSP3 Conta de água da Sabesp terá reajuste; saiba quanto vai aumentar (Estadao) https://news.google.com/rss/articles/CBMimgFBVV95cUxOSl83RTk2OUdUdjF6bkowOEFURENVVzR1YWpfX2ZjQmJMYXZTTGk3OHdxYzZYQ1R1dnFaUllhTXRaWlJuZHZ6TFpDYXBVai1QOVVWMHhMeVZheGwtTXpsZ05vZXI4dk94QURrNnNuQ3lJSGlxVkUzSXdyOENpZF8yUjB2cGlCVHZibEkxSlhTcEpJczZaYnZ3WmNB0gGfAUFVX3lxTE45cTB4OXh5bVhpcWlGS2VnakFxT1BON3h1NHZkMTBFNUhJaVphZ044alFWTzBFZDJTeHFGM0JoN3d3NFB1TlM0RnRmQUI5VnppNTc2cm8tVVNiZEVLYVYxamN2MWpjYlNrczV4cDJha1ZfZkQtdXFETG5SU1ZsV0w2UnVqcjE4dnBTMWFYNGpzRlZXYWozLXdHREFCT2dwTQ?oc=5
 · EWY ASIA MARKET CLOSE | KOSPI Extends Rally to Fourth Day as Hong Kong Tech Slides (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT0pNbmZiMVZtVnlyYlhzdDhBLU8ySnlmMURQYWRFOFZBU3FTUExJY2pIbGRPN1JmZTdERmQ5WHlCZEdaZW53TktKWWI4ZFY5bDJwcDVPeXRBdFNvbnlILXFYMDVYcVg0YnVNa2hTcFRsUmxrSUtzeHd5QjZmWGo3X3JpbGl1dUJlakhOQlJXWjdMSmNfN09Oa0U0SE01dEN0cGtPR05WQW9oRXVfeERRNlVYUVplTVRuNDlWM0hBWW5FQkxfcU1RUEQweHZHTTRLSFhySTlR?oc=5
 · TSLA One roof for Elon Musk’s empire, and a bailout for Tesla shareholders (Fortune) https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/
-· MRVL Marvell Set to Report Earnings Tuesday (Barron's) https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806
-· SBSP3 Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/governo-de-sp-dar-subsdio-de-r-4-bi-para-reduzir-reajuste-de-tarifas-da-sabesp.ghtml
-· SBSP3 Sabesp está autorizada a aplicar reajuste nominal médio de 6,2% nas tarifas a partir de 2027 (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/sabesp-esta-autorizada-a-aplicar-reajuste-nominal-medio-de-62percent-nas-tarifas-a-partir-de-2027.ghtml
-· BTC Bitcoin price rebounds to $61K after worst monthly loss since June 2022 (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:d9c7d7579094b:0-bitcoin-price-rebounds-to-61k-after-worst-monthly-loss-since-june-2022/
-· SBSP3 Conta de água vai subir em 2027: Sabesp (SBSP3) anuncia reajuste, mas aumento poderia ser muito maior; veja (Money Times) https://www.moneytimes.com.br/conta-de-agua-vai-subir-em-2027-sabesp-sbsp3-anuncia-reajuste-mas-aumento-poderia-ser-muito-maior-veja-bdap/
-· UST Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery (Yahoo Finance) https://uk.finance.yahoo.com/news/gold-trades-mixed-rising-treasury-102643339.html
-· NVDA US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-101803668.html
-· USDBRL Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º) (Money Times) https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/
-· SBSP3 Gestão Tarcísio autoriza aumento de 6,2% nas contas de água da Sabesp em SP; alta começa a valer em 1° de janeiro de 2027 (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/gestao-tarcisio-autoriza-aumento-de-62percent-nas-contas-de-agua-da-sabesp-em-sp-alta-comeca-a-valer-em-1-de-janeiro-de-2027.ghtml
-· NVDA Nvidia debuts space-based AI server for orbital data centers at GTC DC event (Yahoo Finance) https://sg.finance.yahoo.com/news/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html
-· NVDA Nvidia to Tout Space Computers, US Production at Washington Expo (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo
-· USDBRL Libra sobe enquanto rali do dólar parece esticado (Investing.com) https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUZ4cENOVjlIbXNTRUdBVlhWckowajlDbF8wendsTVhvRUNJSFV6SXpQRHRpeGJZYzlwMERwSjFqZ193N1RqUWtVcDQyWGZBTzM0b2llcVJLN0FaSjhoWW1IcEJHM1JtYWNBSTFRRmNDN2F6a2gxbk9CajM4NGl1eUtpc0tPd0hnVEViYTV5R2t5VlhGZDJlVnBrZDRya0E?oc=5
-· BTC Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2NEaFZWY2NPNmpmbzFPNkFBVWd5WDR1Q3M0Qk1mOTdKRHBDQTBsVjJ2LTBhUnVjYng4VlhWYk5idGcxVkppZUlDYk9NRjdGRTE0OGdwSUtQa1kzdXNzNnJGS3pVc3B6bVRQYXg2UUd0NG00ZnRDQUQ1Mm85RS1YbTNIcUoyVGk4UTN5MTVPakN5aHZUTkp3M0tXc09DREJXcE9FRDBB?oc=5
-· NVDA Prediction: This Is Where Nvidia Stock Will Go From Here (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUFtbVNtNUVubkExTTlFTloyYV84SUJzVkFoOF9xYV9YUUVZbGZ0YWNkZ1hIQjRVaWYza3lqRndKalN5c1dwNVIzS2FJbVhoMDBmLXhrY0NsdGN1dU4ySXA5RXlNQWdoOGVSTEV2NzVtUlZtVzVXZmxMY2cyZGV2M3lnUzNIdjhNMHpUbFVUWGZmUFVMZUJyZ2lB?oc=5
-· (+27 manchetes; lista completa em eventos/noticias.json)
+· (+41 manchetes; lista completa em eventos/noticias.json)
