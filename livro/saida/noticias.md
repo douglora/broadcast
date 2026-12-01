@@ -1,8 +1,56 @@
-NOTÍCIAS E FATOS · 01/12 08h20
+NOTÍCIAS E FATOS · 01/12 10h05
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 403 veículo fora da lista, 30 sem ativo, 9 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 411 veículo fora da lista, 28 sem ativo, 7 teto) · cvm ok 3 novos de 6 (4 cias casadas) · sec ok 1 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
+
+[ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a Deliberação ARSESP nº 1.874/2026, que determina o 2º Reajuste Tarifário da URAE…
+CVM · entregue 01/12/2026 09:39
+Do documento:
+  – Conforme a Deliberação, a tabela tarifária vigente a partir de 1º de janeiro de 2027 se  ajustará como segue:  1.
+  – Tarifa para Companhia (“Equilíbrio”)  O efeito econômico-financeiro do reajuste para a Companhia corresponde a um incremento  real de 13,11% na tarifa de Equilíbrio, que, considerada a inflação (IPCA), corresponde a  18…
+  – Considerado também o efeito de mix de mercado, o incremento é de 21,59%¹.
+  – A Companhia informa, ainda, que realizará, em 2 de dezembro de 2026, das 8h00 às 8h30,  conferência telefônica com o mercado, destinado a esclarecimentos de dúvidas sobre o  tema objeto deste Fato Relevante.
+  – São Paulo, 1 de dezembro de 2026.
+  – DANIEL SZLAK  Diretor Financeiro e de Relações com Investidores  Componente D% (a) Opex 0,13% (b) Desp.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595281
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou fato relevante sobre Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a…'
+Fonte: CVM 01/12
+id: E03-SBSP3-1595281-2026-12-01 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E03 · VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem ser consideradas conforme relato abaixo.
+CVM · entregue 01/12/2026 09:23
+Do documento:
+  – Press Release  Vale informa sobre atualização de projeções    Rio de Janeiro, 1º de dezembro de 2026 – A Vale S.A. (“Vale” ou “Companhia”) informa que atualizou as  estimativas mencionadas a seguir, que devem ser consid…
+  – Minério de Ferro – volumes estimados de produção (Mt)  Produto 2026 2027 2030+ 2035  Minério de ferro(1) ~335 325–340 340–360 –  Aglomerados(2) ~32 32–36 – 60–70  Fontes circulares(3) ~30 – – –  (1) Inclui produção próp…
+  – (2) Incluso na projeção de produção total de minério de ferro.
+  – (3) Incluso na projeção de produção total de minério de ferro, sendo rejeitos e estéreis as principais fontes.
+  – A  produção em CuEq é calculada com base no consenso de longo prazo dos analistas: cobre em US$ 11.600/t; níquel em US$ 17.890/t; cobalto em US$ 43.325/t;  ouro em US$ 3.775/oz; prata em US$ 50/oz; platina em US$ 1.655/…
+  – Considera uma  taxa de câmbio USD/BRL 5,50 e preço médio de Brent de US$ 90/bbl no ano para os anos de 2027 e 2030+.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595275
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: VALE3
+Como falar: 'a Vale publicou fato relevante sobre Atualizou as estimativas mencionadas a seguir, que devem ser consider…'
+Fonte: CVM 01/12
+id: E03-VALE3-1595275-2026-12-01 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E03 · VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem ser consideradas conforme relato abaixo.
+CVM · entregue 01/12/2026 09:03
+Do documento:
+  – Press Release  Vale informa sobre atualização de projeções    Rio de Janeiro, 1º de dezembro de 2026 – A Vale S.A. (“Vale” ou “Companhia”) informa que atualizou as  estimativas mencionadas a seguir, que devem ser consid…
+  – Minério de Ferro – volumes estimados de produção (Mt)  Produto 2026 2027 2030+ 2035  Minério de ferro(1) ~335 325–340 340–360 –  Aglomerados(2) ~32 32–36 – 60–70  Fontes circulares(3) ~30 – – –  (1) Inclui produção próp…
+  – (2) Incluso na projeção de produção total de minério de ferro.
+  – (3) Incluso na projeção de produção total de minério de ferro, sendo rejeitos e estéreis as principais fontes.
+  – A  produção em CuEq é calculada com base no consenso de longo prazo dos analistas: cobre em US$ 11.600/t; níquel em US$ 17.890/t; cobalto em US$ 43.325/t;  ouro em US$ 3.775/oz; prata em US$ 50/oz; platina em US$ 1.655/…
+  – Considera uma  taxa de câmbio USD/BRL 5,50 e preço médio de Brent de US$ 90/bbl no ano para os anos de 2027 e 2030+.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595254
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: VALE3
+Como falar: 'a Vale publicou fato relevante sobre Atualizou as estimativas mencionadas a seguir, que devem ser consider…'
+Fonte: CVM 01/12
+id: E03-VALE3-1595254-2026-12-01 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação ARSESP nº 1.874/2026 (“Deliberação”).
 CVM · entregue 01/12/2026 06:49
@@ -18,33 +66,23 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: SBSP3
 Como falar: 'a Sabesp publicou fato relevante sobre Foi publicado no Diário Oficial do Estado a Deliberação ARSESP nº 1.8…'
 Fonte: CVM 01/12
-id: E03-SBSP3-1595213-2026-12-01 · status: pendente · íntegra disponível
+id: E03-SBSP3-1595213-2026-12-01 · status: expirado · íntegra disponível
 
-[ATENÇÃO] E03 · MRVE3 · Fato Relevante: MRVE3) ("Companhia"), informa que, tendo em vista o vencimento das operações com derivativos realizadas no âmbito da aprovação divulgada no Fato Rele…
-CVM · entregue 30/11/2026 18:43
+
+## SEC (8-K, 6-K, 10-Q, 10-K) (2)
+
+[INFO] E04 · BABA · 6-K: 6-K
+SEC EDGAR · aceito 01/12 09h32 · FORM 6-K
 Do documento:
-  – A autorização conferida pelo Conselho de Administração para a realização das novas  operações a serem celebradas pela Companhia tem vigência até   23 de maio de 2028.
-  – A Companhia tem em circulação, conforme o conceito da Resolução CVM nº 77/2022,  374.537.028 (Trezentos e setenta e quatro milhões, quinhentos e trinta e sete mil e vinte e oito)  ações ordinárias.
-  – Belo Horizonte,   30  de novembro de 2026.
-  – Indicar o prazo máximo para a liquidação das operações autorizadas  Todas as operações, inclusive o vencimento dos contratos derivativos, deverão ser liquidadas  no prazo máximo de 18 (dezoito) meses contado d
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595103
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: MRVE3
-Como falar: 'a MRV publicou fato relevante sobre MRVE3) ("Companhia"), informa que, tendo em vista o vencimento das op…'
-Fonte: CVM 30/11
-id: E03-MRVE3-1595103-2026-11-30 · status: expirado · íntegra disponível
-
-[INFO] E03 · ITUB4 · Aviso aos Acionistas: Outros avisos
-CVM · entregue 30/11/2026 08:30 · Outros avisos
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1594666
-Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
-Ativos: ITUB4
-Como falar: 'a Itau Unibanco publicou aviso aos acionistas sobre Outros avisos'
-Fonte: CVM 30/11
-id: E03-ITUB4-1594666-2026-11-30 · status: linha
-
-
-## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+  – 6-K  1  tm2630976d1_6k.htm  FORM 6-K  UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
+  – We are furnishing our Interim Report in respect of the first six months of the fiscal year ending March 31, 2027 as Exhibit 99.1 of this current report on Form 6-K.
+  – ALIBABA GROUP HOLDING LIMITED   Date: December 1, 2026   By:   /s/ Kevin Jinwei ZHANG   Name:   Kevin Jinwei ZHANG   Title:   Company Secretary  4
+Link: https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_6k.htm
+Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
+Ativos: BABA
+Como falar: 'a BABA protocolou 6-K na SEC (6-K)'
+Fonte: SEC EDGAR 2026-12-01
+id: E04-BABA-26133074-2026-12-01 · status: linha · íntegra disponível
 
 [INFO] E04 · NOK · 6-K: 6-K
 SEC EDGAR · aceito 01/12 08h00 · FORM 6-K
@@ -60,7 +98,39 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (24)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040; veja o que muda
+Money Times · 01/12 09h47 · fonte única · licença: integral
+Do texto:
+  – Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040; veja o que muda A Vale (VALE3) atualizou suas projeções de produção, custos, investimentos e compromissos financeiros para os pró…
+  – Entre os principais destaques do novo guidance está a ambição de ampliar a produção de cobre para 1 milhão de toneladas em 2040, quase três vezes o volume estimado para 2026, de aproximadamente 380 mil toneladas.
+  – A revisão das estimativas, divulgada nesta terça-feira (01), também aponta para uma mudança gradual na composição dos negócios da mineradora.
+  – Para 2027, a companhia projeta produzir entre 325 milhões e 340 milhões de toneladas de minério de ferro, considerando a produção própria e as compras de terceiros.
+  – Em 2026, a estimativa é de aproximadamente 335 milhões de toneladas.
+  – Para 2030 em diante, a expectativa é alcançar entre 340 milhões e 360 milhões de toneladas.
+Link: https://www.moneytimes.com.br/vale-vale3-atualiza-guidance-e-projeta-produzir-1-milhao-de-toneladas-de-cobre-em-2040-veja-o-que-muda-bdap/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: VALE3
+Como falar: 'saiu no Money Times: Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040;…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 01/12 09h47
+id: E05-VALE3-cbe9d4c25d-2026-12-01 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
+Exame · 01/12 08h46 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Sabesp: fundo criado com a privatização será utilizado pela primeira vez para conter o aumento das tarifas Publicado em 1 de dezembro de 2026 às 08h44.
+  – Última atualização em 1 de dezembro de 2026 às 08h46.
+  – A Agência Reguladora de Serviços Públicos do Estado de São Paulo (Arsesp) autorizou nesta terça-feira, 1º, um reajuste de 6,2% nas tarifas de água e esgoto da Sabesp (SBSP3).
+  – O aumento entra em vigor em 1º de janeiro de 2027 e será aplicado em 371 municípios paulistas atendidos pela concessionária.
+  – O reajuste corresponde a um aumento real de 1,5%, além da inflação de 4,6% acumulada no período considerado pela agência reguladora.
+  – Para conter o aumento da tarifa, o Fundo de Apoio à Universalização do Saneamento no Estado de São Paulo (Fausp), criado no processo de privatização da Sabesp, recebeu um incremento de R$ 4 bilhões.
+Link: https://exame.com/brasil/sabesp-tera-reajuste-de-62-na-tarifa-de-agua-em-sp-a-partir-de-janeiro/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no Exame: Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro; confirmar o número no texto antes de repassar'
+Fonte: Exame 01/12 08h46
+id: E05-SBSP3-2f1b2ccabe-2026-12-01 · status: pendente
 
 [ATENÇÃO] E05 · SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
 CNN Brasil · 01/12 07h45 · + O Globo · licença: resumo
@@ -116,7 +186,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: TSLA
 Como falar: 'saiu no TradingView (Reuters): Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Stake; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 01/12 05h00
-id: E05-TSLA-06997acf3b-2026-12-01 · status: pendente
+id: E05-TSLA-06997acf3b-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
 The Wall Street Journal · 30/11 18h12 · fonte única · licença: manchete
@@ -125,247 +195,26 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BRENT
 Como falar: 'saiu no The Wall Street Journal: Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook; confirmar o número no texto antes de repassar'
 Fonte: The Wall Street Journal 30/11 18h12
-id: E05-BRENT-d66480d010-2026-11-30 · status: pendente
-
-[ATENÇÃO] E05 · BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
-TradingView (Reuters) · 30/11 13h39 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/financemagnates:94503e313094b:0-etf-investors-pull-5-8-billion-long-term-holders-capitulate-as-bitcoin-stalls-below-60k/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no TradingView (Reuters): ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 30/11 13h39
-id: E05-BTC-7149dd71a1-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24
-TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:3ba3c48f554ac:0-weekly-recap-61st-annual-dividend-increase-and-jpmorgan-lifts-target-to-24/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: JPM
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 30/11 08h00
-id: E05-JPM-9a65a50cfc-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro
-Money Times · 30/11 15h44 · fonte única · licença: integral
-Do texto:
-  – Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro A Ágora Investimentos promoveu apenas uma alteração em sua carteira recomendada de small caps para dezembro de 20…
-  – A casa retirou as ações do Banco Pine (PINE4) para incluir os papéis da Yduqs (YDUQ3).
-  – Com a atualização, a carteira passa a ser composta por Alupar (ALUP11), Copasa (CSMG3), JHSF (JHSF3), Smart Fit (SMFT3) e Yduqs (YDUQ3).
-  – Todos os ativos têm peso de 20% na composição.
-  – Na avaliação da corretora, a operação deve acelerar a transformação do portfólio da empresa, elevando a participação dos segmentos premium para mais de 70% do Ebitda (lucro antes dos juros, impostos, depreciação e amort…
-  – Outro ponto ressaltado pela Ágora é a expectativa de dividend yield próximo de 30% em 2027, um dos maiores entre as empresas acompanhadas pela instituição.
-Link: https://www.moneytimes.com.br/dividendos-de-12-agora-aposta-em-copasa-csmg3-smart-fit-smft3-e-mais-tres-small-caps-para-dezembro-mlem/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: SMAL11
-Como falar: 'saiu no Money Times: Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small ca…; confirmar o número no texto antes de repassar'
-Fonte: Money Times 30/11 15h44
-id: E05-SMAL11-5486d967d1-2026-11-30 · status: expirado · íntegra disponível
-
-[ATENÇÃO] E05 · JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement
-Yahoo Finance · 30/11 15h08 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – - JPMorgan Chase (NYSE:JPM) and several other Wall Street banks agreed to pay more than US$400 million to settle allegations of rigging interest rates on municipal bonds.
-  – Ask Charlie which of the 3 other big wins could soften the $400m settlement.
-  – For more context around this development, consider exploring other large US banking stocks alongside our screener containing 21 high quality undiscovered gems.
-  – The more than US$400 million settlement is shared across several banks, so only a portion relates to JPMorgan Chase, and it is a one off legal cost rather than an ongoing charge.
-  – For a group that regularly raises multi million and multi billion funding in the bond market, the financial hit looks manageable in absolute terms, though it still adds to the legal and compliance bill for 2026.
-  – The Narrative focuses on turning heavy technology and AI spending, plus growth in CIB and Payments, into fee and deposit growth that can offset a 2026 expense outlook of about US$107.5b.
-Link: https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-joins-400-180842426.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: JPM
-Como falar: 'saiu no Yahoo Finance: JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 30/11 15h08
-id: E05-JPM-c382af2754-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on December 1, 2026
-GlobeNewswire · 30/11 14h54 · fonte única · licença: integral
-Link: https://www.globenewswire.com/news-release/2026/11/30/3412362/0/en/googl-shareholder-notice-faruqi-faruqi-llp-reminds-alphabet-investors-of-securities-class-action-lawsuit-deadline-on-december-1-2026.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: GOOGL
-Como falar: 'saiu no GlobeNewswire: GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities C…; confirmar o número no texto antes de repassar'
-Fonte: GlobeNewswire 30/11 14h54
-id: E05-GOOGL-569b6feba5-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · USDBRL · Boletim Focus eleva projeção para cotação do dólar em 2026
-Suno Noticias · 30/11 09h55 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Negócios Boletim Focus eleva projeção para cotação do dólar em 2026 A mediana do Boletim Focus para a cotação do dólar no fim de 2026 aumentou de R$ 5,55 para R$ 5,60.
-  – Considerando apenas as 42 estimativas atualizadas nos últimos cinco dias úteis, mais sensíveis a novidades, a estimativa intermediária caiu de R$ 5,65 para R$ 5,60.
-  – A mediana para a cotação do dólar no fim de 2027 ficou estável em R$ 5,50.
-  – Há quatro semanas, era de R$ 5,40.
-  – A projeção para o fim de 2028 passou de R$ 5,50 para R$ 5,51.
-  – A estimativa para 2029 seguiu em R$ 5,55.
-Link: https://www.suno.com.br/noticias/dolar-no-fim-de-2026-boletim-focus-30112026-go/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: USDBRL
-Como falar: 'saiu no Suno Noticias: Boletim Focus eleva projeção para cotação do dólar em 2026; confirmar o número no texto antes de repassar'
-Fonte: Suno Noticias 30/11 09h55
-id: E05-USDBRL-0fea12be63-2026-11-30 · status: linha
-
-[ATENÇÃO] E05 · CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX)
-Seeking Alpha · 30/11 14h51 · fonte única · licença: manchete
-Link: https://seekingalpha.com/article/4973167-chevron-t-bills-out-yield-this-dividend-and-they-dont-need-90-oil
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CVX
-Como falar: 'saiu no Seeking Alpha: Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYSE:CVX); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 30/11 14h51
-id: E05-CVX-f2d71490b1-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027
-Valor Economico · 30/11 10h23 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – O Itaú informou que o pagamento de juros sobre o capital próprio (JCP) mensais, relativos ao ano de 2027, será no valor bruto de R$ 0,018182 por ação.
-  – Esse valor sofrerá retenção de 17,5% de Imposto de Renda na fonte, resultando em juros líquidos de R$ 0,0150 por ação.
-  – Considerando o total de ações do banco, o Itaú distribuirá aproximadamente R$ 2,4 bilhões em JCP mensal bruto ao longo de 2027.
-Link: https://valor.globo.com/google/amp/financas/noticia/2026/11/30/itau-anuncia-juros-sobre-capital-proprio-mensal-de-r-0018182-por-acao-em-2027.ghtml
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: ITUB4
-Como falar: 'saiu no Valor Economico: Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação em 2027; confirmar o número no texto antes de repassar'
-Fonte: Valor Economico 30/11 10h23
-id: E05-ITUB4-83da4953a1-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
-Estadao · 30/11 12h15 · fonte única · licença: manchete
-Link: https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/itau-divulga-calendario-de-jcp-para-2027-veja-datas-e-valores-por-acao/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: ITUB4
-Como falar: 'saiu no Estadao: Itaú divulga calendário de JCP para 2027; veja datas e valores por ação; confirmar o número no texto antes de repassar'
-Fonte: Estadao 30/11 12h15
-id: E05-ITUB4-244317c9d9-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadlin…
-PR Newswire · 30/11 09h00 · fonte única · licença: integral
-Do texto:
-  – Alibaba Group Holding Limited, No. 26-cv-10158 (S.D.N.Y.), the Alibaba class action lawsuit charges Alibaba and its CEO with violations of the Securities Exchange Act of 1934.
-  – On this news, the price of Alibaba ADSs fell nearly 4% on November 9, 2026, and a further 2.5% the following day, the complaint alleges.
-  – Our Firm ranked #1 on the most recent ISS Securities Class Action Services Top 50 Report, recovering more than $916 million for investors in 2025.
-  – This marks our fourth #1 ranking in the past five years.
-  – And in those five years alone, Robbins Geller recovered $8.4 billion for investors – $3.4 billion more than any other law firm.
-  – Contact: Robbins Geller Rudman & Dowd LLP Ken Dolitsky Michael Albert 655 W.
-Link: https://www.prnewswire.com/news-releases/investor-alert-alibaba-group-holding-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline---baba-302951949.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no PR Newswire: INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek…; confirmar o número no texto antes de repassar'
-Fonte: PR Newswire 30/11 09h00
-id: E05-BABA-0007637490-2026-11-30 · status: expirado · íntegra disponível
-
-[ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75%
-InfoMoney · 30/11 08h31 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Publicidade O Relatório Focus divulgado pelo Banco Central nesta segunda-feira (30) mostrou alta nas projeções de inflação e câmbio para 2026, enquanto as estimativas para o PIB e a Selic permaneceram estáveis.
-  – Os economistas consultados pela autoridade monetária elevaram de 5,15% para 5,17% a previsão para o IPCA, mantiveram em 1,70% a expectativa de crescimento econômico e conservaram em 13,75% a projeção para a taxa básica…
-  – Para o dólar, a estimativa subiu de R$ 5,55 para R$ 5,60.
-  – Inflação A projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) de 2026 subiu de 5,15% para 5,17%, após duas semanas consecutivas de alta.
-  – Para 2027, a estimativa avançou de 5,12% para 5,19%, acumulando sete semanas de elevação.
-  – Em 2028, a previsão permaneceu em 4% pela quarta semana consecutiva.
-Link: https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: DI
-Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75%; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 30/11 08h31
-id: E05-DI-02a662606a-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week
-Yahoo Finance · 30/11 08h28 · + TradingView (Reuters) · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week - This week Nvidia CEO Jensen Huang faces congressional scrutiny over the company's China exposure and chip e…
-  – - Anthropic shares rebounded on Friday after briefly falling below their $83 IPO price, with investors now watching the upcoming lock-up release ahead of the company's Nasdaq-100 inclusion.
-  – - Bitcoin has posted eight consecutive weekly losses, putting it one week away from matching its record losing streak from 2022.
-  – The S&P 500 rose about 5.6% in the holiday-shortened week, its biggest weekly gain since April 2025, rebounding after the Nasdaq suffered its worst week since March 2020.
-  – It was the best day for the stock since 2003, but the shares still sit roughly 19% below where they closed on November 6, the last close before the scandal.
-  – NVDA stock edged around 1% lower in pre-market trade on Monday.
-Link: https://finance.yahoo.com/markets/stocks/articles/nvidia-hearings-anthropic-ipo-bitcoins-112830080.html
-Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
-Ativos: NVDA · BTC
-Como falar: 'saiu no Yahoo Finance: Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Fac…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 30/11 08h28
-id: E05-NVDA-df722270af-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · NVDA · Weekly Recap: Q3 earnings outlook and NVIDIA data-center partnership
-TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:d66433299c697:0-weekly-recap-q3-earnings-outlook-and-nvidia-data-center-partnership/
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: NVDA
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Q3 earnings outlook and NVIDIA data-center partnership; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 30/11 08h00
-id: E05-NVDA-b7d8c78c38-2026-11-30 · status: linha
-
-[ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
-TradingView (Reuters) · 30/11 02h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:209f8d6783932:0-weekly-recap-jpmorgan-downgrade-and-moody-s-positive-outlook/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: JPM
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan downgrade and Moody’s positive outlook; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 30/11 02h00
-id: E05-JPM-bf7b258e3b-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
-PR Newswire · 30/11 00h00 · fonte única · licença: integral
-Do texto:
-  – Get Help Alibaba investors should visit us at https://claimsfiler.com/cases/nyse-baba-3/ or call toll-free (833) 538-3604.
-  – Alibaba Group Holding Limited et al., No. 26-cv-10158.
-  – About ClaimsFiler ClaimsFiler has a single mission: to serve as the information source to help retail investors recover their share of billions of dollars from securities class action settlements.
-  – (833) 538-3604 SOURCE ClaimsFiler
-Link: https://www.prnewswire.com/news-releases/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limited---baba-302951976.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
-Fonte: PR Newswire 30/11 00h00
-id: E05-BABA-dfb7e61230-2026-11-30 · status: expirado · íntegra disponível
-
-[ATENÇÃO] E05 · TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms
-Yahoo Finance · 29/11 22h22 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk Should Wait Before Agreeing On Terms - An all-stock agreement could come by year-end or shortly afterward.
-  – - Some negotiators hoped to have terms ready for Tesla's Dec.3 annual meeting.
-  – Five days later, up to 797.6 million SpaceX shares could become eligible for sale.
-  – Elon Musk's potential Tesla-SpaceX merger has a timing problem that could prove just as crucial as the price tag, with negotiators reportedly eyeing a year-end agreement just days before additional SpaceX shares could b…
-  – At Tesla's $1.6 trillion market value, a 20% premium would add about $320 billion to the price.
-  – This would imply an equity value for the automaker at $1.92 trillion, more than SpaceX's own $1.8 trillion valuation, in the largest merger in corporate history.
-Link: https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-could-reportedly-012243086.html
-Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
-Ativos: TSLA
-Como falar: 'saiu no Yahoo Finance: Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO Thinks Elon Musk…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 29/11 22h22
-id: E05-TSLA-65658b69bd-2026-11-30 · status: expirado
-
-[ATENÇÃO] E05 · ITUB4 · Banco regional paga R$ 2,38 por ação e puxa calendário de dividendos com Itaú e Bradesco
-Estadao · 29/11 17h00 · fonte única · licença: manchete
-Link: https://www.estadao.com.br/einvestidor/onde-investir/banco-regional-paga-r-238-por-acao-e-puxa-calendario-de-dividendos-com-itau-e-bradesco/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: ITUB4 · BBDC4
-Como falar: 'saiu no Estadao: Banco regional paga R$ 2,38 por ação e puxa calendário de dividendos com Itaú e Bradesco; confirmar o número no texto antes de repassar'
-Fonte: Estadao 29/11 17h00
-id: E05-ITUB4-2fe8903ba4-2026-11-29 · status: linha
-
-[ATENÇÃO] E05 · BTC · Bitcoin Whale Flips Bullish With $75 Million Bet
-TradingView (Reuters) · 29/11 16h01 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/u_today:78efaf28f094b:0-bitcoin-whale-flips-bullish-with-75-million-bet/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no TradingView (Reuters): Bitcoin Whale Flips Bullish With $75 Million Bet; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 29/11 16h01
-id: E05-BTC-94769d640e-2026-11-29 · status: linha
-
-[ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) e Rumo (RAIL3): veja quem paga dividendos na semana
-Suno Noticias · 29/11 10h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Esta semana começa com mais uma rodada de dividendos caindo na conta dos investidores, com destaque para a distribuição de proventos do Bradesco (BBDC4).
-  – Eles receberão R$ 0,0172 por ação em dividendos, que serão pagos em 1 de dezembro.
-  – Esta companhia fará uma distribuição de R$ 0,1084 por ação aos acionistas em 30 de novembro.
-  – Agenda de dividendos da semana Segunda-feira, 30/11: Bemobi (BMOB3), Cury Construtora (CURY3), Log (LOGG3) e Rumo (RAIL3).
-  – Terça-feira, 1/12: Banco Banestes (BEES3), Bradesco (BBDC4) e Raia Drogasil (RADL3).
-  – Sexta-feira, 4/12: Banco BMG (BMGB4).
-Link: https://www.suno.com.br/noticias/bradesco-bbdc4-rumo-rail3-agenda-dividendos-27112026/amp/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: BBDC4
-Como falar: 'saiu no Suno Noticias: Bradesco (BBDC4) e Rumo (RAIL3): veja quem paga dividendos na semana; confirmar o número no texto antes de repassar'
-Fonte: Suno Noticias 29/11 10h00
-id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
+id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (178)
+## OUTRAS NOTÍCIAS (só manchete) (57)
 
+· PETR4 Petrobras mantém preço do QAV estável depois de altas expressivas (Poder360) https://www.poder360.com.br/poder-economia/petrobras-mantem-preco-do-qav-estavel-depois-de-altas-expressivas/
+· ITUB4 CEO do Itaú (ITUB4) elogia Trabuco para a Fazenda e diz o que falta para o Brasil voltar ao grau de investimento (Money Times) https://www.moneytimes.com.br/ceo-do-itau-itub4-elogia-trabuco-para-a-fazenda-e-diz-o-que-falta-para-o-brasil-voltar-ao-grau-de-investimento-miql/
+· USDBRL Dólar abre em queda com formação de novo governo Lula e dados dos EUA no radar (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml
+· USDBRL Dólar cai com apetite por risco no exterior e alta de commodities (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/dolar-cai-com-apetite-por-risco-no-exterior-e-alta-de-commodities.htm
+· VALE3 Vale Forecasts Steady Iron Ore Output in 2027 as Market Weakens (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/vale-forecasts-steady-iron-ore-output-in-2027-as-market-weakens
+· ETH Ethereum Tops 215 Million Addresses Holding ETH as Price Falls 26% in November (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-tops-215-million-addresses-123216706.html
+· VALE3 Vale (VALE3) prevê produzir 325-340 mi t de minério de ferro em 2027, ante 335 mi t (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-preve-produzir-325-340-mi-t-de-minerio-de-ferro-em-2027-ante-335-mi-t/
+· BTC Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed: Crypto Daily (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed
+· PETR4 Petrobras aumenta preço do querosene de aviação em dezembro (g1) https://g1.globo.com/economia/noticia/2026/12/01/petrobras-preco-querosene-de-aviacao-dezembro.ghtml
+· MRVL Marvell Technology: The Deal With Lumentum Is Game-Changing; Earnings Preview (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4973367-marvell-technology-the-deal-with-lumentum-is-game-changing-earnings-preview
+· USDBRL Dólar recua à espera de falas de Trabuco e Galípolo em almoço da Febraban (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/01/dolar-abertura-1-dezembro-2026.ghtm
+· USDBRL Dólar abre em queda, de olho em dados econômicos e almoço da Febraban com Durigan e Trabuco (g1) https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml
+· UST BlackRock Says Lofty Treasury Yields Should Limit Further Losses (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses
+· SBSP3 Conta de água da Sabesp terá reajuste; saiba quanto vai aumentar (Estadao) https://news.google.com/rss/articles/CBMimgFBVV95cUxOSl83RTk2OUdUdjF6bkowOEFURENVVzR1YWpfX2ZjQmJMYXZTTGk3OHdxYzZYQ1R1dnFaUllhTXRaWlJuZHZ6TFpDYXBVai1QOVVWMHhMeVZheGwtTXpsZ05vZXI4dk94QURrNnNuQ3lJSGlxVkUzSXdyOENpZF8yUjB2cGlCVHZibEkxSlhTcEpJczZaYnZ3WmNB0gGfAUFVX3lxTE45cTB4OXh5bVhpcWlGS2VnakFxT1BON3h1NHZkMTBFNUhJaVphZ044alFWTzBFZDJTeHFGM0JoN3d3NFB1TlM0RnRmQUI5VnppNTc2cm8tVVNiZEVLYVYxamN2MWpjYlNrczV4cDJha1ZfZkQtdXFETG5SU1ZsV0w2UnVqcjE4dnBTMWFYNGpzRlZXYWozLXdHREFCT2dwTQ?oc=5
+· EWY ASIA MARKET CLOSE | KOSPI Extends Rally to Fourth Day as Hong Kong Tech Slides (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT0pNbmZiMVZtVnlyYlhzdDhBLU8ySnlmMURQYWRFOFZBU3FTUExJY2pIbGRPN1JmZTdERmQ5WHlCZEdaZW53TktKWWI4ZFY5bDJwcDVPeXRBdFNvbnlILXFYMDVYcVg0YnVNa2hTcFRsUmxrSUtzeHd5QjZmWGo3X3JpbGl1dUJlakhOQlJXWjdMSmNfN09Oa0U0SE01dEN0cGtPR05WQW9oRXVfeERRNlVYUVplTVRuNDlWM0hBWW5FQkxfcU1RUEQweHZHTTRLSFhySTlR?oc=5
 · TSLA One roof for Elon Musk’s empire, and a bailout for Tesla shareholders (Fortune) https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/
 · MRVL Marvell Set to Report Earnings Tuesday (Barron's) https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806
 · SBSP3 Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/governo-de-sp-dar-subsdio-de-r-4-bi-para-reduzir-reajuste-de-tarifas-da-sabesp.ghtml
@@ -408,22 +257,3 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · USDBRL Ibovespa fecha em alta; dólar sobe 1% com Ptax, leilões do BC e avanço no exterior (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C000:0/
 · BBAS3 Porque o presidente Lula precisa dar uma geral na gestão do Banco do Brasil pela sua leniência com a inadimplência com o agro (UOL Economia) https://jc.uol.com.br/colunas/jc-negocios/2026/12/01/porque-o-presidente-lula-precisa-dar-uma-geral-na-gestao-do-banco-do-brasil-pela-sua-leniencia-com-a-inadimplencia-com-o-agro.html
 · PETR4 PETR4: JPMorgan coroa visão mais negativa com rebaixamento e ações da Petrobras caem (InfoMoney) https://www.infomoney.com.br/mercados/petr3-petr4-jpmorgan-rebaixa-petrobras-para-neutra-relacao-risco-retorno-menos-convincente-desempenho-acoes/
-· PETR4 Transpetro estuda alternativas para escoar produção da Petrobras na Margem Equatorial (Valor Economico) https://valor.globo.com/empresas/noticia/2026/11/30/transpetro-estuda-alternativas-para-escoar-producao-da-petrobras-na-margem-equatorial.ghtml
-· NVDA Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:be5ce10bd094b:0-cracks-reportedly-appear-in-nvidia-chip-sales-as-unsold-servers-pile-up-and-rental-rates-drop/
-· PETR4 Neoenergia faz aporte em fundo de transição do BNDES e Petrobras (UOL Economia) https://capitalreset.uol.com.br/financas/neoenergia-faz-aporte-em-fundo-de-transicao-do-bndes-e-petrobras/
-· AXIA3 Isa Energia (ISAE4): Axia (AXIA3) volta a despachar ações e fatia cai para 6% (Money Times) https://www.moneytimes.com.br/isa-energia-isae4-axia-axia3-volta-a-despachar-acoes-e-fatia-cai-para-6/
-· USDBRL Ibovespa sobe 1% e fecha novembro como segundo melhor mês do ano; dólar avança (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/
-· USDBRL Dólar sobe 0,97% e fechou aos R$ 5,568; Ibovespa aumenta 1,01% (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-097-e-fechou-aos-r-5568-ibovespa-aumenta-101/
-· USDBRL Dólar e Ibovespa: o que esperar do mercado em dezembro de 2026 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dolar-e-ibovespa-vivem-montanha-russa-em-novembro-e-chegam-a-dezembro-a-espera-de-sinais-da-fazenda/
-· VALE3 Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas (Estadao) https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/
-· TSLA Tesla's Bitcoin holding loses 98% of last quarter's gain (Yahoo Finance) https://sg.finance.yahoo.com/news/teslas-bitcoin-holding-loses-98-205000891.html
-· TSLA Tesla's Robotaxi Bet: The Cash Hurdle Behind The Valuation (Rating Upgrade) (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4973224-teslas-robotaxi-bet-the-cash-hurdle-behind-the-valuation-rating-upgrade
-· ETH Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K (Yahoo Finance) https://au.finance.yahoo.com/news/ethereum-price-prediction-thin-volumes-183945653.html
-· USDBRL Dólar termina novembro em R$ 5,56 e sobe 2,3% no mês; leilão do BC não deu alívio (Exame) https://exame.com/invest/mercados/dolar-termina-novembro-em-r-556-e-sobe-23-no-mes-leilao-do-bc-nao-deu-alivio/
-· BBAS3 O que explica a inadimplência recorde do agro no Banco do Brasil (UOL Economia) https://www.uol.com.br/flash/?c=6b0ddeadce07380e390b61f5
-· BTC Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe (CoinDesk) https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe
-· BTC Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-heads-worst-month-since-202602346.html
-· USDBRL Dólar sobe com força global e cautela fiscal após escolha de Trabuco para a Fazenda (ADVFN) https://br.advfn.com/jornal/2026/11/dolar-sobe-com-forca-global-e-cautela-fiscal-apos-escolha-de-trabuco-para-a-fazenda
-· USDBRL Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/30/dolar-ibovespa-fechamento-30-novembro-2026.htm
-· USDBRL Dólar fecha em alta em meio à pressão externa após euforia com Trabuco (Money Times) https://www.moneytimes.com.br/dolar-30-11-2026-davs/
-· (+118 manchetes; lista completa em eventos/noticias.json)

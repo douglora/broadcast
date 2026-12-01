@@ -1,4 +1,4 @@
-ALERTAS · Manhã 08h30
+ALERTAS · intradia
 
 (pendente de slot anterior) [ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação ARSESP nº 1.874/2026 (“Deliberação”).
 CVM · entregue 01/12/2026 06:49
@@ -34,7 +34,7 @@ Como falar: 'saiu no The Wall Street Journal: Oil Settles Mixed as Traders Asses
 Fonte: The Wall Street Journal 30/11 18h12
 ids: E05-BRENT-d66480d010-2026-11-30
 
-[ATENÇÃO] E05 · SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
+(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
 CNN Brasil · 01/12 07h45 · + O Globo · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – A Sabesp anunciou nesta terça-feira (1º) o reajuste de 6,2% na conta de água e esgoto no estado de São Paulo.
@@ -47,10 +47,9 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no CNN Brasil: Sabesp anuncia aumento de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 01/12 07h45
-Push: Manhã 08h30: 4 alertas de atenção — E05 SBSP3, E05 NVDA, E05 AVGO, S01 SISTEMA · detalhe na sessão
 ids: E05-SBSP3-6635fd78c6-2026-12-01
 
-[ATENÇÃO] E05 · NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
 Yahoo Finance · 01/12 07h24 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Fundstrat head of research Tom Lee's 2027 outlook sees the best odds of a double-digit S&P 500 gain since 2023, with 20% possible.
@@ -66,7 +65,7 @@ Como falar: 'saiu no Yahoo Finance: Tom Lee's 2027 Outlook: Nvidia Echoes a 1990
 Fonte: Yahoo Finance 01/12 07h24
 ids: E05-NVDA-bb2c51d733-2026-12-01
 
-[ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
 Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
@@ -82,79 +81,131 @@ Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the
 Fonte: Yahoo Finance 01/12 05h53
 ids: E05-AVGO-4c3b4c6d66-2026-12-01
 
-[ATENÇÃO] S01 · coleta do slot manha saiu incompleta: tesouro: falha: ValueError: CSV do Tesouro Transparente em falha (HttpError: HTTP 0 em https://www.tesourotr · bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
-O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+(pendente de slot anterior) [ATENÇÃO] S01 · 2 ativos: SISTEMA, SISTEMA
+· coleta do slot manha saiu incompleta: tesouro: falha: ValueError: CSV do Tesouro Transparente em falha (HttpError: HTTP 0 em https://www.tesourotr · bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+  O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+· coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+  O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
 Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
 Fonte: manifest do runner
-ids: S01-SISTEMA-manha-2026-12-01
+ids: S01-SISTEMA-manha-2026-12-01, S01-SISTEMA-intradia-2026-12-01
+
+[ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a Deliberação ARSESP nº 1.874/2026, que determina o 2º Reajuste Tarifário da URAE…
+CVM · entregue 01/12/2026 09:39
+Do documento:
+  – Conforme a Deliberação, a tabela tarifária vigente a partir de 1º de janeiro de 2027 se  ajustará como segue:  1.
+  – Tarifa para Companhia (“Equilíbrio”)  O efeito econômico-financeiro do reajuste para a Companhia corresponde a um incremento  real de 13,11% na tarifa de Equilíbrio, que, considerada a inflação (IPCA), corresponde a  18…
+  – Considerado também o efeito de mix de mercado, o incremento é de 21,59%¹.
+  – A Companhia informa, ainda, que realizará, em 2 de dezembro de 2026, das 8h00 às 8h30,  conferência telefônica com o mercado, destinado a esclarecimentos de dúvidas sobre o  tema objeto deste Fato Relevante.
+  – São Paulo, 1 de dezembro de 2026.
+  – DANIEL SZLAK  Diretor Financeiro e de Relações com Investidores  Componente D% (a) Opex 0,13% (b) Desp.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595281
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou fato relevante sobre Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a…'
+Fonte: CVM 01/12
+Push: intradia: 5 alertas de atenção — E03 SBSP3, E03 VALE3, E03 VALE3, E05 VALE3, E05 SBSP3 · detalhe na sessão
+ids: E03-SBSP3-1595281-2026-12-01
+
+[ATENÇÃO] E03 · VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem ser consideradas conforme relato abaixo.
+CVM · entregue 01/12/2026 09:23
+Do documento:
+  – Press Release  Vale informa sobre atualização de projeções    Rio de Janeiro, 1º de dezembro de 2026 – A Vale S.A. (“Vale” ou “Companhia”) informa que atualizou as  estimativas mencionadas a seguir, que devem ser consid…
+  – Minério de Ferro – volumes estimados de produção (Mt)  Produto 2026 2027 2030+ 2035  Minério de ferro(1) ~335 325–340 340–360 –  Aglomerados(2) ~32 32–36 – 60–70  Fontes circulares(3) ~30 – – –  (1) Inclui produção próp…
+  – (2) Incluso na projeção de produção total de minério de ferro.
+  – (3) Incluso na projeção de produção total de minério de ferro, sendo rejeitos e estéreis as principais fontes.
+  – A  produção em CuEq é calculada com base no consenso de longo prazo dos analistas: cobre em US$ 11.600/t; níquel em US$ 17.890/t; cobalto em US$ 43.325/t;  ouro em US$ 3.775/oz; prata em US$ 50/oz; platina em US$ 1.655/…
+  – Considera uma  taxa de câmbio USD/BRL 5,50 e preço médio de Brent de US$ 90/bbl no ano para os anos de 2027 e 2030+.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595275
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: VALE3
+Como falar: 'a Vale publicou fato relevante sobre Atualizou as estimativas mencionadas a seguir, que devem ser consider…'
+Fonte: CVM 01/12
+ids: E03-VALE3-1595275-2026-12-01
+
+[ATENÇÃO] E03 · VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem ser consideradas conforme relato abaixo.
+CVM · entregue 01/12/2026 09:03
+Do documento:
+  – Press Release  Vale informa sobre atualização de projeções    Rio de Janeiro, 1º de dezembro de 2026 – A Vale S.A. (“Vale” ou “Companhia”) informa que atualizou as  estimativas mencionadas a seguir, que devem ser consid…
+  – Minério de Ferro – volumes estimados de produção (Mt)  Produto 2026 2027 2030+ 2035  Minério de ferro(1) ~335 325–340 340–360 –  Aglomerados(2) ~32 32–36 – 60–70  Fontes circulares(3) ~30 – – –  (1) Inclui produção próp…
+  – (2) Incluso na projeção de produção total de minério de ferro.
+  – (3) Incluso na projeção de produção total de minério de ferro, sendo rejeitos e estéreis as principais fontes.
+  – A  produção em CuEq é calculada com base no consenso de longo prazo dos analistas: cobre em US$ 11.600/t; níquel em US$ 17.890/t; cobalto em US$ 43.325/t;  ouro em US$ 3.775/oz; prata em US$ 50/oz; platina em US$ 1.655/…
+  – Considera uma  taxa de câmbio USD/BRL 5,50 e preço médio de Brent de US$ 90/bbl no ano para os anos de 2027 e 2030+.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595254
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: VALE3
+Como falar: 'a Vale publicou fato relevante sobre Atualizou as estimativas mencionadas a seguir, que devem ser consider…'
+Fonte: CVM 01/12
+ids: E03-VALE3-1595254-2026-12-01
+
+[ATENÇÃO] E05 · VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040; veja o que muda
+Money Times · 01/12 09h47 · fonte única · licença: integral
+Do texto:
+  – Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040; veja o que muda A Vale (VALE3) atualizou suas projeções de produção, custos, investimentos e compromissos financeiros para os pró…
+  – Entre os principais destaques do novo guidance está a ambição de ampliar a produção de cobre para 1 milhão de toneladas em 2040, quase três vezes o volume estimado para 2026, de aproximadamente 380 mil toneladas.
+  – A revisão das estimativas, divulgada nesta terça-feira (01), também aponta para uma mudança gradual na composição dos negócios da mineradora.
+  – Para 2027, a companhia projeta produzir entre 325 milhões e 340 milhões de toneladas de minério de ferro, considerando a produção própria e as compras de terceiros.
+  – Em 2026, a estimativa é de aproximadamente 335 milhões de toneladas.
+  – Para 2030 em diante, a expectativa é alcançar entre 340 milhões e 360 milhões de toneladas.
+Link: https://www.moneytimes.com.br/vale-vale3-atualiza-guidance-e-projeta-produzir-1-milhao-de-toneladas-de-cobre-em-2040-veja-o-que-muda-bdap/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: VALE3
+Como falar: 'saiu no Money Times: Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040;…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 01/12 09h47
+ids: E05-VALE3-cbe9d4c25d-2026-12-01
+
+[ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
+Exame · 01/12 08h46 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Sabesp: fundo criado com a privatização será utilizado pela primeira vez para conter o aumento das tarifas Publicado em 1 de dezembro de 2026 às 08h44.
+  – Última atualização em 1 de dezembro de 2026 às 08h46.
+  – A Agência Reguladora de Serviços Públicos do Estado de São Paulo (Arsesp) autorizou nesta terça-feira, 1º, um reajuste de 6,2% nas tarifas de água e esgoto da Sabesp (SBSP3).
+  – O aumento entra em vigor em 1º de janeiro de 2027 e será aplicado em 371 municípios paulistas atendidos pela concessionária.
+  – O reajuste corresponde a um aumento real de 1,5%, além da inflação de 4,6% acumulada no período considerado pela agência reguladora.
+  – Para conter o aumento da tarifa, o Fundo de Apoio à Universalização do Saneamento no Estado de São Paulo (Fausp), criado no processo de privatização da Sabesp, recebeu um incremento de R$ 4 bilhões.
+Link: https://exame.com/brasil/sabesp-tera-reajuste-de-62-na-tarifa-de-agua-em-sp-a-partir-de-janeiro/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no Exame: Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro; confirmar o número no texto antes de repassar'
+Fonte: Exame 01/12 08h46
+ids: E05-SBSP3-2f1b2ccabe-2026-12-01
 
 Info (só linha no Fechamento):
-· E01 MRVL: resultado sai hoje (01/12)
-· E02 NVDA fica ex-dividendo em 02/12: US$ 0,25 (0,16% do preço)
-· E02 BBDC4 fica ex-dividendo em 02/12: R$ 0,02 (0,12% do preço)
-· M01 Agenda: PIB do Brasil 3T26 (IBGE) amanhã às 09:00 (02/12)
-· E04 NOK · 6-K: 6-K
-· E05 TSLA · One roof for Elon Musk’s empire, and a bailout for Tesla shareholders
-· E05 MRVL · Marvell Set to Report Earnings Tuesday
-· E05 SBSP3 · Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp
-· E05 SBSP3 · Sabesp está autorizada a aplicar reajuste nominal médio de 6,2% nas tarifas a partir de 2027
-· E05 BTC · Bitcoin price rebounds to $61K after worst monthly loss since June 2022
-· E05 SBSP3 · Conta de água vai subir em 2027: Sabesp (SBSP3) anuncia reajuste, mas aumento poderia ser muito maior; veja
-· E05 UST · Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery
-· E05 NVDA · US Stock Futures Advance Ahead of Nvidia CEO’s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street
-· E05 USDBRL · Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)
-· E05 SBSP3 · Gestão Tarcísio autoriza aumento de 6,2% nas contas de água da Sabesp em SP; alta começa a valer em 1° de janeiro de 2027
-· E05 NVDA · Nvidia debuts space-based AI server for orbital data centers at GTC DC event
-· E05 NVDA · Nvidia to Tout Space Computers, US Production at Washington Expo
-· E05 USDBRL · Libra sobe enquanto rali do dólar parece esticado
-· E05 BTC · Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case
-· E05 NVDA · Prediction: This Is Where Nvidia Stock Will Go From Here
+· F01 Real sobe: USD/BRL 5,5630 (-5,8% em 5 sessões) (parcial, intradia)
+· F06 BTC sobe a US$ 61.071 (cruzou US$ 60.000) (parcial, intradia)
+· E04 BABA · 6-K: 6-K
+· E05 PETR4 · Petrobras mantém preço do QAV estável depois de altas expressivas
+· E05 ITUB4 · CEO do Itaú (ITUB4) elogia Trabuco para a Fazenda e diz o que falta para o Brasil voltar ao grau de investimento
+· E05 USDBRL · Dólar abre em queda com formação de novo governo Lula e dados dos EUA no radar
+· E05 USDBRL · Dólar cai com apetite por risco no exterior e alta de commodities
+· E05 VALE3 · Vale Forecasts Steady Iron Ore Output in 2027 as Market Weakens
+· E05 ETH · Ethereum Tops 215 Million Addresses Holding ETH as Price Falls 26% in November
+· E05 VALE3 · Vale (VALE3) prevê produzir 325-340 mi t de minério de ferro em 2027, ante 335 mi t
+· E05 BTC · Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed: Crypto Daily
+· E05 PETR4 · Petrobras aumenta preço do querosene de aviação em dezembro
+· E05 MRVL · Marvell Technology: The Deal With Lumentum Is Game-Changing; Earnings Preview (Rating Upgrade)
+· E05 USDBRL · Dólar recua à espera de falas de Trabuco e Galípolo em almoço da Febraban
+· E05 USDBRL · Dólar abre em queda, de olho em dados econômicos e almoço da Febraban com Durigan e Trabuco
+· E05 UST · BlackRock Says Lofty Treasury Yields Should Limit Further Losses
+· E05 SBSP3 · Conta de água da Sabesp terá reajuste; saiba quanto vai aumentar
+· E05 EWY · ASIA MARKET CLOSE | KOSPI Extends Rally to Fourth Day as Hong Kong Tech Slides
 
 
 Alertas do dia (todos, com status):
-· expirado  C01 DI — A curva FECHOU: F28 -108 bps em 5 pregões · F28 6 pregões seguidos (-127 bps) · 
+· pendente  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado d
+· pendente  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
+· pendente  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
+· pendente  E05 VALE3 — VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas 
+· pendente  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
+· pendente  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · pendente  E05 SBSP3 — SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
 · pendente  E05 NVDA — NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
 · pendente  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
 · pendente  S01 SISTEMA — coleta do slot manha saiu incompleta: tesouro: falha: ValueError: CSV do Tesouro
-· pendente  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação 
-· pendente  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
-· pendente  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
-· expirado  E03 MRVE3 — MRVE3 · Fato Relevante: MRVE3) ("Companhia"), informa que, tendo em vista o venc
-· expirado  C05 TESOURO — Pre 2029 FECHA 17 bps (PU +0,4%) (base 30/11)
-· expirado  C02 DI — Inclinação da curva DI: F30-F28 -45 bps em 5 pregões
-· expirado  C06 TESOURO — Inflação implícita: implícita 2029 cruzou 7,00% · implícita 2032 -104 bps na sem
-· linha     T03 NVDA — NVDA formou death cross: MM50 US$ 200,88 cruzou abaixo da MM200 US$ 202,26 pela 
-· linha     T03 INTC — INTC formou death cross: MM50 US$ 85,68 cruzou abaixo da MM200 US$ 87,77 pela 2ª
-· linha     T06 EQTL3 — EQTL3 +19% em 5 sessões a R$ 39,00: movimento de 2,9 desvios para a vol de 20 di
-· linha     T06 SMAL11 — SMAL11 +14% em 5 sessões a R$ 111,51: movimento de 2,6 desvios para a vol de 20 
-· linha     T09 BOTZ — BOTZ +3,1% com volume 2,5x a mediana de 20 sessões, a US$ 31,20
-· expirado  E05 BTC — BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin S
-· expirado  E05 JPM — JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $
-· expirado  E05 SMAL11 — SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e 
-· expirado  E05 JPM — JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settle
-· expirado  E05 GOOGL — GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investor
-· expirado  E05 CVX — CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYS
-· expirado  E05 ITUB4 — ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação 
-· expirado  E05 ITUB4 — ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 3 de 5 séries (faltar
-· expirado  E05 BABA — BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial 
-· expirado  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75
-· expirado  E05 NVDA — NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Stre
-· expirado  E01 MRVL — MRVL: resultado sai na próxima sessão (01/12)
-· expirado  E05 JPM — JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
-· expirado  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
-· expirado  E05 TSLA — TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO 
-· linha     C08 UST — UST 2s10s +19 bps: na mínima de 252 pregões (30/11)
-· linha     T02 SAPR4 — SAPR4 perdeu a MM50 pela 2ª sessão: R$ 6,89, já abaixo da MM200 (confirma tendên
-· linha     T02 BRENT — BRENT perdeu a MM100 pela 2ª sessão: US$ 95,66, ainda acima da MM200 (tendência 
-· linha     T01 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) re
-· linha     T01 ITUB4 — ITUB4 retomou a média de 200 dias pela 2ª sessão: R$ 43,55 vs MM200 R$ 42,37 (+2
-· linha     T02 ITUB4 — ITUB4 retomou a MM100 pela 2ª sessão: R$ 43,55, acima da MM200 (tendência longa 
-· linha     T02 UGPA3 — UGPA3 perdeu a MM100 pela 2ª sessão: R$ 32,44, ainda acima da MM200 (tendência l
-· linha     T02 SMAL11 — SMAL11 retomou a MM100 pela 2ª sessão: R$ 111,51, ainda abaixo da MM200 (repique
-· linha     T02 DIRR3 — DIRR3 retomou a MM50 pela 2ª sessão: R$ 10,25, ainda abaixo da MM200 (repique de
-· linha     T09 QANT — QANT +1,7% com volume 4,8x a mediana de 20 sessões, a US$ 4,84
-· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) +3,0% na semana: 4.718 CNY/t (30/11)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,5688 (-6,1% em 5 sessões) (parcial, intradia)
-· (+193 notícias só manchete, em noticias.md)
+· expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação 
+· expirado  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
+· expirado  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,5630 (-5,8% em 5 sessões) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 61.071 (cruzou US$ 60.000) (parcial, intradia)
+· (+63 notícias só manchete, em noticias.md)
