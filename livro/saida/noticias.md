@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/12 13h05
+NOTÍCIAS E FATOS · 01/12 14h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 424 veículo fora da lista, 20 sem ativo, 10 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 443 veículo fora da lista, 21 sem ativo, 10 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -123,7 +123,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 01/12 05h53
-id: E05-AVGO-f197fa2252-2026-12-01 · status: pendente
+id: E05-AVGO-f197fa2252-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções
 Exame · 01/12 10h24 · fonte única · licença: resumo
@@ -287,8 +287,22 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (101)
+## OUTRAS NOTÍCIAS (só manchete) (115)
 
+· VALE3 Vale Day: CEO apresenta estratégia para ampliar competitividade no minério de ferro (InfoMoney) https://www.infomoney.com.br/mercados/vale-day-ceo-apresenta-estrategia-para-ampliar-competitividade-no-minerio-de-ferro/
+· BRENT Dólar sobe após divulgação de dados, enquanto os preços do petróleo disparam (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C0S3:0/
+· ITUB4 Setor bancário quer retomar discussão sobre medidas para reduzir spread bancário, diz CEO do Itaú (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/01/setor-bancario-quer-retomar-discussao-sobre-medidas-para-reduzir-spread-bancario-diz-ceo-do-itau.ghtml
+· MRVL Options Action: Marvell options pop into earnings (CNBC) https://www.cnbc.com/video/2026/12/01/options-action-marvell-options-pop-into-earnings.html
+· BBDC4 'Sou otimista pé no chão', diz CEO do Bradesco sobre futuro da economia com Trabuco (Exame) https://exame.com/invest/mercados/sou-otimista-pe-no-chao-diz-ceo-do-bradesco-sobre-futuro-da-economia-com-trabuco/
+· NVDA Nvidia CEO Jensen Huang Faces Congress, Denies Company Violated Export Laws (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-ceo-jensen-huang-faces-155846872.html
+· BTC Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/trump-media-eyes-bitcoin-sales-155813843.html
+· AMZN SUSE Announces Enterprise Virtualization Modernization Initiative in Collaboration with AWS and Kyndryl (Yahoo Finance) https://ca.finance.yahoo.com/news/suse-announces-enterprise-virtualization-modernization-140000305.html
+· AMZN AWS is making Anthropic Claude available on-premises for the first time (TechCrunch) https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+· AMZN Amazon: It's Hard To Be Bearish Now (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4973458-amazon-its-hard-to-be-bearish-now
+· JPM JPMorgan backs Sage and SAP as software sector eyes stronger growth in 2027 (Yahoo Finance) https://uk.finance.yahoo.com/news/jpmorgan-backs-sage-sap-software-133000013.html
+· NVDA What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/
+· AMZN CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale (Yahoo Finance) https://sg.finance.yahoo.com/news/crowdstrike-expands-strategic-collaboration-aws-131000911.html
+· VALE3 Vale (VALE3) prevê produzir 325-340 mi t de minério de ferro em 2027 (InfoMoney) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSG9oOHBzYjJ4SjA5MC1Cb2lpdUg3a09nN0dBQkVSaGRWNmhaYjN0Z09KTXpFU244TDBsVkh3bUtmNnBtMWxIZ2w0SUlNblpVUlF1MmVEZkt2U185TTNsM1F1NFNmd1lKcGtJLWduUWhVaEpWUDdZLTNNUDRoRVBWMjRaMlM3cXJpTmRXemUxcUhmQUhjbFE3RnR1SWZYcUZlbDBtaExfZHZJeExaZkRCajFfQ3JrUU9MU0dB0gHAAUFVX3lxTFBadlJaR0pqMlB2OVJLM1JwZGNjWVlIQk9ZSHdlQzRHc0tkMEs3ekdkQ1pSUExyb1VRd19iU2FMWEJUSW52bE9WWXpVWjNfLVJ3OUdPQmRCTzhVTV9oamJDbzZLUFFyaDRrM1FVOXozaENnM2F2SXRHXzNxTGZHVmthYzlkN0lKYmlWRlZOOHBTVlBuaTk2ek9HRmtrTVFLSVNabHlkT19DZmpWdk92N2xNSjhMaDVveHVhV2xkRUZYWA?oc=5
 · UST Treasury yields above 5% as ISM data keeps Fed hike bets alive (Investing.com) https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149
 · AMZN IBM and Red Hat Accelerate Cloud Security with Lightwell Network on AWS Marketplace (Business Wire) https://www.businesswire.com/news/home/20261201161116/en/IBM-and-Red-Hat-Accelerate-Cloud-Security-with-Lightwell-Network-on-AWS-Marketplace
 · BTC Bitcoin's bear market is now the longest ever — and by far the shallowest (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html
@@ -335,18 +349,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · BRENT Oil Rises After Steep November Decline, With Focus on Supply and OPEC (The Wall Street Journal) https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU?oc=5
 · PETR4 Petrobras mantém preço do QAV estável depois de altas expressivas (Poder360) https://www.poder360.com.br/poder-economia/petrobras-mantem-preco-do-qav-estavel-depois-de-altas-expressivas/
 · ITUB4 CEO do Itaú (ITUB4) elogia Trabuco para a Fazenda e diz o que falta para o Brasil voltar ao grau de investimento (Money Times) https://www.moneytimes.com.br/ceo-do-itau-itub4-elogia-trabuco-para-a-fazenda-e-diz-o-que-falta-para-o-brasil-voltar-ao-grau-de-investimento-miql/
-· USDBRL Dólar abre em queda com formação de novo governo Lula e dados dos EUA no radar (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-formacao-de-novo-governo-lula-e-dados-dos-eua-no-radar.shtml
-· USDBRL Dólar cai com apetite por risco no exterior e alta de commodities (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/dolar-cai-com-apetite-por-risco-no-exterior-e-alta-de-commodities.htm
-· VALE3 Vale Forecasts Steady Iron Ore Output in 2027 as Market Weakens (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/vale-forecasts-steady-iron-ore-output-in-2027-as-market-weakens
-· ETH Ethereum Tops 215 Million Addresses Holding ETH as Price Falls 26% in November (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-tops-215-million-addresses-123216706.html
-· VALE3 Vale (VALE3) prevê produzir 325-340 mi t de minério de ferro em 2027, ante 335 mi t (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-preve-produzir-325-340-mi-t-de-minerio-de-ferro-em-2027-ante-335-mi-t/
-· BTC Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed: Crypto Daily (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed
-· PETR4 Petrobras aumenta preço do querosene de aviação em dezembro (g1) https://g1.globo.com/economia/noticia/2026/12/01/petrobras-preco-querosene-de-aviacao-dezembro.ghtml
-· MRVL Marvell Technology: The Deal With Lumentum Is Game-Changing; Earnings Preview (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4973367-marvell-technology-the-deal-with-lumentum-is-game-changing-earnings-preview
-· USDBRL Dólar recua à espera de falas de Trabuco e Galípolo em almoço da Febraban (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/01/dolar-abertura-1-dezembro-2026.ghtm
-· USDBRL Dólar abre em queda, de olho em dados econômicos e almoço da Febraban com Durigan e Trabuco (g1) https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml
-· UST BlackRock Says Lofty Treasury Yields Should Limit Further Losses (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses
-· SBSP3 Conta de água da Sabesp terá reajuste; saiba quanto vai aumentar (Estadao) https://news.google.com/rss/articles/CBMimgFBVV95cUxOSl83RTk2OUdUdjF6bkowOEFURENVVzR1YWpfX2ZjQmJMYXZTTGk3OHdxYzZYQ1R1dnFaUllhTXRaWlJuZHZ6TFpDYXBVai1QOVVWMHhMeVZheGwtTXpsZ05vZXI4dk94QURrNnNuQ3lJSGlxVkUzSXdyOENpZF8yUjB2cGlCVHZibEkxSlhTcEpJczZaYnZ3WmNB0gGfAUFVX3lxTE45cTB4OXh5bVhpcWlGS2VnakFxT1BON3h1NHZkMTBFNUhJaVphZ044alFWTzBFZDJTeHFGM0JoN3d3NFB1TlM0RnRmQUI5VnppNTc2cm8tVVNiZEVLYVYxamN2MWpjYlNrczV4cDJha1ZfZkQtdXFETG5SU1ZsV0w2UnVqcjE4dnBTMWFYNGpzRlZXYWozLXdHREFCT2dwTQ?oc=5
-· EWY ASIA MARKET CLOSE | KOSPI Extends Rally to Fourth Day as Hong Kong Tech Slides (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT0pNbmZiMVZtVnlyYlhzdDhBLU8ySnlmMURQYWRFOFZBU3FTUExJY2pIbGRPN1JmZTdERmQ5WHlCZEdaZW53TktKWWI4ZFY5bDJwcDVPeXRBdFNvbnlILXFYMDVYcVg0YnVNa2hTcFRsUmxrSUtzeHd5QjZmWGo3X3JpbGl1dUJlakhOQlJXWjdMSmNfN09Oa0U0SE01dEN0cGtPR05WQW9oRXVfeERRNlVYUVplTVRuNDlWM0hBWW5FQkxfcU1RUEQweHZHTTRLSFhySTlR?oc=5
-· TSLA One roof for Elon Musk’s empire, and a bailout for Tesla shareholders (Fortune) https://fortune.com/2026/12/01/one-roof-elon-musk-empire-bailout-tesla-shareholders/
-· (+41 manchetes; lista completa em eventos/noticias.json)
+· (+55 manchetes; lista completa em eventos/noticias.json)
