@@ -6,8 +6,8 @@
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Emissor"}, {"nome": "Code", "titulo": "Código ISIN"}, {"nome": "EarningsType", "titulo": "Tipo de provento"}, {"nome": "DateAge", "titulo": "Data de aprovação"}, {"nome": "Value", "titulo": "Valor (R$)"}, {"nome": "CreditDate", "titulo": "Data de crédito"}],
  "texto": ["Crédito de proventos é o montante recebido por investidores como retorno sobre investimentos em ações ou outros ativos de renda variável. Nesta tabela, estão informações sobre esses rendimentos."],
- "situacao": "aguardando",
- "atualizado_em": "2026-11-30T00:00:38.39",
+ "situacao": "publicado",
+ "atualizado_em": "2026-11-30T21:51:28.39",
  "truncada": false,
  "linhas": [
   ["VERISIGN INC", "BRVRSNBDR004 106", "DIVIDENDO", "2026-10-23", 0.805689252, "2026-11-30"],

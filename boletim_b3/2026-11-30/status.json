@@ -1,22 +1,22 @@
 {
  "pregao": "2026-11-30",
- "situacao": "publicando",
- "errata": false,
- "atualizado_em": "2026-11-30T21:45:38.01",
+ "situacao": "publicado",
+ "errata": true,
+ "atualizado_em": "2026-12-01T08:05:00",
  "completo": {
-  "arquivo": "",
-  "pdf": ""
+  "arquivo": "BDI_00_20261130.pdf",
+  "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_00_20261130.pdf"
  },
  "cadernos": [
   {
    "id": 1,
    "nome": "Renda fixa",
    "pai": null,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T21:07:48.273",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-01T07:55:38.9",
+   "arquivo": "BDI_01_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_01_20261130.pdf"
   },
   {
    "id": 20,
@@ -32,19 +32,19 @@
    "id": 21,
    "nome": "Resumo de ações",
    "pai": 20,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T20:01:42.303",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-11-30T22:55:38.013",
+   "arquivo": "BDI_02-1_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_02-1_20261130.pdf"
   },
   {
    "id": 2,
    "nome": "Indicadores e informativos",
    "pai": 20,
    "situacao": "republicado",
-   "errata": false,
-   "atualizado_em": "2026-11-30T21:45:38.01",
+   "errata": true,
+   "atualizado_em": "2026-12-01T08:45:39.15",
    "arquivo": "BDI_02_20261130.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_02_20261130.pdf"
   },
@@ -52,19 +52,19 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T18:58:42.537",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-01T04:15:38.12",
+   "arquivo": "BDI_02-3_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_02-3_20261130.pdf"
   },
   {
    "id": 31,
    "nome": "Resumo",
    "pai": 3,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T20:35:38.103",
+   "atualizado_em": "2026-11-30T22:55:38.013",
    "arquivo": "BDI_03-1_20261130.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_03-1_20261130.pdf"
   },
@@ -72,39 +72,39 @@
    "id": 33,
    "nome": "Derivativos de balcão",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T00:00:38.39",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-01T08:01:51.993",
+   "arquivo": "BDI_03-3_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_03-3_20261130.pdf"
   },
   {
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicando",
-   "errata": false,
-   "atualizado_em": "2026-11-30T21:40:43.29",
-   "arquivo": "",
-   "pdf": ""
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-01T08:45:39.15",
+   "arquivo": "BDI_03-4_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_03-4_20261130.pdf"
   },
   {
    "id": 41,
    "nome": "Clearing e depositária",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T00:01:05.387",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-01T01:35:38.467",
+   "arquivo": "BDI_04-1_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_04-1_20261130.pdf"
   },
   {
    "id": 42,
    "nome": "Empréstimos de ativos",
    "pai": 4,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T00:00:38.39",
+   "atualizado_em": "2026-12-01T08:01:51.993",
    "arquivo": "BDI_04-2_20261130.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_04-2_20261130.pdf"
   },
@@ -112,11 +112,11 @@
    "id": 43,
    "nome": "COE",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-11-30T00:00:38.39",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-01T01:15:38.917",
+   "arquivo": "BDI_04-3_20261130.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-11-30/BDI_04-3_20261130.pdf"
   }
  ]
 }
