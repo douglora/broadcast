@@ -1,58 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
-CNN Brasil · 01/12 07h45 · + O Globo · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A Sabesp anunciou nesta terça-feira (1º) o reajuste de 6,2% na conta de água e esgoto no estado de São Paulo.
-  – A medida passa a valer a partir de 1º de janeiro de 2027.
-  – A nova tarifa definida pela Arsesp (Agência Reguladora de Serviços Públicos do Estado de São Paulo), entra em vigor para 371 municípios atendidos pela Sabesp.
-  – Segundo o governo de São Paulo, o valor tem aumento real de 1,5%, com base na inflação acumulada de de 4,6% entre outurbro de 2025 e deste ano.
-  – Segundo o governo de São Paulo, a alta de 1,5% acima da inflação foi limitada pelo aporte de R$ 4 bilhões pelo Fausp (Fundo de Apoio à Universalização do Saneamento).
-Link: https://www.cnnbrasil.com.br/infra/sabesp-anuncia-aumento-de-62-na-tarifa-de-agua/
-Por que importa: tarifa ou sancao muda margem e acesso a mercado
-Ativos: SBSP3
-Como falar: 'saiu no CNN Brasil: Sabesp anuncia aumento de 6,2% na tarifa de água; confirmar o número no texto antes de repassar'
-Fonte: CNN Brasil 01/12 07h45
-ids: E05-SBSP3-6635fd78c6-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
-Yahoo Finance · 01/12 07h24 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Fundstrat head of research Tom Lee's 2027 outlook sees the best odds of a double-digit S&P 500 gain since 2023, with 20% possible.
-  – He expects the Nasdaq and Bitcoin (BTC) to turn together, and sees Nvidia (NVDA) echoing a 1990s tech stock.
-  – Why Does Tom Lee's 2027 Outlook Echo 2023?
-  – Fundstrat's outlook says 2027 most resembles 2023, with pessimism high, positioning low, and a substantial decline behind it.
-  – The firm's start-of-2026 roadmap called for a 10% autumn decline, and it says the year largely tracked that path.
-  – https://www.youtube.com/watch?v=ZDxLU9gbQ1U Fundstrat's chart blends 12 years since 1928 that followed three straight 20% gains, per its label.
-Link: https://finance.yahoo.com/markets/stocks/articles/tom-lees-2027-outlook-nvidia-102432483.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA
-Como falar: 'saiu no Yahoo Finance: Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 01/12 07h24
-ids: E05-NVDA-bb2c51d733-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
-Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
-  – 2, 2026, total debt principal was $61.1 billion, down from $67.1 billion at the end of fiscal 2025, while cash and cash equivalents rose to $24 billion from $16.2 billion.
-  – In the first nine months of fiscal 2026, Broadcom repaid or repurchased $10.5 billion of senior notes while issuing only $4.5 billion.
-  – Third-quarter free cash flow of $13.7 billion, or 46% of revenues, dwarfed interest expense of $778 million, down from $807 million a year ago.
-  – After $2.3 billion due in the rest of fiscal 2026, no principal matures in fiscal 2027, with $5.1 billion scheduled for fiscal 2028.
-  – Broadcom has an undrawn $7.5 billion revolving credit facility and no commercial paper outstanding.
-Link: https://ca.finance.yahoo.com/news/does-broadcoms-debt-load-pose-085300569.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 01/12 05h53
-ids: E05-AVGO-4c3b4c6d66-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] S01 · coleta do slot manha saiu incompleta: tesouro: falha: ValueError: CSV do Tesouro Transparente em falha (HttpError: HTTP 0 em https://www.tesourotr · bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
-O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
-Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
-Fonte: manifest do runner
-ids: S01-SISTEMA-manha-2026-12-01
-
 (pendente de slot anterior) [ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a Deliberação ARSESP nº 1.874/2026, que determina o 2º Reajuste Tarifário da URAE…
 CVM · entregue 01/12/2026 09:39
 Do documento:
@@ -133,7 +80,7 @@ Como falar: 'saiu no Exame: Sabesp terá reajuste de 6,2% na tarifa de água em 
 Fonte: Exame 01/12 08h46
 ids: E05-SBSP3-2f1b2ccabe-2026-12-01
 
-[ATENÇÃO] E05 · VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções
+(pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções
 Exame · 01/12 10h24 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Vale: mineradora pretende alcançar a produção de 1 milhão de toneladas de cobre em 2040.
@@ -147,10 +94,9 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: VALE3
 Como falar: 'saiu no Exame: Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções; confirmar o número no texto antes de repassar'
 Fonte: Exame 01/12 10h24
-Push: intradia: 3 alertas de atenção — E05 VALE3, E05 NVDA, E05 BBDC4 · detalhe na sessão
 ids: E05-VALE3-b2ea349631-2026-12-01
 
-[ATENÇÃO] E05 · NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'd Have Today
 Yahoo Finance · 01/12 08h57 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Nvidia (NASDAQ:NVDA) closed at $150.49 on Nov.
@@ -166,7 +112,7 @@ Como falar: 'saiu no Yahoo Finance: If You'd Invested $10,000 in Nvidia at Its 2
 Fonte: Yahoo Finance 01/12 08h57
 ids: E05-NVDA-dea6a34884-2026-12-01
 
-[ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça
+(pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça
 Suno Noticias · 01/12 08h55 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Negócios Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça Os investidores que compraram ações do Bradesco (BBDC4) e da Raia Drogasil (RADL3) verão sua conta da corretora engordar com os dividendos q…
@@ -182,37 +128,52 @@ Como falar: 'saiu no Suno Noticias: Bradesco (BBDC4) e Raia Drogasil (RADL3) pag
 Fonte: Suno Noticias 01/12 08h55
 ids: E05-BBDC4-1fc1d9c865-2026-12-01
 
-Info (só linha no Fechamento):
-· F01 Real cai: USD/BRL 5,5822 (-5,5% em 5 sessões) (parcial, intradia)
-· F03 Brent sobe a US$ 93,37 (+3,2% no dia) (parcial, intradia)
-· E05 MRVL · Marvell options chain leans defensive ahead of earnings (MRVL:NASDAQ)
-· E05 SBSP3 · Sabesp (SBSP3): reajuste tarifário supera projeções e pode elevar Ebitda em 2027
-· E05 USDBRL · Ibovespa e dólar rondam estabilidade à espera de falas de Trabuco
-· E05 VALE3 · O novo protagonista nos planos da Vale (VALE3): companhia atualiza projeções e minério de ferro perde ainda mais holofote; veja
-· E05 NVDA · EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier
-· E05 PETR4 · Petrobras reajusta preço médio do querosene de aviação em 0,8%
-· E05 SBSP3 · Sabesp detalha reajuste tarifário de 6,2% para janeiro de 2027
-· E05 UST · U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data
-· E05 MINERIO · Vale atualiza projeções de produção e prevê excedente de 335 mi de toneladas de minério de ferro em 2026
-· E05 VALE3 · Conta de água da Sabesp vai ficar 6,2% mais cara em 33 cidades do Vale e região a partir de janeiro; veja a lista
-· E05 NVDA · Nvidia is coming up on a key financial filing deadline that investors are watching closely
-· E05 BTC · Bitcoin trades near $61,000 after 24% November slide as whales book $2.1 billion in losses
-· E05 NVDA · The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs
-· E05 BTC · Bitcoin investor’s Nevis project would bar traditional banks
-· E05 BRENT · Oil Rises After Steep November Decline, With Focus on Supply and OPEC
-· E05 AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
+[ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
+Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
+  – 2, 2026, total debt principal was $61.1 billion, down from $67.1 billion at the end of fiscal 2025, while cash and cash equivalents rose to $24 billion from $16.2 billion.
+  – In the first nine months of fiscal 2026, Broadcom repaid or repurchased $10.5 billion of senior notes while issuing only $4.5 billion.
+  – Third-quarter free cash flow of $13.7 billion, or 46% of revenues, dwarfed interest expense of $778 million, down from $807 million a year ago.
+  – After $2.3 billion due in the rest of fiscal 2026, no principal matures in fiscal 2027, with $5.1 billion scheduled for fiscal 2028.
+  – Broadcom has an undrawn $7.5 billion revolving credit facility and no commercial paper outstanding.
+Link: https://finance.yahoo.com/markets/stocks/articles/does-broadcoms-debt-load-pose-085300569.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 05h53
+Push: [ATENÇÃO] AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's  · detalhe na sessão
+ids: E05-AVGO-f197fa2252-2026-12-01
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-AVGO-c0a9a674bc-2026-12-01 (teto de noticias)
+Info (só linha no Fechamento):
+· E03 VALE3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
+· E05 PETR4 · Refinaria da Petrobras amplia capacidade e prevê mais diesel e querosene
+· E05 EQTL3 · Aneel aprova reajuste médio de 6,7% nas tarifas da Equatorial Piauí
+· E05 BRENT · Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat
+· E05 INTC · Intel: PCs Aren't Everything (NASDAQ:INTC)
+· E05 VALE3 · Vale (VALE3) divulga novas projeções de produção e custos
+· E05 BTC · Bitcoin ETF Outflows Hit A Record $6.2 Billion In November
+· E05 VALE3 · Vale prevê US$ 2,2 bi em compromissos e até US$ 5,7 bi em aportes em 2027
+· E05 USDBRL · Dólar inverte sinal e sobe a R$ 5,58; Ibovespa cai à espera de falas de Trabuco na Febraban
+· E05 NVDA · Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy
+· E05 AMZN · CrowdStrike expands AWS partnership with multi-billion-dollar commitment
+· E05 BTC · Bitcoin Bounces as Encryption Fears Fade, but Record ETF Outflows and Fed Hike Loom
+· E05 ITUB4 · Renda passiva: Itaú divulga calendário de pagamentos mensais a acionistas em 2027; confira os valore
+· E05 VALE3 · Vale sees 2027 iron ore output broadly steady, lower cash costs
+· E05 USDBRL · Dólar cai com formação de novo governo Lula e dados dos EUA no radar; Bolsa sobe
+· E05 USDBRL · Dólar cai diante de evento com Trabuco e dados dos EUA no radar
+
 
 Alertas do dia (todos, com status):
+· pendente  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
 · pendente  E05 VALE3 — VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja pro
 · pendente  E05 NVDA — NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'
 · pendente  E05 BBDC4 — BBDC4 · Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça
-· pendente  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado d
-· pendente  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
-· pendente  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
-· pendente  E05 VALE3 — VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas 
-· pendente  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
+· expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado d
+· expirado  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
+· expirado  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
+· expirado  E05 VALE3 — VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas 
+· expirado  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
 · expirado  E05 SBSP3 — SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
 · expirado  E05 NVDA — NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
 · expirado  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
@@ -221,8 +182,8 @@ Alertas do dia (todos, com status):
 · expirado  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
 · expirado  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
 · linha     F01 USDBRL — Real cai: USD/BRL 5,5822 (-5,5% em 5 sessões) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 93,37 (+3,2% no dia) (parcial, intradia)
-· linha     F01 USDBRL — Real sobe: USD/BRL 5,5630 (-5,8% em 5 sessões) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 61.071 (cruzou US$ 60.000) (parcial, intradia)
-· (+79 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent sobe a US$ 94,46 (+4,4% no dia) (parcial, intradia)
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,5626 (-5,8% em 5 sessões) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 60.830 (cruzou US$ 60.000) (parcial, intradia)
+· (+95 notícias só manchete, em noticias.md)
 

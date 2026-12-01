@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 01/12 11h05
+NOTÍCIAS E FATOS · 01/12 12h05
 
-Pernas: noticias ok 19 novas (18 consultas; descartadas: 429 veículo fora da lista, 27 sem ativo, 14 teto) · cvm ok 0 novos de 6 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 403 veículo fora da lista, 23 sem ativo, 1 teto) · cvm ok 1 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
 [ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a Deliberação ARSESP nº 1.874/2026, que determina o 2º Reajuste Tarifário da URAE…
 CVM · entregue 01/12/2026 09:39
@@ -18,7 +18,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: SBSP3
 Como falar: 'a Sabesp publicou fato relevante sobre Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a…'
 Fonte: CVM 01/12
-id: E03-SBSP3-1595281-2026-12-01 · status: pendente · íntegra disponível
+id: E03-SBSP3-1595281-2026-12-01 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E03 · VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem ser consideradas conforme relato abaixo.
 CVM · entregue 01/12/2026 09:23
@@ -34,7 +34,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: VALE3
 Como falar: 'a Vale publicou fato relevante sobre Atualizou as estimativas mencionadas a seguir, que devem ser consider…'
 Fonte: CVM 01/12
-id: E03-VALE3-1595275-2026-12-01 · status: pendente · íntegra disponível
+id: E03-VALE3-1595275-2026-12-01 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E03 · VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem ser consideradas conforme relato abaixo.
 CVM · entregue 01/12/2026 09:03
@@ -50,7 +50,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: VALE3
 Como falar: 'a Vale publicou fato relevante sobre Atualizou as estimativas mencionadas a seguir, que devem ser consider…'
 Fonte: CVM 01/12
-id: E03-VALE3-1595254-2026-12-01 · status: pendente · íntegra disponível
+id: E03-VALE3-1595254-2026-12-01 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação ARSESP nº 1.874/2026 (“Deliberação”).
 CVM · entregue 01/12/2026 06:49
@@ -67,6 +67,15 @@ Ativos: SBSP3
 Como falar: 'a Sabesp publicou fato relevante sobre Foi publicado no Diário Oficial do Estado a Deliberação ARSESP nº 1.8…'
 Fonte: CVM 01/12
 id: E03-SBSP3-1595213-2026-12-01 · status: expirado · íntegra disponível
+
+[INFO] E03 · VALE3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
+CVM · entregue 01/12/2026 11:49 · Apresentações a analistas/agentes do mercado
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595319
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: VALE3
+Como falar: 'a Vale publicou comunicado ao mercado sobre Apresentações a analistas/agentes do mercado'
+Fonte: CVM 01/12
+id: E03-VALE3-1595319-2026-12-01 · status: linha
 
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (2)
@@ -98,7 +107,23 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)
+Yahoo Finance · 01/12 05h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom AVGO enters fiscal 2027 with a debt load that looks increasingly manageable, though new AI-related commitments warrant attention.
+  – 2, 2026, total debt principal was $61.1 billion, down from $67.1 billion at the end of fiscal 2025, while cash and cash equivalents rose to $24 billion from $16.2 billion.
+  – In the first nine months of fiscal 2026, Broadcom repaid or repurchased $10.5 billion of senior notes while issuing only $4.5 billion.
+  – Third-quarter free cash flow of $13.7 billion, or 46% of revenues, dwarfed interest expense of $778 million, down from $807 million a year ago.
+  – After $2.3 billion due in the rest of fiscal 2026, no principal matures in fiscal 2027, with $5.1 billion scheduled for fiscal 2028.
+  – Broadcom has an undrawn $7.5 billion revolving credit facility and no commercial paper outstanding.
+Link: https://finance.yahoo.com/markets/stocks/articles/does-broadcoms-debt-load-pose-085300569.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised); confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 05h53
+id: E05-AVGO-f197fa2252-2026-12-01 · status: pendente
 
 [ATENÇÃO] E05 · VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja projeções
 Exame · 01/12 10h24 · fonte única · licença: resumo
@@ -178,7 +203,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: VALE3
 Como falar: 'saiu no Money Times: Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas de cobre em 2040;…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 01/12 09h47
-id: E05-VALE3-cbe9d4c25d-2026-12-01 · status: pendente · íntegra disponível
+id: E05-VALE3-cbe9d4c25d-2026-12-01 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
 Exame · 01/12 08h46 · fonte única · licença: resumo
@@ -194,7 +219,7 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: SBSP3
 Como falar: 'saiu no Exame: Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro; confirmar o número no texto antes de repassar'
 Fonte: Exame 01/12 08h46
-id: E05-SBSP3-2f1b2ccabe-2026-12-01 · status: pendente
+id: E05-SBSP3-2f1b2ccabe-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
 CNN Brasil · 01/12 07h45 · + O Globo · licença: resumo
@@ -262,8 +287,23 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (72)
+## OUTRAS NOTÍCIAS (só manchete) (87)
 
+· PETR4 Refinaria da Petrobras amplia capacidade e prevê mais diesel e querosene (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/01/refinaria-paulista-amplia-capacidade-e-preve-mais-diesel-e-querosene.ghtm
+· EQTL3 Aneel aprova reajuste médio de 6,7% nas tarifas da Equatorial Piauí (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/01/aneel-aprova-reajuste-medio-de-67-nas-tarifas-da-equatorial-piaui.htm
+· BRENT Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-01/iraq-signals-to-oil-majors-it-wants-output-boost-amid-opec-spat
+· INTC Intel: PCs Aren't Everything (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4973476-intel-pcs-arent-everything
+· VALE3 Vale (VALE3) divulga novas projeções de produção e custos (Suno Noticias) https://www.suno.com.br/noticias/vale3-atualiza-projecoes-producao-custos-2040/
+· BTC Bitcoin ETF Outflows Hit A Record $6.2 Billion In November (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html
+· VALE3 Vale prevê US$ 2,2 bi em compromissos e até US$ 5,7 bi em aportes em 2027 (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/01/vale-preve-us-22-bi-em-compromissos-e-ate-us-57-bi-em-aportes-em-2027.ghtm
+· USDBRL Dólar inverte sinal e sobe a R$ 5,58; Ibovespa cai à espera de falas de Trabuco na Febraban (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-testa-folego-da-alta-em-dia-de-encontro-de-trabuco-e-galipolo-com-bancos/
+· NVDA Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy (CNBC) https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html
+· AMZN CrowdStrike expands AWS partnership with multi-billion-dollar commitment (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:a68f626fa094b:0-crowdstrike-expands-aws-partnership-with-multi-billion-dollar-commitment/
+· BTC Bitcoin Bounces as Encryption Fears Fade, but Record ETF Outflows and Fed Hike Loom (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-bounces-encryption-fears-fade-131200727.html
+· ITUB4 Renda passiva: Itaú divulga calendário de pagamentos mensais a acionistas em 2027; confira os valore (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/itau-divulga-calendario-de-jcp-para-2027-veja-datas-e-valores-por-acao/
+· VALE3 Vale sees 2027 iron ore output broadly steady, lower cash costs (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C0FE:0-vale-sees-2027-iron-ore-output-broadly-steady-lower-cash-costs/
+· USDBRL Dólar cai com formação de novo governo Lula e dados dos EUA no radar; Bolsa sobe (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFdrRlEzSTUyU040eGQ2QlBhMVI3MEt3V1dxR092Sm9yTE11RldWcUZtdk1zWVVOb1NxWmJXSjlNR0lxN19pU3JFSXVXSHlJVUV4RWhvTDh2bW00eGY3dTFiclBROHdPVjlpQmpiMTdWeE9adVowUUVNYk50RUNUVmJRWXFrcG5pTDdNelpUZ2JPS2NmRFFkZV8xTUUtdXlEVU9oTXZKakZkQ0RNal9MMkxYcmdnbWFDTmFPc0Q5NllNaUhmSEtoQ1pB?oc=5
+· USDBRL Dólar cai diante de evento com Trabuco e dados dos EUA no radar (CNN Brasil) https://news.google.com/rss/articles/CBMipgFBVV95cUxOeml1dTFtbkttYUZqZHFqN3FveVJXM2dCYUtXSnNHSXNQZ2FQZkYyQWFON2p4aE8yWWUxSnFpYWROdGpQYkpvOXZtODNmQ2hDZko0S2hlWmxGSzVWNXVGaXd2amtMN2dURlFCdUNDS2gwb191TEhJcWc3V3FEb2ViR2NvQ1dFVVN6cVpHb0JxLWhjWFhHMzlyeEQ2M2hrTnUtamkxZHdR?oc=5
 · MRVL Marvell options chain leans defensive ahead of earnings (MRVL:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4677915-marvell-options-chain-leans-defensive-ahead-of-earnings
 · SBSP3 Sabesp (SBSP3): reajuste tarifário supera projeções e pode elevar Ebitda em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/sabesp-sbsp3-reajuste-tarifario-supera-projecoes-e-pode-elevar-ebitda-em-2027/
 · USDBRL Ibovespa e dólar rondam estabilidade à espera de falas de Trabuco (Exame) https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/
@@ -309,19 +349,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · USDBRL Libra sobe enquanto rali do dólar parece esticado (Investing.com) https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUZ4cENOVjlIbXNTRUdBVlhWckowajlDbF8wendsTVhvRUNJSFV6SXpQRHRpeGJZYzlwMERwSjFqZ193N1RqUWtVcDQyWGZBTzM0b2llcVJLN0FaSjhoWW1IcEJHM1JtYWNBSTFRRmNDN2F6a2gxbk9CajM4NGl1eUtpc0tPd0hnVEViYTV5R2t5VlhGZDJlVnBrZDRya0E?oc=5
 · BTC Standard Chartered Sees Bitcoin Bottom as $410M BlackRock ETF Exit Tests $500K Bull Case (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2NEaFZWY2NPNmpmbzFPNkFBVWd5WDR1Q3M0Qk1mOTdKRHBDQTBsVjJ2LTBhUnVjYng4VlhWYk5idGcxVkppZUlDYk9NRjdGRTE0OGdwSUtQa1kzdXNzNnJGS3pVc3B6bVRQYXg2UUd0NG00ZnRDQUQ1Mm85RS1YbTNIcUoyVGk4UTN5MTVPakN5aHZUTkp3M0tXc09DREJXcE9FRDBB?oc=5
 · NVDA Prediction: This Is Where Nvidia Stock Will Go From Here (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUFtbVNtNUVubkExTTlFTloyYV84SUJzVkFoOF9xYV9YUUVZbGZ0YWNkZ1hIQjRVaWYza3lqRndKalN5c1dwNVIzS2FJbVhoMDBmLXhrY0NsdGN1dU4ySXA5RXlNQWdoOGVSTEV2NzVtUlZtVzVXZmxMY2cyZGV2M3lnUzNIdjhNMHpUbFVUWGZmUFVMZUJyZ2lB?oc=5
-· SBSP3 Conta de água da Sabesp terá reajuste; veja valores (Estadao) https://www.estadao.com.br/sao-paulo/conta-de-agua-da-sabesp-tera-reajuste-em-sp-veja-valores/
-· SBSP3 Reajuste da conta de água em SP: ‘Tarifa atual é menor do que seria se a Sabesp fosse pública’ (Estadao) https://www.estadao.com.br/sao-paulo/reajuste-da-conta-de-agua-em-sp-tarifa-atual-e-menor-do-que-seria-se-a-sabesp-fosse-publica/
-· NVDA Malaysia asks US for list of Nvidia chip importers to enforce export controls (South China Morning Post) https://www.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls
-· UST Treasury yields inch higher as investors await jobs data (CNBC) https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html
-· ITUB4 Trabuco tem o interesse de ouvir todos os lados, diz CEO do Itaú (Poder360) https://www.poder360.com.br/poder-economia/trabuco-tem-o-interesse-de-ouvir-todos-os-lados-diz-ceo-do-itau/
-· BTC Bitcoin ETFs post worst month on record with $6.2B in outflows (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:df183809c094b:0-bitcoin-etfs-post-worst-month-on-record-with-6-2b-in-outflows/
-· NVDA Nvidia Tells Partners to Pause Shipments to Southeast Asia (The Wall Street Journal) https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0
-· USDBRL Dólar abre dezembro com Fed e Caged fraco; mercado aguarda nomes do governo (Investing.com) https://br.investing.com/analysis/dolar-abre-dezembro-com-fed-e-caged-fraco-mercado-aguarda-nomes-do-governo-200481020
-· SBSP3 Reajuste tarifário da Sabesp testa sistema de subsídios do Estado (Valor Economico) https://valor.globo.com/google/amp/impresso/noticia/2026/12/01/reajuste-tarifario-da-sabesp-testa-sistema-de-subsidios-do-estado.ghtml
-· PETR4 Petrobras, Ultrapar e Gerdau pagam dividendos em dezembro; veja a agenda (InfoMoney) https://www.infomoney.com.br/onde-investir/petrobras-ultrapar-e-gerdau-pagam-dividendos-em-dezembro-veja-a-agenda/
-· SBSP3 Reajuste da Sabesp testa subsídio do governo de SP pós-privatização (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/reajuste-da-sabesp-testa-subsidio-do-governo-de-sp-pos-privatizacao.ghtml
-· TSLA A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence (Fortune) https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/
-· USDBRL Dólar recua após forte alta com recuperação das ações de IA (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dolar-recua-apos-forte-alta-com-recuperacao-das-acoes-de-ia/
-· BTC Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped? (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmVkandVdDc4eEVJeXMzczEydEdHWlF4UHZKNWdaR01RaWVGTkVZUkNQOVNlbkFJNDdjYlhGbzVCb08yUGJUVzhpeG15V0ZLeVBfck1YSE5FUVBSTlBXMUYxQW5DQTB1akhPeDREYzlOYjJnQXpVQnF1a3psazFDMjFaOGg4UHlZTXY2MmpVOU13MUt5Smc?oc=5
-· UST U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations (The Wall Street Journal) https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5
-· (+12 manchetes; lista completa em eventos/noticias.json)
+· (+27 manchetes; lista completa em eventos/noticias.json)
