@@ -1,107 +1,107 @@
 ALERTAS · eventos
 
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F28 -51 bps no dia · F28 -116 bps em 5 pregões · F28 5 pregões seguidos (-116 bps) (ajuste B3 27/11) / C04 IPCA+ 2032 volta abaixo de 7,50% real: 7,35% (-34 bps), base 27/11 / C05 Pre 2029 FECHA 67 bps (PU +1,3%) · IPCA+ 2032 FECHA 34 bps (PU +1,9%) · IPCA+ 2040 FECHA 26 bps (PU +3,4%) (base 27/11)
-DI F28 13,67 (-51) · F29 13,68 (-77) · F30 13,79 (-78) · F32 13,99 (-71) · F35 14,13 (-64)
-Inclinação F35-F28 +46 bps (-13)
-PU R$ 3.196,07; cada 10 bps move ~0,5% do PU
-Desde 2010, 93% dos dias tiveram taxa maior neste título
-TD Pre 2029 13,80 (-67) PU +1,3% · IPCA+ 2032 7,35 (-34) PU +1,9% · IPCA+ 2040 7,15 (-26) PU +3,4% · IPCA+ 2050 7,19 (-24) PU +5,5% · Pre 2032 14,17 (-65) PU +3,0%
-F35-F28 +46 bps (-13 dia · -21 5 pregões)
-F30-F28 +12 bps (-27 dia · -50 5 pregões)
-F30 cruzou 14,50% (para baixo, agora 13,79%)
-F32 cruzou 14,50% (para baixo, agora 13,99%)
-F35 cruzou 14,50% (para baixo, agora 14,13%)
+(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F28 -108 bps em 5 pregões · F28 6 pregões seguidos (-127 bps) · F29 -152 bps em 5 pregões (ajuste B3 30/11) / C05 Pre 2029 FECHA 17 bps (PU +0,4%) (base 30/11) / C02 Inclinação da curva DI: F30-F28 -45 bps em 5 pregões
+DI F28 13,56 (-11) · F29 13,55 (-13) · F30 13,71 (-9) · F32 13,93 (-6) · F35 14,07 (-6)
+Inclinação F35-F28 +51 bps (+6)
+TD Pre 2029 13,63 (-17) · IPCA+ 2032 7,47 (+12) PU -0,6% · IPCA+ 2040 7,20 (+5) PU -0,6% · IPCA+ 2050 7,19 (0) · Pre 2032 14,03 (-14) PU +0,7%
+F35-F28 +51 bps (+5 dia · -20 5 pregões)
+F30-F28 +15 bps (+2 dia · -45 5 pregões)
 Implícita 2029: 6,92% (-4 bps na semana) vs Focus IPCA 2029 4,00% (+292 bps)
-Implícita 2032: 6,35% (-70 bps na semana) vs Focus IPCA 2030 3,95% (+240 bps)
-Implícita 2031/32 (descasado): 6,83% (-12 bps na semana) vs Focus IPCA 2030 3,95% (+288 bps)
+Implícita 2032: 6,10% (-104 bps na semana) vs Focus IPCA 2030 3,92% (+218 bps)
+Implícita 2031/32 (descasado): 6,83% (-12 bps na semana) vs Focus IPCA 2030 3,92% (+290 bps)
 Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
 Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
-Fonte: B3 ajuste 27/11 · Tesouro Transparente base 27/11; BCB Focus · Tesouro Transparente, base 27/11 · ajuste B3 27/11
-ids: C01-DI-fechou-2026-11-27, C04-IPCA2032-baixo_7.5-2026-11-27, C05-TESOURO-fechou-2026-11-27, C02-DI-inclinacao-2026-11-27, C03-DI-di-2026-11-27, C03-TESOURO-td-2026-11-27, C06-TESOURO-implicita-2026-11-27
+Fonte: B3 ajuste 30/11 · Tesouro Transparente base 30/11; BCB Focus · Tesouro Transparente, base 30/11 · ajuste B3 30/11
+ids: C01-DI-fechou-2026-11-30, C05-TESOURO-fechou-2026-11-30, C02-DI-inclinacao-2026-11-30, C06-TESOURO-implicita-2026-11-30
 
-(pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?
-Yahoo Finance · 27/11 14h33 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - Palantir (PLTR) posted record 96% revenue growth and raised its 2026 outlook, yet the stock sank 22% in a month before bouncing.
-  – - Palantir outgrows Snowflake (SNOW) and CrowdStrike (CRWD) with 96% growth and a 62% operating margin, though it trades at a premium.
-  – - At about 65x forward earnings, Palantir leaves little room for error, and contract value grew just 6% as deals shortened.
-  – Shares trade at $157.83, up 10% today.
-  – price target for Palantir is $180.52.
-  – That implies 14.4% upside over the next 12 months and earns a buy rating with a high degree of confidence.
-Link: https://finance.yahoo.com/markets/stocks/articles/palantir-raised-2026-growth-outlook-173336289.html
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
+TradingView (Reuters) · 30/11 13h39 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/financemagnates:94503e313094b:0-etf-investors-pull-5-8-billion-long-term-holders-capitulate-as-bitcoin-stalls-below-60k/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PLTR
-Como falar: 'saiu no Yahoo Finance: Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More Room to Run?; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 27/11 14h33
-ids: E05-PLTR-ca2aded611-2026-11-27
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/11 13h39
+ids: E05-BTC-7149dd71a1-2026-11-30
 
-[ATENÇÃO] E05 · SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verão em Santos
-g1 · 27/11 16h17 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A decisão foi publicada na quarta-feira (25).
-  – A Sabesp não informou ao g1 quando foi notificada, mas afirmou ter ciência da ação civil pública e que apresentará as informações solicitadas, incluindo o plano de contingência para a temporada 2026/2027, dentro dos pra…
-  – A decisão é do juiz Gustavo Antonio Pieroni Louzada, da 3ª Vara Cível de Santos, e foi tomada após uma ação civil pública movida pelo Observatório Nacional dos Direitos à Água e ao Saneamento (Ondas).
-  – Agora no g1 Problemas no abastecimento O advogado da entidade, Sergio Antonio de Arruda Fabiano Neto, apresentou à Justiça episódios de falta d’água nos verões entre 2023 e 2026.
-  – "Não pedimos favor nem obra de exceção.
-  – Pedimos que a Sabesp cumpra o contrato que assinou", disse o advogado.
-Link: https://g1.globo.com/google/amp/sp/santos-regiao/noticia/2026/11/27/justica-da-72h-para-sabesp-apresentar-plano-de-abastecimento-para-o-verao-em-santos.ghtml
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: SBSP3
-Como falar: 'saiu no g1: Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verão em Santos; confirmar o número no texto antes de repassar'
-Fonte: g1 27/11 16h17
-Push: [ATENÇÃO] SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abast · detalhe na sessão
-ids: E05-SBSP3-b7850b1aa9-2026-11-27
+(pendente de slot anterior) [ATENÇÃO] E05 · JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24
+TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:3ba3c48f554ac:0-weekly-recap-61st-annual-dividend-increase-and-jpmorgan-lifts-target-to-24/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/11 08h00
+ids: E05-JPM-9a65a50cfc-2026-11-30
+
+[ATENÇÃO] E03 · MRVE3 · Fato Relevante: MRVE3) ("Companhia"), informa que, tendo em vista o vencimento das operações com derivativos realizadas no âmbito da aprovação divulgada no Fato Rele…
+CVM · entregue 30/11/2026 18:43
+Do documento:
+  – A autorização conferida pelo Conselho de Administração para a realização das novas  operações a serem celebradas pela Companhia tem vigência até   23 de maio de 2028.
+  – A Companhia tem em circulação, conforme o conceito da Resolução CVM nº 77/2022,  374.537.028 (Trezentos e setenta e quatro milhões, quinhentos e trinta e sete mil e vinte e oito)  ações ordinárias.
+  – Belo Horizonte,   30  de novembro de 2026.
+  – Indicar o prazo máximo para a liquidação das operações autorizadas  Todas as operações, inclusive o vencimento dos contratos derivativos, deverão ser liquidadas  no prazo máximo de 18 (dezoito) meses contado d
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595103
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: MRVE3
+Como falar: 'a MRV publicou fato relevante sobre MRVE3) ("Companhia"), informa que, tendo em vista o vencimento das op…'
+Fonte: CVM 30/11
+Push: [ATENÇÃO] MRVE3 · Fato Relevante · detalhe na sessão
+ids: E03-MRVE3-1595103-2026-11-30
 
 Info (só linha no Fechamento):
-· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 TSLA · Tesla Needs Over $20 Billion In Operating Profit To Earn Its Share Price (NASDAQ:TSLA)
-· E05 NVDA · Fire Sale: Here's Why Now May Be the Perfect Time to Buy Nvidia Stock
-· T05 USDBRL -4,0% no dia a R$ 5,5142: movimento de 4,2 desvios para uma vol de 20 dias de 15% a.a.
-· T04 RARA11 fechou na mínima da série de 91 sessões: R$ 11,05, -15% em 1m e - em 12m
-· T06 USDBRL -7,3% em 5 sessões a R$ 5,5142: movimento de 3,5 desvios para a vol de 20 dias
-· T09 QNTM +4,4% com volume 2,6x a mediana de 20 sessões, a US$ 22,57
-· T10 PETR4 no mínimo de força relativa em 63 sessões contra IBOV: -20% vs +3,3% em 20 sessões (-22% relativo)
+· E05 PETR4 · Transpetro estuda alternativas para escoar produção da Petrobras na Margem Equatorial
+· E05 NVDA · Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop
+· E05 PETR4 · Neoenergia faz aporte em fundo de transição do BNDES e Petrobras
+· E05 AXIA3 · Isa Energia (ISAE4): Axia (AXIA3) volta a despachar ações e fatia cai para 6%
+· E05 USDBRL · Ibovespa sobe 1% e fecha novembro como segundo melhor mês do ano; dólar avança
+· E05 USDBRL · Dólar sobe 0,97% e fechou aos R$ 5,568; Ibovespa aumenta 1,01%
+· E05 USDBRL · Dólar e Ibovespa: o que esperar do mercado em dezembro de 2026
+· E05 VALE3 · Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas
+· E05 TSLA · Tesla's Bitcoin holding loses 98% of last quarter's gain
+· E05 TSLA · Tesla's Robotaxi Bet: The Cash Hurdle Behind The Valuation (Rating Upgrade) (NASDAQ:TSLA)
+· E05 ETH · Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K
+· T03 NVDA formou death cross: MM50 US$ 200,88 cruzou abaixo da MM200 US$ 202,26 pela 2ª sessão; preço US$ 152,55, -25% da MM200, -14% em 12m
+· T03 INTC formou death cross: MM50 US$ 85,68 cruzou abaixo da MM200 US$ 87,77 pela 2ª sessão; preço US$ 59,20, -33% da MM200, +46% em 12m
+· T06 EQTL3 +19% em 5 sessões a R$ 39,00: movimento de 2,9 desvios para a vol de 20 dias
+· T06 SMAL11 +14% em 5 sessões a R$ 111,51: movimento de 2,6 desvios para a vol de 20 dias
+· T09 BOTZ +3,1% com volume 2,5x a mediana de 20 sessões, a US$ 31,20
 
-Suprimidos pelo teto (viram linha do Fechamento): T05-USDBRL-queda-2026-11-27 (teto diário de críticos), T04-RARA11-minima-2026-11-27 (teto de atenção), T06-USDBRL-queda-2026-11-27 (teto de atenção), T09-QNTM-alta-2026-11-27 (teto de atenção), T10-PETR4-mínimo-2026-11-27 (teto de atenção)
+Suprimidos pelo teto (viram linha do Fechamento): T03-NVDA-death-2026-11-30 (teto de atenção), T03-INTC-death-2026-11-30 (teto de atenção), T06-EQTL3-alta-2026-11-30 (teto de atenção), T06-SMAL11-alta-2026-11-30 (teto de atenção), T09-BOTZ-alta-2026-11-30 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  C01 DI — A curva FECHOU: F28 -51 bps no dia · F28 -116 bps em 5 pregões · F28 5 pregões s
-· pendente  C05 TESOURO — Pre 2029 FECHA 67 bps (PU +1,3%) · IPCA+ 2032 FECHA 34 bps (PU +1,9%) · IPCA+ 20
-· linha     T05 USDBRL — USDBRL -4,0% no dia a R$ 5,5142: movimento de 4,2 desvios para uma vol de 20 dia
-· expirado  F01 USDBRL — Real sobe: USD/BRL 5,5142 (-4,0% no dia · -7,3% em 5 sessões · 18 dias seguidos 
-· pendente  E05 SBSP3 — SBSP3 · Justiça dá 72h para Sabesp apresentar plano de abastecimento para o verã
-· pendente  C04 IPCA2032 — IPCA+ 2032 volta abaixo de 7,50% real: 7,35% (-34 bps), base 27/11
-· pendente  C02 DI — Inclinação da curva DI: F35-F28 -13 bps no dia: bull flattening (longo fechou ma
-· pendente  C03 DI — DI em nível: F28 cruzou 14,00% (para baixo, agora 13,67%) · F29 cruzou 14,00% (p
-· pendente  C03 TESOURO — Prefixado em nível: Pre 2029 cruzou 14,00% (agora 13,80%) · Pre 2032 cruzou 14,5
-· pendente  C06 TESOURO — Inflação implícita: implícita 2029 cruzou 7,00% · implícita 2032 -70 bps na sema
-· linha     T04 RARA11 — RARA11 fechou na mínima da série de 91 sessões: R$ 11,05, -15% em 1m e - em 12m
-· linha     T06 USDBRL — USDBRL -7,3% em 5 sessões a R$ 5,5142: movimento de 3,5 desvios para a vol de 20
-· linha     T09 QNTM — QNTM +4,4% com volume 2,6x a mediana de 20 sessões, a US$ 22,57
-· linha     T10 PETR4 — PETR4 no mínimo de força relativa em 63 sessões contra IBOV: -20% vs +3,3% em 20
-· pendente  E05 PLTR — PLTR · Palantir Raised Its 2026 Growth Outlook to 91%. Could the Stock Have More
-· expirado  E05 BBAS3 — BBAS3 · Quando o Banco do Brasil (BBAS3) paga dividendos? Veja o calendário
-· expirado  E05 AMZN — AMZN · Amazon’s AWS Profit Rose 55%. Can It Absorb a $220 Billion Capex Bill?
-· expirado  E05 MELI34 — MELI34 · FII BTLG11 quer investir R$ 798 milhões em galpões com Mercado Livre en
-· expirado  E05 AXIA3 — AXIA3 · Axia (AXIA3) pode pagar até 15% em dividendos e tem ações descontadas, d
-· expirado  E05 JPM — JPM · Adidas, Puma stocks fall as JPMorgan downgrades both on 2027 outlook
-· expirado  E05 BBAS3 — BBAS3 · BBAS3: lucro do BB cai 67,5% no 3T26 e guidance é revisado
-· expirado  E05 PETR4 — PETR4 · Como o plano de US$ 122 bilhões da Petrobras pode afetar os dividendos n
-· expirado  E05 NVDA — NVDA · Nvidia agrees to $290 million settlement over 2018 crypto mining GPU sale
-· expirado  E03 AXIA3 — AXIA3 · Fato Relevante: Centro Corporativo Portinari, SEPN 504, Bloco D Brasília
-· expirado  E03 ALUP4 — ALUP4 · Fato Relevante: Com a conclusão da transação, a Companhia passa a deter 
-· expirado  E05 ITUB4 — ITUB4 · Cade aprova sociedade entre Itaú e Klabin em negócio de R$ 1,2 bilhão
-· expirado  E05 NVDA — NVDA · Nvidia Forecast $130 Billion in Revenue and Added $150 Billion to Its Buy
-· expirado  E05 PETR4 — PETR4 · Por que o plano de investimento de US$ 122 bilhões da Petrobras recebeu 
-· expirado  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 1 Banco Bradesco S.A. o O Banco Bradesco S.A
-· linha     T01 IGV — IGV retomou a média de 200 dias pela 1ª sessão: US$ 97,53 vs MM200 US$ 94,66 (+3
-· linha     T01 AMZN — AMZN retomou a média de 200 dias pela 1ª sessão: US$ 254,12 vs MM200 US$ 246,03 
-· linha     T01 TSLA — TSLA retomou a média de 200 dias pela 1ª sessão: US$ 400,00 vs MM200 US$ 381,00 
-· linha     T02 ITSA4 — ITSA4 retomou a MM100 pela 2ª sessão: R$ 14,06, acima da MM200 (tendência longa 
-· linha     T02 MRVE3 — MRVE3 retomou a MM100 pela 2ª sessão: R$ 5,92, ainda abaixo da MM200 (repique de
-· linha     T02 CURY3 — CURY3 retomou a MM50 pela 2ª sessão: R$ 29,50, ainda abaixo da MM200 (repique de
-· linha     T09 BBDC4 — BBDC4 +1,3% com volume 2,6x a mediana de 20 sessões, a R$ 16,04
-· linha     T09 SMAL11 — SMAL11 +1,6% com volume 2,9x a mediana de 20 sessões, a R$ 109,78
-· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) +3,2% na semana: 4.714 CNY/t (27/11)
-· (+129 notícias só manchete, em noticias.md)
+· pendente  C01 DI — A curva FECHOU: F28 -108 bps em 5 pregões · F28 6 pregões seguidos (-127 bps) · 
+· pendente  E03 MRVE3 — MRVE3 · Fato Relevante: MRVE3) ("Companhia"), informa que, tendo em vista o venc
+· pendente  C05 TESOURO — Pre 2029 FECHA 17 bps (PU +0,4%) (base 30/11)
+· pendente  C02 DI — Inclinação da curva DI: F30-F28 -45 bps em 5 pregões
+· pendente  C06 TESOURO — Inflação implícita: implícita 2029 cruzou 7,00% · implícita 2032 -104 bps na sem
+· linha     T03 NVDA — NVDA formou death cross: MM50 US$ 200,88 cruzou abaixo da MM200 US$ 202,26 pela 
+· linha     T03 INTC — INTC formou death cross: MM50 US$ 85,68 cruzou abaixo da MM200 US$ 87,77 pela 2ª
+· linha     T06 EQTL3 — EQTL3 +19% em 5 sessões a R$ 39,00: movimento de 2,9 desvios para a vol de 20 di
+· linha     T06 SMAL11 — SMAL11 +14% em 5 sessões a R$ 111,51: movimento de 2,6 desvios para a vol de 20 
+· linha     T09 BOTZ — BOTZ +3,1% com volume 2,5x a mediana de 20 sessões, a US$ 31,20
+· expirado  E05 BTC — BTC · ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin S
+· expirado  E05 JPM — JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $
+· expirado  E05 SMAL11 — SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e 
+· expirado  E05 JPM — JPM · JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settle
+· expirado  E05 GOOGL — GOOGL · GOOGL SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds Alphabet Investor
+· expirado  E05 CVX — CVX · Chevron: T-Bills Out-Yield This Dividend, And They Don't Need $90 Oil (NYS
+· expirado  E05 ITUB4 — ITUB4 · Itaú anuncia juros sobre capital próprio mensal de R$ 0,018182 por ação 
+· expirado  E05 ITUB4 — ITUB4 · Itaú divulga calendário de JCP para 2027; veja datas e valores por ação
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 3 de 5 séries (faltar
+· expirado  E05 BABA — BABA · INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial 
+· expirado  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 13,75
+· expirado  E05 NVDA — NVDA · Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Stre
+· expirado  E01 MRVL — MRVL: resultado sai na próxima sessão (01/12)
+· expirado  E05 JPM — JPM · Weekly Recap: JPMorgan downgrade and Moody’s positive outlook
+· expirado  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
+· expirado  E05 TSLA — TSLA · Tesla-SpaceX Merger Could Reportedly Cost $320B More — Why Starcloud CEO 
+· linha     T01 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) re
+· linha     T01 ITUB4 — ITUB4 retomou a média de 200 dias pela 2ª sessão: R$ 43,55 vs MM200 R$ 42,37 (+2
+· linha     T02 ITUB4 — ITUB4 retomou a MM100 pela 2ª sessão: R$ 43,55, acima da MM200 (tendência longa 
+· linha     T02 UGPA3 — UGPA3 perdeu a MM100 pela 2ª sessão: R$ 32,44, ainda acima da MM200 (tendência l
+· linha     T02 SMAL11 — SMAL11 retomou a MM100 pela 2ª sessão: R$ 111,51, ainda abaixo da MM200 (repique
+· linha     T02 DIRR3 — DIRR3 retomou a MM50 pela 2ª sessão: R$ 10,25, ainda abaixo da MM200 (repique de
+· linha     T09 QANT — QANT +1,7% com volume 4,8x a mediana de 20 sessões, a US$ 4,84
+· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) +3,0% na semana: 4.718 CNY/t (30/11)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,5688 (-6,1% em 5 sessões) (parcial, intradia)
+· (+146 notícias só manchete, em noticias.md)
 

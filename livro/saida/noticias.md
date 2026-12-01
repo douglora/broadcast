@@ -1,8 +1,22 @@
-NOTÍCIAS E FATOS · 30/11 18h05
+NOTÍCIAS E FATOS · 30/11 21h05
 
-Pernas: noticias ok 11 novas (18 consultas; descartadas: 434 veículo fora da lista, 35 sem ativo, 3 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 449 veículo fora da lista, 32 sem ativo, 6 teto) · cvm ok 1 novos de 5 (4 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[ATENÇÃO] E03 · MRVE3 · Fato Relevante: MRVE3) ("Companhia"), informa que, tendo em vista o vencimento das operações com derivativos realizadas no âmbito da aprovação divulgada no Fato Rele…
+CVM · entregue 30/11/2026 18:43
+Do documento:
+  – A autorização conferida pelo Conselho de Administração para a realização das novas  operações a serem celebradas pela Companhia tem vigência até   23 de maio de 2028.
+  – A Companhia tem em circulação, conforme o conceito da Resolução CVM nº 77/2022,  374.537.028 (Trezentos e setenta e quatro milhões, quinhentos e trinta e sete mil e vinte e oito)  ações ordinárias.
+  – Belo Horizonte,   30  de novembro de 2026.
+  – Indicar o prazo máximo para a liquidação das operações autorizadas  Todas as operações, inclusive o vencimento dos contratos derivativos, deverão ser liquidadas  no prazo máximo de 18 (dezoito) meses contado d
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595103
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: MRVE3
+Como falar: 'a MRV publicou fato relevante sobre MRVE3) ("Companhia"), informa que, tendo em vista o vencimento das op…'
+Fonte: CVM 30/11
+id: E03-MRVE3-1595103-2026-11-30 · status: pendente · íntegra disponível
 
 [INFO] E03 · ITUB4 · Aviso aos Acionistas: Outros avisos
 CVM · entregue 30/11/2026 08:30 · Outros avisos
@@ -23,7 +37,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/11 13h39
-id: E05-BTC-7149dd71a1-2026-11-30 · status: pendente
+id: E05-BTC-7149dd71a1-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · JPM · Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24
 TradingView (Reuters) · 30/11 08h00 · fonte única · licença: manchete
@@ -32,7 +46,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: JPM
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: 61st annual dividend increase and JPMorgan lifts target to $24; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/11 08h00
-id: E05-JPM-9a65a50cfc-2026-11-30 · status: pendente
+id: E05-JPM-9a65a50cfc-2026-11-30 · status: expirado
 
 [ATENÇÃO] E05 · SMAL11 · Dividendos de 12%: Ágora aposta em Copasa (CSMG3), Smart Fit (SMFT3) e mais três small caps para dezembro
 Money Times · 30/11 15h44 · fonte única · licença: integral
@@ -253,8 +267,19 @@ Fonte: Suno Noticias 29/11 10h00
 id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (125)
+## OUTRAS NOTÍCIAS (só manchete) (136)
 
+· PETR4 Transpetro estuda alternativas para escoar produção da Petrobras na Margem Equatorial (Valor Economico) https://valor.globo.com/empresas/noticia/2026/11/30/transpetro-estuda-alternativas-para-escoar-producao-da-petrobras-na-margem-equatorial.ghtml
+· NVDA Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:be5ce10bd094b:0-cracks-reportedly-appear-in-nvidia-chip-sales-as-unsold-servers-pile-up-and-rental-rates-drop/
+· PETR4 Neoenergia faz aporte em fundo de transição do BNDES e Petrobras (UOL Economia) https://capitalreset.uol.com.br/financas/neoenergia-faz-aporte-em-fundo-de-transicao-do-bndes-e-petrobras/
+· AXIA3 Isa Energia (ISAE4): Axia (AXIA3) volta a despachar ações e fatia cai para 6% (Money Times) https://www.moneytimes.com.br/isa-energia-isae4-axia-axia3-volta-a-despachar-acoes-e-fatia-cai-para-6/
+· USDBRL Ibovespa sobe 1% e fecha novembro como segundo melhor mês do ano; dólar avança (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-30112026/
+· USDBRL Dólar sobe 0,97% e fechou aos R$ 5,568; Ibovespa aumenta 1,01% (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-097-e-fechou-aos-r-5568-ibovespa-aumenta-101/
+· USDBRL Dólar e Ibovespa: o que esperar do mercado em dezembro de 2026 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dolar-e-ibovespa-vivem-montanha-russa-em-novembro-e-chegam-a-dezembro-a-espera-de-sinais-da-fazenda/
+· VALE3 Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas (Estadao) https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/
+· TSLA Tesla's Bitcoin holding loses 98% of last quarter's gain (Yahoo Finance) https://sg.finance.yahoo.com/news/teslas-bitcoin-holding-loses-98-205000891.html
+· TSLA Tesla's Robotaxi Bet: The Cash Hurdle Behind The Valuation (Rating Upgrade) (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4973224-teslas-robotaxi-bet-the-cash-hurdle-behind-the-valuation-rating-upgrade
+· ETH Ethereum Price Prediction: Thin Volumes Increase Odds of a Breakout Below $1.5K (Yahoo Finance) https://au.finance.yahoo.com/news/ethereum-price-prediction-thin-volumes-183945653.html
 · USDBRL Dólar termina novembro em R$ 5,56 e sobe 2,3% no mês; leilão do BC não deu alívio (Exame) https://exame.com/invest/mercados/dolar-termina-novembro-em-r-556-e-sobe-23-no-mes-leilao-do-bc-nao-deu-alivio/
 · BBAS3 O que explica a inadimplência recorde do agro no Banco do Brasil (UOL Economia) https://www.uol.com.br/flash/?c=6b0ddeadce07380e390b61f5
 · BTC Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe (CoinDesk) https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe
@@ -304,15 +329,4 @@ id: E05-BBDC4-d0db8fe636-2026-11-29 · status: linha
 · NVDA Could Export Controls Slow Nvidia? (Yahoo Finance) https://finance.yahoo.com/video/could-export-controls-slow-nvidia-161803414.html
 · BTC BlackRock Dumps $325 Million of Bitcoin on Coinbase (TradingView (Reuters)) https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGloaFJEVlJtcGItZ3FBNGtvMWVueWZFRHd2dVdZU2JSVzRGYmllNDZSc01Wb2F2Tl9QV01Uak1uZWhMbG9JNTNmbUhaUThsTm5SRHdqTlpJUnltQjlUMElPSTdpR0xKemZ3U0lGclBINUVoQnBHUHowRWxqUW9tcFpLa2VDNkcxU2ZBeUZKcVJtOF93b29hNHpFRkVtTU1aXzgtSDJVenVpN1FK?oc=5
 · PETR4 Petrobras (PETR4) vai para o banco de reservas do JP Morgan e Moody's mostra cartão amarelo; ações caem forte (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/petrobras-petr4-vai-para-o-banco-de-reservas-do-jp-morgan-e-moodys-mostra-cartao-amarelo-acoes-caem-forte-ccgg/
-· JPM JPMorgan International Value ETF Shs Unsponsored Brazilian Depositary Receipt Repr 0.1 Sh (TradingView (Reuters)) https://www.tradingview.com/symbols/BMFBOVESPA-JIVE39/financials-earnings/?earnings-period=FQ&revenues-period=FQ
-· BTC Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:cc173320d094b:0-hacking-group-whitearmor-demands-15-million-in-bitcoin-from-foxconn/
-· NVDA Nvidia Tightens Export Controls Ahead Of Huang's Congress Grilling (Barron's) https://www.barrons.com/news/nvidia-tightens-export-controls-ahead-of-huang-s-congress-grilling-731b6e22
-· NVDA Watch Could Export Controls Slow Nvidia? (Bloomberg) https://www.bloomberg.com/news/videos/2026-11-30/could-export-controls-slow-nvidia-video
-· NVDA Nvidia tightens chip controls with new hires and tracking requirements (TechCrunch) https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
-· VALE3 O que a Vale (VALE3) deve dizer ao mercado no Vale Day, nesta terça? (InfoMoney) https://www.infomoney.com.br/mercados/o-que-a-vale-vale3-deve-dizer-ao-mercado-no-vale-day-nesta-terca/
-· NVDA A Nvidia Blackwell Rack Turns Up in Shanghai as Collateral for a $14 Million Loan. Huang Faces Congress Next Week (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-blackwell-rack-turns-shanghai-160845351.html
-· LITE Applied Digital, Flex, Lumentum, Cipher Digital, and IREN shares are soaring, what you need to know (TradingView (Reuters)) https://www.tradingview.com/news/stockstory:90529040d094b:0-applied-digital-flex-lumentum-cipher-digital-and-iren-shares-are-soaring-what-you-need-to-know/
-· AMZN PwC to Establish New Intelligent Cloud Group with AWS Through Expanded Three-Year Collaboration (PR Newswire) https://www.prnewswire.com/news-releases/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration-302950864.html
-· PETR4 Ação da Petrobras (PETR4) chega a cair mais de 2% após rebaixamento do J.P. Morgan (Money Times) https://www.moneytimes.com.br/acao-da-petrobras-petr4-chega-a-cair-mais-de-2-apos-rebaixamento-do-j-p-morgan-ccgg/
-· ITUB4 Itaú BBA sobe a RD Saúde de prateleira com caixa forte e potencial das canetas emagrecedoras (NeoFeed) https://neofeed.com.br/negocios/itau-bba-sobe-a-rd-saude-de-prateleira-com-caixa-forte-e-potencial-das-canetas-emagrecedoras/
-· (+65 manchetes; lista completa em eventos/noticias.json)
+· (+76 manchetes; lista completa em eventos/noticias.json)
