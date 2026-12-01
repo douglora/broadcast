@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-24T00:52:02Z",
+ "gerado_em": "2026-12-01T03:52:41Z",
  "fonte": "https://www.kinea.com.br (PDF da Carta do Gestor, texto extraido com pypdf)",
  "desde": "2025-07",
  "cartas": [
@@ -614,84 +614,12 @@
    "titulo": "[p. 1] Março de 2026 | Carta do Gestor",
    "descoberta": "padrao",
    "baixado_em": "2026-09-24T00:27:44Z"
-  },
-  {
-   "arquivo": "kinea/cartas/Carta-do-Gestor-Sigma-2026-02.txt",
-   "url": "https://www.kinea.com.br/wp-content/uploads/2026/03/Carta-do-Gestor-Sigma-2026-02.pdf",
-   "fundo": "Sigma",
-   "familia": "multimercado",
-   "mes_ref": "2026-02",
-   "paginas": 27,
-   "chars": 45054,
-   "sha1_texto": "5698d3350c363b1f",
-   "titulo": "[p. 1] Fevereiro de 2026 | Carta do Gestor",
-   "descoberta": "padrao",
-   "baixado_em": "2026-09-24T00:27:46Z"
-  },
-  {
-   "arquivo": "kinea/cartas/Carta-do-Gestor-Prev-Sigma-2026-02.txt",
-   "url": "https://www.kinea.com.br/wp-content/uploads/2026/03/Carta-do-Gestor-Prev-Sigma-2026-02.pdf",
-   "fundo": "Prev Sigma",
-   "familia": "multimercado",
-   "mes_ref": "2026-02",
-   "paginas": 27,
-   "chars": 45155,
-   "sha1_texto": "0ea69583a5059655",
-   "titulo": "[p. 1] Fevereiro de 2026 | Carta do Gestor",
-   "descoberta": "padrao",
-   "baixado_em": "2026-09-24T00:27:49Z",
-   "imagens": [
-    {
-     "pagina": 7,
-     "arquivo": "kinea/imagens/cartas/Carta-do-Gestor-Prev-Sigma-2026-02-p07.jpg"
-    }
-   ]
-  },
-  {
-   "arquivo": "kinea/cartas/Carta-do-Gestor-Prev-Acoes-2026-02.txt",
-   "url": "https://www.kinea.com.br/wp-content/uploads/2026/03/Carta-do-Gestor-Prev-Acoes-2026-02.pdf",
-   "fundo": "Prev Acoes",
-   "familia": "acoes",
-   "mes_ref": "2026-02",
-   "paginas": 2,
-   "chars": 13304,
-   "sha1_texto": "0315b77d462661a0",
-   "titulo": "[p. 1] Não Corporativo",
-   "descoberta": "padrao",
-   "baixado_em": "2026-09-24T00:27:51Z",
-   "imagens": []
-  },
-  {
-   "arquivo": "kinea/cartas/Carta-do-Gestor-Atlas-II-Itau-Sub-III-2026-02.txt",
-   "url": "https://www.kinea.com.br/wp-content/uploads/2026/03/Carta-do-Gestor-Atlas-II-Itau-Sub-III-2026-02.pdf",
-   "fundo": "Atlas II Itau Sub III",
-   "familia": "multimercado",
-   "mes_ref": "2026-02",
-   "paginas": 27,
-   "chars": 45334,
-   "sha1_texto": "2e0e156fdeb3fc95",
-   "titulo": "[p. 1] Fevereiro de 2026 | Carta do Gestor",
-   "descoberta": "padrao",
-   "baixado_em": "2026-09-24T00:27:53Z"
-  },
-  {
-   "arquivo": "kinea/cartas/Carta-do-Gestor-Apolo-Itau-Sub-II-2026-02.txt",
-   "url": "https://www.kinea.com.br/wp-content/uploads/2026/03/Carta-do-Gestor-Apolo-Itau-Sub-II-2026-02.pdf",
-   "fundo": "Apolo Itau Sub II",
-   "familia": "multimercado",
-   "mes_ref": "2026-02",
-   "paginas": 27,
-   "chars": 46462,
-   "sha1_texto": "19cb8a4b06ba08de",
-   "titulo": "[p. 1] Fevereiro de 2026 | Carta do Gestor",
-   "descoberta": "padrao",
-   "baixado_em": "2026-09-24T00:27:56Z"
   }
  ],
  "metodos": {
-  "wp-json": 1299,
+  "wp-json": 1298,
   "categoria": 0,
-  "padrao": 45,
+  "padrao": 36,
   "informadas": 0
  },
  "log": []

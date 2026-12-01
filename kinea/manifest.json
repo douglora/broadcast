@@ -1,18 +1,17 @@
 {
- "gerado_em": "2026-11-24T00:47:39Z",
+ "gerado_em": "2026-12-01T03:47:44Z",
  "partes": {
   "cartas": {
-   "em": "2026-11-24T00:52:02Z",
+   "em": "2026-12-01T03:52:41Z",
    "resultado": {
-    "cartas": 47,
+    "cartas": 42,
     "metodos": {
-     "wp-json": 1299,
+     "wp-json": 1298,
      "categoria": 0,
-     "padrao": 45,
+     "padrao": 36,
      "informadas": 0
     },
     "meses": [
-     "2026-02",
      "2026-03",
      "2026-04",
      "2026-05",
@@ -25,7 +24,7 @@
    }
   },
   "documentos": {
-   "em": "2026-11-24T00:52:19Z",
+   "em": "2026-12-01T03:53:01Z",
    "resultado": {
     "pdfs": 18,
     "posts": 0,
@@ -33,11 +32,11 @@
    }
   },
   "videos": {
-   "em": "2026-11-24T00:53:15Z",
+   "em": "2026-12-01T03:53:59Z",
    "resultado": {
-    "videos": 35,
+    "videos": 36,
     "com_legenda": 1,
-    "erros": 34,
+    "erros": 35,
     "fora_do_tema": 0,
     "listagem": "yt-dlp"
    }
