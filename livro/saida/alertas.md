@@ -1,6 +1,6 @@
 ALERTAS · Manhã 08h30
 
-[CRÍTICO] CURVA · C04 IPCA+ 2040 rompe 7,00% real: 7,19% (-1 bps), base 01/12 / C04 IPCA+ 2050 rompe 7,00% real: 7,22% (+3 bps), base 01/12 / C05 IPCA+ 2050 PU -5,1% em 5 datas-base (base 01/12)
+(pendente de slot anterior) [CRÍTICO] CURVA · C04 IPCA+ 2040 rompe 7,00% real: 7,19% (-1 bps), base 01/12 / C04 IPCA+ 2050 rompe 7,00% real: 7,22% (+3 bps), base 01/12 / C05 IPCA+ 2050 PU -5,1% em 5 datas-base (base 01/12)
 PU R$ 1.856,58; cada 10 bps move ~1,3% do PU
 Desde 2010, 58% dos dias tiveram taxa maior neste título
 PU R$ 925,68; cada 10 bps move ~2,2% do PU
@@ -9,26 +9,12 @@ TD Pre 2029 13,68 (-4) · IPCA+ 2032 7,50 (+6) · IPCA+ 2040 7,19 (-1) · IPCA+ 
 Implícita 2029: 6,07% (-117 bps na semana) vs Focus IPCA 2029 4,00% (+207 bps)
 Implícita 2032: 6,21% (-80 bps na semana) vs Focus IPCA 2030 3,92% (+229 bps)
 Implícita 2031/32 (descasado): 6,08% (-102 bps na semana) vs Focus IPCA 2030 3,92% (+215 bps)
+PU R$ 4.037,58; cada 10 bps move ~0,2% do PU
+Desde 2010, 49% dos dias tiveram taxa maior neste título
 Por que importa: juro real acima de 6-7% é o argumento central do assessor brasileiro para renda fixa; cada 0,50 pp muda o discurso
 Como falar: 'o Tesouro IPCA+ passou a pagar 7,19% acima da inflação; é nível raro, não rotina'
 Fonte: Tesouro Transparente base 01/12; BCB Focus · Tesouro Transparente, base 01/12
-Push: [CRÍTICO] IPCA2040 IPCA+ 2040 rompe 7,00% real | IPCA2050 IPCA+ 2050 rompe 7,00% real | TESOURO IPCA+ 2050 PU -5,1% em 5 datas-base (base 01/12) +1 · detalhe na sessão
-ids: C04-IPCA2040-cima_7.0-2026-12-01, C04-IPCA2050-cima_7.0-2026-12-01, C05-TESOURO-fechou-2026-12-01, C06-TESOURO-implicita-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] S01 · coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
-O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
-Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
-Fonte: manifest do runner
-ids: S01-SISTEMA-intradia-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
-Bloomberg · 01/12 15h22 · fonte única · licença: manchete
-Link: https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: UST
-Como falar: 'saiu no Bloomberg: US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount; confirmar o número no texto antes de repassar'
-Fonte: Bloomberg 01/12 15h22
-ids: E05-UST-28f92cc631-2026-12-01
+ids: C04-IPCA2040-cima_7.0-2026-12-01, C04-IPCA2050-cima_7.0-2026-12-01, C05-TESOURO-fechou-2026-12-01, C06-TESOURO-implicita-2026-12-01, C04-IPCA2029-cima_7.0-2026-12-01
 
 (pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas
 Money Times · 01/12 16h30 · fonte única · licença: integral
@@ -46,14 +32,13 @@ Como falar: 'saiu no Money Times: Vale (VALE3): Custo menor salva guidance, mas 
 Fonte: Money Times 01/12 16h30
 ids: E05-VALE3-d02c6f8390-2026-12-01
 
-[ATENÇÃO] T03 · QTUM formou death cross: MM50 US$ 137,50 cruzou abaixo da MM200 US$ 138,17 pela 2ª sessão; preço US$ 127,45, -7,8% da MM200, +20% em 12m
+(pendente de slot anterior) [ATENÇÃO] T03 · QTUM formou death cross: MM50 US$ 137,50 cruzou abaixo da MM200 US$ 138,17 pela 2ª sessão; preço US$ 127,45, -7,8% da MM200, +20% em 12m
 Por que importa: a tendência primária virou baixista pelo critério que fundos quantitativos e a imprensa usam
 Como falar: 'não é previsão de queda; é o mercado dizendo que a tendência de 6 meses ficou abaixo da de 1 ano'
 Fonte: Yahoo Finance fech. 01/12
-Push: Manhã 08h30: 6 alertas de atenção — T03 QTUM, T10 COHR, M01 MACRO, E05 GOOGL, E05 MRVL, E05 SBSP3 · detalhe na sessão
 ids: T03-QTUM-death-2026-12-01
 
-[ATENÇÃO] T10 · COHR no máximo de força relativa em 63 sessões contra SOX: +33% vs -4,3% em 20 sessões (+39% relativo)
+(pendente de slot anterior) [ATENÇÃO] T10 · COHR no máximo de força relativa em 63 sessões contra SOX: +33% vs -4,3% em 20 sessões (+39% relativo)
 Benchmark: PHLX Semiconductor
 1m +26% · 6m -38% · YTD +44%
 Por que importa: descolar do benchmark é o que separa história própria de movimento de mercado; no máximo relativo, o papel lidera o grupo
@@ -61,15 +46,15 @@ Como falar: 'o papel está andando mais que o SOX; a pergunta é o que justifica
 Fonte: Yahoo Finance fech. 01/12
 ids: T10-COHR-máximo-2026-12-01
 
-[ATENÇÃO] M01 · Agenda: PIB do Brasil 3T26 (IBGE) hoje às 09:00 (02/12)
-O que está no preço: F28 13,64% · F35 14,18% · Focus IPCA 2027 5,19%
+(pendente de slot anterior) [ATENÇÃO] M01 · Agenda: PIB do Brasil 3T26 (IBGE) hoje às 09:00 (02/12)
+O que está no preço: F28 13,64% · F35 14,18% · implícita 2029 5,94% · Focus IPCA 2027 5,19%
 Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
 Ativos: DI · Tesouro · USD/BRL
 Como falar: 'PIB do Brasil 3T26 sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
 Fonte: config/calendario.yaml
 ids: M01-MACRO-D0_0212-2026-12-02
 
-[ATENÇÃO] E05 · GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
+(pendente de slot anterior) [ATENÇÃO] E05 · GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
 TradingView (Reuters) · 02/12 05h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:2cdbf8cc19a79:0-key-facts-alphabet-2026-capex-200b-jefferies-buy-tpu-sales-grow/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -78,7 +63,7 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Alphabet 2026 capex >$200
 Fonte: TradingView (Reuters) 02/12 05h00
 ids: E05-GOOGL-a9df055c06-2026-12-02
 
-[ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
+(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
 Yahoo Finance · 01/12 23h07 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – - Murphy said that by fiscal 2031, the combined company could generate about $115 billion in revenue, including around $11 billion in revenue synergies.
@@ -94,7 +79,7 @@ Como falar: 'saiu no Yahoo Finance: Marvell CEO Calls ‘Scale-Up And Scale-In�
 Fonte: Yahoo Finance 01/12 23h07
 ids: E05-MRVL-2885592c3a-2026-12-02
 
-[ATENÇÃO] E05 · SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidades da região
+(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidades da região
 g1 · 01/12 20h02 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidades da região     Aguaí, Águas da Prata, Divinolândia, Dourado, Itobi, Mococa, São João da Boa Vista e Tapiratiba são as cidades afetadas.
@@ -105,39 +90,75 @@ Como falar: 'saiu no g1: Tarifa da Sabesp terá aumento de 6,2% a partir de jane
 Fonte: g1 01/12 20h02
 ids: E05-SBSP3-97dc3c4215-2026-12-01
 
-Info (só linha no Fechamento):
-· T01 META retomou a média de 200 dias pela 2ª sessão: US$ 647,97 vs MM200 US$ 626,64 (+3,4%)
-· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E03 SAPR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 BTC · Bitcoin ETF outflow streak nears record as holders face 25% losses
-· E05 VALE3 · Vale levará produção de cobre a 1 milhão de toneladas até 2040
-· E05 SBSP3 · Subsídio de R$ 4 bi limita alta de tarifas da Sabesp
-· E05 SBSP3 · Sabesp terá R$ 4 bi por reajuste menor
-· E05 MRVL · MRVL Stock Slumps 8% Overnight Despite Strong Earnings: Morningstar Says The AI Bull Case For Marvell Is Far From Over
-· E05 UST · U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook
-· E05 BTC · Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead
-· E05 BTC · Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next.
-· E05 BTC · Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments
-· E05 VALE3 · Com o minério de ferro em baixa, Vale traça plano para aumentar produção de cobre e níquel
-· E05 USDBRL · Ações oscilam enquanto o dólar sobe diante das expectativas de uma postura mais restritiva do Fed
-· E05 PLTR · Palantir's U.S. Commercial Revenue Overtakes U.S. Government Revenue (NASDAQ:PLTR)
-· E05 INTC · Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs
-· E05 NVDA · BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound
-· E05 BTC · Glassnode Highlights 4 Bitcoin Bottom Signals After a Shallow Drop: Is This Capitulation?
-· E05 MRVL · Earnings call transcript: Marvell beats Q3 2026 estimates but shares fall after hours
-· E05 MRVL · Watch Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell
-· E05 MRVL · Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ)
-· E05 MRVL · Marvell beats Q3 estimates, Q4 revenue outlook tops consensus
-· E05 MRVL · MRVL: Record revenue and accelerating AI demand drive a higher outlook; Lumentum deal targets >$35 FY2031 EPS
-· E05 ITUB4 · Carteira de dezembro: Itaú BBA troca Petrobras por rival que pode estrear nos dividendos em 2026
-· E05 VALE3 · Vale espera investir US$ 1,2 bilhão em crescimento no ano que vem
+[ATENÇÃO] E05 · NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100
+Yahoo Finance · 02/12 06h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The pan-European STOXX 600 rose 0.1% in early trading after closing Tuesday at 648.76 points, its highest level in nearly two weeks.
+  – Germany's DAX, London's FTSE 100 and Spain's IBEX 35 also advanced by 0.1% each.
+  – Easing Eurozone Inflation Supports European Equities Tuesday's gains followed weaker-than-expected eurozone inflation figures, which showed annual headline inflation slowing to 3.7% in November from 4% in October.
+  – Core inflation also declined to 2.4%.
+  – Following the releases, money markets increased their expectations of a potential 50-basis-point interest rate rise later this month.
+Link: https://uk.finance.yahoo.com/news/european-stocks-trade-near-two-095334722.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interes…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 06h53
+Push: Manhã 08h30: 3 alertas de atenção — E05 NVDA, E05 KO, E05 MRVL · detalhe na sessão
+ids: E05-NVDA-bc547acb4f-2026-12-02
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-MRVL-47bdeed1b9-2026-12-01 (teto de noticias), E05-MRVL-0537a48ad4-2026-12-01 (teto de noticias), E05-MRVL-179404b862-2026-12-01 (teto de noticias), E05-MRVL-84331eeef0-2026-12-01 (teto de noticias), E05-MRVL-c6301d3d0b-2026-12-01 (teto de noticias), E05-ITUB4-3563090109-2026-12-01 (teto de noticias), E05-VALE3-a3940d20e5-2026-12-01 (teto de noticias)
+[ATENÇÃO] E05 · KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou…
+Yahoo Finance · 02/12 05h25 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Despite the stock's year-to-date rally of nearly 40% reducing its forward-looking dividend yield to a modest 2.2%, Coca-Cola (NYSE:KO) remains one of the market's top dividend-paying prospects.
+  – Its 64 consecutive years of annual dividend increases speak volumes about the business's resiliency.
+  – But how much of this beverage name would you need to own to collect, say, $1,000 in annual dividend income?
+  – Just a bit over $45,450 would do the trick.
+  – That's 480 shares, at today's price.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+Link: https://finance.yahoo.com/markets/stocks/articles/too-buy-coca-cola-dec-082502639.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collec…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 05h25
+ids: E05-KO-849d15fd4f-2026-12-02
+
+[ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
+TradingView (Reuters) · 01/12 23h07 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/stocktwits:4dfb7ce68094b:0-marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11b-in-additional-sales-by-2031/?mobileapp_new=true
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 01/12 23h07
+ids: E05-MRVL-66194a6802-2026-12-02
+
+Info (só linha no Fechamento):
+· E05 USDBRL · Preço do ouro sobe com recuo do dólar, mas juros do Fed limitam
+· E05 VALE3 · Aclara contrata executivo ex-CSN e Vale como CEO no Brasil
+· E05 VALE3 · Wells Fargo reduz preço-alvo da Vale para US$ 11 por fraqueza no minério de ferro
+· E05 UST · Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects
+· E05 USDBRL · BC faz hoje leilões de linha de até US$ 2 bi após dólar fechar a R$ 5,5865
+· E05 UST · Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases
+· E05 USDBRL · Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)
+· E05 NVDA · US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street
+· E05 NVDA · Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus
+· E05 BTC · Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish
+· E05 UST · 10-year Treasury yield holds above 5% as traders look ahead to jobs data
+· E05 USDBRL · Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)
+· E05 VALE3 · Vale Day: quais perguntas que a empresa respondeu sobre seus próximos anos?
+· E05 PLTR · Palantir Technologies Inc. (PLTR) Stock Price, News, Quote & History
+· E05 BTC · Bitcoin treasury stocks: bargains and risks after MSCI removal
+· E05 MRVL · Marvell beats Q3 estimates, Q4 revenue outlook tops consensus By Investing.com
+
+Suprimidos pelo teto (viram linha do Fechamento): E05-MRVL-1b6346ef83-2026-12-01 (teto de noticias)
 
 Alertas do dia (todos, com status):
+· pendente  C04 IPCA2029 — IPCA+ 2029 rompe 7,00% real: 7,23% (+2 bps), base 01/12
 · pendente  C04 IPCA2040 — IPCA+ 2040 rompe 7,00% real: 7,19% (-1 bps), base 01/12
 · pendente  C04 IPCA2050 — IPCA+ 2050 rompe 7,00% real: 7,22% (+3 bps), base 01/12
 · pendente  C05 TESOURO — IPCA+ 2050 PU -5,1% em 5 datas-base (base 01/12)
+· pendente  E05 NVDA — NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scru
+· pendente  E05 KO — KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Ca
+· pendente  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
 · pendente  C06 TESOURO — Inflação implícita: implícita 2029 -117 bps na semana · implícita 2032 -80 bps n
 · pendente  T03 QTUM — QTUM formou death cross: MM50 US$ 137,50 cruzou abaixo da MM200 US$ 138,17 pela 
 · pendente  T10 COHR — COHR no máximo de força relativa em 63 sessões contra SOX: +33% vs -4,3% em 20 s
@@ -145,7 +166,7 @@ Alertas do dia (todos, com status):
 · pendente  E05 GOOGL — GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
 · pendente  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
 · pendente  E05 SBSP3 — SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidade
-· pendente  E05 VALE3 — VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepc
+· expirado  E05 VALE3 — VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepc
 · expirado  E05 UST — UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
 · expirado  E05 SBSP3 — SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
 · expirado  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
@@ -172,4 +193,4 @@ Alertas do dia (todos, com status):
 · linha     F03 BRENT — Brent sobe a US$ 94,79 (+4,8% no dia)
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,5585 (-5,9% em 5 sessões) (parcial, intradia)
 · linha     F06 BTC — BTC sobe a US$ 60.716 (cruzou US$ 60.000) (parcial, intradia)
-· (+185 notícias só manchete, em noticias.md)
+· (+201 notícias só manchete, em noticias.md)

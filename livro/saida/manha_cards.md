@@ -1,12 +1,4 @@
-## Manhã do livro · qua 02/12 · 06h02 BRT
-
----
-
-### Correção do que já foi enviado
-
-- **CORREÇÃO tabela · BRENT 30/11: saiu +0,2% a 95,66; o certo é -0,4% a 90,44 (sinal invertido)**
-
-*O número entregue saiu de barra errada do Yahoo (contrato misturado, pregão faltando ou barra parcial); o certo vem da série já corrigida.*
+## Manhã do livro · qua 02/12 · 08h20 BRT
 
 ---
 
@@ -14,7 +6,12 @@
 
 ---
 
-### Alertas do dia · 8 (3 críticos)
+### Alertas do dia · 9 (4 críticos)
+
+> **CRÍTICO · C04 · IPCA2029** — IPCA+ 2029 rompe 7,00% real: 7,23% (+2 bps), base 01/12
+> PU R$ 4.037,58; cada 10 bps move ~0,2% do PU
+> Desde 2010, 49% dos dias tiveram taxa maior neste título
+> *Por que importa:* juro real acima de 6-7% é o argumento central do assessor brasileiro para renda fixa; cada 0,50 pp muda o discurso
 
 > **CRÍTICO · C04 · IPCA2040** — IPCA+ 2040 rompe 7,00% real: 7,19% (-1 bps), base 01/12
 > PU R$ 1.856,58; cada 10 bps move ~1,3% do PU
@@ -55,7 +52,7 @@
 | **AMD** | +8,4% | descolou do setor (semicondutores (eua) +5,8% (mediana), SOX +4,7%; 2,6 p.p. da mediana); notícia a conferir (Yahoo Finance): AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 Thi | notícia (conferir) |
 | **PLTR** | +7,2% | notícia a conferir (TradingView (Reuters)): Palantir Gets Two Wall Street Buy Calls: Bernstein Sees $100B AI Opportunity, Stifel Bets | notícia (conferir) |
 | **GFS** | +6,2% | andou com o setor: semicondutores (eua) +5,8% (mediana), SOX +4,7% | setorial |
-| **MRVL** | +6,0% | andou com o setor: semicondutores (eua) +5,8% (mediana), SOX +4,7%; notícia a conferir (Investing.com): Earnings call transcript: Marvell beats Q3 2026 estimates but shares fall after hours | setorial |
+| **MRVL** | +6,0% | andou com o setor: semicondutores (eua) +5,8% (mediana), SOX +4,7%; notícia a conferir (Investing.com): Marvell beats Q3 estimates, Q4 revenue outlook tops consensus By Investing.com | setorial |
 | **MU** | +6,0% | andou com o setor: semicondutores (eua) +5,8% (mediana), SOX +4,7% | setorial |
 | **INTC** | +5,6% | andou com o setor: semicondutores (eua) +5,8% (mediana), SOX +4,7%; notícia a conferir (Seeking Alpha): Intel: PCs Aren't Everything (NASDAQ:INTC) | setorial |
 | **MRVE3** | -5,5% | descolou do setor (construtoras de baixa renda -3,1% (mediana), DI F30 +9 bps; -2,4 p.p. da mediana); investigar antes de comentar | sem causa no dado |
@@ -199,8 +196,8 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | **ITSA4** Itausa PN | 13,95 | **-3,3** | +8,1 | +12 | +5,9 | +9,7 | +28 | +23 | +173 |
 | **BBAS3** Banco do Brasil ON | 17,15 | **+2,8** | +21 | +4,1 | -19 | -13 | -21 | -20 | +52 |
 | **SBSP3** Sabesp ON | 29,63 | **-1,8** | +6,3 | +23 | +21 | +10 | +15 | +15 | +377 |
-| **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **RARA11** Investo Terras Raras e Metais Estrategicos _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
+| **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice | 108,02 | **-2,8** | +10 | +17 | +0,3 | -3,3 | -6,9 | -3,9 | -3,4 |
+| **RARA11** Investo Terras Raras e Metais Estrategicos | 11,96 | **+4,9** | +3,9 | -1,8 | -32 | - | - | - | - |
 | **DIRR3** Direcional Engenharia ON | 10,01 | **-1,6** | +11 | +24 | -9,8 | -25 | -40 | -29 | +289 |
 | **MRVE3** MRV ON | 5,50 | **-5,5** | +27 | +36 | -0,7 | -7,3 | -41 | -29 | -52 |
 | **CURY3** Cury Construtora e Incorporadora ON | 28,29 | **-2,0** | +12 | +12 | -10 | -5,8 | -15 | -5,6 | +548 |
@@ -248,16 +245,16 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Tesouro Direto · base 01/12 | taxa | Δ 30/11→01/12 |
 |---|---:|---:|
-| Pre 2029 | 13,68% | -4 bps |
-| Pre 2031 | 13,97% | +10 bps |
-| Pre 2032 | 14,18% | +9 bps |
-| IPCA+ 2029 | 7,21% | +29 bps |
-| IPCA+ 2032 | 7,50% | +6 bps |
-| IPCA+ 2035 | 7,44% | +22 bps |
-| IPCA+ 2040 | 7,19% | -1 bps |
-| IPCA+ 2050 | 7,22% | +3 bps |
+| Pre 2029 | 13,60% | -12 bps |
+| Pre 2031 | 13,97% | 0 bps |
+| Pre 2032 | 14,10% | +1 bps |
+| IPCA+ 2029 | 7,23% | +2 bps |
+| IPCA+ 2032 | 7,51% | +7 bps |
+| IPCA+ 2035 | 7,47% | +3 bps |
+| IPCA+ 2040 | 7,21% | +1 bps |
+| IPCA+ 2050 | 7,23% | +4 bps |
 
-Inflação implícita 2029 6,03% · 2032 6,21% · 2031/32 (descasado) 6,02% · Focus IPCA 2027 5,19%
+Inflação implícita 2029 5,94% · 2032 6,13% · 2031/32 (descasado) 6,01% · Focus IPCA 2027 5,19%
 
 | Treasury (EUA) · CMT 30/11 | taxa | Δ dia |
 |---|---:|---:|
@@ -271,8 +268,14 @@ Inflação implícita 2029 6,03% · 2032 6,21% · 2031/32 (descasado) 6,02% · F
 
 ---
 
-### Notícias e fatos · 24
+### Notícias e fatos · 27
 
+- **NVDA** European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100 (Yahoo Finance · 02/12) [abrir a fonte](https://uk.finance.yahoo.com/news/european-stocks-trade-near-two-095334722.html)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
+- **KO** It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou… (Yahoo Finance · 02/12) [abrir a fonte](https://finance.yahoo.com/markets/stocks/articles/too-buy-coca-cola-dec-082502639.html)
+  *Por que importa:* provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+- **MRVL** Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031 (TradingView (Reuters) · 02/12) [abrir a fonte](https://www.tradingview.com/news/stocktwits:4dfb7ce68094b:0-marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11b-in-additional-sales-by-2031/?mobileapp_new=true)
+  *Por que importa:* aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
 - **MACRO** Agenda: PIB do Brasil 3T26 (IBGE) hoje às 09:00 (02/12) (agenda · 02/12)
   *Por que importa:* evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
 - **GOOGL** Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow (TradingView (Reuters) · 02/12) [abrir a fonte](https://www.tradingview.com/news/tradingview:2cdbf8cc19a79:0-key-facts-alphabet-2026-capex-200b-jefferies-buy-tpu-sales-grow/)
@@ -344,11 +347,11 @@ Inflação implícita 2029 6,03% · 2032 6,21% · 2031/32 (descasado) 6,02% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 06h02 · DI ajuste 01/12 · Tesouro base 01/12 · UST CMT 30/11 · PTAX 01/12
-**Lacunas:** SMAL11: barra de 01/12 não bate com a cotação do Yahoo às 18:17 (108,44 contra 108,02, -0.39%); variação do dia a confirmar; RARA11: barra de 01/12 não bate com a cotação do Yahoo às 18:15 (11,9000 contra 11,9600, +0.50%); variação do dia a confirmar.
+**Relógios:** Yahoo 08h20 · DI ajuste 01/12 · Tesouro base 01/12 · UST CMT 30/11 · PTAX 01/12
+**Lacunas:** nenhuma perna falhou.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
 Minério: proxy Dalian 654 CNY/t (2026-12-02).
 Celulose: proxy SHFE SP (fibra longa) 4.772 CNY/t; BHKP sem série diária.
-**Fontes:** Yahoo Finance · B3 Boletim Diário · site do Tesouro Direto · Treasury.gov CMT · BCB.
+**Fontes:** Yahoo Finance · B3 Boletim Diário · Tesouro Transparente · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*

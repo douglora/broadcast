@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 02/12 06h02
+NOTÍCIAS E FATOS · 02/12 08h20
 
-Pernas: noticias ok 25 novas (18 consultas; descartadas: 395 veículo fora da lista, 25 sem ativo, 67 teto) · cvm ok 2 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 387 veículo fora da lista, 25 sem ativo, 11 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
@@ -125,7 +125,56 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (27)
+## NOTÍCIAS COM MATERIALIDADE (31)
+
+[ATENÇÃO] E05 · NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100
+Yahoo Finance · 02/12 06h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The pan-European STOXX 600 rose 0.1% in early trading after closing Tuesday at 648.76 points, its highest level in nearly two weeks.
+  – Germany's DAX, London's FTSE 100 and Spain's IBEX 35 also advanced by 0.1% each.
+  – Easing Eurozone Inflation Supports European Equities Tuesday's gains followed weaker-than-expected eurozone inflation figures, which showed annual headline inflation slowing to 3.7% in November from 4% in October.
+  – Core inflation also declined to 2.4%.
+  – Following the releases, money markets increased their expectations of a potential 50-basis-point interest rate rise later this month.
+Link: https://uk.finance.yahoo.com/news/european-stocks-trade-near-two-095334722.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interes…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 06h53
+id: E05-NVDA-bc547acb4f-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou…
+Yahoo Finance · 02/12 05h25 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Despite the stock's year-to-date rally of nearly 40% reducing its forward-looking dividend yield to a modest 2.2%, Coca-Cola (NYSE:KO) remains one of the market's top dividend-paying prospects.
+  – Its 64 consecutive years of annual dividend increases speak volumes about the business's resiliency.
+  – But how much of this beverage name would you need to own to collect, say, $1,000 in annual dividend income?
+  – Just a bit over $45,450 would do the trick.
+  – That's 480 shares, at today's price.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+Link: https://finance.yahoo.com/markets/stocks/articles/too-buy-coca-cola-dec-082502639.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collec…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 05h25
+id: E05-KO-849d15fd4f-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
+TradingView (Reuters) · 01/12 23h07 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/stocktwits:4dfb7ce68094b:0-marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11b-in-additional-sales-by-2031/?mobileapp_new=true
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 01/12 23h07
+id: E05-MRVL-66194a6802-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell beats Q3 estimates, Q4 revenue outlook tops consensus By Investing.com
+Investing.com · 01/12 18h16 · fonte única · licença: manchete
+Link: https://uk.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5012013
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no Investing.com: Marvell beats Q3 estimates, Q4 revenue outlook tops consensus By Investing.com; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 01/12 18h16
+id: E05-MRVL-1b6346ef83-2026-12-01 · status: linha
 
 [ATENÇÃO] E05 · GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
 TradingView (Reuters) · 02/12 05h00 · fonte única · licença: manchete
@@ -247,7 +296,7 @@ Por que importa: evento operacional afeta producao e custo no trimestre corrente
 Ativos: VALE3
 Como falar: 'saiu no Money Times: Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 01/12 16h30
-id: E05-VALE3-d02c6f8390-2026-12-01 · status: pendente · íntegra disponível
+id: E05-VALE3-d02c6f8390-2026-12-01 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
 Bloomberg · 01/12 15h22 · fonte única · licença: manchete
@@ -472,8 +521,23 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (168)
+## OUTRAS NOTÍCIAS (só manchete) (183)
 
+· USDBRL Preço do ouro sobe com recuo do dólar, mas juros do Fed limitam (ADVFN) https://br.advfn.com/jornal/2026/12/preco-ouro-sobe-recuo-dolar-juros-fed-limitam
+· VALE3 Aclara contrata executivo ex-CSN e Vale como CEO no Brasil (CNN Brasil) https://www.cnnbrasil.com.br/infra/aclara-contrata-executivo-ex-csn-e-vale-como-ceo-no-brasil/
+· VALE3 Wells Fargo reduz preço-alvo da Vale para US$ 11 por fraqueza no minério de ferro (Investing.com) https://br.investing.com/news/analyst-ratings/wells-fargo-reduz-precoalvo-da-vale-para-us-11-por-fraqueza-no-minerio-de-ferro-93CH-2142557
+· UST Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b
+· USDBRL BC faz hoje leilões de linha de até US$ 2 bi após dólar fechar a R$ 5,5865 (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/02/bc-anuncia-leiloes-de-linha-de-ate-us-2-bi-apos-dolar-fechar-a-r-55865.ghtm
+· UST Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases (Yahoo Finance) https://uk.finance.yahoo.com/news/gold-recovers-early-losses-markets-101843304.html
+· USDBRL Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2) (Money Times) https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/
+· NVDA US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/us-futures-fall-markets-assess-101018137.html
+· NVDA Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-futures-turn-mixed-ai-100111831.html
+· BTC Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZEQ4TkNHcHFMMDFTTlZ2bjZNLXdUWlVzQm9EMEJ0RUU5TDV3NlUwX2VhRTFaR1lQcjk4RERGTTdTdDEzY05EN1hTMWo1ZVhLd0NzdnpQM1lfMUFkQTBuQldIX0NfSTNjUm90QXZNRUkxd2R3RXZSZ3RtUzZ5TlItZWpyeHFFeWNrMVhHbUh3dGdCa2lzd0RYTTR4WWJ2Z1NfalZ5NnBmUWMzbWFUdG92WFB5aU4tc0puQnZWQTZKOXBpOVNCVkR6SnVUeFlFT3hwblRibEdubWwxLTlScGpsUFZudFp0MmpGYXhPWmY4SVcyZ1RZWWc?oc=5
+· UST 10-year Treasury yield holds above 5% as traders look ahead to jobs data (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE56a1JiSl91aktoS2c5c1ZhQzhPZnJOLVR2b1hzeVdzMUs3Z3B3bUlLbk4tTnFCMzhzZ1BmV09IcWJqTkZVWHByZTBLRjdOMHlYOXlwNl9PWmMwQVB2UmxnWWU4b295X0d3TDlyb2FqVdIBdEFVX3lxTE93OFl4SG9HX1VWWEdVejg0Tk9FaWZ1azU5WFpsX2dfR211ZjdaLWo0V2ZySzlmWnJCNkxLTzlHTGpqbEdrSmJkZ08wT2NSYmR4QTl5b2l5b1I4UWV0cmNDUTlaZDEtd0dQZ1dCM2dOZ1NZUVJQ?oc=5
+· USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2) (Money Times) https://news.google.com/rss/articles/CBMisgFBVV95cUxOWXRGcEYzdkl5bU5OcGI1RDNaX0NraThMYUxMMk5NQjEzOExlVXlSZUFXaTZxTEJOb3ZvWVJuaTBWbXBFWXRRMEhGekhsUWFONE9zOVZkSDRQMWdRMXpsRXNHanFHa0prN2ltNUhTQXkwaV9wQmVqS2dNNWFPNXEtTTZ4WnFXVzNLZDdMRWhJOV9iMlFQQy1PMzNUcHJiQkpSLUJZZ3FIcTNIOTZhT2NZQXZ3?oc=5
+· VALE3 Vale Day: quais perguntas que a empresa respondeu sobre seus próximos anos? (InfoMoney) https://news.google.com/rss/articles/CBMisgFBVV95cUxPT3VXa0l0WFBUT0xLaTEtOGc5dEU5SEZuZ3NmNDhsY0NHTUdXdnoxOTl0ekgtQWlCeFhzYWtGYkFPbGJTcFBlZkdYd2R0UzJyeWo3NjhMQ0FnZmlxZ0FLbTR6Y1p1WXBTcmtINzhhWmpRbFNDMUI2Z3BXZndmX3RkbEJTUkpLVkFUWmlLVm9xT1ppcHY0RTNsX2I1TXhVNDFhbEFhc3ZSM1VHZ21FUWJTZlN30gG3AUFVX3lxTE51QVlPQ3EySEo2WnVJQ0ZSVm5wenNNYTc3VDR2VTNua2k4c1JBMXAtMlpDU3NSc0xpWDNXNldJbnpCd2tFOVhHYnc0UDlaVEhtdDBJSllSUlJwV2tya2JnOHhGSm5pTFg0UUQ1Um1hWVZmZlg1azR2a05aV0tlU1ExTDlJRGkwNXJ0YWNyR3EyUE80RkNsaEQ2UmxnZ3U2UE1nOG1ET1BhWVF5MzdhWXBja3FXSTBiQQ?oc=5
+· PLTR Palantir Technologies Inc. (PLTR) Stock Price, News, Quote & History (Yahoo Finance) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tS1BCeDc3NzRoYzdyWWFJU29fU09PYmN2MGFmS2hXMktYNFdtNFJUMWtxT0duOVpXU2QyTVRjcFptbGwtU04tVWlJbkFncURiaHc?oc=5
+· BTC Bitcoin treasury stocks: bargains and risks after MSCI removal (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxOd04zdWRNbTB6NmxlUGN0SXVhM1dyQzlDQjZNeFhfR193bUV3eFd5RDB2MHdZWF9lSHE4LWtWdXJCb3dGd1R4WThYTHQ5TWVyOWRKME1yV0JPLVFPekRvYlJ1cUNLRmdfeG1HRFFwclVFMGtUQVhTNzNibjM2dXRuSU84b1d1VVIzR1lEQWJFOTluVGFkakluN0tjQXpyMGtDcmhWYzNR?oc=5
 · BTC Bitcoin ETF outflow streak nears record as holders face 25% losses (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:9be2c23f7094b:0-bitcoin-etf-outflow-streak-nears-record-as-holders-face-25-losses/
 · VALE3 Vale levará produção de cobre a 1 milhão de toneladas até 2040 (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/02/vale-levara-producao-de-cobre-a-1-milhao-de-toneladas-ate-2040.ghtml
 · SBSP3 Subsídio de R$ 4 bi limita alta de tarifas da Sabesp (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/02/subsidio-de-r-4-bi-limita-alta-de-tarifas-da-sabesp.ghtml
@@ -519,19 +583,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · VALE3 Vale trims iron ore outlook as copper ambitions grow (Mining.com) https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/
 · VALE3 Metais básicos devem representar quase metade da geração de caixa da Vale (Bloomberg Linea) https://www.bloomberglinea.com.br/negocios/metais-basicos-devem-representar-quase-metade-da-geracao-de-caixa-da-vale/
 · BTC Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/wintermute-warns-bitcoin-could-drop-171900154.html
-· MRVL Marvell, Salesforce Face Major AI Earnings Tests This Week (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:01f68716f094b:0-marvell-salesforce-face-major-ai-earnings-tests-this-week/
-· DIRR3 Teto maior e juros por renda: as mudanças que a Direcional espera no Minha Casa Minha Vida (Exame) https://exame.com/mercado-imobiliario/teto-maior-e-juros-por-renda-as-mudancas-que-a-direcional-espera-no-minha-casa-minha-vida/
-· BRENT Dólar sobe após dados, enquanto os preços do petróleo saltam (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47C1RM:0/
-· NVDA Nvidia CEO Jensen Huang Arrives on Capitol Hill for Day One of Testimony (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-01/bloomberg-surveillance-12-1-2026-video?srnd=phx-markets
-· MRVL Marvell Earnings Preview: Can Strong AI Demand Offset a 26% Stock Decline? (Investing.com) https://www.investing.com/analysis/marvell-earnings-preview-can-strong-ai-demand-offset-a-26-stock-decline-200692638
-· BBAS3 Banco do Brasil (BBAS3) dispara 4% e ex-presidente volta ao radar; entenda (Suno Noticias) https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanhlRXFKUEZ3VWpyN2VaZFR3dmRPR2VwRWt2dXJhZXdqOEJ0YzZtTlJxRzFHbzc3U1RxMUtaNWFXYTNIYkZ6eHItRThpMm51alJpTW12ZUtDQURjLUVXRlNvX0hpSHdqWGtJaUUyaE1FaklYd1ZLdzhPaGE0N0R4VXBHNXRVU09ma09j0gGQAUFVX3lxTFBJQ0k5RjJRVVZRQ2VKaF81R21WTTRnOEN6U2I1WFVpejk2ODFKcmc4VGU1c2ZxazlzUlJFX0hNWm5XczgxWWtYNkFYNDNSLUl2cmNVWm1rOVRMZFpJdnlWWmtDdUw5OGZBT2g5TlNsTGZuRVJBcy0zekNSU0owejZUU29wSkdndTNMcGVxRFUzXw?oc=5
-· ITUB4 Todos aqui defendem programas sociais, não há qualquer dúvida em relação a isso, diz CEO do Itaú (Valor Economico) https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd1BzUFpCd2JPLWVJeV9mYWpENlNOOE9aVHd3c240VExCSnZaNWZ6bFcwNWFlWHA1cG56LURlbXFDRXYyVC1iWjNkZFl5enk0cHBFX2JoQ2RDdDdxUDVMNE1sNG5QSnlNYzZtRWZMSzEzbWxpTlRZdzlMQmxVVW9SRXl1VHZ6Q0twUHpibWlnOTlSVjljN3VfS0VqSkxyUHdxbDB1ZWd3MHVEZXJ5cEFBOTFRd0ZKRjZDeU9wcDAtcE81R0FucWpEcVZZM0p0eU9KV3ZJTGhsR01iR19ZVXJ4MTBsYUdkbmfSAfYBQVVfeXFMTkg5TmExUWJ0VUQ5b25aVTdqWEFSUFEtUlQxbVBXaTRKWUlPN0t5Q2VyWW9FcVVHdUFlQmFTNDlHTVg2TGVKTE5jMk5mYkRIMTJzeXlLMDF1T04xU2hINEVwa3pFRmtmdGRWemI4TmlwUDVLdUtPWGZHdDBLdXMwbjU0NlpRS2ZlX1NKSDlkbGozcjlKWVVHcG1SM1VnelppaUdhU0RreVgtV2d6NXdfTmwxUTZvRkNmT0NKdFFKX3ZHRzRaX21UdlBWSkNlS3hKdm9WMk0tSFZXOHBEb0cyMDBLaFZEai1pSjFQN0xpUWxKYmVXYVhn?oc=5
-· PETR4 Petrobras eleva produção da Revap em 7,5%, com foco no aumento de diesel e QAV (UOL Economia) https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2RfenBqcWlSdm5oSnZsdmpma0RSeDR1cHh0Rmo2eHZyTGowS3FBQ0d4cWI5cmctQkt6RVpDZ1kxUVdKX08tSVNnZkZTQXl4QlU0Q01DVjJmZmgzTjRCak5EOGhlNkN4S2R3dHVqdS1XZmZfbFlXaU5GX0l6UkIzTjFmdDR1T200Vm9icVoxSnJ6Vkd5V3Y5UUdsb2QwNUFhVXdFTGZPdk1xdGZJS0lkZU1Gblpyb0FQakNNTlRsQmZPVFZOLThVY0JWenR3WVh4VHMwNW9XWDk2TjQy?oc=5
-· VALE3 Vale Day: CEO apresenta estratégia para ampliar competitividade no minério de ferro (InfoMoney) https://www.infomoney.com.br/mercados/vale-day-ceo-apresenta-estrategia-para-ampliar-competitividade-no-minerio-de-ferro/
-· BRENT Dólar sobe após divulgação de dados, enquanto os preços do petróleo disparam (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47C0S3:0/
-· ITUB4 Setor bancário quer retomar discussão sobre medidas para reduzir spread bancário, diz CEO do Itaú (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/01/setor-bancario-quer-retomar-discussao-sobre-medidas-para-reduzir-spread-bancario-diz-ceo-do-itau.ghtml
-· MRVL Options Action: Marvell options pop into earnings (CNBC) https://www.cnbc.com/video/2026/12/01/options-action-marvell-options-pop-into-earnings.html
-· BBDC4 'Sou otimista pé no chão', diz CEO do Bradesco sobre futuro da economia com Trabuco (Exame) https://exame.com/invest/mercados/sou-otimista-pe-no-chao-diz-ceo-do-bradesco-sobre-futuro-da-economia-com-trabuco/
-· NVDA Nvidia CEO Jensen Huang Faces Congress, Denies Company Violated Export Laws (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-ceo-jensen-huang-faces-155846872.html
-· BTC Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/trump-media-eyes-bitcoin-sales-155813843.html
-· (+108 manchetes; lista completa em eventos/noticias.json)
+· (+123 manchetes; lista completa em eventos/noticias.json)

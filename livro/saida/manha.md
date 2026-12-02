@@ -1,40 +1,52 @@
 BLOCO A
 ```
-MANHÃ DO LIVRO · qua 02/12 · 06h02 BRT (curvas D-1)
-Relógios: Yahoo 06h02 · DI ajuste 01/12 · Tesouro
+MANHÃ DO LIVRO · qua 02/12 · 08h20 BRT (curvas D-1)
+Relógios: Yahoo 08h20 · DI ajuste 01/12 · Tesouro
   base 01/12 · UST CMT 30/11 · PTAX 01/12
 
-ALERTAS DO DIA (37 · 3 críticos)
+ALERTAS DO DIA (41 · 4 críticos)
+[CRÍTICO] C04 IPCA+ 2029 rompe 7,00% real: 7,23% (+2
+          bps), base 01/12
 [CRÍTICO] C04 IPCA+ 2040 rompe 7,00% real: 7,19% (-1
           bps), base 01/12
 [CRÍTICO] C04 IPCA+ 2050 rompe 7,00% real: 7,22% (+3
           bps), base 01/12
 [CRÍTICO] C05 IPCA+ 2050 PU -5,1% em 5 datas-base
           (base 01/12)
+[ATENÇÃO] E05 NVDA · European Stocks Trade Near
+          Two-Week Highs as Investors Assess Nvidia
+          Scrutiny and Interest Rate Outlook: DAX,
+          CAC, FTSE100
+[ATENÇÃO] E05 KO · It's Too Late to Buy Coca-Cola
+          for Its Dec. 15 Dividend Payment, but You
+          Can Still Collect $1,000 in Yearly
+          Dividends. Here's How Many Shares You Wou…
+[ATENÇÃO] E05 MRVL · Marvell CEO Calls ‘Scale-Up And
+          Scale-In’ Key To Lumentum Deal — Sees $11B
+          In Additional Sales By 2031
 [ATENÇÃO] C06 Inflação implícita: implícita 2029
           -117 bps na semana · implícita 2032 -80
           bps na semana · implícita 2031/32
           (descasado) -102 bps na semana
-[ATENÇÃO] T03 QTUM formou death cross: MM50 US$
-          137,50 cruzou abaixo da MM200 US$ 138,17
-          pela 2ª sessão; preço US$ 127,45, -7,8% da
-          MM200, +20% em 12m
-[ATENÇÃO] T10 COHR no máximo de força relativa em 63
-          sessões contra SOX: +33% vs -4,3% em 20
-          sessões (+39% relativo)
-[ATENÇÃO] M01 Agenda: PIB do Brasil 3T26 (IBGE) hoje
-          às 09:00 (02/12)
-[ATENÇÃO] E05 GOOGL · Key facts: Alphabet 2026 capex
-          >$200B; Jefferies Buy; TPU sales grow
-(+29 em alertas.md)
+(+33 em alertas.md)
 
 ALTAS  COHR +9,6% · AMD +8,4% · PLTR +7,2% · GFS
        +6,2% · MRVL +6,0%
 BAIXAS MRVE3 -5,5% · BBDC4 -3,9% · UGPA3 -3,8% ·
        ITUB4 -3,3% · ITSA4 -3,3%
 
-NOTÍCIAS E FATOS (24 com materialidade ·
+NOTÍCIAS E FATOS (27 com materialidade ·
   noticias.md)
+· NVDA European Stocks Trade Near Two-Week Highs as
+  Investors Assess Nvidia Scrutiny and Interest Rate
+  Outlook: DAX, CAC, FTSE100 (Yahoo Finance)
+· KO It's Too Late to Buy Coca-Cola for Its Dec. 15
+  Dividend Payment, but You Can Still Collect $1,000
+  in Yearly Dividends. Here's How Many Shares You
+  Wou… (Yahoo Finance)
+· MRVL Marvell CEO Calls ‘Scale-Up And Scale-In’ Key
+  To Lumentum Deal — Sees $11B In Additional Sales
+  By 2031 (TradingView (Reuters))
 · MACRO Agenda: PIB do Brasil 3T26 (IBGE) hoje às
   09:00 (02/12) (agenda)
 · GOOGL Key facts: Alphabet 2026 capex >$200B;
@@ -43,27 +55,20 @@ NOTÍCIAS E FATOS (24 com materialidade ·
 · MRVL Marvell CEO Calls ‘Scale-Up And Scale-In’ Key
   To Lumentum Deal — Sees $11B In Additional Sales
   By 2031 (Yahoo Finance)
-· SBSP3 Tarifa da Sabesp terá aumento de 6,2% a
-  partir de janeiro em oito cidades da região (g1)
-· VALE3 Vale (VALE3): Custo menor salva guidance,
-  mas produção de minério decepciona; o que dizem os
-  analistas (Money Times)
-· UST US 10-Year Yield Tops 5% as Wagers on Fed Rate
-  Hikes Mount (Bloomberg)
-  (+18)
+  (+21)
 
 CURVAS · taxa (Δ bps)
 DI (ajuste 01/12, Δ dia·sem bps) F28 13,64 (+8·-80)
     F29 13,63 (+8·-122) F30 13,80 (+9·-123) F32
     14,03 (+10·-116) F35 14,18 (+10·-105)
     ABRIU; F35-F28 +54 bps (+3)
-TD (base 01/12, site do TD 18h00, Δ desde 30/11) Pre
-    2029 13,68 (-4) · Pre 2031 13,97 (+10) · Pre
-    2032 14,18 (+9) · IPCA+ 2032 7,50 (+6) · IPCA+
-    2035 7,44 (+22) · IPCA+ 2040 7,19 (-1) · IPCA+
-    2050 7,22 (+3) · IPCA+ 2029 7,21 (+29)
-    Implícita 2029 6,03% · 2032 6,21% · 2031/32
-    (descasado) 6,02% vs Focus IPCA 2027 5,19%
+TD (base 01/12, Δ desde 30/11) Pre 2029 13,60 (-12)
+    · Pre 2031 13,97 (0) · Pre 2032 14,10 (+1) ·
+    IPCA+ 2032 7,51 (+7) · IPCA+ 2035 7,47 (+3) ·
+    IPCA+ 2040 7,21 (+1) · IPCA+ 2050 7,23 (+4) ·
+    IPCA+ 2029 7,23 (+2)
+    Implícita 2029 5,94% · 2032 6,13% · 2031/32
+    (descasado) 6,01% vs Focus IPCA 2027 5,19%
 UST (CMT 30/11) 2y 4,74 (+5) · 10y 4,93 (-1) · 30y
     5,31 (-2) · 2s10s +19 (-6)
 Regime: VIX 19,3 (-12%) · score risco 0 de 5 ·
@@ -90,14 +95,9 @@ qua 09/12 resultado AVGO (Yahoo, estimado)
 qui 10/12 ex-dividendo TSM US$ 1,11 (último
     provento, Yahoo)
 
-LACUNAS: SMAL11: barra de 01/12 não bate com a
-  cotação do Yahoo às 18:17 (108,44 contra 108,02,
-  -0.39%); variação do dia a confirmar; RARA11:
-  barra de 01/12 não bate com a cotação do Yahoo às
-  18:15 (11,9000 contra 11,9600, +0.50%); variação
-  do dia a confirmar.
-Fontes: Yahoo Finance · B3 Boletim Diário · site do
-  Tesouro Direto · Treasury.gov CMT · BCB
+LACUNAS: nenhuma perna falhou.
+Fontes: Yahoo Finance · B3 Boletim Diário · Tesouro
+  Transparente · Treasury.gov CMT · BCB
 ```
 
 BLOCO B
@@ -172,8 +172,8 @@ AXIA3  Axia      49,65 -2,6 +8,6 +4,7 -5,2  -21 -1,9
 ITSA4  Itausa    13,95 -3,3 +8,1  +12 +9,7  +28  +23
 BBAS3  BB        17,15 +2,8  +21 +4,1  -13  -21  -20
 SBSP3  Sabesp    29,63 -1,8 +6,3  +23  +10  +15  +15
-SMAL1* SmallC        -    -    -    -    -    -    -
-RARA1* TerrasR       -    -    -    -    -    -    -
+SMAL11 SmallC   108,02 -2,8  +10  +17 -3,3 -6,9 -3,9
+RARA11 TerrasR   11,96 +4,9 +3,9 -1,8    -    -    -
 DIRR3  Direc     10,01 -1,6  +11  +24  -25  -40  -29
 MRVE3  MRV        5,50 -5,5  +27  +36 -7,3  -41  -29
 CURY3  Cury      28,29 -2,0  +12  +12 -5,8  -15 -5,6
