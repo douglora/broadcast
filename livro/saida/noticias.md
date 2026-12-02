@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 02/12 11h05
+NOTÍCIAS E FATOS · 02/12 13h43
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 379 veículo fora da lista, 26 sem ativo, 14 teto); 1 falhas · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 402 veículo fora da lista, 39 sem ativo, 19 teto) · cvm ok 1 novos de 10 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+
+[INFO] E03 · SBSP3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 02/12/2026 13:23 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595897
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 02/12
+id: E03-SBSP3-1595897-2026-12-02 · status: linha
 
 [INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 01/12/2026 18:16 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -23,7 +32,62 @@ Fonte: CVM 01/12
 id: E03-SAPR4-1595485-2026-12-01 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## NOTÍCIAS COM MATERIALIDADE (22)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) admite possível revisão do plano de negócios e CEO comenta pagamento de dividendos extras
+Money Times · 02/12 13h26 · fonte única · licença: integral
+Do texto:
+  – A possibilidade foi mencionada nesta quarta-feira (2), em Nova York, pelo CFO Fernando Melgarejo, que indicou um prazo de seis meses para uma nova avaliação do plano referente ao período de 2027 a 2031.
+  – A companhia utiliza US$ 74 por barril como referência para suas projeções de 2026.
+Link: https://www.moneytimes.com.br/petrobras-petr4-admite-possivel-revisao-do-plano-de-negocios-e-ceo-se-pronuncia-sobre-dividendos-extras-bdap/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Money Times: Petrobras (PETR4) admite possível revisão do plano de negócios e CEO comenta pagamento de…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 02/12 13h26
+id: E05-PETR4-b351019682-2026-12-02 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · MRVL · MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised
+TradingView (Reuters) · 02/12 11h31 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:fe5ef1d79094b:0-mrvl-q3-earnings-beat-on-data-center-strength-outlook-raised/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no TradingView (Reuters): MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 02/12 11h31
+id: E05-MRVL-b4514add22-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450; Lumentum Drops 6%, NVIDIA Dips
+Yahoo Finance · 02/12 11h02 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Marvell lifted its fiscal 2028 revenue goal above $22 billion, yet BofA's Vivek Arya calls the Lumentum-driven targets "too aggressive." - NVIDIA slipped just 1% while Broadcom edged lower, showing the selloff hit Mar…
+  – Marvell stock is at $143.90 in morning trading, down 6%.
+  – Jefferies led a wave of price target cuts, trimming its target to $250 from $450 while keeping a Buy rating.
+  – Results for Q3 FY2027, released after the close on December 1, put Marvell's revenue and earnings in line with estimates.
+  – Despite the slide, Marvell stock is up 70% year to date.
+  – Inside Marvell's Raised Fiscal 2028 Outlook Marvell posted Q3 revenue of $3.16 billion, up 52% year over year, and adjusted EPS of $1.11.
+Link: https://finance.yahoo.com/markets/stocks/articles/marvell-falls-6-despite-raised-140240810.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA · MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450;…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 11h02
+id: E05-NVDA-51314af2ab-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · MRVL Q3 Earnings Call Lifts Outlook as AI Network Demand Rises
+TradingView (Reuters) · 02/12 11h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:00bc2c9bc094b:0-mrvl-q3-earnings-call-lifts-outlook-as-ai-network-demand-rises/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no TradingView (Reuters): MRVL Q3 Earnings Call Lifts Outlook as AI Network Demand Rises; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 02/12 11h00
+id: E05-MRVL-e483a87dec-2026-12-02 · status: linha
+
+[ATENÇÃO] E05 · JPM · CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says ‘Execution Is Now Clearly In Question’: Jefferies Says SpaceX Demand Didn't Show Up in Guid…
+TradingView (Reuters) · 02/12 10h36 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/stocktwits:5fac98a30094b:0-crdo-stock-gets-hit-with-price-target-cuts-jpmorgan-says-execution-is-now-clearly-in-question-jefferies-says-spacex-demand-didn-t-show-up-in-guidance/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says ‘Execution Is Now Clearly In Qu…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 02/12 10h36
+id: E05-JPM-f819902b92-2026-12-02 · status: linha
 
 [ATENÇÃO] E05 · MRVL · MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street Analyzes Lumentum Deal
 Yahoo Finance · 02/12 09h59 · fonte única · licença: resumo
@@ -71,7 +135,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4 · PETR4
 Como falar: 'saiu no Money Times: Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos d…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 02/12 08h34
-id: E05-ITUB4-0fd3747e7d-2026-12-02 · status: pendente · íntegra disponível
+id: E05-ITUB4-0fd3747e7d-2026-12-02 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100
 Yahoo Finance · 02/12 06h53 · fonte única · licença: resumo
@@ -229,8 +293,22 @@ Fonte: Valor Economico 01/12 17h39
 id: E05-VALE3-a3940d20e5-2026-12-01 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (52)
+## OUTRAS NOTÍCIAS (só manchete) (66)
 
+· MINERIO Estoque de minério de ferro brasileiro na China atinge máxima em 8 meses (CNN Brasil) https://www.cnnbrasil.com.br/infra/estoque-de-minerio-de-ferro-brasileiro-na-china-atinge-maxima-em-8-meses/
+· MRVL Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL) (Seeking Alpha) https://seekingalpha.com/article/4974029-marvell-a-hypergrowth-stock-but-the-lumentum-merger-is-testing-my-conviction
+· AMD Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/cerebras-racks-own-high-speed-154550881.html
+· AMD AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-dipped-10-lower-over-154501662.html
+· PETR4 Se houver excesso de caixa, vamos tentar distribuir dividendos extraordinários, diz CEO da Petrobras (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/02/se-houver-excesso-de-caixa-vamos-tentar-distribuir-dividendos-extraordinarios-diz-ceo-da-petrobras.ghtml
+· PETR4 Petrobras considera queda no mercado como algo temporário e espera retorno dos investidores (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/02/petrobras-considera-queda-no-mercado-como-algo-temporario-e-espera-retorno-dos-investidores.htm
+· USDBRL Ibovespa cai pressionado por bancos, e dólar sobe após 1ª queda do PIB desde 2021 (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTE9PSG00QUF6V2M1d2lzc1dhSC1IWk96WERLczhvSEZqVGVfclJvQmY1bnQwN3U1WHFlSy1OeWctWUlmWllzcTNFSWREWGZVTDk3UjBnUDhJNDBWMzVXR2RSU0tja0llY0xzMVVJ?oc=5
+· BTC Metaplanet Opens a Second Bitcoin Company in America After Japan Discounted Its Stock (Yahoo Finance) https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3dNYTF2bkhNOWJ4VFZHRk4wdmJPc3dCRE9acjVuN1hHSnVpdmRfT2VGSEI0TjA1OXZiSjlfWGs4Wk5iZk1QX1c5S3M3MUd3TG9XSU44LUZIUVUyOXFVQWhRcGNYS1M4MVRGWkpSQVZBX19zZTd2cHFua1FkWTFxU3BVbnk2YVpoQUh0RWNqd0Q3NzV2OTlvY1NIMUpvOTlaRXVabHU0Zw?oc=5
+· NVDA Lawmakers Start Grilling Nvidia’s Top Lawyer Over Compliance (Bloomberg) https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzVQVUUwb2gxSzU0dzJWMk5ma2JqYWtrVzV0dnVYOU5DaFB3RHZQUnhLQ3ZhMVI3X055Q1ZPR2Q2aTFvSV9nUDdCYXVKLVhJQVdpcWo5NUh0dkxpcGN5X0ZvdkJ1Y0l6R0o5ZkpVS2JOdTFDU2lNMEJWWUJaVHZCT2RaQy05MzZJWm8xc3FMdjRheVQ0d3hnZFpMT05iWi1HM2VNQ1J1NHphZ1dBNU5maGlIR2c?oc=5
+· GOOGL Groq names ex-Google Cloud executive Sachin Gupta CEO By Reuters (Investing.com) https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjhSLV8teW1xdlRMNWdhdnE3cmt4SlpPOHVaSXBuTFVOdndiTE1PNTBZMVQtQU9saHJpd1JSb245MkpZUndRbjZfOFpobVZEdURTSmxxVDNkU2VyNWNzdEJXWWlIeUJMZ1FORnBxR1V0bnRYbHBfbjNQVXRLRzJNZUQ2bzhNSU1TcW10X3dVY01RMC0tcjY2WmQtaFBkd3ZjVzZ2NTZYNzdDWWRpc1E?oc=5
+· ETH GameSquare Sells 97% Of Its Ethereum Holdings (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxPSG13aVBacjlibjAzX3ZyS0RyclhvZzZWT2hGOVdoeHY2cFBjSE1DX2t0ZTF5MGRWZmE5MHBhcmhvbDZHRzE1eGxHNlJwWlZvdkNJaXlDdWVYVjZpRGNNUUduMGd0U1lyOWVycHBRM2ViVFNMcjl5SDRIMDQyT0Z6TDhGYTlQVkRtZ3JjQmxEaDBWUnFveEd5V2hiemxDR2N6MG94bA?oc=5
+· USDBRL Dólar tem leve alta e Ibovespa cai puxada por baixa de bancos (g1) https://news.google.com/rss/articles/CBMiywFBVV95cUxOTi1RSVI1UHBtNWJZUWJMNzl1R19tZmlkaEpPaHJvdmlLT1hBUzNETHY5MnNhdGV1VDFSMzYtOEpkSUxCbFRTdFpVNjczWEp5MGVfWVU3TU9ZeWt2bmRVa1Njd3Nkbkd2cjhrQVk1N1Axc1JsaFJKbXA4LUxFMWhmVGhBRXlaeXlhN0dyMjFCWWg5bnNFUWNPY19yUlBsa0ZyT1R6TE1zQ0FqUkdLNjI3ZkJTSTQ2S0xaZlpqN1dUbUNzRDRBaG5xRzhuQdIB2gFBVV95cUxPM29Pb2ZuTHF2Nm5WeUhzNm9uT1huZ3R2cVVaN0dRM3dpU19VbERIQ0s5N19tZnBDSmgwdU9MajIyV090ODNFc3NKZEk5dVM5TWFrQVVCVE5fSXlIeHBQNkwtS1BzSzFoNHcyZFRHRGRqR2NzcTZrSHRyWGdVYXMyODlJVVc1WTZ6aVhSWlpmeE91TU9TLUdMMEN5ZFJ6Z01ER0V5Q2RuYWo5Q0FIZWZmeld6QjRXdVFyT3JTZUxXUTRRN2ZESVVLNHJXalBzTnFrcWQtbTZLRkREUQ?oc=5
+· BTC Bitcoin Pressured As Treasury Yields Rise Above 5% (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDEzbTM2VlNTa3VoRF9SbHcwQmgtblBhQmFzR1R0NHdBTVBZUHJ2RDE3elkwRHlPdjg5NmtqSE1sNDFIN0hsQmxhWUlITFNpZlM2R3FIa3cwUVM1VGpVTk5mcHFDb3VZTmVQOXNUMWdlZzFma3RCcmdYY3RqZkIwQWQ4UWdNelZ2YmNCbEQ5S1lOWHpUUFJZUWZGVWR0RUFxQ280cER3?oc=5
+· NVDA Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs (Barron's) https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5
 · BTC Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:de7551192094b:0-bitcoin-s-four-year-cycle-is-a-53-crash-enough-to-end-the-bear-market/
 · BRENT Dólar canadense sobe com alta do petróleo compensando força do dólar americano (Investing.com) https://br.investing.com/news/forex-news/dolar-canadense-sobe-com-alta-do-petroleo-compensando-forca-do-dolar-americano-2142939
 · VALE3 Como a Vale está construindo seu próximo ciclo de crescimento (Brazil Journal) https://braziljournal.com/brands/como-a-vale-esta-construindo-seu-proximo-ciclo-de-crescimento
@@ -277,9 +355,4 @@ id: E05-VALE3-a3940d20e5-2026-12-01 · status: linha
 · BTC Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead (Yahoo Finance) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3RSbHlUazcwNWViUmpOYVVCeDJhYjZBM3dtUzY4eW8wc1puWnVxeVgya1B2YXhCYk1yYW9UaF9CTmNlR2lHUDNBcmxfTzM4bTJFVjVkMW9MZnNURTJ3VS1kZThyVDVjbVZnbE84SENjd3RGajk0SExmd1NaLTYwS3JqMmx2VndXNnBXTmNfNFlSdGVyR1N4aVZQZWFiMjhnX3JyZVdWV3M?oc=5
 · BTC Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2NNeWNiZUIzR2d0M2lKcDJzU0RqU3dKb0J2LXZRa0o4d1N6QmdVamFUWjlhOHM2bGJobmtta04yb0F5WFVVUXUxV3M1dDBaUHhKb0ZQZTZnOU9rNGswdGxXaUVCcnZ6NkNXTWZpb0RfSm5RanVXWDB4VV9HZk1MYU43VkRub29FUWhHQ2J1TWxUYTByNE5VMHZhZHpmanZVNVo2MEJn?oc=5
 · BTC Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (CoinDesk) https://news.google.com/rss/articles/CBMixAFBVV95cUxOc05DMWl4ZjBPYURUcWUxS3ZRRkt2Q0RIZ3U3cW1LWXZHY2ZNZ0JETWhyQU5TRk1la2UxeFZ0QXpEX0lZLWJfdUpMZl81dDhoOWZDWlY2OEs1b015OFJHTjhUVmx4Q2ItWXlCNDZmdm1FUzZEWUwwVHRPcWtZdmlSZ3BaaEhXM29DX2x0aEQzSXdYOW5BbFpRNGJQejJ0Z2FUaG5LeFViQzM2cUJkTWtOZkk5X01TYW9yRGNfWU9yWFdCdWds?oc=5
-· VALE3 Com o minério de ferro em baixa, Vale traça plano para aumentar produção de cobre e níquel (O Globo) https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1ZheW9UX1AwYTFmWnRIM19mdU9HSWVrSTZnWkRsbjBVelRUdmR1QmFqNTFhMnJYZS1KNjFhejVSMk5YQVFPN2VwZ0w5SmJhdjFpeDVZWEl0bFlEbldpYkJVYk1ZeHZKYzFOSmppRXdDT3dWN3Q1M2hmLUVvOXpFS19SWnlFYU10cDZlUEZlWGw5V3FBdTBkN2taQ0UwZ1pYUEt4NmtXSVVUWG1wV2FZd2RsSl94Y1IwQ0dYWHhlU3FYeW5YaUNLbExpQjhCNk12QzBIc2xpQng5ZUZ5S042UG5LMnRwVWNyUW5vazlR0gH8AUFVX3lxTFBTOU9BRXhDLURFWWhaVVBSUXJfb1FKdW1zVzU0Q0pxazV5VjFOZklnbkJXMnV1aW92VEl6ZlRacjNiZ3Nzd2dNYzA1aVVOLUgwbkdKYXdaSkc4VUEtZFVtdlFudzNpTkpMUkJMMHFPOVNGUUh3Q1FzUW9FZThvSDIwSzFZa0dhZU1NaFUxQzRMZlR4ZkFuMy1FODRlRWFRVnVHYzVDVlVQWnVUc0JSdjZGTW44SnV2MmVNN0FpLUgzaVl4VnRqUGdIQy1XMFNKWXppbWlUS1VSRVk1d2xScmVaeUV5VnlRR2l1NlJGMXd2djN1TmRrekhzU1d6Uw?oc=5
-· USDBRL Ações oscilam enquanto o dólar sobe diante das expectativas de uma postura mais restritiva do Fed (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTE50Z3cxZlhFckdIV2xCUG1vaHpfSndicU1ITGJpSF9fTlhleDJPQkFXQ2JJRWlMa0x1dlk2M1NPU3EwUURnNldOZnozTjM2V0FqWUV3QW52bmhSdGtIY2E1MTdNUUxoYjNtczVHaEltWEZRNEk2cXo4?oc=5
-· PLTR Palantir's U.S. Commercial Revenue Overtakes U.S. Government Revenue (NASDAQ:PLTR) (Seeking Alpha) https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0t1V3BRZzFGOUxKN05ybnFyX1gyN1g2U1RrbHFETGhCMTI0RnJUVkFoMXpZSXA5UTMyWnRKQWRjRVh0T19TRFpYR2ctNTUwbVpnSWtIU1hFazZiLWRJbFBRekZBdllNd0tIM0FQR3FIY1VFaUhXZFRwaW91ZmU4aGNXYWRELTZZR09na3JPOTAxa0lSLWNIY0k2UEREZGc0T01NN1lUSQ?oc=5
-· INTC Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3czX0NqNFhhbVpiVTI3ZzdFbjVUVklVSWp3dFdOZUVMMGY4S2FSVXRiUHlSUl9UX2xfamdwVkZNSTgyT0hNeHpZSGhuaVMwbU14Tm9ZdURKcVBYNm5RM3RLLTV1dEloOFR6ZGJzYVpvRENnazFKaGkxQUhYczBWdlpfZjdQbjc4QTFtM08wQks?oc=5
-· NVDA BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound (CoinDesk) https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUl6dGRKc0o0cUdOcnJUdWlIZ0ltWkxQWG84aWdWckV2WVJpY053OW9PNnRzbE94MFhBaU52X3JPcHZxM3dXWUJGWElwb21QVGNja0ExZUQ0Q2Jjc2REYXZraEdCM3JlZ0lnY0hUdnFuelJ5NlU4QXNLMkVkVjEycGc4ZnVKd0x4blF5a3c5NU5aZFpUTTF6SGFWVnpmWV9BZTdJMXZIcy1fSlpxYk5pbDFZZEVudEt1YUE?oc=5
-· BTC Glassnode Highlights 4 Bitcoin Bottom Signals After a Shallow Drop: Is This Capitulation? (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVl6dE9QN0EyNmJWcFltRGQxcF9GcTF6ejZwZzhHLWw3QlVCcTlGdnRvLTc3eGlNOWlPY0RYQW5RYTc5WUw2TUVCdUpSLXVIYXpIdE5IZVVnSk1IV0hISHNPOVdTUDgzaWFxdk5CSkdsRS04akVlUzBiSGl6SnMwNDhFMi13SUtXUlJIM3lyaE5Pdktrd0lWLWd6SjBuTXVDOTFQNw?oc=5
+· (+6 manchetes; lista completa em eventos/noticias.json)

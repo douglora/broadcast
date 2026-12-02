@@ -1,53 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [CRÍTICO] C04 · IPCA+ 2029 rompe 7,00% real: 7,23% (+2 bps), base 01/12
-PU R$ 4.037,58; cada 10 bps move ~0,2% do PU
-Desde 2010, 49% dos dias tiveram taxa maior neste título
-Por que importa: juro real acima de 6-7% é o argumento central do assessor brasileiro para renda fixa; cada 0,50 pp muda o discurso
-Como falar: 'o Tesouro IPCA+ passou a pagar 7,23% acima da inflação; é nível raro, não rotina'
-Fonte: Tesouro Transparente, base 01/12
-ids: C04-IPCA2029-cima_7.0-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100
-Yahoo Finance · 02/12 06h53 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – The pan-European STOXX 600 rose 0.1% in early trading after closing Tuesday at 648.76 points, its highest level in nearly two weeks.
-  – Germany's DAX, London's FTSE 100 and Spain's IBEX 35 also advanced by 0.1% each.
-  – Easing Eurozone Inflation Supports European Equities Tuesday's gains followed weaker-than-expected eurozone inflation figures, which showed annual headline inflation slowing to 3.7% in November from 4% in October.
-  – Core inflation also declined to 2.4%.
-  – Following the releases, money markets increased their expectations of a potential 50-basis-point interest rate rise later this month.
-Link: https://uk.finance.yahoo.com/news/european-stocks-trade-near-two-095334722.html
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: NVDA
-Como falar: 'saiu no Yahoo Finance: European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interes…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 02/12 06h53
-ids: E05-NVDA-bc547acb4f-2026-12-02
-
-(pendente de slot anterior) [ATENÇÃO] E05 · KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou…
-Yahoo Finance · 02/12 05h25 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Despite the stock's year-to-date rally of nearly 40% reducing its forward-looking dividend yield to a modest 2.2%, Coca-Cola (NYSE:KO) remains one of the market's top dividend-paying prospects.
-  – Its 64 consecutive years of annual dividend increases speak volumes about the business's resiliency.
-  – But how much of this beverage name would you need to own to collect, say, $1,000 in annual dividend income?
-  – Just a bit over $45,450 would do the trick.
-  – That's 480 shares, at today's price.
-  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
-Link: https://finance.yahoo.com/markets/stocks/articles/too-buy-coca-cola-dec-082502639.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: KO
-Como falar: 'saiu no Yahoo Finance: It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collec…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 02/12 05h25
-ids: E05-KO-849d15fd4f-2026-12-02
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
-TradingView (Reuters) · 01/12 23h07 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/stocktwits:4dfb7ce68094b:0-marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11b-in-additional-sales-by-2031/?mobileapp_new=true
-Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
-Ativos: MRVL · LITE
-Como falar: 'saiu no TradingView (Reuters): Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional…; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 01/12 23h07
-ids: E05-MRVL-66194a6802-2026-12-02
-
 (pendente de slot anterior) [ATENÇÃO] E05 · ITUB4 · Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos destaques
 Money Times · 02/12 08h34 · fonte única · licença: integral
 Do texto:
@@ -64,7 +16,7 @@ Como falar: 'saiu no Money Times: Dividendos de dezembro: Petrobras (PETR4), Ita
 Fonte: Money Times 02/12 08h34
 ids: E05-ITUB4-0fd3747e7d-2026-12-02
 
-[ATENÇÃO] E05 · MRVL · MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street Analyzes Lumentum Deal
+(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street Analyzes Lumentum Deal
 Yahoo Finance · 02/12 09h59 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – - Marvell expects fourth-quarter revenue of $3.9 billion, plus or minus 5%, above the $3.75 billion analysts expected.
@@ -78,10 +30,9 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MRVL · LITE
 Como falar: 'saiu no Yahoo Finance: MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 02/12 09h59
-Push: intradia: 2 alertas de atenção — E05 MRVL, E05 MRVL · detalhe na sessão
 ids: E05-MRVL-7379264204-2026-12-02
 
-[ATENÇÃO] E05 · MRVL · Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Improved Outlook
+(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Improved Outlook
 Yahoo Finance · 02/12 08h47 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – "[W]ith investors focused on what Lumentum […] means for Marvell's long-term strategy, we expect the pending deal to remain an overhang on shares," analysts at William Blair said in a research note.
@@ -97,29 +48,73 @@ Como falar: 'saiu no Yahoo Finance: Marvell Shares Fall 7% as Lumentum Acquisiti
 Fonte: Yahoo Finance 02/12 08h47
 ids: E05-MRVL-50884fb355-2026-12-02
 
-Info (só linha no Fechamento):
-· F01 Real cai: USD/BRL 5,5967 (-3,8% em 5 sessões) (parcial, intradia)
-· E05 BTC · Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?
-· E05 BRENT · Dólar canadense sobe com alta do petróleo compensando força do dólar americano
-· E05 VALE3 · Como a Vale está construindo seu próximo ciclo de crescimento
-· E05 NVDA · Nvidia has told US government it will cooperate with investigations, Rubio says
-· E05 SBSP3 · Reservatórios se recuperam, mas Sabesp mantém redução parcial da pressão noturna de água em SP
-· E05 MRVL · Marvell stock tumbles following Q3 results as Lumentum deal concerns worry investors
-· E05 USDBRL · Dólar abre em queda com primeira baixa do PIB desde 2021; juros futuros também recuam
-· E05 USDBRL · Dólar recua após queda do PIB no 3º trimestre e acompanha exterior
-· E05 USDBRL · Dólar sobe acima de ¥160 sem intervenção; Citi vê gatilho em ¥164
-· E05 NVDA · Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize
-· E05 ETH · Current price of Ethereum for December 2, 2026
-· E05 VALE3 · Eleições 2026 - Resultado em Trizidela do Vale
-· E05 USDBRL · Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar
-· E05 MRVL · Marvell Stock Slides Despite Forecasting Data Center Sales to Double
-· E05 TSLA · Musk’s SpaceX-Tesla Merger Fails the Acid Test
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) admite possível revisão do plano de negócios e CEO comenta pagamento de dividendos extras
+Money Times · 02/12 13h26 · fonte única · licença: integral
+Do texto:
+  – A possibilidade foi mencionada nesta quarta-feira (2), em Nova York, pelo CFO Fernando Melgarejo, que indicou um prazo de seis meses para uma nova avaliação do plano referente ao período de 2027 a 2031.
+  – A companhia utiliza US$ 74 por barril como referência para suas projeções de 2026.
+Link: https://www.moneytimes.com.br/petrobras-petr4-admite-possivel-revisao-do-plano-de-negocios-e-ceo-se-pronuncia-sobre-dividendos-extras-bdap/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Money Times: Petrobras (PETR4) admite possível revisão do plano de negócios e CEO comenta pagamento de…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 02/12 13h26
+Push: intradia: 3 alertas de atenção — E05 PETR4, E05 MRVL, E05 NVDA · detalhe na sessão
+ids: E05-PETR4-b351019682-2026-12-02
 
+[ATENÇÃO] E05 · MRVL · MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised
+TradingView (Reuters) · 02/12 11h31 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:fe5ef1d79094b:0-mrvl-q3-earnings-beat-on-data-center-strength-outlook-raised/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no TradingView (Reuters): MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 02/12 11h31
+ids: E05-MRVL-b4514add22-2026-12-02
+
+[ATENÇÃO] E05 · NVDA · Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450; Lumentum Drops 6%, NVIDIA Dips
+Yahoo Finance · 02/12 11h02 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Marvell lifted its fiscal 2028 revenue goal above $22 billion, yet BofA's Vivek Arya calls the Lumentum-driven targets "too aggressive." - NVIDIA slipped just 1% while Broadcom edged lower, showing the selloff hit Mar…
+  – Marvell stock is at $143.90 in morning trading, down 6%.
+  – Jefferies led a wave of price target cuts, trimming its target to $250 from $450 while keeping a Buy rating.
+  – Results for Q3 FY2027, released after the close on December 1, put Marvell's revenue and earnings in line with estimates.
+  – Despite the slide, Marvell stock is up 70% year to date.
+  – Inside Marvell's Raised Fiscal 2028 Outlook Marvell posted Q3 revenue of $3.16 billion, up 52% year over year, and adjusted EPS of $1.11.
+Link: https://finance.yahoo.com/markets/stocks/articles/marvell-falls-6-despite-raised-140240810.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA · MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450;…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 11h02
+ids: E05-NVDA-51314af2ab-2026-12-02
+
+Info (só linha no Fechamento):
+· F01 Real sobe: USD/BRL 5,5842 (-4,0% em 5 sessões) (parcial, intradia)
+· E03 SBSP3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E05 MINERIO · Estoque de minério de ferro brasileiro na China atinge máxima em 8 meses
+· E05 MRVL · Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)
+· E05 AMD · Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales
+· E05 AMD · AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+· E05 PETR4 · Se houver excesso de caixa, vamos tentar distribuir dividendos extraordinários, diz CEO da Petrobras
+· E05 PETR4 · Petrobras considera queda no mercado como algo temporário e espera retorno dos investidores
+· E05 USDBRL · Ibovespa cai pressionado por bancos, e dólar sobe após 1ª queda do PIB desde 2021
+· E05 BTC · Metaplanet Opens a Second Bitcoin Company in America After Japan Discounted Its Stock
+· E05 NVDA · Lawmakers Start Grilling Nvidia’s Top Lawyer Over Compliance
+· E05 GOOGL · Groq names ex-Google Cloud executive Sachin Gupta CEO By Reuters
+· E05 ETH · GameSquare Sells 97% Of Its Ethereum Holdings
+· E05 USDBRL · Dólar tem leve alta e Ibovespa cai puxada por baixa de bancos
+· E05 BTC · Bitcoin Pressured As Treasury Yields Rise Above 5%
+· E05 NVDA · Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs
+· E05 MRVL · MRVL Q3 Earnings Call Lifts Outlook as AI Network Demand Rises
+· E05 JPM · CRDO Stock Gets Hit With Price Target Cuts, JPMorgan Says ‘Execution Is Now Clearly In Question’: Jefferies Says SpaceX Demand Didn't Show Up in Guid…
+
+Suprimidos pelo teto (viram linha do Fechamento): E05-MRVL-e483a87dec-2026-12-02 (teto de noticias), E05-JPM-f819902b92-2026-12-02 (teto de noticias)
 
 Alertas do dia (todos, com status):
+· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) admite possível revisão do plano de negócios e CEO com
+· pendente  E05 MRVL — MRVL · MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised
+· pendente  E05 NVDA — NVDA · Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to
 · pendente  E05 MRVL — MRVL · MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outloo
 · pendente  E05 MRVL — MRVL · Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record
-· pendente  E05 ITUB4 — ITUB4 · Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4)
+· expirado  E05 ITUB4 — ITUB4 · Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4)
 · expirado  E05 NVDA — NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scru
 · expirado  E05 KO — KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Ca
 · expirado  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
@@ -127,5 +122,6 @@ Alertas do dia (todos, com status):
 · expirado  E05 GOOGL — GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
 · expirado  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
 · expirado  E05 SBSP3 — SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidade
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,5842 (-4,0% em 5 sessões) (parcial, intradia)
 · linha     F01 USDBRL — Real cai: USD/BRL 5,5967 (-3,8% em 5 sessões) (parcial, intradia)
-· (+62 notícias só manchete, em noticias.md)
+· (+79 notícias só manchete, em noticias.md)
