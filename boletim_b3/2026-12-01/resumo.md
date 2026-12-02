@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 01/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-02T09:23:24Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-02T11:54:08Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -274,10 +274,12 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 - aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
-- RepurchaseDealings: aguardando
+- RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 01/12 de MELI nas séries do livro.
 - ITUB4: sem negócio no mercado à vista em 01/12.
 - ITSA4: sem negócio no mercado à vista em 01/12.
+
+Boletim completo em PDF (B3): https://arquivos.b3.com.br/bdi/download/bdi/2026-12-01/BDI_00_20261201.pdf
