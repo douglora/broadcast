@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 01/12 17h05
+NOTÍCIAS E FATOS · 02/12 06h02
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 401 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 25 novas (18 consultas; descartadas: 395 veículo fora da lista, 25 sem ativo, 67 teto) · cvm ok 2 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
 [ATENÇÃO] E03 · SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado de São Paulo a Deliberação ARSESP nº 1.874/2026, que determina o 2º Reajuste Tarifário da URAE…
 CVM · entregue 01/12/2026 09:39
@@ -68,6 +68,24 @@ Como falar: 'a Sabesp publicou fato relevante sobre Foi publicado no Diário Ofi
 Fonte: CVM 01/12
 id: E03-SBSP3-1595213-2026-12-01 · status: expirado · íntegra disponível
 
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 01/12/2026 18:16 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595511
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 01/12
+id: E03-AXIA3-1595511-2026-12-01 · status: linha
+
+[INFO] E03 · SAPR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 01/12/2026 18:04 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595485
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: SAPR4
+Como falar: 'a Sanepar publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 01/12
+id: E03-SAPR4-1595485-2026-12-01 · status: linha
+
 [INFO] E03 · VALE3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
 CVM · entregue 01/12/2026 11:49 · Apresentações a analistas/agentes do mercado
 Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1595319
@@ -107,7 +125,113 @@ Fonte: SEC EDGAR 2026-12-01
 id: E04-NOK-26132970-2026-12-01 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## NOTÍCIAS COM MATERIALIDADE (27)
+
+[ATENÇÃO] E05 · GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
+TradingView (Reuters) · 02/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:2cdbf8cc19a79:0-key-facts-alphabet-2026-capex-200b-jefferies-buy-tpu-sales-grow/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: GOOGL
+Como falar: 'saiu no TradingView (Reuters): Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 02/12 05h00
+id: E05-GOOGL-a9df055c06-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
+Yahoo Finance · 01/12 23h07 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Murphy said that by fiscal 2031, the combined company could generate about $115 billion in revenue, including around $11 billion in revenue synergies.
+  – - The deal is expected to close by the end of calendar 2027.
+  – - Earlier in November, Marvell announced a definitive agreement to acquire Lumentum in an all-stock transaction valued at an implied enterprise value of $115 billion.
+  – Marvell Technology Inc. (MRVL) was on the retail radar on Tuesday after the company reported its third-quarter (Q3) earnings, largely in line with Wall Street expectations.
+  – In addition to reporting earnings per share of $1.11 on revenue of $3.16 billion, the company also provided updates on its acquisition of Lumentum Holdings Inc. (LITE), announced last month.
+  – Chairman and CEO Matt Murphy said the deal's "scale-up and scale-in" strategic benefits would strengthen the interconnect business's multi-year growth potential across all four connectivity domains.
+Link: https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-calls-scale-scale-020740522.html
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 01/12 23h07
+id: E05-MRVL-2885592c3a-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidades da região
+g1 · 01/12 20h02 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidades da região     Aguaí, Águas da Prata, Divinolândia, Dourado, Itobi, Mococa, São João da Boa Vista e Tapiratiba são as cidades afetadas.
+Link: https://g1.globo.com/google/amp/sp/sao-carlos-regiao/videos-jornal-da-eptv-2-edicao/video/tarifa-da-sabesp-tera-aumento-de-62-a-partir-de-janeiro-em-oito-cidades-da-regiao-15298737.ghtml
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: SBSP3
+Como falar: 'saiu no g1: Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidades da região; confirmar o número no texto antes de repassar'
+Fonte: g1 01/12 20h02
+id: E05-SBSP3-97dc3c4215-2026-12-01 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Earnings call transcript: Marvell beats Q3 2026 estimates but shares fall after hours
+Investing.com · 01/12 19h58 · fonte única · licença: manchete
+Link: https://www.investing.com/news/transcripts/earnings-call-transcript-marvell-beats-q3-2026-estimates-but-shares-fall-after-hours-93CH-5059943
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no Investing.com: Earnings call transcript: Marvell beats Q3 2026 estimates but shares fall after hours; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 01/12 19h58
+id: E05-MRVL-47bdeed1b9-2026-12-01 · status: linha
+
+[ATENÇÃO] E05 · MRVL · Watch Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing Bell
+Bloomberg · 01/12 18h30 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/videos/2026-12-01/marvell-raises-revenue-outlook-closing-bell-video
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no Bloomberg: Watch Marvell Raises Revenue Outlook as AI Chip Stocks Extend Three-Day Rally | Closing B…; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 01/12 18h30
+id: E05-MRVL-0537a48ad4-2026-12-01 · status: linha
+
+[ATENÇÃO] E05 · MRVL · Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ)
+Seeking Alpha · 01/12 18h26 · fonte única · licença: manchete
+Link: https://seekingalpha.com/news/4678119-marvell-slides-amid-in-line-q3-results-guidance-updates-lumentum-deal
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no Seeking Alpha: Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 01/12 18h26
+id: E05-MRVL-179404b862-2026-12-01 · status: linha
+
+[ATENÇÃO] E05 · MRVL · Marvell beats Q3 estimates, Q4 revenue outlook tops consensus
+Investing.com · 01/12 18h20 · fonte única · licença: manchete
+Link: https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no Investing.com: Marvell beats Q3 estimates, Q4 revenue outlook tops consensus; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 01/12 18h20
+id: E05-MRVL-84331eeef0-2026-12-01 · status: linha
+
+[ATENÇÃO] E05 · MRVL · MRVL: Record revenue and accelerating AI demand drive a higher outlook; Lumentum deal targets >$35 FY2031 EPS
+TradingView (Reuters) · 01/12 18h08 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4084071:0-mrvl-record-revenue-and-accelerating-ai-demand-drive-a-higher-outlook-lumentum-deal-targets-35-fy2031-eps/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): MRVL: Record revenue and accelerating AI demand drive a higher outlook; Lumentum deal tar…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 01/12 18h08
+id: E05-MRVL-c6301d3d0b-2026-12-01 · status: linha
+
+[ATENÇÃO] E05 · ITUB4 · Carteira de dezembro: Itaú BBA troca Petrobras por rival que pode estrear nos dividendos em 2026
+Estadao · 01/12 17h52 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/em-alta/einvestidor/onde-investir/carteira-de-dezembro-itau-bba-troca-petrobras-por-rival-que-pode-estrear-nos-dividendos-em-2026/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4 · PETR4
+Como falar: 'saiu no Estadao: Carteira de dezembro: Itaú BBA troca Petrobras por rival que pode estrear nos dividendos…; confirmar o número no texto antes de repassar'
+Fonte: Estadao 01/12 17h52
+id: E05-ITUB4-3563090109-2026-12-01 · status: linha
+
+[ATENÇÃO] E05 · VALE3 · Vale espera investir US$ 1,2 bilhão em crescimento no ano que vem
+Valor Economico · 01/12 17h39 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Os gastos com manutenção devem somar aproximadamente US$ 4,4 bilhões tanto neste ano quanto em 2027.
+  – As projeções foram divulgadas pela companhia nesta terça-feira (1º).
+  – Para 2027, os investimentos em minério de ferro devem cair para aproximadamente US$ 3,8 bilhões, enquanto os gastos com metais básicos devem aumentar para cerca de US$ 1,8 bilhão.
+  – Ebitda da VBM é estimado em US$ 4,4 bilhões em 2026 e em US$ 9 bilhões em 2027 A Vale projeta que um lucro antes de juros, impostos, depreciação e amortização (Ebitda, na sigla em inglês) de US$ 4,4 bilhões para a Vale…
+  – Segundo a companhia, a previsão considera os preços “spot” de 27 de novembro para os metais produzidos pela divisão.
+  – Em 2027, o Ebitda da VBM deve alcançar US$ 9 bilhões, segundo a companhia.
+Link: https://valor.globo.com/empresas/noticia/2026/12/01/vale-espera-investir-us-12-bilho-em-crescimento-no-ano-que-vem.ghtml
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: VALE3
+Como falar: 'saiu no Valor Economico: Vale espera investir US$ 1,2 bilhão em crescimento no ano que vem; confirmar o número no texto antes de repassar'
+Fonte: Valor Economico 01/12 17h39
+id: E05-VALE3-a3940d20e5-2026-12-01 · status: linha
 
 [ATENÇÃO] E05 · VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas
 Money Times · 01/12 16h30 · fonte única · licença: integral
@@ -132,7 +256,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: UST
 Como falar: 'saiu no Bloomberg: US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount; confirmar o número no texto antes de repassar'
 Fonte: Bloomberg 01/12 15h22
-id: E05-UST-28f92cc631-2026-12-01 · status: pendente
+id: E05-UST-28f92cc631-2026-12-01 · status: expirado
 
 [ATENÇÃO] E05 · SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
 CNN Brasil · 01/12 14h38 · fonte única · licença: resumo
@@ -348,8 +472,23 @@ Fonte: The Wall Street Journal 30/11 18h12
 id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (153)
+## OUTRAS NOTÍCIAS (só manchete) (168)
 
+· BTC Bitcoin ETF outflow streak nears record as holders face 25% losses (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:9be2c23f7094b:0-bitcoin-etf-outflow-streak-nears-record-as-holders-face-25-losses/
+· VALE3 Vale levará produção de cobre a 1 milhão de toneladas até 2040 (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/02/vale-levara-producao-de-cobre-a-1-milhao-de-toneladas-ate-2040.ghtml
+· SBSP3 Subsídio de R$ 4 bi limita alta de tarifas da Sabesp (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/02/subsidio-de-r-4-bi-limita-alta-de-tarifas-da-sabesp.ghtml
+· SBSP3 Sabesp terá R$ 4 bi por reajuste menor (Valor Economico) https://news.google.com/rss/articles/CBMimwFBVV95cUxPWC11NjJCMnAySkNSRklUS0t6WEFJYzl3c2hOX25IdGZKMmNudlRrOFM2MVlaZ2pRU1NqUU9nWHR5RHdCdFpLQ2lIMnhQTlhFSG1LeGNqNWNxOFl6bE1ZTUpuTlRfYW4wQzJWbWZxUUFuX205Y3V6M1E0Qm84d2FPbDdXOWY0Yjg4S1MtWTdEc3hkQlJmemFZTDNKTdIBqgFBVV95cUxOa1FFQ3dINGRxNDQxdWZkMUlFdUJMRlF6eDJQb0dIQ0Z0SWt4c3NsTGNPUG5NV2VjaG4wYUNWZGY2Q2x6bll3M3pnakxVbnh6a1Z1eER3blcwQXlnSk80NWw1bkZ5R0d3Z3c1eXBzaEp6RlBCZFBMNmxIZmVRMDJ6TFhzaVFoSjN6M2pWbEEybk8tVXI5b3VVQnZtMllzWEh5bWIwQ3JfWVFpdw?oc=5
+· MRVL MRVL Stock Slumps 8% Overnight Despite Strong Earnings: Morningstar Says The AI Bull Case For Marvell Is Far From Over (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2RHOWZSX25SbDdIVVVzSjYwbUxtX2FMVDJXQzZVcGtsMnM1R2JxVnZKaWtFZGs5NnNqYUxCRXczRk1XbHVmYW5LVy1uZDRQVnRqX3VaRC10VldZenVlTjRfcEVLWUFtZUp2U3JRWW9ncFRnZzIzX19sbEdiMFpPdGNSOGlxSHJKRDFKYzVjckMtejEzbjVVanFB?oc=5
+· UST U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook (The Wall Street Journal) https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5
+· BTC Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead (Yahoo Finance) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3RSbHlUazcwNWViUmpOYVVCeDJhYjZBM3dtUzY4eW8wc1puWnVxeVgya1B2YXhCYk1yYW9UaF9CTmNlR2lHUDNBcmxfTzM4bTJFVjVkMW9MZnNURTJ3VS1kZThyVDVjbVZnbE84SENjd3RGajk0SExmd1NaLTYwS3JqMmx2VndXNnBXTmNfNFlSdGVyR1N4aVZQZWFiMjhnX3JyZVdWV3M?oc=5
+· BTC Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next. (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2NNeWNiZUIzR2d0M2lKcDJzU0RqU3dKb0J2LXZRa0o4d1N6QmdVamFUWjlhOHM2bGJobmtta04yb0F5WFVVUXUxV3M1dDBaUHhKb0ZQZTZnOU9rNGswdGxXaUVCcnZ6NkNXTWZpb0RfSm5RanVXWDB4VV9HZk1MYU43VkRub29FUWhHQ2J1TWxUYTByNE5VMHZhZHpmanZVNVo2MEJn?oc=5
+· BTC Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (CoinDesk) https://news.google.com/rss/articles/CBMixAFBVV95cUxOc05DMWl4ZjBPYURUcWUxS3ZRRkt2Q0RIZ3U3cW1LWXZHY2ZNZ0JETWhyQU5TRk1la2UxeFZ0QXpEX0lZLWJfdUpMZl81dDhoOWZDWlY2OEs1b015OFJHTjhUVmx4Q2ItWXlCNDZmdm1FUzZEWUwwVHRPcWtZdmlSZ3BaaEhXM29DX2x0aEQzSXdYOW5BbFpRNGJQejJ0Z2FUaG5LeFViQzM2cUJkTWtOZkk5X01TYW9yRGNfWU9yWFdCdWds?oc=5
+· VALE3 Com o minério de ferro em baixa, Vale traça plano para aumentar produção de cobre e níquel (O Globo) https://news.google.com/rss/articles/CBMi7gFBVV95cUxQV1ZheW9UX1AwYTFmWnRIM19mdU9HSWVrSTZnWkRsbjBVelRUdmR1QmFqNTFhMnJYZS1KNjFhejVSMk5YQVFPN2VwZ0w5SmJhdjFpeDVZWEl0bFlEbldpYkJVYk1ZeHZKYzFOSmppRXdDT3dWN3Q1M2hmLUVvOXpFS19SWnlFYU10cDZlUEZlWGw5V3FBdTBkN2taQ0UwZ1pYUEt4NmtXSVVUWG1wV2FZd2RsSl94Y1IwQ0dYWHhlU3FYeW5YaUNLbExpQjhCNk12QzBIc2xpQng5ZUZ5S042UG5LMnRwVWNyUW5vazlR0gH8AUFVX3lxTFBTOU9BRXhDLURFWWhaVVBSUXJfb1FKdW1zVzU0Q0pxazV5VjFOZklnbkJXMnV1aW92VEl6ZlRacjNiZ3Nzd2dNYzA1aVVOLUgwbkdKYXdaSkc4VUEtZFVtdlFudzNpTkpMUkJMMHFPOVNGUUh3Q1FzUW9FZThvSDIwSzFZa0dhZU1NaFUxQzRMZlR4ZkFuMy1FODRlRWFRVnVHYzVDVlVQWnVUc0JSdjZGTW44SnV2MmVNN0FpLUgzaVl4VnRqUGdIQy1XMFNKWXppbWlUS1VSRVk1d2xScmVaeUV5VnlRR2l1NlJGMXd2djN1TmRrekhzU1d6Uw?oc=5
+· USDBRL Ações oscilam enquanto o dólar sobe diante das expectativas de uma postura mais restritiva do Fed (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTE50Z3cxZlhFckdIV2xCUG1vaHpfSndicU1ITGJpSF9fTlhleDJPQkFXQ2JJRWlMa0x1dlk2M1NPU3EwUURnNldOZnozTjM2V0FqWUV3QW52bmhSdGtIY2E1MTdNUUxoYjNtczVHaEltWEZRNEk2cXo4?oc=5
+· PLTR Palantir's U.S. Commercial Revenue Overtakes U.S. Government Revenue (NASDAQ:PLTR) (Seeking Alpha) https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0t1V3BRZzFGOUxKN05ybnFyX1gyN1g2U1RrbHFETGhCMTI0RnJUVkFoMXpZSXA5UTMyWnRKQWRjRVh0T19TRFpYR2ctNTUwbVpnSWtIU1hFazZiLWRJbFBRekZBdllNd0tIM0FQR3FIY1VFaUhXZFRwaW91ZmU4aGNXYWRELTZZR09na3JPOTAxa0lSLWNIY0k2UEREZGc0T01NN1lUSQ?oc=5
+· INTC Intel’s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan — Now It’s Coming For Arm’s Server Chip Designs (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3czX0NqNFhhbVpiVTI3ZzdFbjVUVklVSWp3dFdOZUVMMGY4S2FSVXRiUHlSUl9UX2xfamdwVkZNSTgyT0hNeHpZSGhuaVMwbU14Tm9ZdURKcVBYNm5RM3RLLTV1dEloOFR6ZGJzYVpvRENnazFKaGkxQUhYczBWdlpfZjdQbjc4QTFtM08wQks?oc=5
+· NVDA BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound (CoinDesk) https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUl6dGRKc0o0cUdOcnJUdWlIZ0ltWkxQWG84aWdWckV2WVJpY053OW9PNnRzbE94MFhBaU52X3JPcHZxM3dXWUJGWElwb21QVGNja0ExZUQ0Q2Jjc2REYXZraEdCM3JlZ0lnY0hUdnFuelJ5NlU4QXNLMkVkVjEycGc4ZnVKd0x4blF5a3c5NU5aZFpUTTF6SGFWVnpmWV9BZTdJMXZIcy1fSlpxYk5pbDFZZEVudEt1YUE?oc=5
+· BTC Glassnode Highlights 4 Bitcoin Bottom Signals After a Shallow Drop: Is This Capitulation? (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxNSVl6dE9QN0EyNmJWcFltRGQxcF9GcTF6ejZwZzhHLWw3QlVCcTlGdnRvLTc3eGlNOWlPY0RYQW5RYTc5WUw2TUVCdUpSLXVIYXpIdE5IZVVnSk1IV0hISHNPOVdTUDgzaWFxdk5CSkdsRS04akVlUzBiSGl6SnMwNDhFMi13SUtXUlJIM3lyaE5Pdktrd0lWLWd6SjBuTXVDOTFQNw?oc=5
 · ITUB4 Bancões sob pressão em 2027: BB inspira preocupação, mas Itaú segue como porto seguro (InfoMoney) https://www.infomoney.com.br/mercados/bancoes-sob-pressao-em-2027-bb-bbas3-inspira-preocupacao-mas-itau-itub4-segue-como-porto-seguro/
 · SBSP3 Entenda como subsídio estatal de R$ 4 bi limita a alta da conta da Sabesp para o consumidor a 6,2% (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/01/entenda-como-subsidio-estatal-de-r-4-bi-limita-a-alta-da-conta-da-sabesp-para-o-consumidor-a-62percent.ghtml
 · BTC Bitcoin whales reduce holdings as retail capitulation builds (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:7cce2f19f094b:0-bitcoin-whales-reduce-holdings-as-retail-capitulation-builds/
@@ -395,19 +534,4 @@ id: E05-BRENT-d66480d010-2026-11-30 · status: expirado
 · BBDC4 'Sou otimista pé no chão', diz CEO do Bradesco sobre futuro da economia com Trabuco (Exame) https://exame.com/invest/mercados/sou-otimista-pe-no-chao-diz-ceo-do-bradesco-sobre-futuro-da-economia-com-trabuco/
 · NVDA Nvidia CEO Jensen Huang Faces Congress, Denies Company Violated Export Laws (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-ceo-jensen-huang-faces-155846872.html
 · BTC Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/trump-media-eyes-bitcoin-sales-155813843.html
-· AMZN SUSE Announces Enterprise Virtualization Modernization Initiative in Collaboration with AWS and Kyndryl (Yahoo Finance) https://ca.finance.yahoo.com/news/suse-announces-enterprise-virtualization-modernization-140000305.html
-· AMZN AWS is making Anthropic Claude available on-premises for the first time (TechCrunch) https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
-· AMZN Amazon: It's Hard To Be Bearish Now (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4973458-amazon-its-hard-to-be-bearish-now
-· JPM JPMorgan backs Sage and SAP as software sector eyes stronger growth in 2027 (Yahoo Finance) https://uk.finance.yahoo.com/news/jpmorgan-backs-sage-sap-software-133000013.html
-· NVDA What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:5fa40f646094b:0-what-s-going-on-with-nvidia-amd-broadcom-stocks-tuesday/
-· AMZN CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale (Yahoo Finance) https://sg.finance.yahoo.com/news/crowdstrike-expands-strategic-collaboration-aws-131000911.html
-· VALE3 Vale (VALE3) prevê produzir 325-340 mi t de minério de ferro em 2027 (InfoMoney) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSG9oOHBzYjJ4SjA5MC1Cb2lpdUg3a09nN0dBQkVSaGRWNmhaYjN0Z09KTXpFU244TDBsVkh3bUtmNnBtMWxIZ2w0SUlNblpVUlF1MmVEZkt2U185TTNsM1F1NFNmd1lKcGtJLWduUWhVaEpWUDdZLTNNUDRoRVBWMjRaMlM3cXJpTmRXemUxcUhmQUhjbFE3RnR1SWZYcUZlbDBtaExfZHZJeExaZkRCajFfQ3JrUU9MU0dB0gHAAUFVX3lxTFBadlJaR0pqMlB2OVJLM1JwZGNjWVlIQk9ZSHdlQzRHc0tkMEs3ekdkQ1pSUExyb1VRd19iU2FMWEJUSW52bE9WWXpVWjNfLVJ3OUdPQmRCTzhVTV9oamJDbzZLUFFyaDRrM1FVOXozaENnM2F2SXRHXzNxTGZHVmthYzlkN0lKYmlWRlZOOHBTVlBuaTk2ek9HRmtrTVFLSVNabHlkT19DZmpWdk92N2xNSjhMaDVveHVhV2xkRUZYWA?oc=5
-· UST Treasury yields above 5% as ISM data keeps Fed hike bets alive (Investing.com) https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149
-· AMZN IBM and Red Hat Accelerate Cloud Security with Lightwell Network on AWS Marketplace (Business Wire) https://www.businesswire.com/news/home/20261201161116/en/IBM-and-Red-Hat-Accelerate-Cloud-Security-with-Lightwell-Network-on-AWS-Marketplace
-· BTC Bitcoin's bear market is now the longest ever — and by far the shallowest (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html
-· BBDC4 A reação do CEO Marcelo Noronha sobre a saída de Trabuco do Bradesco (BBDC4) (Money Times) https://www.moneytimes.com.br/a-reacao-do-ceo-marcelo-noronha-sobre-a-saida-de-trabuco-do-bradesco-bbdc4/
-· BBDC4 ‘Momento da economia é de prudência, mas sou otimista’, diz CEO do Bradesco (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/01/momento-da-economia-e-de-prudencia-mas-sou-otimista-diz-ceo-do-bradesco.ghtml
-· VALE3 Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-cobre-respondera-por-45-do-ebitda-em-2040-diz-ceo/
-· NVDA Nvidia CFO says export curbs, leadership turmoil have not dented growth plans (Reuters) https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/
-· VALE3 Vale projeta produzir 1 milhão de toneladas de cobre por ano até 2040 (CNN Brasil) https://www.cnnbrasil.com.br/infra/vale-projeta-produzir-1-milhao-de-toneladas-de-cobre-por-ano-ate-2040/
-· (+93 manchetes; lista completa em eventos/noticias.json)
+· (+108 manchetes; lista completa em eventos/noticias.json)
