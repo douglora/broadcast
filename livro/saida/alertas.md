@@ -1,4 +1,4 @@
-ALERTAS · Manhã 08h30
+ALERTAS · eventos
 
 (pendente de slot anterior) [CRÍTICO] CURVA · C04 IPCA+ 2040 rompe 7,00% real: 7,19% (-1 bps), base 01/12 / C04 IPCA+ 2050 rompe 7,00% real: 7,22% (+3 bps), base 01/12 / C05 IPCA+ 2050 PU -5,1% em 5 datas-base (base 01/12)
 PU R$ 1.856,58; cada 10 bps move ~1,3% do PU
@@ -15,22 +15,6 @@ Por que importa: juro real acima de 6-7% é o argumento central do assessor bras
 Como falar: 'o Tesouro IPCA+ passou a pagar 7,19% acima da inflação; é nível raro, não rotina'
 Fonte: Tesouro Transparente base 01/12; BCB Focus · Tesouro Transparente, base 01/12
 ids: C04-IPCA2040-cima_7.0-2026-12-01, C04-IPCA2050-cima_7.0-2026-12-01, C05-TESOURO-fechou-2026-12-01, C06-TESOURO-implicita-2026-12-01, C04-IPCA2029-cima_7.0-2026-12-01
-
-(pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas
-Money Times · 01/12 16h30 · fonte única · licença: integral
-Do texto:
-  – O que a Vale projetou Para 2027, a companhia prevê produzir de 325 milhões a 340 milhões de toneladas de minério de ferro.
-  – O custo caixa C1, que considera os principais custos diretos de produção, deve ficar entre US$ 22 e US$ 23,5 por tonelada, e o custo total entre US$ 58 e US$ 64 por tonelada.
-  – Para 2030 em diante, a meta é baixar o custo total para cerca de US$ 50 por tonelada.
-  – O capex, que mede custos de investimento da companhia, para 2027 foi estimado entre US$ 5,3 bilhões e US$ 5,7 bilhões.
-  – A partir de 2028, deve subir para cerca de US$ 6 bilhões por ano.
-  – No cobre, a Vale prevê de 385 mil a 405 mil toneladas em 2027 e mantém a ambição de chegar a 700 mil toneladas em 2035 e a 1 milhão de toneladas em 2040.
-Link: https://www.moneytimes.com.br/vale-vale3-custo-menor-salva-guidance-mas-producao-de-minerio-decepciona-o-que-dizem-os-analistas/
-Por que importa: evento operacional afeta producao e custo no trimestre corrente
-Ativos: VALE3
-Como falar: 'saiu no Money Times: Vale (VALE3): Custo menor salva guidance, mas produção de minério decepciona; o que dizem…; confirmar o número no texto antes de repassar'
-Fonte: Money Times 01/12 16h30
-ids: E05-VALE3-d02c6f8390-2026-12-01
 
 (pendente de slot anterior) [ATENÇÃO] T03 · QTUM formou death cross: MM50 US$ 137,50 cruzou abaixo da MM200 US$ 138,17 pela 2ª sessão; preço US$ 127,45, -7,8% da MM200, +20% em 12m
 Por que importa: a tendência primária virou baixista pelo critério que fundos quantitativos e a imprensa usam
@@ -90,7 +74,7 @@ Como falar: 'saiu no g1: Tarifa da Sabesp terá aumento de 6,2% a partir de jane
 Fonte: g1 01/12 20h02
 ids: E05-SBSP3-97dc3c4215-2026-12-01
 
-[ATENÇÃO] E05 · NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100
 Yahoo Finance · 02/12 06h53 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – The pan-European STOXX 600 rose 0.1% in early trading after closing Tuesday at 648.76 points, its highest level in nearly two weeks.
@@ -103,10 +87,9 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interes…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 02/12 06h53
-Push: Manhã 08h30: 3 alertas de atenção — E05 NVDA, E05 KO, E05 MRVL · detalhe na sessão
 ids: E05-NVDA-bc547acb4f-2026-12-02
 
-[ATENÇÃO] E05 · KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou…
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou…
 Yahoo Finance · 02/12 05h25 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Despite the stock's year-to-date rally of nearly 40% reducing its forward-looking dividend yield to a modest 2.2%, Coca-Cola (NYSE:KO) remains one of the market's top dividend-paying prospects.
@@ -122,7 +105,7 @@ Como falar: 'saiu no Yahoo Finance: It's Too Late to Buy Coca-Cola for Its Dec. 
 Fonte: Yahoo Finance 02/12 05h25
 ids: E05-KO-849d15fd4f-2026-12-02
 
-[ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
+(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
 TradingView (Reuters) · 01/12 23h07 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/stocktwits:4dfb7ce68094b:0-marvell-ceo-calls-scale-up-and-scale-in-key-to-lumentum-deal-sees-11b-in-additional-sales-by-2031/?mobileapp_new=true
 Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
@@ -131,66 +114,40 @@ Como falar: 'saiu no TradingView (Reuters): Marvell CEO Calls ‘Scale-Up And Sc
 Fonte: TradingView (Reuters) 01/12 23h07
 ids: E05-MRVL-66194a6802-2026-12-02
 
-Info (só linha no Fechamento):
-· E05 USDBRL · Preço do ouro sobe com recuo do dólar, mas juros do Fed limitam
-· E05 VALE3 · Aclara contrata executivo ex-CSN e Vale como CEO no Brasil
-· E05 VALE3 · Wells Fargo reduz preço-alvo da Vale para US$ 11 por fraqueza no minério de ferro
-· E05 UST · Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects
-· E05 USDBRL · BC faz hoje leilões de linha de até US$ 2 bi após dólar fechar a R$ 5,5865
-· E05 UST · Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases
-· E05 USDBRL · Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)
-· E05 NVDA · US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street
-· E05 NVDA · Stock Futures Turn Mixed As AI Stocks Retreat — MU, MRVL, NVDA, AMD In Focus
-· E05 BTC · Bitcoin's Next Move Could Be A 'Prelude' To A 2028 Bull Run, Says Veteran Hedge Fund Manager James Lavish
-· E05 UST · 10-year Treasury yield holds above 5% as traders look ahead to jobs data
-· E05 USDBRL · Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)
-· E05 VALE3 · Vale Day: quais perguntas que a empresa respondeu sobre seus próximos anos?
-· E05 PLTR · Palantir Technologies Inc. (PLTR) Stock Price, News, Quote & History
-· E05 BTC · Bitcoin treasury stocks: bargains and risks after MSCI removal
-· E05 MRVL · Marvell beats Q3 estimates, Q4 revenue outlook tops consensus By Investing.com
+[ATENÇÃO] E05 · ITUB4 · Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos destaques
+Money Times · 02/12 08h34 · fonte única · licença: integral
+Do texto:
+  – Quem abriu a temporada foi o Banestes (BEES3) na terça-feira (1º), pagando JCP de R$ 0,0288 aos acionistas com data de corte no dia 03 de novembro deste ano.
+  – Outro destaque do mês fica com o Banpará (BPAR3), que distribui proventos de R$ 2,3787 no dia 03.
+  – Calendário de dividendos de dezembro de 2026 Confira abaixo a agenda de dividendos e JCP do mês de dezembro.
+  – Vale sempre lembrar que, enquanto os dividendos não são tributados, os JCPs estão sujeitos ao Imposto de Renda retido na fonte, à alíquota de 15%.
+  – CONTINUA DEPOIS DA PUBLICIDADE CONTINUA DEPOIS DA PUBLICIDADE Fonte: B3, XP Research (Data-base: 01/12/2026) Proventos sem data definida Algumas companhias estão com prazo de pagamento esperado para o mês; porém, não ap…
+  – Confira: Fonte: B3, XP Research (Data-base: 01/12/2026) 		 CONTINUA DEPOIS DA PUBLICIDADE 		 CONTINUA DEPOIS DA PUBLICIDADE
+Link: https://www.moneytimes.com.br/dividendos-jcp-dezembro-petrobras-petr4-itau-itub4-gerdau-ggbr4-mlem/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4 · PETR4
+Como falar: 'saiu no Money Times: Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos d…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 02/12 08h34
+Push: [ATENÇÃO] ITUB4 · Dividendos de dezembro · detalhe na sessão
+ids: E05-ITUB4-0fd3747e7d-2026-12-02
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-MRVL-1b6346ef83-2026-12-01 (teto de noticias)
+Info (só linha no Fechamento):
+· E05 JPM · Warren Buffett death: Jamie Dimon, Brian Moynihan, Jane Fraser remember Berkshire Hathaway chairman
+· E05 MRVL · Marvell stock price target raised to $210 by UBS on data center strength
+· E05 MRVL · Marvell CEO delivers a massive $22 billion AI forecast
+· E05 NVDA · AMD makes a major move in its battle with Nvidia
+· E05 BTC · Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data
+· E05 INTC · Intel 471 Names Michael DeBolt as Chief Executive Officer
+· E05 NVDA · Nasdaq Futures Drop 1% as Nvidia Faces Congressional Scrutiny and AI Investment Concerns Return: Dow Jones, S&P, Wall Street
+
 
 Alertas do dia (todos, com status):
-· pendente  C04 IPCA2029 — IPCA+ 2029 rompe 7,00% real: 7,23% (+2 bps), base 01/12
-· pendente  C04 IPCA2040 — IPCA+ 2040 rompe 7,00% real: 7,19% (-1 bps), base 01/12
-· pendente  C04 IPCA2050 — IPCA+ 2050 rompe 7,00% real: 7,22% (+3 bps), base 01/12
-· pendente  C05 TESOURO — IPCA+ 2050 PU -5,1% em 5 datas-base (base 01/12)
+· pendente  E05 ITUB4 — ITUB4 · Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4)
 · pendente  E05 NVDA — NVDA · European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scru
 · pendente  E05 KO — KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Ca
 · pendente  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
-· pendente  C06 TESOURO — Inflação implícita: implícita 2029 -117 bps na semana · implícita 2032 -80 bps n
-· pendente  T03 QTUM — QTUM formou death cross: MM50 US$ 137,50 cruzou abaixo da MM200 US$ 138,17 pela 
-· pendente  T10 COHR — COHR no máximo de força relativa em 63 sessões contra SOX: +33% vs -4,3% em 20 s
-· pendente  M01 MACRO — Agenda: PIB do Brasil 3T26 (IBGE) hoje às 09:00 (02/12)
-· pendente  E05 GOOGL — GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
-· pendente  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
-· pendente  E05 SBSP3 — SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidade
-· expirado  E05 VALE3 — VALE3 · Vale (VALE3): Custo menor salva guidance, mas produção de minério decepc
-· expirado  E05 UST — UST · US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount
-· expirado  E05 SBSP3 — SBSP3 · SP gasta 46% de fundo para conter alta da tarifa da Sabesp em 2027
-· expirado  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água
-· expirado  E05 SBSP3 — SBSP3 · Arsesp autoriza aumento real de 1,5% em tarifa da Sabesp para 2027
-· expirado  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
-· expirado  E05 VALE3 — VALE3 · Vale prevê investir até US$ 5,7 bi em 2027 com aposta no cobre; veja pro
-· expirado  E05 NVDA — NVDA · If You'd Invested $10,000 in Nvidia at Its 2022 Low, Here's How Much You'
-· expirado  E05 BBDC4 — BBDC4 · Bradesco (BBDC4) e Raia Drogasil (RADL3) pagam dividendos nesta terça
-· expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicada, nesta data, no Diário Oficial do Estado d
-· expirado  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
-· expirado  E03 VALE3 — VALE3 · Fato Relevante: Atualizou as estimativas mencionadas a seguir, que devem
-· expirado  E05 VALE3 — VALE3 · Vale (VALE3) atualiza guidance e projeta produzir 1 milhão de toneladas 
-· expirado  E05 SBSP3 — SBSP3 · Sabesp terá reajuste de 6,2% na tarifa de água em SP a partir de janeiro
-· expirado  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 SBSP3 — SBSP3 · Sabesp anuncia aumento de 6,2% na tarifa de água
-· expirado  E05 NVDA — NVDA · Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb
-· expirado  E05 AVGO — AVGO · Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (R
-· expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: tesouro: falha: ValueError: CSV do Tesouro
-· expirado  E03 SBSP3 — SBSP3 · Fato Relevante: Foi publicado no Diário Oficial do Estado a Deliberação 
-· expirado  E05 TSLA — TSLA · Key facts: Tesla–SpaceX Merger Vote Hurdle; $626M Megapack Sales, $2B Sta
-· expirado  E05 BRENT — BRENT · Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook
-· linha     T01 META — META retomou a média de 200 dias pela 2ª sessão: US$ 647,97 vs MM200 US$ 626,64 
-· linha     F01 USDBRL — Real cai: USD/BRL 5,5855 (-5,5% em 5 sessões) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 94,79 (+4,8% no dia)
-· linha     F01 USDBRL — Real sobe: USD/BRL 5,5585 (-5,9% em 5 sessões) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 60.716 (cruzou US$ 60.000) (parcial, intradia)
-· (+201 notícias só manchete, em noticias.md)
+· expirado  M01 MACRO — Agenda: PIB do Brasil 3T26 (IBGE) hoje às 09:00 (02/12)
+· expirado  E05 GOOGL — GOOGL · Key facts: Alphabet 2026 capex >$200B; Jefferies Buy; TPU sales grow
+· expirado  E05 MRVL — MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11
+· expirado  E05 SBSP3 — SBSP3 · Tarifa da Sabesp terá aumento de 6,2% a partir de janeiro em oito cidade
+· (+47 notícias só manchete, em noticias.md)
