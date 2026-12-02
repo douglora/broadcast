@@ -1,21 +1,19 @@
 {
- "pregao": "2026-11-30",
+ "pregao": "2026-12-01",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-01T04:12:15.723",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-01T18:51:01.46",
  "truncada": false,
  "linhas": [
-  ["ISHARES BOVACI", "CI", 53, 180.92, 6896, 1247.62432, 0.3168043191233855],
-  ["SUZANO S.A. ON      NM", "ON      NM", 91, 54.95, 23000, 1263.85, 1.0566269344312451],
-  ["NVIDIA CORP DRN ED", "DRN ED", 91, 18.01, 114100, 2054.9410000000003, 5.2417884008089155],
-  ["NVIDIA CORP DRN", "DRN", 91, 18.01, 114100, 2054.9410000000003, 5.254050131282181],
-  ["NVIDIA CORP DRN ED", "DRN", 91, 18.01, 114100, 2054.9410000000003, 5.254050131282181],
-  ["TRD SPX USD CI", "CI", 120, 18.21, 172911, 3148.70931, 7.943583472149612],
-  ["ASSAI       ON      NM", "ON      NM", 91, 11.68, 250000, 2920, 11.485075374252665]
+  ["AXIA ENERGIAON      NM", "ON      NM", 90, 51.65, 59900, 3093.835, 1.8933832419462462],
+  ["XPETFACWI   CI", "CI", 120, 18.76, 125559, 2355.4868400000005, 3.968803113114003],
+  ["XPETFCHINA  CI", "CI", 34, 6.98, 145349, 1014.53602, 4.5943465915466595],
+  ["TREND OURO  CI", "CI", 90, 21.41, 600214, 12850.58174, 18.97220582940775],
+  ["ASSAI       ON      NM", "ON      NM", 90, 11.55, 1000000, 11550, 31.609069147683584]
  ]
 }

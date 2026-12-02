@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 30/11/2026 (segunda)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-01T16:38:22Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-02T00:52:28Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -23,11 +23,11 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 
 **Já vinham de pregões anteriores**
 
-- **Aluguel alto.** BBAS3: saldo alugado de 498,4 mi de ações, 17,5% da quantidade teórica do índice e 8,4 pregões de giro. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
-- **Aluguel alto.** CURY3: saldo alugado de 24,1 mi de ações, 14,9% da quantidade teórica do índice e 5,2 pregões de giro. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
-- **Aluguel alto.** DIRR3: saldo alugado de 48,5 mi de ações, 14,8% da quantidade teórica do índice e 3,7 pregões de giro. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
-- **Aluguel alto.** MRVE3: saldo alugado de 84,6 mi de ações, 22,6% da quantidade teórica do índice e 3,9 pregões de giro. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
-- **Aluguel alto.** PETR4: saldo alugado de 236,2 mi de ações, 5,3% da quantidade teórica do índice e 4,5 pregões de giro. _(B3, BTBLendingOpenPosition, 30/11 · 5º pregão seguido)_
+- **Aluguel alto.** BBAS3: saldo alugado de 498,4 mi de ações, 17,5% da quantidade teórica do índice e 8,4 pregões de giro; taxa média do tomador de 0,55% ao ano. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
+- **Aluguel alto.** CURY3: saldo alugado de 24,1 mi de ações, 14,9% da quantidade teórica do índice e 5,2 pregões de giro; taxa média do tomador de 1,33% ao ano. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
+- **Aluguel alto.** DIRR3: saldo alugado de 48,5 mi de ações, 14,8% da quantidade teórica do índice e 3,7 pregões de giro; taxa média do tomador de 0,06% ao ano. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
+- **Aluguel alto.** MRVE3: saldo alugado de 84,6 mi de ações, 22,6% da quantidade teórica do índice e 3,9 pregões de giro; taxa média do tomador de 1,61% ao ano. _(B3, BTBLendingOpenPosition, 30/11 · 61º pregão seguido)_
+- **Aluguel alto.** PETR4: saldo alugado de 236,2 mi de ações, 5,3% da quantidade teórica do índice e 4,5 pregões de giro; taxa média do tomador de 0,39% ao ano. _(B3, BTBLendingOpenPosition, 30/11 · 5º pregão seguido)_
 - **Aluguel mudou.** SAPR4: saldo alugado caiu 12,8% em um pregão, para 1,6 mi de ações, com o preço em +0,87% no dia. _(B3, BTBLendingOpenPosition, 30/11 · 4º pregão seguido)_
 - **Vendidos zerando.** SAPR4: em 5 pregões o saldo alugado caiu 37,5% e o preço subiu 3,1%: vendidos devolvendo o papel na alta. _(B3, BTBLendingOpenPosition, 30/11 · 3º pregão seguido)_
 - **Posição em aberto.** Dólar Comercial - futuro: contratos em aberto subiram 7,2% em um pregão, para 1.560.263. _(B3, AnalyticalFramework2, 30/11 · 3º pregão seguido)_
@@ -140,25 +140,25 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 
 | Ativo | Saldo alugado em mi de ações (% do free float) | Variação no pregão | Taxa do tomador (ao ano) |
 |---|---:|---:|---:|
-| EQTL3 | 25,1 (2,0%) | -0,60% | - |
-| SAPR4 | 1,6 | -12,83% | - |
-| KLBN4 | 9,1 | +2,11% | - |
-| ALUP4 | 0,01 | +1,35% | - |
-| ITUB4 | 180,8 (3,4%) | -3,05% | - |
-| BBDC4 | 254,5 (5,0%) | +1,80% | - |
-| PETR4 | 236,2 (5,3%) | -3,26% | - |
-| VALE3 | 155,6 (4,2%) | -1,23% | - |
-| MELI34 | 4,1 | +0,89% | - |
-| UGPA3 | 39,2 (3,7%) | -0,69% | - |
-| AXIA3 | 51,4 (2,3%) | +1,61% | - |
-| ITSA4 | 75,7 (1,3%) | -2,48% | - |
-| BBAS3 | 498,4 (17,5%) | +1,49% | - |
-| SBSP3 | 117,6 (3,3%) | -1,63% | - |
-| SMAL11 | 22,3 | -8,18% | - |
-| RARA11 | 0,00 | +0,26% | - |
-| DIRR3 | 48,5 (14,8%) | +0,93% | - |
-| MRVE3 | 84,6 (22,6%) | +2,38% | - |
-| CURY3 | 24,1 (14,9%) | +0,51% | - |
+| EQTL3 | 25,1 (2,0%) | -0,60% | 0,05% |
+| SAPR4 | 1,6 | -12,83% | 0,05% |
+| KLBN4 | 9,1 | +2,11% | 0,01% |
+| ALUP4 | 0,01 | +1,35% | 0,12% |
+| ITUB4 | 180,8 (3,4%) | -3,05% | 0,07% |
+| BBDC4 | 254,5 (5,0%) | +1,80% | 0,05% |
+| PETR4 | 236,2 (5,3%) | -3,26% | 0,39% |
+| VALE3 | 155,6 (4,2%) | -1,23% | 0,04% |
+| MELI34 | 4,1 | +0,89% | 0,51% |
+| UGPA3 | 39,2 (3,7%) | -0,69% | 0,32% |
+| AXIA3 | 51,4 (2,3%) | +1,61% | 0,03% |
+| ITSA4 | 75,7 (1,3%) | -2,48% | 0,03% |
+| BBAS3 | 498,4 (17,5%) | +1,49% | 0,55% |
+| SBSP3 | 117,6 (3,3%) | -1,63% | 0,18% |
+| SMAL11 | 22,3 | -8,18% | 4,98% |
+| RARA11 | 0,00 | +0,26% | 1,00% |
+| DIRR3 | 48,5 (14,8%) | +0,93% | 0,06% |
+| MRVE3 | 84,6 (22,6%) | +2,38% | 1,61% |
+| CURY3 | 24,1 (14,9%) | +0,51% | 1,33% |
 
 Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vende a descoberto, então o saldo mede a aposta vendida. Free float aqui é a quantidade teórica da carteira de índice.
 
@@ -175,13 +175,14 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 
 | Mais alugadas | % das ações | Taxa | Preço em 5 pregões |
 |---|---:|---:|---:|
-| BEEF3 | 29,3% | - | +7,47% |
-| EZTC3 | 25,9% | - | +22,03% |
-| PLPL3 | 25,4% | - | +17,03% |
-| TTEN3 | 23,6% | - | +5,18% |
-| TAEE11 | 23,4% | - | +5,25% |
-| MRVE3 | 22,6% | - | +30,20% |
+| BEEF3 | 29,3% | 42,75% | +7,47% |
+| EZTC3 | 25,9% | 4,82% | +22,03% |
+| PLPL3 | 25,4% | 6,03% | +17,03% |
+| TTEN3 | 23,6% | 0,46% | +5,18% |
+| TAEE11 | 23,4% | 0,62% | +5,25% |
+| MRVE3 | 22,6% | 1,61% | +30,20% |
 
+**Aluguel mais caro (taxa ao ano):** CSNA3 52,15%, CMIN3 45,83%, BEEF3 42,75%, INTB3 29,82%, MBRF3 21,52%, SMFT3 19,88%.
 **Saldo alugado que mais subiu no pregão:** EGIE3 +21,3%, SAUD3 +16,1%, MOVI3 +14,4%, MDNE3 +13,3%, BPAC11 +12,5%, ECOR3 +11,3%.
 **Saldo que mais caiu:** SMAL11 -8,2%, CEAB3 -8,2%, SMFT3 -7,2%, RAIL3 -6,8%, VIVA3 -5,6%, PSSA3 -5,4%.
 **Vendidos sob pressão (muito alugadas, preço subindo):** SIMH3 +48,7%, MOVI3 +38,7%, ANIM3 +36,2%, MGLU3 +35,3%, ECOR3 +34,4%, VAMO3 +31,5%.
@@ -271,7 +272,6 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Lacunas e pendências
 
-- empréstimos do dia: ignorado
 - aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
 - RepurchaseDealings: ignorado

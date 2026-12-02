@@ -1,16 +1,15 @@
 {
- "pregao": "2026-11-30",
+ "pregao": "2026-12-01",
  "nome": "AverageChart",
  "titulo": "Médias diárias – volume em um ano (R$ em milhões)",
  "sla": "20:00:00",
  "paginas": 1,
  "colunas": [{"nome": "RptDt", "titulo": "Data"}, {"nome": "TckrSymb", "titulo": "Data"}, {"nome": "LastPric", "titulo": "Médias"}],
  "texto": ["Conjunto de dados médios das transações realizadas com as ações durante um ano."],
- "situacao": "republicado",
- "atualizado_em": "2026-11-30T19:12:33.737",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-01T00:01:22.23",
  "truncada": false,
  "linhas": [
-  ["2025-11-01", "2025-11-01", 26099.53],
   ["2025-12-01", "2025-12-01", 27452.91],
   ["2026-01-01", "2026-01-01", 32185.97],
   ["2026-02-01", "2026-02-01", 37311.21],
@@ -21,7 +20,6 @@
   ["2026-07-01", "2026-07-01", 22563.57],
   ["2026-08-01", "2026-08-01", 30182.72],
   ["2026-09-01", "2026-09-01", 33266.01],
-  ["2026-10-01", "2026-10-01", 60899.21],
-  ["2026-11-30", "2026-11-30", 39163.63]
+  ["2026-10-01", "2026-10-01", 60899.21]
  ]
 }

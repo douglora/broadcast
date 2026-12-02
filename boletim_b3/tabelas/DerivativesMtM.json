@@ -1,5 +1,5 @@
 {
- "pregao": "2026-11-30",
+ "pregao": "2026-12-01",
  "nome": "DerivativesMtM",
  "titulo": "Derivativos - mark to market",
  "sla": "20:00:00",
@@ -7,12 +7,12 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Série"}, {"nome": "XprtnDt", "titulo": "Data do vencimento"}, {"nome": "ClnrDays", "titulo": "Prazo em dias corridos"}, {"nome": "AdjstdQtTax", "titulo": "Taxa de mercado"}, {"nome": "SwpDscntFctr", "titulo": "Fator de desconto"}, {"nome": "MktVal", "titulo": "Valor de mercado"}],
  "texto": ["Mostra a avaliação atual das posições em derivativos, refletindo o valor de mercado das operações."],
  "situacao": "publicado",
- "atualizado_em": "2026-11-30T17:42:34.8",
+ "atualizado_em": "2026-12-01T17:11:29.327",
  "truncada": false,
  "linhas": [
-  ["SCSZ601", "2026-12-01", 1, -27.793, 0.999227972222222, 50038.6312132],
-  ["SCSF704", "2027-01-04", 35, 0.777, 1.000755416666666, 49962.2576778],
-  ["SCSG701", "2027-02-01", 63, 2.989, 1.00523075, 49739.8234186],
-  ["SCSH701", "2027-03-01", 91, 3.834, 1.0096915, 49520.0761816]
+  ["SCSZ601", "2026-12-01", 0, 0, 1, 50000],
+  ["SCSF704", "2027-01-04", 34, -0.067, 0.999936722222222, 50003.1640891],
+  ["SCSG701", "2027-02-01", 62, 2.542, 1.004377888888888, 49782.059674],
+  ["SCSH701", "2027-03-01", 90, 3.534, 1.008835, 49562.1186814]
  ]
 }
