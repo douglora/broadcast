@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 02/12 08h42
+NOTÍCIAS E FATOS · 02/12 11h05
 
-Pernas: noticias ok 8 novas (18 consultas; descartadas: 405 veículo fora da lista, 26 sem ativo, 0 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 379 veículo fora da lista, 26 sem ativo, 14 teto); 1 falhas · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,39 @@ Fonte: CVM 01/12
 id: E03-SAPR4-1595485-2026-12-01 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (15)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · MRVL · MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street Analyzes Lumentum Deal
+Yahoo Finance · 02/12 09h59 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Marvell expects fourth-quarter revenue of $3.9 billion, plus or minus 5%, above the $3.75 billion analysts expected.
+  – The California-based chipmaker reported fiscal third-quarter (Q3) revenue of $3.16 billion, up 52% year over year, and adjusted earnings per share (EPS) of $1.11 for the period ended October 31.
+  – At the time of this writing, MRVL stock was down more than 6% in premarket trading and was the top trending stock on Stocktwits.
+  – Lumentum Deal Draws Mixed Analyst Reactions Marvell said it is increasingly optimistic about closing its all-stock acquisition of Lumentum by the end of 2027, earlier than its previous target of the first half of 2028.
+  – The company also projected combined non-GAAP EPS above $35 by fiscal 2031, compared with its standalone target above $30.
+  – Its updated presentation identified more than $11 billion in potential annual revenue from the combined entity by fiscal 2031.
+Link: https://finance.yahoo.com/markets/stocks/articles/mrvl-stock-draws-multiple-price-125927128.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 09h59
+id: E05-MRVL-7379264204-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Improved Outlook
+Yahoo Finance · 02/12 08h47 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – "[W]ith investors focused on what Lumentum […] means for Marvell's long-term strategy, we expect the pending deal to remain an overhang on shares," analysts at William Blair said in a research note.
+  – Third-Quarter Revenue Climbs 52% to Record $3.155 Billion Marvell reported adjusted earnings per share of $1.11 for its fiscal third quarter, exceeding the analyst consensus of $1.10.
+  – Revenue increased 52% year-on-year to a record $3.155 billion, slightly above market expectations of $3.15 billion.
+  – The semiconductor company reported GAAP net income of $693.1 million, equivalent to diluted earnings per share of $0.75.
+  – Non-GAAP net income reached $1.025 billion.
+  – GAAP gross margin stood at 52.8%, while non-GAAP gross margin reached 58.4%.
+Link: https://finance.yahoo.com/markets/stocks/articles/marvell-shares-fall-7-lumentum-114716596.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Imp…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 08h47
+id: E05-MRVL-50884fb355-2026-12-02 · status: pendente
 
 [ATENÇÃO] E05 · ITUB4 · Dividendos de dezembro: Petrobras (PETR4), Itaú (ITUB4) e Gerdau (GGBR4) são alguns dos destaques
 Money Times · 02/12 08h34 · fonte única · licença: integral
@@ -54,7 +86,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interes…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 02/12 06h53
-id: E05-NVDA-bc547acb4f-2026-12-02 · status: pendente
+id: E05-NVDA-bc547acb4f-2026-12-02 · status: expirado
 
 [ATENÇÃO] E05 · KO · It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collect $1,000 in Yearly Dividends. Here's How Many Shares You Wou…
 Yahoo Finance · 02/12 05h25 · fonte única · licença: resumo
@@ -70,7 +102,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: It's Too Late to Buy Coca-Cola for Its Dec. 15 Dividend Payment, but You Can Still Collec…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 02/12 05h25
-id: E05-KO-849d15fd4f-2026-12-02 · status: pendente
+id: E05-KO-849d15fd4f-2026-12-02 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031
 TradingView (Reuters) · 01/12 23h07 · fonte única · licença: manchete
@@ -79,7 +111,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: MRVL · LITE
 Como falar: 'saiu no TradingView (Reuters): Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 01/12 23h07
-id: E05-MRVL-66194a6802-2026-12-02 · status: pendente
+id: E05-MRVL-66194a6802-2026-12-02 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Marvell beats Q3 estimates, Q4 revenue outlook tops consensus By Investing.com
 Investing.com · 01/12 18h16 · fonte única · licença: manchete
@@ -197,8 +229,23 @@ Fonte: Valor Economico 01/12 17h39
 id: E05-VALE3-a3940d20e5-2026-12-01 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (37)
+## OUTRAS NOTÍCIAS (só manchete) (52)
 
+· BTC Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:de7551192094b:0-bitcoin-s-four-year-cycle-is-a-53-crash-enough-to-end-the-bear-market/
+· BRENT Dólar canadense sobe com alta do petróleo compensando força do dólar americano (Investing.com) https://br.investing.com/news/forex-news/dolar-canadense-sobe-com-alta-do-petroleo-compensando-forca-do-dolar-americano-2142939
+· VALE3 Como a Vale está construindo seu próximo ciclo de crescimento (Brazil Journal) https://braziljournal.com/brands/como-a-vale-esta-construindo-seu-proximo-ciclo-de-crescimento
+· NVDA Nvidia has told US government it will cooperate with investigations, Rubio says (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-told-us-government-cooperate-130238665.html
+· SBSP3 Reservatórios se recuperam, mas Sabesp mantém redução parcial da pressão noturna de água em SP (Folha de S.Paulo) https://www1.folha.uol.com.br/cotidiano/2026/12/reservatorios-se-recuperam-mas-sabesp-mantem-reducao-parcial-da-pressao-noturna-de-agua-em-sp.shtml
+· MRVL Marvell stock tumbles following Q3 results as Lumentum deal concerns worry investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-following-q3-results-as-lumentum-deal-concerns-worry-investors-124854797.html
+· USDBRL Dólar abre em queda com primeira baixa do PIB desde 2021; juros futuros também recuam (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-primeira-baixa-do-pib-desde-2021-juros-futuros-tambem-recuam.shtml
+· USDBRL Dólar recua após queda do PIB no 3º trimestre e acompanha exterior (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/02/dolar-e-bolsa-abertura-2-de-dezembro-2026.ghtm
+· USDBRL Dólar sobe acima de ¥160 sem intervenção; Citi vê gatilho em ¥164 (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-acima-de-160-sem-intervencao-citi-ve-gatilho-em-164-93CH-2142781
+· NVDA Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize
+· ETH Current price of Ethereum for December 2, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-02-2026/
+· VALE3 Eleições 2026 - Resultado em Trizidela do Vale (g1) https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjJ0bDFsaFZlM0EzelZqOGlUQk9icnBvamNkcGlwa0wzZVpjYkJ4XzJMYWU1cDF4N3pKVHljOFZ6d083anVwWi13SXhaTlhGMUE4aDBYb0xpS3ZES1YxTHFFYUY4T291WEtyN0RCak1LeU1neXRYMlhPdFVPcmdOR3V6Z1l1VlJMNHJjZVlwNTV4ZzdFekhPakx3X2RsM2lWWW00ZExsdDV4MW1UY2fSAbwBQVVfeXFMTnhrUDJnUVJCai1ycHdGektzdWFUQWJxeVBtV2JpOWJlRnBOUTdpN1FXTERPNThnLTFIWmgtNExjZGljdzNYMlFHcHg5VE9ZdEtTZVhMbkExUE80Y2FJQTlESERkZkFlN05LLVJHTnFOdEZRWTFwbzFSN2F6YmFRV3hXeHlOUGNFVzljTEZRNWtQNmhJMDI0aEpWdGFyM2R5MS1IcXdsZGY0RXFNamJKczJ0Tm5DV1M5NTZmZkg?oc=5
+· USDBRL Dólar tem leve baixa na abertura com exterior, PIB e leilões do BC no radar (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHFvVUs2T1dISXBWLVNQS2oySUtrLWs5cTlzU3BybkFrMnhfdU5wQ2h5ak9YRWo0Zzc1Z3VNV3RQWEtWeVVGSWxkYXNQRk5lNHJLRFBFbG5iS2o0RXRscG9iaS1GT2lsczhSQkZheWI1bGxIRnhLb2Z6R09GMXVtaTFIbV9zYllVWnAwWjlzcFF6SnU1SEJBSklrTEbSAaIBQVVfeXFMUEFkN2NXelBmcmgzVUV6bHJMcXRQbVQ4Tl9Dc191M1lFVWx6aXhFaFJlQk14OXZtazFFR0JwWXRreWRKMmw1SE45S2Rtb1U1RnVkTkEtcnhRekZBRm5aYmJkalpwRlNGeEtIM0FHTmZHUnhkY21lY0piN0hwSDBzaW45eVhDQ2ZZWEY4SEJiSlRTcVUydzhvLWktRUdVYjdaMzVR?oc=5
+· MRVL Marvell Stock Slides Despite Forecasting Data Center Sales to Double (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnZ5YWZrWGJ3WFJfNXA3WnBzNzRSUGpZdzdYSFowamVuZUUwOTM0bkdvWk5XdlN6emxROWFpNFhDSjJNQVFSZ2w0TFE3ZVdaMU9HVXgtbWxNYlVrb2xMU1RKcGZjSjZvc1UwYThIVi1nTmtudGtsS3F0ZVliYjMwazA0Z0NvcTFnWUlqanZneUhXN1Z3ckxJc2FOODhta3lYSW4zczZnOFMxODh5UERHVVp6ci1fS3VlQTUzX00xSzNoUmlzTWFV?oc=5
+· TSLA Musk’s SpaceX-Tesla Merger Fails the Acid Test (Bloomberg) https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5
 · JPM Warren Buffett death: Jamie Dimon, Brian Moynihan, Jane Fraser remember Berkshire Hathaway chairman (Fortune) https://fortune.com/2026/12/02/buffett-jamie-dimon-brian-moynihan-tribute-berkshire-hathaway/
 · MRVL Marvell stock price target raised to $210 by UBS on data center strength (Investing.com) https://www.investing.com/news/analyst-ratings/marvell-stock-price-target-raised-to-210-by-ubs-on-data-center-strength-93CH-5060971
 · MRVL Marvell CEO delivers a massive $22 billion AI forecast (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:565552dea094b:0-marvell-ceo-delivers-a-massive-22-billion-ai-forecast/
