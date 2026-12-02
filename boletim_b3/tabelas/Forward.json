@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-01",
+ "pregao": "2026-12-02",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-02T02:42:07.74",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-02T19:01:13.487",
  "truncada": false,
  "linhas": [
-  ["AXIA ENERGIAON      NM", "ON      NM", 90, 51.65, 59900, 3093.835, 1.8924297439406708],
-  ["XPETFACWI   CI", "CI", 120, 18.76, 125559, 2355.4868400000005, 3.966804444398108],
-  ["XPETFCHINA  CI", "CI", 34, 6.98, 145349, 1014.53602, 4.59203290237116],
-  ["TREND OURO  CI", "CI", 90, 21.41, 600214, 12850.58174, 18.96265152470126],
-  ["ASSAI       ON      NM", "ON      NM", 90, 11.55, 1000000, 11550, 31.593150983984486]
+  ["AXIA ENERGIAON      NM", "ON      NM", 121, 52.07, 150000, 7810.5, 1.2290852704946282],
+  ["VALE        ON      NM", "ON      NM", 180, 60.9, 172200, 10486.98, 1.410989890527833],
+  ["SUZANO S.A. ON      NM", "ON      NM", 121, 53.92, 270000, 14558.4, 2.2123534868903305],
+  ["BRASIL      ON      NM", "ON      NM", 90, 17.23, 500000, 8615, 4.096950901648761],
+  ["MRV         ON      NM", "ON      NM", 180, 5.8, 4304400, 24965.52, 35.269830922113854]
  ]
 }

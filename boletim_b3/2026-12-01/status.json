@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": true,
-   "atualizado_em": "2026-12-02T08:45:38.587",
+   "atualizado_em": "2026-12-02T10:55:39.14",
    "arquivo": "BDI_02_20261201.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-01/BDI_02_20261201.pdf"
   },
@@ -82,9 +82,9 @@
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicado",
-   "errata": false,
-   "atualizado_em": "2026-12-02T07:45:38.507",
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-02T09:55:38.533",
    "arquivo": "BDI_03-4_20261201.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-01/BDI_03-4_20261201.pdf"
   },
