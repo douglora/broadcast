@@ -1,8 +1,42 @@
 {
- "gerado_em": "2026-12-01T03:53:01Z",
+ "gerado_em": "2026-12-03T15:21:19Z",
  "fonte": "https://www.kinea.com.br (busca do WordPress: live, mochileiro, research, estudo, panorama, cenario, mochileiro, minha casa, construtoras, live economia, eleicao, bolsa)",
  "desde": "2026-01",
  "docs": [
+  {
+   "url": "https://www.kinea.com.br/wp-content/uploads/2026/12/Apresentacao-Live-Mensal-1.pdf",
+   "publicado_em": "2026-12-02",
+   "titulo": "Apresentacao-Live-Mensal",
+   "achado_por": "busca 'live'",
+   "tipo": "pdf",
+   "arquivo": "kinea/docs/2026-12-02_Apresentacao-Live-Mensal-1.txt",
+   "paginas": 40,
+   "chars": 27796,
+   "baixado_em": "2026-12-03T15:21:16Z",
+   "imagens": [
+    {
+     "pagina": 39,
+     "arquivo": "kinea/imagens/docs/2026-12-02_Apresentacao-Live-Mensal-1-p39.jpg"
+    }
+   ]
+  },
+  {
+   "url": "https://www.kinea.com.br/wp-content/uploads/2026/12/Apresentacao-Live-Mensal.pdf",
+   "publicado_em": "2026-12-02",
+   "titulo": "Apresentacao-Live-Mensal",
+   "achado_por": "busca 'live'",
+   "tipo": "pdf",
+   "arquivo": "kinea/docs/2026-12-02_Apresentacao-Live-Mensal.txt",
+   "paginas": 40,
+   "chars": 27796,
+   "baixado_em": "2026-12-03T15:21:19Z",
+   "imagens": [
+    {
+     "pagina": 39,
+     "arquivo": "kinea/imagens/docs/2026-12-02_Apresentacao-Live-Mensal-p39.jpg"
+    }
+   ]
+  },
   {
    "url": "https://www.kinea.com.br/wp-content/uploads/2026/10/Apresentacao-Live-Mensal-Outubro.pdf",
    "publicado_em": "2026-10-29",

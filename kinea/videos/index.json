@@ -1,10 +1,33 @@
 {
- "gerado_em": "2026-12-01T03:53:59Z",
+ "gerado_em": "2026-12-03T15:22:25Z",
  "canal": "https://www.youtube.com/@KineaInvestimentos",
  "listagem": "yt-dlp",
  "fora_do_tema": 0,
  "fonte": "YouTube (legenda publicada pelo proprio YouTube; a automatica e transcricao de maquina e pode errar nome proprio)",
  "videos": [
+  {
+   "id": "G-JS0auUmKM",
+   "titulo": "O futuro do Brasil com Lula 4, Trump e IA | Live Economia e Mercados ref. Novembro/26",
+   "aba": "streams",
+   "url": "https://www.youtube.com/watch?v=G-JS0auUmKM",
+   "data": "2026-12-02",
+   "descricao": "Receba a apresentação utilizada na live: https://www.kinea.com.br/livemensal/\n\nAcesse a comunidade da Kinea no WhatsApp e fique por dentro de todos os conteúdos da Kinea: https://kinea.me/3KrOUkb\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/\n\nSiga a Kinea no Linkedin: https://www.linkedin.com/company/kinea-investimentos/\n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nMais informações sobre os fundos multimercados Kinea em:\nKinea Atlas (II): https://www.kinea.com.br/fundos/fundo-multimercado-atlas-ii/\nKinea Chronos: https://www.kinea.com.br/fundos/fundo-multimercado-chronos/\nKinea Apolo: https://www.kinea.com.br/fundos/fundo-multimercado-apolo/\nKinea Prev XTR: https://www.kinea.com.br/fundos/prev-xtr/\nKinea Prev MM: https://www.kinea.com.br/fundos/prev/\nKinea Prev Apolo: https://www.kinea.com.br/fundos/kinea-prev-apolo-itau/\n\nFale com a equipe Kinea para tirar dúvidas e saber mais sobre oportunidades de investimento:\nhttps://www.kinea.com.br/fale-conosco/\nrelacionamento@kinea.com.br",
+   "coleta": 2,
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] G-JS0auUmKM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
+  {
+   "id": "8Emnyp82MmY",
+   "titulo": "Fundos de ações - Por que o Ibovespa subiu? | Ref. Nov/26",
+   "aba": "videos",
+   "url": "https://www.youtube.com/watch?v=8Emnyp82MmY",
+   "data": "2026-12-01",
+   "descricao": "Fundos de ações: entenda o que impulsionou o Ibovespa em novembro, mesmo com a queda das principais bolsas internacionais. O índice brasileiro subiu mais de 6% e recuperou parte das perdas de outubro, enquanto o índice de small caps avançou mais de 20%. Explicamos por que boa parte desse movimento se concentrou na última semana do mês, após a escolha para o Ministério da Fazenda. No exterior, a análise passa pelas quedas do S&P 500 e do Nasdaq, pela volatilidade das ações de tecnologia diante das dúvidas sobre o retorno dos investimentos em inteligência artificial e pelo recuo do petróleo Brent. Também comentamos a pausa do Copom nos cortes da Selic e explica como a menor exposição a commodities e o maior peso de algumas ações domésticas contribuíram para o desempenho dos fundos no mês. Para dezembro, os destaques são os próximos passos da agenda fiscal brasileira e as decisões de juros do Copom e do Fed.\n\n#KineaInvestimentos #FundosDeAções #Ibovespa #MercadoFinanceiro #ações \n\nPor Sauro Druda, do time de Ações da Kinea.\n\nAcesse a comunidade da Kinea no Whatsapp e fique por dentro de tudo: https://kinea.me/3KrOUkb \n\nConheça nosso novo canal de Cortes: https://www.youtube.com/channel/UCcnuMzbPtsJpwPoPtpZK0Mw \n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n \nMais informações sobre os fundos Kinea em:\nhttps://www.kinea.com.br\n \nSiga a Kinea no Linkedin:\nhttps://www.linkedin.com/company/kinea-investimentos\n \nMais informações sobre os fundos de ações da Kinea em:\nKinea Gama: https://www.kinea.com.br/fundos/fundo-acoes-gama/\nKinea Prev Ações: https://www.kinea.com.br/fundos/fundo-prev-acoes/\nKinea Prev Ações XP: https://www.kinea.com.br/fundos/fundo-prev-acoes-xp/\n \nFale com a equipe Kinea para tirar dúvidas e saber mais sobre oportunidades de investimento:\nhttps://www.kinea.com.br/fale-conosco\nrelacionamento@kinea.com.br\n\nBusque por @kineainvestiementos no Instagram: \nhttps://www.instagram.com/kineainvestimentos/",
+   "coleta": 2,
+   "duracao_min": null,
+   "capitulos": [],
+   "ao_vivo": false,
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] 8Emnyp82MmY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
   {
    "id": "14tRYXpfiiw",
    "titulo": "As cinco forças da geopolítica | Kinea Expresso #07 com Marcos Troyjo",
@@ -69,19 +92,6 @@
    "capitulos": [],
    "ao_vivo": false,
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] uV97Sy5T2yM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
-  },
-  {
-   "id": "J_mOYXSO9MY",
-   "titulo": "Fundos de ações - Ibovespa após a Eleição: Como Reposicionamos a Carteira | Ref. Out/26",
-   "aba": "videos",
-   "url": "https://www.youtube.com/watch?v=J_mOYXSO9MY",
-   "data": "2026-11-03",
-   "descricao": "Ibovespa e eleição presidencial: analisamos como a bolsa brasileira reagiu ao ciclo eleitoral de outubro e como reposicionamos os fundos de ações da Kinea. Neste resumo mensal, mostramos os dois grandes movimentos do mercado acionário no mês, incluindo o dia em que o Ibovespa superou os 200 mil pontos pela primeira vez na história, além dos reflexos no dólar, na curva de juros e nas expectativas para a Selic. No cenário internacional, comentamos os balanços das big techs, o debate sobre os investimentos em inteligência artificial, a decisão do Fed e o petróleo Brent diante do conflito no Oriente Médio. Na gestão, explicamos a nova estratégia da carteira de ações, agora concentrada em papéis defensivos de baixo beta, exportadoras e empresas de commodities, com foco em companhias de histórico consistente de rentabilidade e que remuneram o acionista via dividendos e recompras. Para novembro, destacamos os pontos de atenção do mercado de renda variável: a definição da equipe econômica, os sinais da política fiscal, a reunião do Copom, as eleições legislativas nos Estados Unidos e a geopolítica. \n\n#KineaInvestimentos #Ibovespa #FundosDeAcoes #Bolsa #MercadoFinanceiro\n\nPor Rafael Oliveira, gestor dos fundos de ações da Kinea.\n\nAcesse a comunidade da Kinea no WhatsApp e fique por dentro de tudo: https://kinea.me/3KrOUkb \n\nConheça nosso novo canal de Cortes: https://www.youtube.com/channel/UCcnuMzbPtsJpwPoPtpZK0Mw \n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n \nMais informações sobre os fundos Kinea em:\nhttps://www.kinea.com.br\n \nSiga a Kinea no LinkedIn:\nhttps://www.linkedin.com/company/kinea-investimentos\n \nMais informações sobre os fundos de ações da Kinea em:\nKinea Gama: https://www.kinea.com.br/fundos/fundo-acoes-gama/\nKinea Prev Ações: https://www.kinea.com.br/fundos/fundo-prev-acoes/\nKinea Prev Ações XP: https://www.kinea.com.br/fundos/fundo-prev-acoes-xp/\n \nFale com a equipe Kinea para tirar dúvidas e saber mais sobre oportunidades de investimento:\nhttps://www.kinea.com.br/fale-conosco\nrelacionamento@kinea.com.br\n\nBusque por @kineainvestiementos no Instagram: \nhttps://www.instagram.com/kineainvestimentos/",
-   "coleta": 2,
-   "duracao_min": null,
-   "capitulos": [],
-   "ao_vivo": false,
-   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] J_mOYXSO9MY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
   },
   {
    "id": "5vkhf-BhJlg",
@@ -315,111 +325,15 @@
    "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
   },
   {
-   "id": "40E8hwSkztw",
-   "titulo": "O Fim da História e o Último Homem  | Live Economia e Mercados ref. Outubro/2025",
-   "aba": "streams",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=40E8hwSkztw",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "7cPcutBfW5c",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=7cPcutBfW5c",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "Ba0eA9RRhO8",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=Ba0eA9RRhO8",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "C7c_jPk_sw8",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=C7c_jPk_sw8",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
    "id": "CHhvgnB4J7U",
    "titulo": null,
    "aba": "site",
    "coleta": 2,
    "url": "https://www.youtube.com/watch?v=CHhvgnB4J7U",
    "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "ErKbwhxoOgY",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=ErKbwhxoOgY",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "GZWdac-8qE8",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=GZWdac-8qE8",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "GdDxyGyrYxs",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=GdDxyGyrYxs",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "Magxna_b8fI",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=Magxna_b8fI",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "Ngi-9OPxDyI",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=Ngi-9OPxDyI",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "n-5yfrPbUEQ",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=n-5yfrPbUEQ",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "sl8yg8RYmiY",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=sl8yg8RYmiY",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "u-T13h7CJjc",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=u-T13h7CJjc",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
   }
  ],
  "log": [
-  "parei em kvh6MnqHKAY: 6 videos seguidos sem legenda por erro do YouTube"
+  "parei em 14tRYXpfiiw: 6 videos seguidos sem legenda por erro do YouTube"
  ]
 }
