@@ -1,48 +1,11 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [INFO] F06 · BTC cai a US$ 54.220 (-7,9% em 24h · cruzou US$ 55.000) (parcial, intradia)
-Correlação 60d com CNDX (Nasdaq 100): 0,39
+(pendente de slot anterior) [INFO] F06 · BTC cai a US$ 52.401 (-11% em 24h · cruzou US$ 55.000) (parcial, intradia)
+Correlação 60d com CNDX (Nasdaq 100): 0,32
 Por que importa: cripto negocia 7 dias e é o termômetro de risco antes dos futuros; movimentos grandes contaminam CNDX e nomes de risco
 Como falar: 'é o ativo mais sensível ao apetite por risco do dia; mede o humor, não a tese'
 Fonte: Yahoo Finance (fechamento UTC) 03/12
 ids: F06-BTC-queda-2026-12-03
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) admite possível revisão do plano de negócios e CEO comenta pagamento de dividendos extras
-Money Times · 02/12 13h26 · fonte única · licença: integral
-Do texto:
-  – A possibilidade foi mencionada nesta quarta-feira (2), em Nova York, pelo CFO Fernando Melgarejo, que indicou um prazo de seis meses para uma nova avaliação do plano referente ao período de 2027 a 2031.
-  – A companhia utiliza US$ 74 por barril como referência para suas projeções de 2026.
-Link: https://www.moneytimes.com.br/petrobras-petr4-admite-possivel-revisao-do-plano-de-negocios-e-ceo-se-pronuncia-sobre-dividendos-extras-bdap/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no Money Times: Petrobras (PETR4) admite possível revisão do plano de negócios e CEO comenta pagamento de…; confirmar o número no texto antes de repassar'
-Fonte: Money Times 02/12 13h26
-ids: E05-PETR4-b351019682-2026-12-02
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised
-TradingView (Reuters) · 02/12 11h31 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/zacks:fe5ef1d79094b:0-mrvl-q3-earnings-beat-on-data-center-strength-outlook-raised/
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MRVL
-Como falar: 'saiu no TradingView (Reuters): MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 02/12 11h31
-ids: E05-MRVL-b4514add22-2026-12-02
-
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450; Lumentum Drops 6%, NVIDIA Dips
-Yahoo Finance · 02/12 11h02 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – - Marvell lifted its fiscal 2028 revenue goal above $22 billion, yet BofA's Vivek Arya calls the Lumentum-driven targets "too aggressive." - NVIDIA slipped just 1% while Broadcom edged lower, showing the selloff hit Mar…
-  – Marvell stock is at $143.90 in morning trading, down 6%.
-  – Jefferies led a wave of price target cuts, trimming its target to $250 from $450 while keeping a Buy rating.
-  – Results for Q3 FY2027, released after the close on December 1, put Marvell's revenue and earnings in line with estimates.
-  – Despite the slide, Marvell stock is up 70% year to date.
-  – Inside Marvell's Raised Fiscal 2028 Outlook Marvell posted Q3 revenue of $3.16 billion, up 52% year over year, and adjusted EPS of $1.11.
-Link: https://finance.yahoo.com/markets/stocks/articles/marvell-falls-6-despite-raised-140240810.html
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: NVDA · MRVL · LITE
-Como falar: 'saiu no Yahoo Finance: Marvell Falls 6% Despite Raised Outlook as Jefferies Cuts Price Target to $250 From $450;…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 02/12 11h02
-ids: E05-NVDA-51314af2ab-2026-12-02
 
 (pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 20: 20,7 (+13% no dia)
 VIX 20,7 (+13%)
@@ -101,7 +64,7 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Prologis $1.07 Dividend; 
 Fonte: TradingView (Reuters) 03/12 05h00
 ids: E05-JPM-aab91c291e-2026-12-03
 
-[ATENÇÃO] E05 · VALE3 · Quando Vale (VALE3) paga dividendos? Entenda
+(pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Quando Vale (VALE3) paga dividendos? Entenda
 Suno Noticias · 03/12 10h39 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Mercado Quando Vale (VALE3) paga dividendos?
@@ -115,10 +78,9 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: VALE3
 Como falar: 'saiu no Suno Noticias: Quando Vale (VALE3) paga dividendos? Entenda; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 03/12 10h39
-Push: intradia: 3 alertas de atenção — E05 VALE3, E05 MRVL, E05 CVX · detalhe na sessão
 ids: E05-VALE3-b2dcf58b07-2026-12-03
 
-[ATENÇÃO] E05 · MRVL · Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity
+(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity
 Yahoo Finance · 02/12 22h12 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – They cited a potential $60 billion in additional addressable market.
@@ -134,7 +96,7 @@ Como falar: 'saiu no Yahoo Finance: Marvell Technology Defends Lumentum Deal, Se
 Fonte: Yahoo Finance 02/12 22h12
 ids: E05-MRVL-d0ef8e8d75-2026-12-03
 
-[ATENÇÃO] E05 · CVX · Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion
+(pendente de slot anterior) [ATENÇÃO] E05 · CVX · Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion
 Yahoo Finance · 02/12 20h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Affiliate capital expenditure (affiliate capex) is expected to be $2.4 to $2.8 billion for 2027.
@@ -150,38 +112,81 @@ Como falar: 'saiu no Yahoo Finance: Chevron Announces 2027 Capex Budget of $18.5
 Fonte: Yahoo Finance 02/12 20h00
 ids: E05-CVX-6925e21994-2026-12-02
 
-Info (só linha no Fechamento):
-· E05 MINERIO · Fortescue’s Super Special Fines iron ore stocks at China ports near eight-year high
-· E05 MRVL · Why is Marvell Technology stock rallying today?
-· E05 LITE · Why is Lumentum stock surging today?
-· E05 MRVL · Marvell: Growth Is Ramping Up, The Story Is Getting Better (Rating Upgrade) (NASDAQ:MRVL)
-· E05 JPM · REG - JPMorgan ETFs (Ire.) JPM (Ire) ICAV UST$ - Dividend Declaration
-· E05 BTC · Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm
-· E05 ITUB4 · Bolsa barata não basta: o que falta para o estrangeiro aumentar aposta no Brasil, segundo o Itaú BBA
-· E05 VALE3 · VALE3: Vale aprova nova versão da Política de Pessoas
-· E05 BTC · How Long Did Bitcoin Take to Recover From Its Last 3 Bear Market Lows?
-· E05 BBAS3 · Volta, Caffarelli? Possível retorno ao comando do Banco do Brasil (BBAS3) ganha torcida de peso: “Seria fantástico”, diz ex-CEO
-· E05 VALE3 · Vale em 2027: por que analistas veem alta de até 37% em VALE3, mas pedem paciência ao investidor
-· E05 PETR4 · Tempo real: Ibovespa recua com Petrobras (PETR4) e NY; dólar sobe e opera no nível de R$ 5,60
-· E05 MRVL · Marvell Technology: An Early Christmas Gift (NASDAQ:MRVL)
-· E05 PETR4 · Ibovespa cai com pressão de bancos e Petrobras; dólar sobe com ajuste fiscal em foco
-· E05 TESOURO · Tesouro Direto: pré sobe e IPCA+ longo cai com mercado à espera de medidas fiscais
-· E05 SAPR4 · Sanepar (SAPR4) aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031
-· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
+[ATENÇÃO] E05 · VALE3 · Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26
+Seu Dinheiro · 03/12 16h01 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Segundo o Índice Global de Dividendos e Recompras da Janus Henderson, as companhias brasileiras distribuíram US$ 7,2 bilhões aos acionistas no período.
+  – O número representa uma alta de 26,3% na base subjacente em 12 meses.
+  – O "diamante da temporada" foi a Vale (VALE3), que elevou em 7,1% os proventos pagos por ação, de R$ 1,90 para R$ 2,03.
+  – Isso porque a companhia foi beneficiada pelo desempenho favorável do mercado de commodities O Brasil também foi o maior contribuinte na recompra de ações na América Latina, recomprando US$ 1,1 bilhão no trimestre mais r…
+  – O México ficou em segundo lugar, com US$ 500 milhões em recompras.
+  – Já na escala global, foram pagos US$ 534,9 bilhões em dividendos no período, alta de 7,1% na comparação anual.
+Link: https://www.seudinheiro.com/2026/economia/vale-vale3-ajuda-brasil-a-liderar-distribuicao-de-dividendos-na-america-latina-no-3t26-mlem/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: VALE3
+Como falar: 'saiu no Seu Dinheiro: Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26; confirmar o número no texto antes de repassar'
+Fonte: Seu Dinheiro 03/12 16h01
+Push: intradia: 3 alertas de atenção — E05 VALE3, E05 VALE3, E05 AMD · detalhe na sessão
+ids: E05-VALE3-cd4ae5d35e-2026-12-03
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-SAPR4-12b6ff587b-2026-12-02 (teto de noticias), S01-SISTEMA-intradia-2026-12-03 (teto de atenção)
+[ATENÇÃO] E05 · VALE3 · Ativa corta em R$ 20 o preço-alvo da Vale e traça cenário pouco animador para dividendos
+Estadao · 03/12 15h28 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ativa-corta-em-r-20-o-preco-alvo-da-vale-e-traca-cenario-pouco-animador-para-dividendos/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: VALE3
+Como falar: 'saiu no Estadao: Ativa corta em R$ 20 o preço-alvo da Vale e traça cenário pouco animador para dividendos; confirmar o número no texto antes de repassar'
+Fonte: Estadao 03/12 15h28
+ids: E05-VALE3-9086c5efa2-2026-12-03
+
+[ATENÇÃO] E05 · AMD · How Much Would You Need to Invest in AMD to Generate $1,000 a Month?
+Yahoo Finance · 03/12 10h04 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - AMD (NASDAQ:AMD) pays no dividend, so earning $1,000 a month means selling shares, and the base case needs roughly $126,000 invested.
+  – - Demand outstrips supply, Lisa Su says, as AMD expects revenue growth above 80% in 2027 with Meta and Microsoft among Helios rack customers.
+  – - With a beta above 2 and a 52-week range of $188 to $659, selling shares in a down year could lock in losses.
+  – If you want $12,000 a year ($1,000 a month) from Advanced Micro Devices (NASDAQ:AMD), your cash has to come from rising share prices.
+  – The stock traded at $457.75 on Wednesday.
+  – That is up 104.84% year to date but down 21.28% over the past month.
+Link: https://finance.yahoo.com/markets/stocks/articles/much-invest-amd-generate-1-130448433.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AMD
+Como falar: 'saiu no Yahoo Finance: How Much Would You Need to Invest in AMD to Generate $1,000 a Month?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 03/12 10h04
+ids: E05-AMD-efa53237a7-2026-12-03
+
+Info (só linha no Fechamento):
+· F01 Real cai: USD/BRL 5,6782 (+1,6% no dia) (parcial, intradia)
+· E05 USDBRL · Dólar fecha em alta de 1,77% após recuo de Lula sobre limite de gastos com saúde e educação
+· E05 USDBRL · Dólar sobe e Bolsa cai com investidores atentos a novo ajuste fiscal
+· E05 USDBRL · Dólar à vista fecha em alta de 1,64%, a R$5,6790 na venda Por Reuters
+· E05 BAC · Costco sales growth accelerates as Bank of America raises earnings forecasts
+· E05 UST · Treasury Yields Stabilize at High Levels
+· E05 USDBRL · Ibovespa acelera queda e dólar sobe a R$ 5,67 após Lula barrar corte de gastos
+· E05 BTC · Why Even Bitcoin Diehards Are Bailing on Crypto
+· E05 USDBRL · Cacau fecha em queda de 1,43% em NY pressionado pela valorização do dólar
+· E05 BBDC4 · Trabuco na Fazenda pode acelerar integração da seguradora do Bradesco, diz BTG
+· E05 BTC · Bitcoin Drops on NSA Encryption Warning
+· E05 DI · Kinea volta a aplicar juros no Brasil após indicação de Trabuco, com expectativa de Selic menor
+· E05 USDBRL · Ibovespa Hoje Ao Vivo: Bolsa recua com novas preocupações com o fiscal; dólar dispara
+· E05 INTC · Intel: Even Doubling CPU Capacity Won't Be Enough (Rating Downgrade) (NASDAQ:INTC)
+· E05 MRVL · Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal
+· E05 META · Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)
+
 
 Alertas do dia (todos, com status):
-· pendente  F06 BTC — BTC cai a US$ 54.220 (-7,9% em 24h · cruzou US$ 55.000) (parcial, intradia)
+· expirado  F06 BTC — BTC cai a US$ 52.401 (-11% em 24h · cruzou US$ 55.000) (parcial, intradia)
+· pendente  E05 VALE3 — VALE3 · Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na Améric
+· pendente  E05 VALE3 — VALE3 · Ativa corta em R$ 20 o preço-alvo da Vale e traça cenário pouco animador
+· pendente  E05 AMD — AMD · How Much Would You Need to Invest in AMD to Generate $1,000 a Month?
 · pendente  E05 VALE3 — VALE3 · Quando Vale (VALE3) paga dividendos? Entenda
 · pendente  E05 MRVL — MRVL · Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivit
 · pendente  E05 CVX — CVX · Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· pendente  T13 VIX — VIX cruzou 20: 20,7 (+13% no dia)
-· pendente  E03 SAPR4 — SAPR4 · Fato Relevante: A Companhia de Saneamento do Paraná – Sanepar (“Companhi
-· pendente  E05 MMM — MMM · 3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapte
-· pendente  E05 SAPR4 — SAPR4 · Sanepar aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031
-· pendente  E05 JPM — JPM · Key facts: Prologis $1.07 Dividend; JPMorgan, Citadel Share Updates
+· expirado  T13 VIX — VIX cruzou 20: 20,7 (+13% no dia)
+· expirado  E03 SAPR4 — SAPR4 · Fato Relevante: A Companhia de Saneamento do Paraná – Sanepar (“Companhi
+· expirado  E05 MMM — MMM · 3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapte
+· expirado  E05 SAPR4 — SAPR4 · Sanepar aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031
+· expirado  E05 JPM — JPM · Key facts: Prologis $1.07 Dividend; JPMorgan, Citadel Share Updates
+· linha     F01 USDBRL — Real cai: USD/BRL 5,6782 (+1,6% no dia) (parcial, intradia)
 · linha     F06 ETH — ETH cai a US$ 1.526 (-7,3% em 24h) (parcial, intradia)
-· (+39 notícias só manchete, em noticias.md)
+· (+54 notícias só manchete, em noticias.md)
 
