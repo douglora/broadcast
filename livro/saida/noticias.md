@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 03/12 10h28
+NOTÍCIAS E FATOS · 03/12 12h45
 
-Pernas: noticias ok 22 novas (18 consultas; descartadas: 418 veículo fora da lista, 24 sem ativo, 101 teto) · cvm ok 3 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 339 veículo fora da lista, 19 sem ativo, 15 teto); 3 falhas · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -35,7 +35,68 @@ Fonte: CVM 02/12
 id: E03-VALE3-1596058-2026-12-02 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · VALE3 · Quando Vale (VALE3) paga dividendos? Entenda
+Suno Noticias · 03/12 10h39 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Mercado Quando Vale (VALE3) paga dividendos?
+  – Entenda Uma das principais empresas do Brasil, a Vale (VALE3) tem um calendário desafiador para quem gosta de uma constância nos pagamentos de dividendos.
+  – Em 2026, a mineradora aprovou R$ 2,0307 por ação (total de R$ 8,64 bilhões, com pagamento em setembro de 2026), além de ter pago parcelas aprovadas no fim de 2025 no início de 2026.
+  – Regra de cálculo dos dividendos da Vale (VALE3) Apesar dessa flexibilidade, existe um piso.
+  – A política de remuneração determina que, a cada semestre, a mineradora destine aos acionistas no mínimo 30% do que sobra após subtrair o investimento corrente do EBITDA ajustado.
+  – Como foram os pagamentos em 2026 O ano começou com proventos aprovados em novembro de 2025, destinados a quem era acionista até a “data com” de 11 de dezembro de 2025: - 7 de janeiro: R$ 1,244102486 por ação em dividend…
+Link: https://www.suno.com.br/noticias/vale-vale3-dividendos-lucro-jcp-11226/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: VALE3
+Como falar: 'saiu no Suno Noticias: Quando Vale (VALE3) paga dividendos? Entenda; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 03/12 10h39
+id: E05-VALE3-b2dcf58b07-2026-12-03 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity
+Yahoo Finance · 02/12 22h12 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – They cited a potential $60 billion in additional addressable market.
+  – - The companies forecast $11 billion in revenue synergies and $1 billion in cost synergies.
+  – Marvell also expects more than $22 billion in 2027 revenue, and executives said the combined businesses could generate about $33 billion that year.
+  – - Executives targeted a 2027 closing, with an outside deadline through June 2028, and said customer support gives them confidence in securing regulatory approval.
+  – He said the companies are targeting a 2027 closing, although the transaction has an outside date extending through June 2028.
+  – - November's Tech Wreck: 5 Beaten-Down Stocks That May Have Fallen Too Far The executives addressed a question from UBS semiconductor analyst Tim Arcuri about the market's negative reaction to the deal.
+Link: https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 22h12
+id: E05-MRVL-d0ef8e8d75-2026-12-03 · status: pendente
+
+[ATENÇÃO] E05 · CVX · Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion
+Yahoo Finance · 02/12 20h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Affiliate capital expenditure (affiliate capex) is expected to be $2.4 to $2.8 billion for 2027.
+  – "Our 2027 capital program maintains capital discipline while investing in an advantaged portfolio of projects," said Chevron Chairman and CEO Mike Wirth.
+  – shale & tight assets including the Permian, DJ and Bakken basins are expected to account for approximately $5.0 billion, with capital efficiencies reducing capex by 15% versus the 2026 budget while targeting total U.S.
+  – production of more than two million barrels of oil equivalent per day for the second consecutive year.
+  – Global offshore capex is expected to be approximately $9.0 billion, underpinning long-term investments in the Gulf of America, Guyana, West Africa and other regions.
+  – Expected upstream spend includes about $0.4 billion in capitalized interest, primarily related to Guyana assets.
+Link: https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: CVX
+Como falar: 'saiu no Yahoo Finance: Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 02/12 20h00
+id: E05-CVX-6925e21994-2026-12-02 · status: pendente
+
+[ATENÇÃO] E05 · SAPR4 · Sanepar (SAPR4) aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031
+Money Times · 02/12 19h07 · fonte única · licença: integral
+Do texto:
+  – A empresa afirmou que o investimento previsto para 2026 é de R$ 2,6 bilhões, passando a R$2,49 bilhões em 2027, R$ 2,59 bilhões em 2028, R$ 3,48 bilhões em 2029, R$ 2,89 bilhões em 2030 e encerrando o período em 2031 co…
+  – Do total do plano, o investimento em água será de R$ 5,41 bilhões até 2031, enquanto em esgoto a conta será de R$7,53 bilhões, segundo o fato relevante.
+  – Somente em ampliação do mercado atendido pela companhia, os investimentos vão somar R$ 9,57 bilhões até 2031, do total programado de R$ 13,8 bilhões.
+Link: https://www.moneytimes.com.br/sanepar-sapr4-aprova-plano-de-investimento-de-r-138-bi-entre-2027-e-2031/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: SAPR4
+Como falar: 'saiu no Money Times: Sanepar (SAPR4) aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031; confirmar o número no texto antes de repassar'
+Fonte: Money Times 02/12 19h07
+id: E05-SAPR4-12b6ff587b-2026-12-02 · status: linha · íntegra disponível
 
 [ATENÇÃO] E05 · MMM · 3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapter
 Yahoo Finance · 03/12 09h47 · fonte única · licença: resumo
@@ -125,8 +186,23 @@ Fonte: ADVFN 02/12 14h29
 id: E05-PETR4-1a596f159c-2026-12-02 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (15)
+## OUTRAS NOTÍCIAS (só manchete) (30)
 
+· MINERIO Fortescue’s Super Special Fines iron ore stocks at China ports near eight-year high (Mining.com) https://www.mining.com/web/fortescues-super-special-fines-iron-ore-stocks-at-china-ports-near-eight-year-high/
+· MRVL Why is Marvell Technology stock rallying today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-rallying-today-93CH-5064922
+· LITE Why is Lumentum stock surging today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-surging-today-93CH-5064907
+· MRVL Marvell: Growth Is Ramping Up, The Story Is Getting Better (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4974459-marvell-growth-is-ramping-up-the-story-is-getting-better-rating-upgrade
+· JPM REG - JPMorgan ETFs (Ire.) JPM (Ire) ICAV UST$ - Dividend Declaration (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_RSC8489Fa:0-reg-jpmorgan-etfs-ire-jpm-ire-icav-ust-dividend-declaration/
+· BTC Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html
+· ITUB4 Bolsa barata não basta: o que falta para o estrangeiro aumentar aposta no Brasil, segundo o Itaú BBA (Exame) https://exame.com/insight/bolsa-barata-nao-basta-o-que-falta-para-o-estrangeiro-aumentar-aposta-no-brasil-segundo-o-itau-bba/p
+· VALE3 VALE3: Vale aprova nova versão da Política de Pessoas (Suno Noticias) https://www.suno.com.br/noticias/vale3-vale-atualiza-politica-de-pessoas/
+· BTC How Long Did Bitcoin Take to Recover From Its Last 3 Bear Market Lows? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/long-did-bitcoin-recover-last-144726196.html
+· BBAS3 Volta, Caffarelli? Possível retorno ao comando do Banco do Brasil (BBAS3) ganha torcida de peso: “Seria fantástico”, diz ex-CEO (Money Times) https://www.moneytimes.com.br/volta-caffarelli-possivel-retorno-ao-comando-do-banco-do-brasil-bbas3-ganha-torcida-de-peso-seria-fantastico-diz-ex-ceo-do-bb-miql/
+· VALE3 Vale em 2027: por que analistas veem alta de até 37% em VALE3, mas pedem paciência ao investidor (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/vale-em-2027-por-que-analistas-veem-alta-de-ate-37-em-vale3-mas-pedem-paciencia-ao-investidor/
+· PETR4 Tempo real: Ibovespa recua com Petrobras (PETR4) e NY; dólar sobe e opera no nível de R$ 5,60 (Money Times) https://news.google.com/rss/articles/CBMid0FVX3lxTFBEY0dtWGNFMS1yQWhYQlRTSS1rVjRmeVJMZ0szdlVhN1FTMzZqUFVFT0NlaUV3b0twaDVTWHlOWGRuNU43Uk5BUVhfcUc1bVduaElRT1U5dmZIUENhd2MyUTRpQmlTSjFDTTVsUUVJX3RfZjVvcEww?oc=5
+· MRVL Marvell Technology: An Early Christmas Gift (NASDAQ:MRVL) (Seeking Alpha) https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVlkd0YtZ0ZaNXpyVUxaTkNUTGM5dDgyZ29mUzlBYkdycnA2aDJEV3RoM01NbWdRZ3d2YXBqRWtFTFJYSjJGaTRHSEM5UGRDMHZUdHB4UzRzUUxVTVdGV1hNY0NtblZscTJvVGVGN3VpYWl0S1l3R29rSnduNS1NM2lLV0dsM1JKTG00?oc=5
+· PETR4 Ibovespa cai com pressão de bancos e Petrobras; dólar sobe com ajuste fiscal em foco (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZnVaalVheUFnVmwwS3Y0ZS1tbkdGbXVQeERpellLQTBGMk5rUWd0V2M0UnlaZ0NMbVdOejdnS2l3Mk5xT21jME4tbXNfZXhZem9ILVBVbll1bHRjZ1JWYUZuOGQwUURfX0d3?oc=5
+· TESOURO Tesouro Direto: pré sobe e IPCA+ longo cai com mercado à espera de medidas fiscais (InfoMoney) https://news.google.com/rss/articles/CBMikAFBVV95cUxPcndOY0lLZDNPNWgtTlBja0NOb0kwRTgwRXBMcVYwcW1uUTB5ZTRkZ1k4RUl4bTRGT2tjbXNRRXNvOWJBSnRSMmM1UDNBMTJmZjYyZXdUcXFJNDZ5M0h0WkxSNWw3N09NVEthbzVkanZpcGVjRFJycUk5cFBUT2ltb2R1X2h5MWdOSWJMejhrbTXSAZYBQVVfeXFMTmNoTnlXNmpHWlpnWlJkYnBmdk5SeUowYkdLbEl5Z1pWV1V1VTB3VmcxbmNsWnU4eWhadVpZVDNjYXRGeHpRTUJ6NXlWZkVyNzM0Yk9abGszNU9Dd3ltaTFEM3dWZjNqbGhHQ2h0dXhjYXo4aWdjX19scEs3ZF9WU1BjN1h6V09WWVY3bVlYN0M2dldMMkdR?oc=5
 · BRENT Revap aumenta processamento de petróleo e deve produzir mais diesel e querosene de aviação (g1) https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/03/revap-aumenta-processamento-de-petroleo-e-deve-produzir-mais-diesel-e-querosene-de-aviacao.ghtml
 · USDBRL Dólar abre em alta com valorização no exterior e espera pela definição da equipe de Trabuco na Fazenda (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-sobe-com-valorizacao-no-exterior-e-espera-pela-definicao-da-equipe-de-trabuco-na-fazenda.shtml
 · SAPR4 Magazine Luiza (MGLU3), Iguatemi (IGTI11), Sanepar (SAPR4) e outros destaques desta quinta-feira (3) (Money Times) https://www.moneytimes.com.br/magazine-luiza-mglu3-iguatemi-igti11-sanepar-sapr4-e-outros-destaques-desta-quinta-feira-mlem/
