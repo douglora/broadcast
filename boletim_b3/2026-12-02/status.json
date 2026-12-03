@@ -1,20 +1,20 @@
 {
  "pregao": "2026-12-02",
- "situacao": "publicando",
- "errata": false,
- "atualizado_em": "2026-12-02T18:52:51.093",
+ "situacao": "publicado",
+ "errata": true,
+ "atualizado_em": "2026-12-03T08:04:56",
  "completo": {
-  "arquivo": "",
-  "pdf": ""
+  "arquivo": "BDI_00_20261202.pdf",
+  "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_00_20261202.pdf"
  },
  "cadernos": [
   {
    "id": 1,
    "nome": "Renda fixa",
    "pai": null,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
+   "atualizado_em": "2026-12-03T08:10:39.67",
    "arquivo": "",
    "pdf": ""
   },
@@ -32,9 +32,9 @@
    "id": 21,
    "nome": "Resumo de ações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T18:52:51.093",
+   "atualizado_em": "2026-12-02T19:55:53.193",
    "arquivo": "",
    "pdf": ""
   },
@@ -42,69 +42,69 @@
    "id": 2,
    "nome": "Indicadores e informativos",
    "pai": 20,
-   "situacao": "publicando",
-   "errata": false,
-   "atualizado_em": "2026-12-02T18:51:33.343",
-   "arquivo": "",
-   "pdf": ""
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-03T08:45:38.597",
+   "arquivo": "BDI_02_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_02_20261202.pdf"
   },
   {
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-03T07:55:38.237",
+   "arquivo": "BDI_02-3_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_02-3_20261202.pdf"
   },
   {
    "id": 31,
    "nome": "Resumo",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-03T00:00:52.537",
+   "arquivo": "BDI_03-1_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_03-1_20261202.pdf"
   },
   {
    "id": 33,
    "nome": "Derivativos de balcão",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-03T02:15:38.463",
+   "arquivo": "BDI_03-3_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_03-3_20261202.pdf"
   },
   {
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T18:52:03.02",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-03T03:40:38.15",
+   "arquivo": "BDI_03-4_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_03-4_20261202.pdf"
   },
   {
    "id": 41,
    "nome": "Clearing e depositária",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-03T03:45:38.24",
+   "arquivo": "BDI_04-1_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_04-1_20261202.pdf"
   },
   {
    "id": 42,
    "nome": "Empréstimos de ativos",
    "pai": 4,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
+   "atualizado_em": "2026-12-03T03:35:38.263",
    "arquivo": "BDI_04-2_20261202.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_04-2_20261202.pdf"
   },
@@ -112,11 +112,11 @@
    "id": 43,
    "nome": "COE",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-02T00:00:38.02",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-03T02:15:38.463",
+   "arquivo": "BDI_04-3_20261202.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-02/BDI_04-3_20261202.pdf"
   }
  ]
 }

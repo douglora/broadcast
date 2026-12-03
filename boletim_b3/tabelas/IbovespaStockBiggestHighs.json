@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-01",
+ "pregao": "2026-12-02",
  "nome": "IbovespaStockBiggestHighs",
  "titulo": "Ações do IBOVESPA - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA com os maiores percentuais de valorização em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-01T23:30:29.727",
+ "atualizado_em": "2026-12-02T23:30:42.947",
  "truncada": false,
  "linhas": [
-  ["CSMG3", "ON      NM", 63.88, -0.63],
-  ["CMIN3", "ON      N2", 5.27, -0.37],
-  ["EMBJ3", "ON      NM", 106.69, -0.3],
-  ["PETR4", "PN      N2", 41.79, -0.09],
-  ["GGBR4", "PN      N1", 26.27, -0.07],
-  ["PETR3", "ON      N2", 47.18, 0.42],
-  ["SANB11", "UNT", 27.7, 0.72],
-  ["BRAV3", "ON      NM", 13.25, 1.14],
-  ["PRIO3", "ON      NM", 63.99, 1.49],
-  ["BBAS3", "ON      NM", 17.15, 2.81]
+  ["VALE3", "ON      NM", 57.25, 0.28],
+  ["CPFE3", "ON      NM", 43.94, 0.64],
+  ["ABEV3", "ON", 15.9, 0.69],
+  ["TIMS3", "ON      NM", 21.96, 1.05],
+  ["CSMG3", "ON      NM", 64.58, 1.09],
+  ["BPAC11", "UNT     N2", 59, 1.11],
+  ["SMFT3", "ON  EJS NM", 20.43, 1.84],
+  ["VIVT3", "ON", 35.19, 2.02],
+  ["HAPV3", "ON      NM", 7.31, 2.23],
+  ["EMBJ3", "ON      NM", 110.39, 3.46]
  ]
 }

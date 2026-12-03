@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-01",
+ "pregao": "2026-12-02",
  "nome": "IbovespaStockBiggestLow",
  "titulo": "Ações do IBOVESPA - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA que apresentaram as maiores quedas de preços em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-01T23:30:26.04",
+ "atualizado_em": "2026-12-02T23:30:43.153",
  "truncada": false,
  "linhas": [
-  ["RENT3", "ON      NM", 31.6, -9.37],
-  ["VIVA3", "ON      NM", 16.51, -7.19],
-  ["NATU3", "ON      NM", 4.41, -6.56],
-  ["CEAB3", "ON      NM", 8.61, -6.1],
-  ["AZZA3", "ON      NM", 15.8, -5.89],
-  ["BEEF3", "ON      NM", 3.8, -5.7],
-  ["MRVE3", "ON      NM", 5.5, -5.49],
-  ["TOTS3", "ON      NM", 35.53, -5.37],
-  ["COGN3", "ON      NM", 1.89, -5.02],
-  ["CSNA3", "ON  ATZ", 3.81, -4.98]
+  ["MGLU3", "ON  ATZ NM", 10.7, -11.12],
+  ["CSNA3", "ON  ATZ", 3.5, -8.13],
+  ["TEND3", "ON      NM", 16.05, -7.38],
+  ["RENT3", "ON      NM", 29.41, -6.93],
+  ["VAMO3", "ON      NM", 3.03, -6.76],
+  ["GOAU4", "PN      N1", 11.23, -5.31],
+  ["CYRE3", "ON      NM", 20.92, -5.29],
+  ["AZZA3", "ON      NM", 15, -5.06],
+  ["BBAS3", "ON      NM", 16.32, -4.83],
+  ["COGN3", "ON      NM", 1.8, -4.76]
  ]
 }
