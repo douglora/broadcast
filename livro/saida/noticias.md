@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 04/12 18h19
+NOTÍCIAS E FATOS · 04/12 18h26
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 483 veículo fora da lista, 41 sem ativo, 7 teto) · cvm ok 1 novos de 15 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 5 novas (18 consultas; descartadas: 490 veículo fora da lista, 39 sem ativo, 0 teto) · cvm ok 0 novos de 15 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
 
@@ -238,8 +238,13 @@ Fonte: CNN Brasil 03/12 09h05
 id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (88)
+## OUTRAS NOTÍCIAS (só manchete) (93)
 
+· BTC Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns (The Wall Street Journal) https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5
+· AMD AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff (Yahoo Finance) https://news.google.com/rss/articles/CBMif0FVX3lxTFAzcVo0Y1FiOXc5aml1bjhRQW9tbGxDZlBjTlh6Nktwb2owcndPSFlRWWhvXzFXdkFvbTluOW9UOHJoOFQxeEZ4b2hGRmpjdDluYTBmblF6aENuRUh0TC1PNk9nVzFUR2dDSDIzd0gycUNvS0JjcEdjU1drdllVNjg?oc=5
+· BAC Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0RlOHZLVXpaX0h5cWwyTkRwbFlnLXRGd19WWmJ6akkzUkVuYkppVk01VjZPc08xeDdZUXVwcy1MMV9PSDZFR1NaQzNaamZSQ0djNXUxck5yZXhJMmFjdkRtY3Z6RXdhX2VtblMyUXFTTkEwZkxMZVdELUw2ZnJ0aFBjS2ZrdUR2SVd2MlZldk5LNXRRWlE?oc=5
+· CVX Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDVqaGU2SERNQ25RY2Qza0tiLTRadThlSENYNHV1cWlZd3Exc0d6N1VSanp5b1ZaT2x4YXlXd0Q5dDY3Y0oyUDd5c3JCa2tqMFYyaVhMVDNrT2t3Mlp4enNQYjdIM2ZCTnBfMWN2ajFVQmkzU3pZbnpkZ0RBZ2xLLXppWFRmTXdGNGd0SFduaVRlaWc?oc=5
+· USDBRL Ibovespa vira para queda com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70 (Estadao) https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5
 · AMD AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4974978-amd-has-been-dead-money-for-long-enough
 · KO Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad (Reuters) https://www.reuters.com/legal/legalindustry/johnny-cash-estate-drops-lawsuit-against-coca-cola-over-soundalike-ad-2026-12-04/
 · USDBRL Dólar sobe 3,5% na semana e devolve quase todo o alívio do efeito Trabuco (Exame) https://exame.com/invest/mercados/dolar-sobe-35-na-semana-e-devolve-quase-todo-o-alivio-do-efeito-trabuco/
@@ -295,9 +300,4 @@ id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 · INTC Intel shares tumble despite a surprise lifeline from Tesla chip talks (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8f0910123094b:0-intel-shares-tumble-despite-a-surprise-lifeline-from-tesla-chip-talks/
 · NVDA Salesforce vs. Nvidia—Why Traders Keep Whiplash-Rotating Between Software and AI Silicon (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/salesforce-vs-nvidia-why-traders-134547899.html
 · UST Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets
-· TSLA Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and the future of bitcoin (Yahoo Finance) https://finance.yahoo.com/technology/article/teslas-elon-musk-on-grimy-robotaxis-naps-behind-the-wheel-and-the-future-of-bitcoin-143622278.html
-· NVDA Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-nvidia-fixed-133501577.html
-· NVDA Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China (CNBC) https://news.google.com/rss/articles/CBMihgFBVV95cUxPVTE5aWx1ZTNZeHZmeDhFX0FVLVZGeEVjbnpwTEpjX3hwOWpmRFpZSExaRXI4R0ZlQ2V6ckFxZVE5V0ZZbFBQeFNmMjZzZlhtQzFiS3p1LVBDVE5zbzl6YjYxZm42WFdkZjRKdmRZS29FMzFVeFJkbWNNRjNwTXhHRjFESU5CZ9IBiwFBVV95cUxOd1lNVFpOaHpFWE5vZjJaSlNMUTc3NmVmQ1ppbW92bGVOT09BV0NjWnFDcm9FZWNLN3U2dUthaHFNVXJyTGFETDB6NHFfdERISHNhSjlnQVJkOXJuNUdIdzB3elVSNGpqVW9pTFpxbHZOWTRUVlZ4SWxpWjNkOEVQc1E4T2U2aFRxMWhr?oc=5
-· BAC Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist (MarketWatch) https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5
-· USDBRL Payroll mexe com mercados em dia de novo pacote fiscal; Ibovespa em dólar cai nesta sexta-feira (4) (Money Times) https://www.moneytimes.com.br/payroll-mexe-com-mercados-em-dia-de-novo-pacote-fiscal-ibovespa-em-dolar-cai-nesta-sexta-feira-4-rens/
-· (+28 manchetes; lista completa em eventos/noticias.json)
+· (+33 manchetes; lista completa em eventos/noticias.json)
