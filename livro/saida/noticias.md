@@ -1,8 +1,20 @@
-NOTÍCIAS E FATOS · 04/12 17h05
+NOTÍCIAS E FATOS · 04/12 18h19
 
-Pernas: noticias ok 7 novas (18 consultas; descartadas: 444 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 0 novos de 14 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 483 veículo fora da lista, 41 sem ativo, 7 teto) · cvm ok 1 novos de 15 (7 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
+
+[ATENÇÃO] E03 · ALUP4 · Fato Relevante: o Empreendimento está conectado a barramento elegível ao Fator de Localização (fator β = 0,9) previsto nas diretrizes do certame (Portaria Normativa…
+CVM · entregue 04/12/2026 18:01
+Do documento:
+  – Dessa forma, o preço de R$ 761,2 mil/MW/ano divulgado no  resultado do Leilão, já ajustado pelo Fator de Localização, corresponde a um preço contratado de R$ 845,7  mil/MW/ano.
+  – São Paulo, 04 de dezembro de 2026      Luiz Eduardo Muniz Coimbra  Diretor de Relações com Investidores
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597121
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: ALUP4
+Como falar: 'a Alupar publicou fato relevante sobre o Empreendimento está conectado a barramento elegível ao Fator de Loc…'
+Fonte: CVM 04/12
+id: E03-ALUP4-1597121-2026-12-04 · status: pendente · íntegra disponível
 
 [INFO] E03 · BBAS3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 04/12/2026 09:25 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -48,7 +60,32 @@ Fonte: SEC EDGAR 2026-12-04
 id: E04-BABA-26134524-2026-12-04 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (15)
+
+[ATENÇÃO] E05 · VALE3 · BB-BI eleva Vale (VALE3) para compra, mas corta preço-alvo; entenda a tese por trás das mudanças
+Money Times · 04/12 18h14 · fonte única · licença: integral
+Do texto:
+  – BB-BI eleva Vale (VALE3) para compra, mas corta preço-alvo; entenda a tese por trás das mudanças O BB Investimentos (BB-BI) elevou a recomendação para as ações da Vale (VALE3) de neutra para compra.
+  – Ao mesmo tempo, cortou o preço-alvo de R$ 89, que valia para o fim de 2026, para R$ 79, com horizonte no fim de 2027.
+  – A revisão também leva em conta as mensagens do Vale Day 2026, realizado na última terça-feira (1).
+  – Com a queda dos últimos meses, a Vale passou a negociar com desconto de cerca de 35% em relação aos pares globais, acima da média histórica.
+  – A companhia projeta produzir entre 325 milhões e 340 milhões de toneladas em 2027.
+  – Para 2026, a expectativa é de cerca de 335 milhões de toneladas, no piso da faixa indicada.
+Link: https://www.moneytimes.com.br/bb-bi-eleva-vale-vale3-para-compra-mas-corta-preco-alvo-entenda-a-tese-por-tras-das-mudancas-ccgg/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: VALE3
+Como falar: 'saiu no Money Times: BB-BI eleva Vale (VALE3) para compra, mas corta preço-alvo; entenda a tese por trás das m…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 04/12 18h14
+id: E05-VALE3-688285c261-2026-12-04 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
+Investing.com · 04/12 08h46 · fonte única · licença: manchete
+Link: https://www.investing.com/news/analyst-ratings/mizuho-raises-chevron-stock-price-target-to-256-on-2027-budget-outlook-93CH-5066978
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: CVX
+Como falar: 'saiu no Investing.com: Mizuho raises Chevron stock price target to $256 on 2027 budget outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 04/12 08h46
+id: E05-CVX-76d3747473-2026-12-04 · status: pendente
 
 [ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
 PR Newswire · 04/12 15h44 · fonte única · licença: integral
@@ -64,7 +101,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Se…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 04/12 15h44
-id: E05-BABA-af99c708cb-2026-12-04 · status: pendente · íntegra disponível
+id: E05-BABA-af99c708cb-2026-12-04 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · BABA · BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 De…
 PR Newswire · 04/12 13h00 · fonte única · licença: integral
@@ -201,8 +238,21 @@ Fonte: CNN Brasil 03/12 09h05
 id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (75)
+## OUTRAS NOTÍCIAS (só manchete) (88)
 
+· AMD AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4974978-amd-has-been-dead-money-for-long-enough
+· KO Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad (Reuters) https://www.reuters.com/legal/legalindustry/johnny-cash-estate-drops-lawsuit-against-coca-cola-over-soundalike-ad-2026-12-04/
+· USDBRL Dólar sobe 3,5% na semana e devolve quase todo o alívio do efeito Trabuco (Exame) https://exame.com/invest/mercados/dolar-sobe-35-na-semana-e-devolve-quase-todo-o-alivio-do-efeito-trabuco/
+· MELI34 Mercado Livre (MELI34) fica de fora de novidade da Meta, e analistas veem ameaça ao negócio (Suno Noticias) https://www.suno.com.br/noticias/mercado-livre-meli34-meta-muse-xp-riscos/
+· BTC Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-plunges-security-202800959.html
+· BTC BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan (CoinDesk) https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan
+· AVGO Wall Street Braces for Wild Swing in Broadcom Stock (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ee734aaa2094b:0-wall-street-braces-for-wild-swing-in-broadcom-stock/
+· USDBRL Dólar à vista fecha em alta de 0,51%, a R$5,7081 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-051-a-r57081-na-venda-2145863
+· USDBRL Dólar supera R$ 5,70 e sobe 3,5% na semana; Bolsa cai nesta sexta (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/04/fechamento-dolar-ibovespa-bolsa-4-dezembro-2026.htm
+· USDBRL Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana (Money Times) https://www.moneytimes.com.br/dolar-4-12-26-lils/
+· USDBRL Ouro fecha em alta após payroll pressionar dólar e Treasuries (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ouro-fecha-em-alta-com-rendimentos-dos-treasuries-e-dolar-em-queda-apos-payroll/
+· NVDA Wall Street sinks as Nvidia fuels fresh AI jitters (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5
+· JPM JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point. (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPbjg1VHNwQ2hWT2lVV3pCMWE0cmROUVpEYWlwSkhtTGgwQTUtVE1UQ1liLTZNUm91cnlLSDNxLWhEWjhjTXVmS2EwcG41VEFHRWZrb0ZJYzYzRTdONV96NTVySk5IeC1ac3dYeFA4QUlrU0lINTc5VUpVS2hreHNuS0o0WjlVRk5JZWV4Y3BnZlZhMzlmUzA5T1FxTlQ5QQ?oc=5
 · BTC Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-and-wall-street-buyers?srnd=homepage-europe
 · NVDA Nvidia Shares Lead Renewed Slide in Tech Shares (The Wall Street Journal) https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505
 · BTC MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery' (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0cbd9d413094b:0-mstr-coin-stocks-get-upgrades-on-potential-bitcoin-bottom-but-monness-crespi-says-macro-cycle-likely-subsumes-any-recovery/
@@ -250,17 +300,4 @@ id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 · NVDA Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China (CNBC) https://news.google.com/rss/articles/CBMihgFBVV95cUxPVTE5aWx1ZTNZeHZmeDhFX0FVLVZGeEVjbnpwTEpjX3hwOWpmRFpZSExaRXI4R0ZlQ2V6ckFxZVE5V0ZZbFBQeFNmMjZzZlhtQzFiS3p1LVBDVE5zbzl6YjYxZm42WFdkZjRKdmRZS29FMzFVeFJkbWNNRjNwTXhHRjFESU5CZ9IBiwFBVV95cUxOd1lNVFpOaHpFWE5vZjJaSlNMUTc3NmVmQ1ppbW92bGVOT09BV0NjWnFDcm9FZWNLN3U2dUthaHFNVXJyTGFETDB6NHFfdERISHNhSjlnQVJkOXJuNUdIdzB3elVSNGpqVW9pTFpxbHZOWTRUVlZ4SWxpWjNkOEVQc1E4T2U2aFRxMWhr?oc=5
 · BAC Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist (MarketWatch) https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5
 · USDBRL Payroll mexe com mercados em dia de novo pacote fiscal; Ibovespa em dólar cai nesta sexta-feira (4) (Money Times) https://www.moneytimes.com.br/payroll-mexe-com-mercados-em-dia-de-novo-pacote-fiscal-ibovespa-em-dolar-cai-nesta-sexta-feira-4-rens/
-· UST Treasury yields move lower as investors await jobs data (CNBC) https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html
-· NVDA Is Nvidia Still a Millionaire-Maker Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-still-millionaire-maker-stock-092502160.html
-· NVDA Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html
-· BTC Bitcoin hits two-year low over AI encryption fears (BBC) https://www.bbc.com/news/articles/cw5y12262y5no
-· NVDA ‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/least-50-below-where-futurum-074124716.html
-· NVDA NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html
-· ITUB4 Na Itaú Asset, uma cesta de ações descontadas na bolsa de valores (NeoFeed) https://neofeed.com.br/wealth-management/na-itau-asset-uma-cesta-de-acoes-descontadas-na-bolsa-de-valores/
-· MU Micron: A 17% Cash Flow Yield, With Earnings Up Next (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4974616-micron-a-17-percent-cash-flow-yield-with-earnings-up-next
-· JPM JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html
-· TSLA Tesla and SpaceX are 'making progress' on a potential merger, but 'cannot guarantee' agreement will be reached (Yahoo Finance) https://uk.finance.yahoo.com/news/tesla-spacex-making-progress-potential-212851116.html
-· BBAS3 Banco do Brasil (BBAS3) sofre corte pela Moody's, que vê possibilidade de apoio do governo como escudo contra rebaixamento (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-sofre-corte-pela-moodys-que-ve-possibilidade-de-apoio-do-governo-como-escudo-contra-rebaixamento-mlim/
-· NVDA Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling (TechCrunch) https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
-· JPM JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html
-· (+15 manchetes; lista completa em eventos/noticias.json)
+· (+28 manchetes; lista completa em eventos/noticias.json)
