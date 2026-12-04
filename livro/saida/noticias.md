@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 04/12 12h05
+NOTÍCIAS E FATOS · 04/12 16h07
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 440 veículo fora da lista, 26 sem ativo, 44 teto) · cvm ok 2 novos de 14 (7 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 20 novas (18 consultas; descartadas: 453 veículo fora da lista, 26 sem ativo, 39 teto) · cvm ok 0 novos de 12 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -48,7 +48,59 @@ Fonte: SEC EDGAR 2026-12-04
 id: E04-BABA-26134524-2026-12-04 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · BABA · BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 De…
+PR Newswire · 04/12 13h00 · fonte única · licença: integral
+Do texto:
+  – Alibaba Group Holding Limited, No. 26-cv-10158 (S.D.N.Y.), the Alibaba class action lawsuit charges Alibaba as well as its CEO with violations of the Securities Exchange Act of 1934.
+  – On this news, the price of Alibaba ADSs fell nearly 4% on November 9, 2026, and a further 2.5% the following day, the complaint alleges.
+  – Our Firm ranked #1 on the most recent ISS Securities Class Action Services Top 50 Report, recovering more than $916 million for investors in 2025.
+  – This marks our fourth #1 ranking in the past five years.
+  – And in those five years alone, Robbins Geller recovered $8.4 billion for investors – $3.4 billion more than any other law firm.
+  – Contact: Robbins Geller Rudman & Dowd LLP Ken Dolitsky Michael Albert 655 W.
+Link: https://www.prnewswire.com/news-releases/baba-investor-alert-alibaba-group-holding-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline-302957574.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 04/12 13h00
+id: E05-BABA-2924cced66-2026-12-04 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · VALE3 · Vale: descarta IPO da Vale Base Metals e aposta em geração de caixa para expandir produção de cobre
+ADVFN · 04/12 12h25 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/vale-descarta-ipo-da-vale-base-metals-e-aposta-em-geracao-de-caixa-para-expandir-producao-de-cobre
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: VALE3
+Como falar: 'saiu no ADVFN: Vale: descarta IPO da Vale Base Metals e aposta em geração de caixa para expandir produçã…; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 04/12 12h25
+id: E05-VALE3-b63ff3189d-2026-12-04 · status: pendente
+
+[ATENÇÃO] E05 · SBSP3 · Painel: Sabesp diz ter investido R$ 12 bilhões até setembro, o triplo de antes da privatização
+Folha de S.Paulo · 04/12 12h23 · fonte única · licença: manchete
+Link: https://www1.folha.uol.com.br/colunas/painel/2026/12/sabesp-diz-ter-investido-r-12-bilhoes-ate-setembro-o-triplo-de-antes-da-privatizacao.shtml
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: SBSP3
+Como falar: 'saiu no Folha de S.Paulo: Painel: Sabesp diz ter investido R$ 12 bilhões até setembro, o triplo de antes da privati…; confirmar o número no texto antes de repassar'
+Fonte: Folha de S.Paulo 04/12 12h23
+id: E05-SBSP3-de5987bb82-2026-12-04 · status: pendente
+
+[ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
+Investing.com · 04/12 08h42 · fonte única · licença: manchete
+Link: https://uk.investing.com/news/stock-market-news/mizuho-raises-chevron-stock-price-target-to-256-on-2027-budget-outlook-93CH-5018739
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: CVX
+Como falar: 'saiu no Investing.com: Mizuho raises Chevron stock price target to $256 on 2027 budget outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 04/12 08h42
+id: E05-CVX-7c2ae2cb8d-2026-12-04 · status: linha
+
+[ATENÇÃO] E05 · META · Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook
+Investing.com · 04/12 07h29 · fonte única · licença: manchete
+Link: https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: META
+Como falar: 'saiu no Investing.com: Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 04/12 07h29
+id: E05-META-fb9df554a0-2026-12-04 · status: linha
 
 [ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
 Investing.com · 04/12 08h48 · fonte única · licença: manchete
@@ -89,7 +141,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: VALE3
 Como falar: 'saiu no InfoMoney: Vale não planeja IPO da VBM e aposta na geração de caixa para financiar cobre; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 04/12 05h00
-id: E05-VALE3-fe192eff1c-2026-12-04 · status: pendente
+id: E05-VALE3-fe192eff1c-2026-12-04 · status: expirado
 
 [ATENÇÃO] E05 · MMM · 3M: The Settlement Relief Is Priced In, But The Interest Is Not
 Seeking Alpha · 04/12 05h23 · fonte única · licença: manchete
@@ -133,8 +185,23 @@ Fonte: CNN Brasil 03/12 09h05
 id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (43)
+## OUTRAS NOTÍCIAS (só manchete) (58)
 
+· ITUB4 Petrobras (PETR4), Itaú (ITUB4) e mais: veja 12 ações e fundos recomendados pelo BTG para buscar renda em dezembro (Money Times) https://www.moneytimes.com.br/petrobras-petr4-mais-veja-12-acoes-e-fundos-recomendados-pelo-btg-para-buscar-renda-em-dezembro-igdl/
+· MRVL Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75% (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:abbf46c2a094b:0-marvell-stocks-fall-4-85-despite-data-center-revenue-up-75/
+· AVGO Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bed3c2f85094b:0-broadcom-stocks-drop-6-31-five-days-before-earnings-as-openai-doubts-spread/
+· LITE What Does Lumentum Holdings (LITE) Mean For Future AI And 6G Infrastructure? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/does-lumentum-holdings-lite-mean-181629882.html
+· NVDA Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-stock-ai-platform-leaders-181408472.html
+· USDBRL Dólar oscila e Bolsa perde força com fiscal e EUA no radar (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/04/dolar-bolsa-abertura-4-de-dezembro-2026.ghtm
+· BTC Bitcoin Crashes Below $50,000. Is the Quantum FUD Now Cleared? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50-000-181102917.html
+· BTC Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-price-target-slashed-175706143.html
+· NVDA This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/fidelity-value-etf-counts-nvidia-173317848.html
+· MU Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong? (CNBC) https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html
+· TSLA Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it (Yahoo Finance) https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWW5RZU9QcEZmUDYtXzVHZllSNndQRnlBcEo1TWMyODMwNWhOWUt6dXdZUXUtZXFyWDlub3I5RjAzSE9lUS1ET2FlRFp4b1YtTVJ2SzdqS1RvS192VS1qV09pRksxaXBMYWZTWVVra1ZGN1dTOHRFU3A3blVhVFA4djhHenJrV0NCOG1BQm5sN25jTUU4U2MzWVcxa0xKUmtXeWlpQVdWNklJS3gtRDZVM3lSMkQzX3MzN3RpME56a3o1T29UNnNwRmRud0hWREtMcmt6U0czaE81RVZBYUd2ZUxR?oc=5
+· GOOGL Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years? (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxOXzFNQUpISXJ0UlE2UFBFQk9ISVo1ODVkX3YwYWJhbXYzckQ5RmtRMnhaNzFGLTR0czVWNFlyUlZsQlRZTGNhOVFySnhod3hJdnN0MHFmSEw2dmJ2dkdUTk1zNF9oaUxmT2xRYTFkdFRpbkNIbDBpRkU5VlgzUTgzanRIZUswZEJ2aDFEemxad0ZjSndRQU9Z?oc=5
+· UST US Treasury yields fall as tech stocks tumble and payrolls show unexpected decline (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMjl1bTl6dkJkWkozeDFtVkpaYjZhZElVX0VneFE0cWVtNHd5OHhRUHNCdlNPek1MZkszZnpuQzZNUkttWDNvVFMzZXh5R0J6LXlodUF5Q2VocWpRcjJnWXdEY2JCeEw0SkVpOS10QXNiajdkNDU5SHA4SUpGaUJVUWxFR2lJd2g5dnM4MDdFcG1tNkUtUVV6MXQtTjJid0Zwc1I0bEk1MTgwYXRkbmZxVkh1X05BRGZXOXdsTVhwZXVkdkt0ZEI2azJFejc3M1FCbE1OZTFIejVvNkVmcjZabm00cm5kNDA?oc=5
+· BTC Bitcoin Continues Slide on Mounting Encryption-Security Concerns (The Wall Street Journal) https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5
+· MELI34 Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre (InfoMoney) https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTk3Q0VGcVliNmlPcHE3QnNJWC1zdWdwbWJaZU15YkN6elBPdzlIQ1l2UEhuR0Q4dk9vUzRUMWxTNHV4cWxBQks3cmVJWk12MG0zWk9UZzNnOVVmbEpZblYtbmc5ZHpOLTFYRzJzclU1VlJid0ljbE1tSlpVRGUzbUlwZW5aQjVCR1dzS19VWm5CT2pMa2hDYjNTMU1NVU5LVzNJTFZtNFhXNzFWV3Bv0gG0AUFVX3lxTE45RElTQ0Z1YmpUMk5NdktDRFRrWXR5SGZlYmdYY0RYSXRHQmR6MGxrdU5xWnFfUnlJWHdYSHVGaTRzaVNDdHRfSVRRU01uT2c0dl9lNnNtTlVlT3hlbm92b3haYVhnd3ZEb21WZTZnTkhpMWs3REZtWldzWVkxeUhPbEV5SHF6WHhCM0R6WmY3X2xHMGpwNXFnNHVkSUJMQkJ0OXNSWmJfYmxVUms4R3ppRnp2RQ?oc=5
 · BTC Could Bitcoin’s biggest strength become its biggest weakness? BCA explains (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-biggest-strength-become-145148390.html
 · USDBRL Ibovespa sobe após payroll, enquanto mercado aguarda pacote fiscal do governo; dólar tem leve alta (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-risco-fiscal-no-governo-lula-e-dados-de-emprego-nos-eua-pressionam-juros/
 · BTC Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-top-700-143600299.html
