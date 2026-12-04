@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-01",
+ "pregao": "2026-12-03",
  "nome": "SharesInvesVolumMonthly",
  "titulo": "Participação dos investidores mensal",
  "sla": null,
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Tipos de investidores"}, {"nome": "VistaRS", "titulo": "À vista: R$"}, {"nome": "VistaPart", "titulo": "À vista: (%)"}, {"nome": "TermRS", "titulo": "A termo: R$"}, {"nome": "TermPart", "titulo": "A termo: (%)"}, {"nome": "OptionsRS", "titulo": "Opções: R$"}, {"nome": "OptionsPart", "titulo": "Opções: (%)"}, {"nome": "OptionsExerciseRS", "titulo": "Exercícios de opções: R$"}, {"nome": "OptionsExercisePart", "titulo": "Exercícios de opções: (%)"}, {"nome": "BlockRS", "titulo": "Blocos: R$"}, {"nome": "BlockPart", "titulo": "Blocos: (%)"}, {"nome": "GeneralTotalRS", "titulo": "Total geral: R$"}, {"nome": "GeneralTotalPart", "titulo": "Total geral: (%)"}],
- "texto": ["Contribuição de diferentes perfis de investidores no volume total de negociações realizadas na B3 no mês anterior. Total de dados acumulados (Compras + Vendas) por tipo de Mercado do mês anterior (Outubro)."],
+ "texto": ["Contribuição de diferentes perfis de investidores no volume total de negociações realizadas na B3 no mês anterior. Total de dados acumulados (Compras + Vendas) por tipo de Mercado do mês anterior (Novembro)."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-01T00:00:00",
+ "atualizado_em": "2026-12-03T00:00:00",
  "truncada": false,
  "linhas": [
-  ["Institucionais", 535009129012, 24, 5391668200, 74, 29572364726, 27, 79057058431, 36, 12611366872, 39, 661641587241, 26],
-  ["Investidor Estrangeiro", 1381457853361, 63, 165793713, 2, 58871379922, 53, 128275530044, 59, 16372116657, 50, 1585142673696, 62],
-  ["Investidores Individuais", 218272987207, 10, 1225335284, 17, 19093245668, 17, 5057033662, 2, 57268104, 0, 243705869925, 10],
-  ["Outros", 14670233892, 1, 84961765, 1, 928690258, 1, 121686938, 0, 600160116, 2, 16405732969, 1],
-  ["Instituições Financeiras", 40926663564, 2, 410295539, 6, 2612649907, 2, 4097100528, 2, 2925161489, 9, 50971871028, 2]
+  ["Institucionais", 307946308527, 23, 2297332406, 68, 8280219512, 17, 81081347702, 33, 5767063873, 37, 405372272020, 25],
+  ["Investidor Estrangeiro", 837836158385, 63, 140739894, 4, 25782478173, 53, 158489493868, 64, 7526983315, 48, 1029775853635, 63],
+  ["Investidores Individuais", 147478662369, 11, 635647493, 19, 10716421494, 22, 3848573698, 2, 73979368, 0, 162753284422, 10],
+  ["Outros", 9656220666, 1, 77106686, 2, 671672626, 1, 113992197, 0, 304553584, 2, 10823545759, 1],
+  ["Instituições Financeiras", 28482900554, 2, 237095341, 7, 2921182406, 6, 4239991807, 2, 1920979742, 12, 37802149851, 2]
  ]
 }

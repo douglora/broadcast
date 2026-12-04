@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T01:27:18Z",
+ "gerado_em": "2026-12-04T11:51:13Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -59,21 +59,18 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 31
+   "segundos": 181
   },
   "2026-12-03": {
    "completo": false,
    "faltam": [
-    "InstrumentsConsolidated",
-    "DerivativesOpenPosition",
-    "BTBLendingOpenPosition",
-    "BTBLoanBalance",
-    "AnalyticalFramework2"
+    "InstrumentsConsolidated"
    ],
-   "boletim": "publicando",
-   "sinais": 9,
+   "boletim": "publicado",
+   "sinais": 17,
    "tabelas": 47,
    "arquivos": [
+    "DerivativesOpenPosition",
     "TradeInformationConsolidated",
     "TradeInformationConsolidatedAfterHours"
    ],
@@ -98,10 +95,9 @@
     }
    },
    "falhas": {
-    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
-    "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
+    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 45
+   "segundos": 166
   }
  },
  "falhas": [],

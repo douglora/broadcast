@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-03",
- "coletado_em": "2026-12-04T01:27:49Z",
+ "coletado_em": "2026-12-04T11:54:14Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -15,15 +15,15 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-03T00:00:00",
    "sla": null,
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-03T22:21:16.17",
+   "atualizado_em": "2026-12-04T08:43:56.04",
    "sla": "8:00:00",
-   "linhas": 211,
+   "linhas": 443,
    "truncada": false
   },
   "HistoricalExchange": {
@@ -39,31 +39,31 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-03T00:01:34.093",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 99,
    "truncada": false
   },
   "DailyAverageStocks": {
    "titulo": "Ações",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:10:16.14",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 9,
    "truncada": false
   },
   "StocksOperationSummary": {
    "titulo": "Ações - resumo das operações",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:10:16.827",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 57,
    "truncada": false
   },
   "AverageChart": {
    "titulo": "Médias diárias – volume em um ano (R$ em milhões)",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-03T00:01:32.257",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-03T23:11:24.903",
    "sla": "20:00:00",
-   "linhas": 12,
+   "linhas": 13,
    "truncada": false
   },
   "IOPV": {
@@ -76,10 +76,10 @@
   },
   "ForwardMarket": {
    "titulo": "Mercado a termo",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:10:03.177",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 192,
    "truncada": false
   },
   "NegotiStrategi": {
@@ -92,18 +92,18 @@
   },
   "IbovespaStockBiggestHighs": {
    "titulo": "Ações do IBOVESPA - maiores altas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:30:46.94",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 10,
    "truncada": false
   },
   "IbovespaStockBiggestLow": {
    "titulo": "Ações do IBOVESPA - maiores baixas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:30:46.947",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 10,
    "truncada": false
   },
   "InCashMarketBiggestHighs": {
@@ -140,16 +140,16 @@
   },
   "OptionsPurshase": {
    "titulo": "Ações mais negociadas - opções de compra",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "atrasado",
+   "atualizado_em": "2026-12-04T08:05:07.447",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
   },
   "OptionsSelling": {
    "titulo": "Ações mais negociadas - opções de venda",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "atrasado",
+   "atualizado_em": "2026-12-04T08:05:07.447",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
@@ -157,17 +157,17 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-03T19:40:30.76",
+   "atualizado_em": "2026-12-04T06:42:41.837",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
   },
   "DerivativesOperation2": {
    "titulo": "Derivativos - resumo das operações",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-03T19:41:11.003",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-03T23:41:10.897",
    "sla": "8:00:00",
-   "linhas": 90,
+   "linhas": 103,
    "truncada": false
   },
   "DerivativesMtM": {
@@ -180,58 +180,58 @@
   },
   "AnalyticalFramework2": {
    "titulo": "Quadro analítico das posições em aberto",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:22:54.747",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "SwapFlex": {
    "titulo": "Swap",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:10:38.2",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 7,
    "truncada": false
   },
   "EletronicTerm": {
    "titulo": "Termo eletrônico",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:10:37.783",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 3,
    "truncada": false
   },
   "OTCRegistrationWCCP": {
    "titulo": "Registro sem CCP",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:12:48.383",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 4,
    "truncada": false
   },
   "OTCRegistrationCCP": {
    "titulo": "Registro com CCP",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:12:48.47",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 3,
    "truncada": false
   },
   "OTCInventoryWCCP": {
    "titulo": "Estoque sem CCP",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:12:48.54",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 4,
    "truncada": false
   },
   "OTCInventoryCCP": {
    "titulo": "Estoque com CCP",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:12:48.597",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 3,
    "truncada": false
   },
   "ProventionCreditVariable": {
@@ -244,10 +244,10 @@
   },
   "Custody": {
    "titulo": "Ações custodiadas - programa de ADR",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T00:42:21.5",
    "sla": "7:00:00",
-   "linhas": 0,
+   "linhas": 65,
    "truncada": false
   },
   "FugibleCustody": {
@@ -268,90 +268,90 @@
   },
   "COERegistration": {
    "titulo": "Registro",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:12:48.617",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "COEInventory": {
    "titulo": "Estoque",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:12:48.647",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "DebenturesBusiness": {
    "titulo": "Negócios de VM de renda fixa realizados no Puma",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-03T23:10:23.957",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 80,
    "truncada": false
   },
   "SaleOff": {
    "titulo": "Liquidação",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:32:45.47",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 50,
    "truncada": false
   },
   "Stock": {
    "titulo": "Estoque",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T05:02:34.123",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 43,
    "truncada": false
   },
   "Register": {
    "titulo": "Registro",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T04:52:47.907",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 19,
    "truncada": false
   },
   "RepurchaseDealings": {
    "titulo": "Negociações compromissadas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-04T08:05:07.447",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
   },
   "DIover": {
    "titulo": "DI over",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T00:43:06.947",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "BTBLendingOpenPosition": {
    "titulo": "Posições em aberto",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T01:23:10.707",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 2972,
    "truncada": false
   },
   "BTBLoanBalance": {
    "titulo": "Empréstimos registrados",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T03:33:15.803",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 4757,
    "truncada": false
   },
   "PreviaQuadrimestral": {
    "titulo": "Composição das carteiras de índices",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-03T00:01:34.22",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-03T23:32:02.21",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 2253,
    "truncada": false
   },
   "Previa": {
@@ -359,7 +359,7 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-03T00:01:34.88",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 2008,
    "truncada": false
   },
   "Trade": {
@@ -372,10 +372,10 @@
   },
   "BTBTrade": {
    "titulo": "Negócios",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-03T00:00:38.067",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-04T00:00:43.41",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 43713,
    "truncada": false
   }
  },
@@ -391,11 +391,16 @@
    "bytes": 3653,
    "linhas": 53,
    "estado": "Final"
+  },
+  "DerivativesOpenPosition": {
+   "arquivo": "DerivativesOpenPositionFile_20261203_1",
+   "bytes": 3146004,
+   "linhas": 39309,
+   "estado": null
   }
  },
  "falhas": {
-  "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
-  "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
+  "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
   "papeis_no_dia": 1536,
