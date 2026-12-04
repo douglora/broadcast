@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 04/12 16h07
+NOTÍCIAS E FATOS · 04/12 16h43
 
-Pernas: noticias ok 20 novas (18 consultas; descartadas: 453 veículo fora da lista, 26 sem ativo, 39 teto) · cvm ok 0 novos de 12 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 463 veículo fora da lista, 31 sem ativo, 0 teto) · cvm ok 0 novos de 14 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -48,7 +48,23 @@ Fonte: SEC EDGAR 2026-12-04
 id: E04-BABA-26134524-2026-12-04 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
+PR Newswire · 04/12 15h44 · fonte única · licença: integral
+Do texto:
+  – The firm has recovered hundreds of millions of dollars for investors since its founding in 1995.
+  – On November 9, 2026, the Financial Times published an article entitled "Alleged Chinese spy linked to Nvidia chief pitched AI chip deals to investors." On this news, Alibaba ADSs fell $4.07 per ADS, or 3.71%, to close a…
+  – On November 10, 2026, The New York Times published an article entitled "The Woman in the Middle of Nvidia's Spy Scandal." On this news, Alibaba ADSs fell $1.20 per ADS, or 1.16%, to close at $101.52 on November 11, 2026.
+  – To learn more about the Alibaba class action, go to www.faruqilaw.com/BABA or call Faruqi & Faruqi partner Josh Wilson directly at 877-247-4292 or 212-983-9330 (Ext.
+  – The lawsuit alleges that Alibaba Group Holding Limited ("Alibaba") made materially false and/or misleading public statements about its business, operations, and prospects during the Class Period.
+  – As a result, investors allegedly suffered damages when the truth about these risks and relationships was revealed through a series of media disclosures in November 2026.
+Link: https://www.prnewswire.com/news-releases/baba-upcoming-deadline-faruqi--faruqi-llp-reminds-alibaba-nyse-baba-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958089.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Se…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 04/12 15h44
+id: E05-BABA-af99c708cb-2026-12-04 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · BABA · BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 De…
 PR Newswire · 04/12 13h00 · fonte única · licença: integral
@@ -109,7 +125,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: CVX
 Como falar: 'saiu no Investing.com: Mizuho raises Chevron stock price target to $256 on 2027 budget outlook; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 04/12 08h48
-id: E05-CVX-9d242c5201-2026-12-04 · status: pendente
+id: E05-CVX-9d242c5201-2026-12-04 · status: expirado
 
 [ATENÇÃO] E05 · CVX · Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years
 Yahoo Finance · 03/12 14h28 · fonte única · licença: resumo
@@ -125,7 +141,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CVX
 Como falar: 'saiu no Yahoo Finance: Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Ye…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 03/12 14h28
-id: E05-CVX-827d0fa1d5-2026-12-03 · status: pendente
+id: E05-CVX-827d0fa1d5-2026-12-03 · status: expirado
 
 [ATENÇÃO] E05 · VALE3 · Vale não planeja IPO da VBM e aposta na geração de caixa para financiar cobre
 InfoMoney · 04/12 05h00 · fonte única · licença: resumo
@@ -185,8 +201,18 @@ Fonte: CNN Brasil 03/12 09h05
 id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (58)
+## OUTRAS NOTÍCIAS (só manchete) (68)
 
+· USDBRL Ouro fecha em alta com rendimentos dos Treasuries e dólar em queda após payroll (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/04/ouro-fecha-em-alta-com-rendimentos-dos-treasuries-e-dolar-em-queda-apos-payroll.htm
+· BTC As bitcoin price falls, investors can get a tax break — but there are key things to know (CNBC) https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html
+· TSM Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus (CNBC) https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html
+· INTC Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ca85a8756094b:0-intel-stocks-slide-6-39-as-chip-rout-meets-a-stretched-valuation/
+· MU A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Ga… (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/64-old-bought-1-000-185228330.html
+· GOOGL Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/billionaires-sold-alphabet-piled-amazon-174526025.html
+· BTC Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/already-halved-why-bitcoin-down-172519338.html
+· INTC Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/elon-musk-terafab-talked-intel-165558535.html
+· AVGO Broadcom Q4 Earnings Preview: Back To Cash Flow Basics (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4974890-broadcom-q4-earnings-preview-back-to-cash-flow-basics
+· GOOGL Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center? (Yahoo Finance) https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html
 · ITUB4 Petrobras (PETR4), Itaú (ITUB4) e mais: veja 12 ações e fundos recomendados pelo BTG para buscar renda em dezembro (Money Times) https://www.moneytimes.com.br/petrobras-petr4-mais-veja-12-acoes-e-fundos-recomendados-pelo-btg-para-buscar-renda-em-dezembro-igdl/
 · MRVL Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75% (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:abbf46c2a094b:0-marvell-stocks-fall-4-85-despite-data-center-revenue-up-75/
 · AVGO Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bed3c2f85094b:0-broadcom-stocks-drop-6-31-five-days-before-earnings-as-openai-doubts-spread/
@@ -237,11 +263,4 @@ id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 · UST U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1
 · JPM Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-04/botin-brings-her-jpmorgan-of-europe-to-fight-dimon-on-us-turf
 · NVDA NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/
-· BTC Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:c0c3feaac094b:0-bitcoin-price-crashes-below-51-000-with-40-billion-still-in-futures/
-· NVDA Nvidia CEO faces ridicule and rebuke from both parties over affair scandal (Reuters) https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/
-· JPM JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/jpmorgan-sees-near-term-bitcoin-052600259.html
-· BTC Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:9a466f2fd094b:0-asia-stocks-slide-on-openai-revenue-concerns-kospi-plunges-3-5-and-bitcoin-hits-two-year-low/
-· BTC Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEFncGpod3dJV05UUTVyTW5Delk5X3NhREFMTU1IVVpfYWpFNmdTRUpMLW1fLUtDS01iaXVLVEdCNWRFaWFNSE9IZTZaanhqNlBwVUcyT3BQRzZXYW4td1dZa192SG5ZdW43VVQtTGVIMDZqMmNkSmx1UGFXSXJ4TFVhZXdKWU5oUHppcnRXWW9EdlN4UGxGcmhHel9yRXA3YlFkRQ?oc=5
-· BTC Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXBub3I1dlNEN2xGWEFGRDNNcGVQcTllT1hUY0lLdTlaSjZxM0UyTy1YZ3dwSlI2Rm5iRmI3b3J2MVNxa000Z2MwcjVZT0U4ZVFmOVRSQUJDQTdmVUNHd3VjTjBPWWpFd0E1X2I5WUdHaDNSQlg2ZjVTZ2hTVUUyOVVNX2ZqTlR1Zm1zYkNNOWlFTGVV?oc=5
-· BTC CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data (CoinDesk) https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5
-· TSLA Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXhvbVZVbTU0MXlmWWlFaFhQSkZzWjcwWjdUQV8yX3RIbW1WSDd2d2lOeU01a0JGOExwQmd0eWt2NVJHU3hhaVZqSTJ0cTRtR2JuNHcwQk15VVM5anViazgySWk0SUk2Rk9tcWJteG5TRUNPbm1zR1VkOXRNVTN4WnlYLVVxRFhvMG9TY3d2Qmc4MkdLLTE3QUl1SENfZVZDM2o4WERB?oc=5
+· (+8 manchetes; lista completa em eventos/noticias.json)
