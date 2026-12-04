@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T15:22:25Z",
+ "gerado_em": "2026-12-04T21:14:33Z",
  "canal": "https://www.youtube.com/@KineaInvestimentos",
  "listagem": "yt-dlp",
  "fora_do_tema": 0,
@@ -101,7 +101,7 @@
    "data": null,
    "descricao": "",
    "coleta": 2,
-   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 5vkhf-BhJlg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 5vkhf-BhJlg: Faça login para confirmar que você é uma pessoa. Isso ajuda a proteger nossa comunidade contra bots"
   },
   {
    "id": "2Hkb9GcGwV8",
@@ -223,6 +223,14 @@
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 2kiNjyZxmq0: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
   },
   {
+   "id": "4zeHPOLKjos",
+   "titulo": "Warren Buffett: ao mestre, com carinho | Kinea Reflexões #14 - Edição especial",
+   "aba": "videos",
+   "coleta": 2,
+   "url": "https://www.youtube.com/watch?v=4zeHPOLKjos",
+   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
+  },
+  {
    "id": "zQt9cmZ2mak",
    "titulo": "Fundos Multimercado - Trump, Lula 4 e os investimentos em I.A. | Ref. Nov/26",
    "aba": "videos",
@@ -334,6 +342,6 @@
   }
  ],
  "log": [
-  "parei em 14tRYXpfiiw: 6 videos seguidos sem legenda por erro do YouTube"
+  "parei em kvh6MnqHKAY: 6 videos seguidos sem legenda por erro do YouTube"
  ]
 }
