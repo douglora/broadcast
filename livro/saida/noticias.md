@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 04/12 16h43
+NOTÍCIAS E FATOS · 04/12 17h05
 
-Pernas: noticias ok 11 novas (18 consultas; descartadas: 463 veículo fora da lista, 31 sem ativo, 0 teto) · cvm ok 0 novos de 14 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 7 novas (18 consultas; descartadas: 444 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 0 novos de 14 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -80,7 +80,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 04/12 13h00
-id: E05-BABA-2924cced66-2026-12-04 · status: pendente · íntegra disponível
+id: E05-BABA-2924cced66-2026-12-04 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · VALE3 · Vale: descarta IPO da Vale Base Metals e aposta em geração de caixa para expandir produção de cobre
 ADVFN · 04/12 12h25 · fonte única · licença: manchete
@@ -89,7 +89,7 @@ Por que importa: evento operacional afeta producao e custo no trimestre corrente
 Ativos: VALE3
 Como falar: 'saiu no ADVFN: Vale: descarta IPO da Vale Base Metals e aposta em geração de caixa para expandir produçã…; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 04/12 12h25
-id: E05-VALE3-b63ff3189d-2026-12-04 · status: pendente
+id: E05-VALE3-b63ff3189d-2026-12-04 · status: expirado
 
 [ATENÇÃO] E05 · SBSP3 · Painel: Sabesp diz ter investido R$ 12 bilhões até setembro, o triplo de antes da privatização
 Folha de S.Paulo · 04/12 12h23 · fonte única · licença: manchete
@@ -98,7 +98,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: SBSP3
 Como falar: 'saiu no Folha de S.Paulo: Painel: Sabesp diz ter investido R$ 12 bilhões até setembro, o triplo de antes da privati…; confirmar o número no texto antes de repassar'
 Fonte: Folha de S.Paulo 04/12 12h23
-id: E05-SBSP3-de5987bb82-2026-12-04 · status: pendente
+id: E05-SBSP3-de5987bb82-2026-12-04 · status: expirado
 
 [ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
 Investing.com · 04/12 08h42 · fonte única · licença: manchete
@@ -201,8 +201,15 @@ Fonte: CNN Brasil 03/12 09h05
 id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (68)
+## OUTRAS NOTÍCIAS (só manchete) (75)
 
+· BTC Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-and-wall-street-buyers?srnd=homepage-europe
+· NVDA Nvidia Shares Lead Renewed Slide in Tech Shares (The Wall Street Journal) https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505
+· BTC MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery' (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0cbd9d413094b:0-mstr-coin-stocks-get-upgrades-on-potential-bitcoin-bottom-but-monness-crespi-says-macro-cycle-likely-subsumes-any-recovery/
+· BTC Bitcoin faces a race against time to prepare for quantum threat (CNBC) https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html
+· BTC Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:b0913bd06094b:0-bitcoin-s-2026-price-target-slashed-to-60k-by-standard-chartered-2m-btc-face-quantum-threat-including-satoshi-s-coins/
+· NOK Nokia Factory Upgrade Could Be A Big Moment For Nokian Tyres Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nokia-factory-upgrade-could-big-011101251.html
+· AMZN Citi says Amazon's AWS could hit $1 trillion by 2032 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/citi-says-amazons-aws-could-204700365.html
 · USDBRL Ouro fecha em alta com rendimentos dos Treasuries e dólar em queda após payroll (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/04/ouro-fecha-em-alta-com-rendimentos-dos-treasuries-e-dolar-em-queda-apos-payroll.htm
 · BTC As bitcoin price falls, investors can get a tax break — but there are key things to know (CNBC) https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html
 · TSM Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus (CNBC) https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html
@@ -256,11 +263,4 @@ id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 · BBAS3 Banco do Brasil (BBAS3) sofre corte pela Moody's, que vê possibilidade de apoio do governo como escudo contra rebaixamento (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-sofre-corte-pela-moodys-que-ve-possibilidade-de-apoio-do-governo-como-escudo-contra-rebaixamento-mlim/
 · NVDA Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling (TechCrunch) https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
 · JPM JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html
-· BTC Bitcoin plunges to two-year-low as investors rattled by AI warnings (Yahoo Finance) https://uk.finance.yahoo.com/news/bitcoin-plunges-two-low-investors-082213758.html
-· NVDA Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:6db34f3e5cdce:0-key-facts-nvidia-probes-diversions-china-export-curbs-130b-forecast/
-· GOOGL Key facts: Target raised; Cloud deploys Gemini; Google settles suit (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:36800519cb233:0-key-facts-target-raised-cloud-deploys-gemini-google-settles-suit/
-· BTC Bitcoin Falls on Mounting Encryption Security Concerns (The Wall Street Journal) https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3
-· UST U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1
-· JPM Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-04/botin-brings-her-jpmorgan-of-europe-to-fight-dimon-on-us-turf
-· NVDA NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/
-· (+8 manchetes; lista completa em eventos/noticias.json)
+· (+15 manchetes; lista completa em eventos/noticias.json)

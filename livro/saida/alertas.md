@@ -1,38 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] M01 · Agenda: Payroll de novembro (BLS) hoje às 10:30 (04/12)
-O que está no preço: F28 13,68% · F35 14,32% · implícita 2029 6,05% · Focus IPCA 2027 5,19%
-Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
-Ativos: UST · DXY · UCITS
-Como falar: 'Payroll de novembro sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
-Fonte: config/calendario.yaml
-ids: M01-MACRO-D0_0412-2026-12-04
-
-(pendente de slot anterior) [ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
-Investing.com · 04/12 08h48 · fonte única · licença: manchete
-Link: https://in.investing.com/news/stock-market-news/mizuho-raises-chevron-stock-price-target-to-256-on-2027-budget-outlook-93CH-5740204
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: CVX
-Como falar: 'saiu no Investing.com: Mizuho raises Chevron stock price target to $256 on 2027 budget outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 04/12 08h48
-ids: E05-CVX-9d242c5201-2026-12-04
-
-(pendente de slot anterior) [ATENÇÃO] E05 · CVX · Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Years
-Yahoo Finance · 03/12 14h28 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Key Takeaways - Air Products and Chemicals yields 2.3% and Chevron yields 3.5%, and Chevron counts 39 consecutive years of dividend raises.
-  – - Air Products' dividend took 59% of its normalized EPS in fiscal 2025, and Chevron's took 41% of its free cash flow over the twelve months to Sept.
-  – - Air Products carries net debt of 3.6x EBITDA against Chevron's 0.4x, and it's exiting its big clean-energy projects to refocus on industrial gases.
-  – - Chevron lays out its 2027 capital plan in December, and Air Products expects to be net cash flow positive in fiscal 2027.
-  – Air Products and Chemicals (APD:NYSE) closed out fiscal 2026, the year ended Sept.
-  – 30, with adjusted EPS up 12% to $13.45.
-Link: https://finance.yahoo.com/markets/stocks/articles/air-products-chemicals-chevron-one-172853261.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CVX
-Como falar: 'saiu no Yahoo Finance: Air Products and Chemicals or Chevron: The One Dividend Stock I’d Hold for the Next 20 Ye…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 03/12 14h28
-ids: E05-CVX-827d0fa1d5-2026-12-03
-
 (pendente de slot anterior) [ATENÇÃO] E05 · BABA · BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 De…
 PR Newswire · 04/12 13h00 · fonte única · licença: integral
 Do texto:
@@ -67,7 +34,7 @@ Como falar: 'saiu no Folha de S.Paulo: Painel: Sabesp diz ter investido R$ 12 bi
 Fonte: Folha de S.Paulo 04/12 12h23
 ids: E05-SBSP3-de5987bb82-2026-12-04
 
-[ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
+(pendente de slot anterior) [ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
 PR Newswire · 04/12 15h44 · fonte única · licença: integral
 Do texto:
   – The firm has recovered hundreds of millions of dollars for investors since its founding in 1995.
@@ -81,29 +48,25 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Se…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 04/12 15h44
-Push: [ATENÇÃO] BABA · BABA UPCOMING DEADLINE · detalhe na sessão
 ids: E05-BABA-af99c708cb-2026-12-04
 
 Info (só linha no Fechamento):
-· E05 USDBRL · Ouro fecha em alta com rendimentos dos Treasuries e dólar em queda após payroll
-· E05 BTC · As bitcoin price falls, investors can get a tax break — but there are key things to know
-· E05 TSM · Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus
-· E05 INTC · Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation
-· E05 MU · A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Ga…
-· E05 GOOGL · Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd
-· E05 BTC · Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It?
-· E05 INTC · Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks
-· E05 AVGO · Broadcom Q4 Earnings Preview: Back To Cash Flow Basics (NASDAQ:AVGO)
-· E05 GOOGL · Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?
+· E05 BTC · Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers
+· E05 NVDA · Nvidia Shares Lead Renewed Slide in Tech Shares
+· E05 BTC · MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery'
+· E05 BTC · Bitcoin faces a race against time to prepare for quantum threat
+· E05 BTC · Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins
+· E05 NOK · Nokia Factory Upgrade Could Be A Big Moment For Nokian Tyres Stock
+· E05 AMZN · Citi says Amazon's AWS could hit $1 trillion by 2032
 · T13 VIX cruzou 20: 21,2 (+15% no dia)
 
 Suprimidos pelo teto (viram linha do Fechamento): T13-VIX-vix20-2026-12-04 (teto de atenção)
 
 Alertas do dia (todos, com status):
 · pendente  E05 BABA — BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA)
-· pendente  E05 BABA — BABA · BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substan
-· pendente  E05 VALE3 — VALE3 · Vale: descarta IPO da Vale Base Metals e aposta em geração de caixa para
-· pendente  E05 SBSP3 — SBSP3 · Painel: Sabesp diz ter investido R$ 12 bilhões até setembro, o triplo de
+· expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substan
+· expirado  E05 VALE3 — VALE3 · Vale: descarta IPO da Vale Base Metals e aposta em geração de caixa para
+· expirado  E05 SBSP3 — SBSP3 · Painel: Sabesp diz ter investido R$ 12 bilhões até setembro, o triplo de
 · linha     T13 VIX — VIX cruzou 20: 21,2 (+15% no dia)
 · expirado  M01 MACRO — Agenda: Payroll de novembro (BLS) hoje às 10:30 (04/12)
 · expirado  E05 CVX — CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
@@ -113,5 +76,5 @@ Alertas do dia (todos, com status):
 · expirado  E05 PETR4 — PETR4 · PETR4 caiu! Petrobras vai pagar R$ 1,21/ação em dividendos; vale a pena 
 · expirado  E05 UST — UST · Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes
 · linha     F06 BTC — BTC cai a US$ 49.066 (-7,0% em 24h · -18% em 7 dias · cruzou US$ 50.000) (parcia
-· linha     F01 USDBRL — Real cai: USD/BRL 5,6998 (+3,4% em 5 sessões) (parcial, intradia)
-· (+78 notícias só manchete, em noticias.md)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7052 (+3,5% em 5 sessões) (parcial, intradia)
+· (+85 notícias só manchete, em noticias.md)
