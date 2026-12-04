@@ -2,7 +2,7 @@
  "pregao": "2026-12-03",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-03T21:40:58.367",
+ "atualizado_em": "2026-12-03T22:21:16.17",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -34,7 +34,7 @@
    "pai": 20,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-03T20:04:53.487",
+   "atualizado_em": "2026-12-03T22:12:46.117",
    "arquivo": "",
    "pdf": ""
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-03T21:40:58.367",
+   "atualizado_em": "2026-12-03T22:21:16.17",
    "arquivo": "",
    "pdf": ""
   },
@@ -52,9 +52,9 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "atrasado",
    "errata": false,
-   "atualizado_em": "2026-12-03T19:03:25.783",
+   "atualizado_em": "2026-12-03T22:10:29.613",
    "arquivo": "",
    "pdf": ""
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-03T20:19:29.303",
+   "atualizado_em": "2026-12-03T22:11:36.743",
    "arquivo": "",
    "pdf": ""
   },

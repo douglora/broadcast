@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-03",
- "coletado_em": "2026-12-04T00:53:02Z",
+ "coletado_em": "2026-12-04T01:27:49Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-03T21:40:58.367",
+   "atualizado_em": "2026-12-03T22:21:16.17",
    "sla": "8:00:00",
    "linhas": 211,
    "truncada": false
@@ -124,8 +124,8 @@
   },
   "InCash": {
    "titulo": "Ações mais negociadas - à vista",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-03T19:02:59.983",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-03T22:10:29.613",
    "sla": "8:00:00",
    "linhas": 5,
    "truncada": false
@@ -399,8 +399,8 @@
  },
  "rf_cadastro": {
   "papeis_no_dia": 1536,
-  "consultados": 30,
-  "achados": 30,
+  "consultados": 0,
+  "achados": 0,
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,

@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-02",
- "coletado_em": "2026-12-04T00:51:56Z",
+ "coletado_em": "2026-12-04T01:27:19Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -409,7 +409,7 @@
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
-  "no_cache": 3961
+  "no_cache": 3978
  },
  "anbima": {
   "situacao": "publicado",
