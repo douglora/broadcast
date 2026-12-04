@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 02/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-04T11:54:14Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-04T19:54:20Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -18,7 +18,7 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: prêmio alto.** NTEN11 (Norte Energia, debênture incentivada): taxa indicativa da ANBIMA de 02/12 a IPCA+ 11,90%, 482 pb acima do juro real de mercado na duration de 1,8 anos; na B3, negócios de 02/12 a IPCA+ 12,08% em R$ 11,1 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 02/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 431 mi líquidos em 30/11; no mês, até 30/11, saldo de -R$ 8.931 mi. _(B3, SharesInvesVolum, 30/11)_
 - **Comunicado.** Comunicado no boletim cita ITUB4: Leilão de Venda de Ações ON e PN do Banestes S.A. - Itaú. _(B3, informations, 02/12)_
-- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: VALE3 (1º); maiores baixas do Ibovespa: BBAS3 (9º); mais negociadas à vista: PETR4 (1º), VALE3 (2º), ITUB4 (3º). _(B3, tabelas de maiores oscilacoes, 02/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: VALE3 (1º); maiores baixas do Ibovespa: BBAS3 (9º); mais negociadas à vista: PETR4 (1º), VALE3 (2º), ITUB4 (3º); calls mais negociadas: PETRL444 (5º); puts mais negociadas: PETRX444 (2º). _(B3, tabelas de maiores oscilacoes, 02/12)_
 
 **Já vinham de pregões anteriores**
 
@@ -240,7 +240,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 02/12) foi I
 **Abriram taxa pela indicativa da ANBIMA:** CONX12 +14,8 pb contra 01/12, para IPCA+ 12,85% (R$ 4,0 mi); ASSR21 +11,9 pb contra 01/12, para IPCA+ 9,56% (R$ 20,1 mi); TIET29 +9,6 pb contra 01/12, para IPCA+ 8,02% (R$ 7,8 mi); RSAN44 +7,2 pb contra 01/12, para IPCA+ 9,04% (R$ 3,8 mi); ELPLA5 +6,9 pb contra 01/12, para IPCA+ 11,84% (R$ 4,5 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** SBSPK8 -15,7 pb contra 01/12, para IPCA+ 7,89% (R$ 5,7 mi); ISAEC2 -11,9 pb contra 01/12, para IPCA+ 7,94% (R$ 4,0 mi); ASCP23 -11,8 pb contra 01/12, para IPCA+ 9,48% (R$ 4,2 mi); MGPRA0 -11,4 pb contra 01/12, para IPCA+ 9,31% (R$ 37,2 mi); CEEBD1 -11,2 pb contra 01/12, para 14,41% pré (R$ 5,0 mi).
 **Abriram taxa pelos negócios da B3:** CRA0250066B +112 pb contra 09/10, para IPCA+ 15,05% (R$ 49,1 mi); 23F2455004 +108 pb contra 01/12, para 17,46% pré (R$ 5,7 mi); CRA026001JM +57 pb contra 27/11, para 17,88% pré (R$ 22,5 mi); CRA022003JT +45 pb contra 23/11, para IPCA+ 10,97% (R$ 3,3 mi); 22J0305579 +28 pb contra 01/12, para CDI+ 4,33% (R$ 9,2 mi).
-**Fecharam taxa pelos negócios da B3:** CRA024001P6 -40 pb contra 23/11, para IPCA+ 16,91% (R$ 3,7 mi); 23C0247702 -23 pb contra 27/11, para CDI+ 0,20% (R$ 11,5 mi); 23I0013002 -20 pb contra 01/12, para CDI+ 1,38% (R$ 3,2 mi); CESE11 -20 pb contra 30/11, para IPCA+ 8,52% (R$ 4,9 mi); VTEG13 -18 pb contra 18/11, para IPCA+ 7,96% (R$ 6,0 mi).
+**Fecharam taxa pelos negócios da B3:** CRA024001P6 -40 pb contra 23/11, para IPCA+ 16,91% (R$ 3,7 mi); 23C0247702 -23 pb contra 27/11, para CDI+ 0,20% (R$ 11,5 mi); CESE11 -20 pb contra 30/11, para IPCA+ 8,52% (R$ 4,9 mi); 23I0013002 -20 pb contra 01/12, para CDI+ 1,38% (R$ 3,2 mi); VTEG13 -18 pb contra 18/11, para IPCA+ 7,96% (R$ 6,0 mi).
 **Prêmio alto:** CRA024001P6 a IPCA+ 16,91% (B3 negócios de 02/12), +948 pb no vencimento, R$ 3,7 mi; CRA0250066B a IPCA+ 15,05% (B3 negócios de 02/12), +775 pb no vencimento, R$ 49,1 mi; CRA020002H1 a IPCA+ 14,75% (B3 negócios de 02/12), +737 pb no vencimento, R$ 10,1 mi; CRA022004S9 a IPCA+ 13,41% (B3 negócios de 02/12), +627 pb no vencimento, R$ 3,4 mi; CONX12 a IPCA+ 12,85% (ANBIMA indicativa de 02/12), +593 pb na duration, R$ 4,0 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
@@ -270,9 +270,8 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 - aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
-- OptionsPurshase: atrasado
-- OptionsSelling: atrasado
 - RepurchaseDealings: ignorado
+- Publicadas pela B3 depois do prazo, mas com dado: OptionsPurshase, OptionsSelling.
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
