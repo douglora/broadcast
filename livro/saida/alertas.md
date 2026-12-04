@@ -1,68 +1,4 @@
-ALERTAS · intradia
-
-(pendente de slot anterior) [INFO] F06 · BTC cai a US$ 52.401 (-11% em 24h · cruzou US$ 55.000) (parcial, intradia)
-Correlação 60d com CNDX (Nasdaq 100): 0,32
-Por que importa: cripto negocia 7 dias e é o termômetro de risco antes dos futuros; movimentos grandes contaminam CNDX e nomes de risco
-Como falar: 'é o ativo mais sensível ao apetite por risco do dia; mede o humor, não a tese'
-Fonte: Yahoo Finance (fechamento UTC) 03/12
-ids: F06-BTC-queda-2026-12-03
-
-(pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 20: 20,7 (+13% no dia)
-VIX 20,7 (+13%)
-Por que importa: VIX acima de 20 é o mercado pagando por proteção; acima de 30 as correlações vão a 1 e o que manda é o tamanho da posição
-Como falar: 'dia de aversão a risco: não é hora de decidir pelo preço de tela'
-Fonte: Cboe via Yahoo, fech. 03/12
-ids: T13-VIX-vix20-2026-12-03
-
-(pendente de slot anterior) [ATENÇÃO] E03 · SAPR4 · Fato Relevante: A Companhia de Saneamento do Paraná – Sanepar (“Companhia”), em cumprimento ao disposto na Resolução CVM nº 44/2021, comunica a seus acionistas, inve…
-CVM · entregue 02/12/2026 18:00
-Do documento:
-  – Curitiba, 02 de dezembro de 2026.
-  – ** Componentes da base tarifária de água e esgoto da Companhia, conforme 3ª Revisão Tarifária Periódica (RTP).
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1596054
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: SAPR4
-Como falar: 'a Sanepar publicou fato relevante sobre A Companhia de Saneamento do Paraná – Sanepar (“Companhia”), em cumpr…'
-Fonte: CVM 02/12
-ids: E03-SAPR4-1596054-2026-12-02
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MMM · 3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapter
-Yahoo Finance · 03/12 09h47 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - 3M (NYSE:MMM) cut its dividend 54% after the Solventum spin-off, yet the rebuilt $0.78 payout now uses only about a third of adjusted earnings.
-  – - PFAS payments remain the threat: $3.5 billion in cash outlays pushed 2025 free cash flow below dividends paid, and another $1 billion hit Q3.
-  – - Emerson (NYSE:EMR) raised its dividend 7% with no comparable litigation burden, while Honeywell (NASDAQ:HON) still works through its aerospace separation.
-  – 3M (NYSE:MMM) gave income investors two headlines on November 3, 2026.
-  – The board declared another quarterly dividend and approved a new $6 billion share repurchase authorization.
-  – The same day, the company announced a "Broad Resolution of AFFF Personal Injury Litigation." For a Dow component that once ranked among the most dependable dividend growers, the question now is whether the payout has ea…
-Link: https://finance.yahoo.com/markets/stocks/articles/3m-cut-dividend-2024-now-124752223.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: MMM
-Como falar: 'saiu no Yahoo Finance: 3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapter; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 03/12 09h47
-ids: E05-MMM-140f18c3c6-2026-12-03
-
-(pendente de slot anterior) [ATENÇÃO] E05 · SAPR4 · Sanepar aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031
-InfoMoney · 03/12 06h46 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A empresa afirmou que o investimento previsto para 2026 é de R$2,6 bilhões, passando a R$2,49 bilhões em 2027, R$2,59 bilhões em 2028, R$3,48 bilhões em 2029, R$2,89 bilhões em 2030 e encerrando ‌o período em 2031 com R…
-  – Do total do plano, o investimento em água será de R$5,41 bilhões até 2031, enquanto em esgoto a conta será de R$7,53 bilhões, segundo o fato relevante.
-  – Somente em ampliação do mercado atendido pela companhia, os investimentos vão somar R$9,57 bilhões até 2031, do total programado de R$13,8 bilhões.
-Link: https://www.infomoney.com.br/mercados/sanepar-aprova-plano-de-investimento-de-r-138-bi-entre-2027-e-2031/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: SAPR4
-Como falar: 'saiu no InfoMoney: Sanepar aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 03/12 06h46
-ids: E05-SAPR4-ed91cc41cf-2026-12-03
-
-(pendente de slot anterior) [ATENÇÃO] E05 · JPM · Key facts: Prologis $1.07 Dividend; JPMorgan, Citadel Share Updates
-TradingView (Reuters) · 03/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:467b961d5bea1:0-key-facts-prologis-1-07-dividend-jpmorgan-citadel-share-updates/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: JPM
-Como falar: 'saiu no TradingView (Reuters): Key facts: Prologis $1.07 Dividend; JPMorgan, Citadel Share Updates; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 03/12 05h00
-ids: E05-JPM-aab91c291e-2026-12-03
+ALERTAS · eventos
 
 (pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Quando Vale (VALE3) paga dividendos? Entenda
 Suno Noticias · 03/12 10h39 · fonte única · licença: resumo
@@ -112,7 +48,7 @@ Como falar: 'saiu no Yahoo Finance: Chevron Announces 2027 Capex Budget of $18.5
 Fonte: Yahoo Finance 02/12 20h00
 ids: E05-CVX-6925e21994-2026-12-02
 
-[ATENÇÃO] E05 · VALE3 · Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26
+(pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26
 Seu Dinheiro · 03/12 16h01 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Segundo o Índice Global de Dividendos e Recompras da Janus Henderson, as companhias brasileiras distribuíram US$ 7,2 bilhões aos acionistas no período.
@@ -126,10 +62,9 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: VALE3
 Como falar: 'saiu no Seu Dinheiro: Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na América Latina no 3T26; confirmar o número no texto antes de repassar'
 Fonte: Seu Dinheiro 03/12 16h01
-Push: intradia: 3 alertas de atenção — E05 VALE3, E05 VALE3, E05 AMD · detalhe na sessão
 ids: E05-VALE3-cd4ae5d35e-2026-12-03
 
-[ATENÇÃO] E05 · VALE3 · Ativa corta em R$ 20 o preço-alvo da Vale e traça cenário pouco animador para dividendos
+(pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Ativa corta em R$ 20 o preço-alvo da Vale e traça cenário pouco animador para dividendos
 Estadao · 03/12 15h28 · fonte única · licença: manchete
 Link: https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ativa-corta-em-r-20-o-preco-alvo-da-vale-e-traca-cenario-pouco-animador-para-dividendos/
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
@@ -138,7 +73,7 @@ Como falar: 'saiu no Estadao: Ativa corta em R$ 20 o preço-alvo da Vale e traç
 Fonte: Estadao 03/12 15h28
 ids: E05-VALE3-9086c5efa2-2026-12-03
 
-[ATENÇÃO] E05 · AMD · How Much Would You Need to Invest in AMD to Generate $1,000 a Month?
+(pendente de slot anterior) [ATENÇÃO] E05 · AMD · How Much Would You Need to Invest in AMD to Generate $1,000 a Month?
 Yahoo Finance · 03/12 10h04 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Quick Read - AMD (NASDAQ:AMD) pays no dividend, so earning $1,000 a month means selling shares, and the base case needs roughly $126,000 invested.
@@ -154,38 +89,57 @@ Como falar: 'saiu no Yahoo Finance: How Much Would You Need to Invest in AMD to 
 Fonte: Yahoo Finance 03/12 10h04
 ids: E05-AMD-efa53237a7-2026-12-03
 
-Info (só linha no Fechamento):
-· F01 Real cai: USD/BRL 5,6782 (+1,6% no dia) (parcial, intradia)
-· E05 USDBRL · Dólar fecha em alta de 1,77% após recuo de Lula sobre limite de gastos com saúde e educação
-· E05 USDBRL · Dólar sobe e Bolsa cai com investidores atentos a novo ajuste fiscal
-· E05 USDBRL · Dólar à vista fecha em alta de 1,64%, a R$5,6790 na venda Por Reuters
-· E05 BAC · Costco sales growth accelerates as Bank of America raises earnings forecasts
-· E05 UST · Treasury Yields Stabilize at High Levels
-· E05 USDBRL · Ibovespa acelera queda e dólar sobe a R$ 5,67 após Lula barrar corte de gastos
-· E05 BTC · Why Even Bitcoin Diehards Are Bailing on Crypto
-· E05 USDBRL · Cacau fecha em queda de 1,43% em NY pressionado pela valorização do dólar
-· E05 BBDC4 · Trabuco na Fazenda pode acelerar integração da seguradora do Bradesco, diz BTG
-· E05 BTC · Bitcoin Drops on NSA Encryption Warning
-· E05 DI · Kinea volta a aplicar juros no Brasil após indicação de Trabuco, com expectativa de Selic menor
-· E05 USDBRL · Ibovespa Hoje Ao Vivo: Bolsa recua com novas preocupações com o fiscal; dólar dispara
-· E05 INTC · Intel: Even Doubling CPU Capacity Won't Be Enough (Rating Downgrade) (NASDAQ:INTC)
-· E05 MRVL · Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal
-· E05 META · Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)
+[ATENÇÃO] E05 · MMM · 3M: The Settlement Relief Is Priced In, But The Interest Is Not
+Seeking Alpha · 04/12 05h23 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4974740-3m-the-settlement-relief-is-priced-in-but-the-interest-is-not
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: MMM
+Como falar: 'saiu no Seeking Alpha: 3M: The Settlement Relief Is Priced In, But The Interest Is Not; confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 04/12 05h23
+Push: eventos: 3 alertas de atenção — E05 MMM, E05 PETR4, E05 UST · detalhe na sessão
+ids: E05-MMM-ba8c3b8b2d-2026-12-04
 
+[ATENÇÃO] E05 · PETR4 · PETR4 caiu! Petrobras vai pagar R$ 1,21/ação em dividendos; vale a pena investir?
+Investing.com · 03/12 20h49 · fonte única · licença: manchete
+Link: https://br.investing.com/analysis/petr4-caiu-petrobras-vai-pagar-r-121acao-em-dividendos-vale-a-pena-investir-200481089
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Investing.com: PETR4 caiu! Petrobras vai pagar R$ 1,21/ação em dividendos; vale a pena investir?; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 03/12 20h49
+ids: E05-PETR4-579017f89e-2026-12-03
+
+[ATENÇÃO] E05 · UST · Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes
+Bloomberg · 03/12 15h12 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Bloomberg: Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 03/12 15h12
+ids: E05-UST-30b83685ba-2026-12-03
+
+Info (só linha no Fechamento):
+· E03 ITUB4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E05 BTC · Bitcoin plunges to two-year-low as investors rattled by AI warnings
+· E05 NVDA · Key facts: NVIDIA Probes Diversions; China Export Curbs, $130B Forecast
+· E05 GOOGL · Key facts: Target raised; Cloud deploys Gemini; Google settles suit
+· E05 BTC · Bitcoin Falls on Mounting Encryption Security Concerns
+· E05 UST · U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited
+· E05 JPM · Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf
+· E05 NVDA · NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target
+· E05 BTC · Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures
+· E05 NVDA · Nvidia CEO faces ridicule and rebuke from both parties over affair scandal
+· E05 JPM · JPMorgan Sees Near-Term Bitcoin and Gold Recovery as Momentum Traders Cover Shorts
+· E05 BTC · Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low
+· E05 BTC · Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell
+· E05 BTC · Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point
+· E05 BTC · CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data
+· E05 TSLA · Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage
+· E05 SAPR4 · Sanepar aprova plano de investimento de R$13,8 bi entre 2027 e 2031
+
+Suprimidos pelo teto (viram linha do Fechamento): E05-SAPR4-eee8140965-2026-12-03 (teto de noticias)
 
 Alertas do dia (todos, com status):
-· expirado  F06 BTC — BTC cai a US$ 52.401 (-11% em 24h · cruzou US$ 55.000) (parcial, intradia)
-· pendente  E05 VALE3 — VALE3 · Vale (VALE3) ajuda Brasil a liderar distribuição de dividendos na Améric
-· pendente  E05 VALE3 — VALE3 · Ativa corta em R$ 20 o preço-alvo da Vale e traça cenário pouco animador
-· pendente  E05 AMD — AMD · How Much Would You Need to Invest in AMD to Generate $1,000 a Month?
-· pendente  E05 VALE3 — VALE3 · Quando Vale (VALE3) paga dividendos? Entenda
-· pendente  E05 MRVL — MRVL · Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivit
-· pendente  E05 CVX — CVX · Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion
-· expirado  T13 VIX — VIX cruzou 20: 20,7 (+13% no dia)
-· expirado  E03 SAPR4 — SAPR4 · Fato Relevante: A Companhia de Saneamento do Paraná – Sanepar (“Companhi
-· expirado  E05 MMM — MMM · 3M Cut Its Dividend in 2024. Now a $6 Billion Buyback Signals a New Chapte
-· expirado  E05 SAPR4 — SAPR4 · Sanepar aprova plano de investimento de R$ 13,8 bi entre 2027 e 2031
-· expirado  E05 JPM — JPM · Key facts: Prologis $1.07 Dividend; JPMorgan, Citadel Share Updates
-· linha     F01 USDBRL — Real cai: USD/BRL 5,6782 (+1,6% no dia) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.526 (-7,3% em 24h) (parcial, intradia)
-· (+54 notícias só manchete, em noticias.md)
+· pendente  E05 MMM — MMM · 3M: The Settlement Relief Is Priced In, But The Interest Is Not
+· pendente  E05 PETR4 — PETR4 · PETR4 caiu! Petrobras vai pagar R$ 1,21/ação em dividendos; vale a pena 
+· pendente  E05 UST — UST · Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes
+· (+17 notícias só manchete, em noticias.md)
