@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-02",
+ "pregao": "2026-12-03",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-02T19:01:13.487",
+ "atualizado_em": "2026-12-03T19:03:25.783",
  "truncada": false,
  "linhas": [
-  ["AXIA ENERGIAON      NM", "ON      NM", 121, 52.07, 150000, 7810.5, 1.2290852704946282],
-  ["VALE        ON      NM", "ON      NM", 180, 60.9, 172200, 10486.98, 1.410989890527833],
-  ["SUZANO S.A. ON      NM", "ON      NM", 121, 53.92, 270000, 14558.4, 2.2123534868903305],
-  ["BRASIL      ON      NM", "ON      NM", 90, 17.23, 500000, 8615, 4.096950901648761],
-  ["MRV         ON      NM", "ON      NM", 180, 5.8, 4304400, 24965.52, 35.269830922113854]
+  ["INVESTOUTIL CI", "CI", 35, 126.59, 64000, 8101.76, 0.9822318856105023],
+  ["PETROBRAS   PN      N2", "PN      N2", 47, 42.22, 200000, 8444, 3.06947464253282],
+  ["RAIZEN      PNA P   N2", "PNA P   N2", 90, 18.24, 200200, 3651.6479999999997, 3.0725441171753523],
+  ["ASSAI       ON      NM", "ON      NM", 90, 10.95, 250000, 2737.5, 3.836843303166025],
+  ["XPETFCHINA  CI", "CI", 180, 7.36, 1033479, 7606.40544, 15.861187920450885]
  ]
 }
