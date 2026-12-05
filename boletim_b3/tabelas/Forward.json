@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-03",
+ "pregao": "2026-12-04",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-03T19:03:25.783",
+ "atualizado_em": "2026-12-04T18:53:09.983",
  "truncada": false,
  "linhas": [
-  ["INVESTOUTIL CI", "CI", 35, 126.59, 64000, 8101.76, 0.9822318856105023],
-  ["PETROBRAS   PN      N2", "PN      N2", 47, 42.22, 200000, 8444, 3.06947464253282],
-  ["RAIZEN      PNA P   N2", "PNA P   N2", 90, 18.24, 200200, 3651.6479999999997, 3.0725441171753523],
-  ["ASSAI       ON      NM", "ON      NM", 90, 10.95, 250000, 2737.5, 3.836843303166025],
-  ["XPETFCHINA  CI", "CI", 180, 7.36, 1033479, 7606.40544, 15.861187920450885]
+  ["AXIA ENERGIAON      NM", "ON      NM", 77, 50.03, 56000, 2801.68, 1.081234708251983],
+  ["ITAUSA      PN  EJ  N1", "PN  EJ  N1", 180, 14.31, 201200, 2879.172, 3.884721844648197],
+  ["ASSAI       ON      NM", "ON      NM", 90, 10.9, 250000, 2725, 4.826940661839211],
+  ["USIMINAS    PNA     N1", "PNA     N1", 90, 5.02, 700000, 3513.9999999999995, 13.51543385314979],
+  ["JHSF PART   ON  ED  NM", "ON  ED  NM", 180, 10.96, 812400, 8903.904, 15.6856263747127]
  ]
 }

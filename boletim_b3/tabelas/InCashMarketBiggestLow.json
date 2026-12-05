@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-03",
+ "pregao": "2026-12-04",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-03T19:02:59.63",
+ "atualizado_em": "2026-12-04T18:52:26.95",
  "truncada": false,
  "linhas": [
-  ["RAIZ1", "DIR ORD N2", 0.01, -75],
-  ["RAIZ14", "DIR PNB N2", 0.01, -66.66],
-  ["C1AB34", "DRN", 9.2, -42.57],
-  ["RCFA11", "CI", 0.3, -40],
-  ["VCTH11", "CI", 70, -30.69],
-  ["TOKY3", "ON      NM", 4.43, -26.77],
-  ["XBCI11", "CI  ER", 50.98, -15.03],
-  ["M2ST34", "DRN", 5.8, -14.58],
-  ["FNOR11", "CI *", 0.6, -14.28],
-  ["GBIT11", "CI", 55.47, -13.78]
+  ["HRDF11", "CI", 2.8, -19.77],
+  ["C1RB34", "DRN", 24.6, -15.11],
+  ["DEFI11", "CI", 11.15, -13.36],
+  ["XBCI11", "CI  ER", 45, -11.73],
+  ["ECOM3", "ON      NM", 0.83, -11.7],
+  ["CRPT11", "CI", 10.01, -10.7],
+  ["OCRE11", "CI  ER", 67, -10.54],
+  ["RGTI34", "DRN", 61.2, -10.19],
+  ["M2ST34", "DRN", 5.24, -9.65],
+  ["JFEN1", "DIR ORD", 0.39, -9.3]
  ]
 }

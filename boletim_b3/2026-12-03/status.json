@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": true,
-   "atualizado_em": "2026-12-04T10:55:40.01",
+   "atualizado_em": "2026-12-04T17:40:39.747",
    "arquivo": "BDI_02_20261203.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-03/BDI_02_20261203.pdf"
   },
@@ -54,7 +54,7 @@
    "pai": 20,
    "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-04T07:55:43.973",
+   "atualizado_em": "2026-12-04T17:53:16.43",
    "arquivo": "BDI_02-3_20261203.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-03/BDI_02-3_20261203.pdf"
   },
@@ -82,11 +82,11 @@
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "republicado",
+   "situacao": "publicado",
    "errata": true,
-   "atualizado_em": "2026-12-04T09:55:43.237",
-   "arquivo": "BDI_03-4_20261203.pdf",
-   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-03/BDI_03-4_20261203.pdf"
+   "atualizado_em": "2026-12-04T17:38:26.627",
+   "arquivo": "",
+   "pdf": ""
   },
   {
    "id": 41,
@@ -104,7 +104,7 @@
    "pai": 4,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-04T03:35:38.147",
+   "atualizado_em": "2026-12-04T17:44:40.743",
    "arquivo": "BDI_04-2_20261203.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-03/BDI_04-2_20261203.pdf"
   },

@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-03",
+ "pregao": "2026-12-04",
  "nome": "SharesInvesVolum",
  "titulo": "Participação dos investidores",
  "sla": "20:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Tipos de investidores"}, {"nome": "Purchase", "titulo": "Compras (R$) mil"}, {"nome": "Sales", "titulo": "Participação (%)"}, {"nome": "Partmil", "titulo": "Vendas (R$) mil"}, {"nome": "PartPer", "titulo": "Participação (%)"}],
- "texto": ["Contribuição de diferentes perfis de investidores no volume total de negociações realizadas na B3. Dados acumulados do início do mês até o dia 01/12/2026."],
+ "texto": ["Contribuição de diferentes perfis de investidores no volume total de negociações realizadas na B3. Dados acumulados do início do mês até o dia 02/12/2026."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-03T04:51:22.06",
+ "atualizado_em": "2026-12-04T03:20:27.787",
  "truncada": false,
  "linhas": [
-  ["Institucionais", 6702182, 10.56, 7305036, 11.51],
-  ["Instituições Financeiras", 1242069, 1.96, 745736, 1.17],
-  ["Investidor Estrangeiro", 18807061, 29.63, 19515481, 30.74],
-  ["Investidores Individuais", 4678510, 7.37, 4013773, 6.32],
-  ["Outros", 309287, 0.49, 159082, 0.25]
+  ["Institucionais", 13428680, 11.28, 14416779, 12.11],
+  ["Instituições Financeiras", 2662603, 2.24, 1167020, 0.98],
+  ["Investidor Estrangeiro", 34250798, 28.78, 36248490, 30.46],
+  ["Investidores Individuais", 8476994, 7.12, 7376216, 6.2],
+  ["Outros", 686719, 0.58, 297289, 0.25]
  ]
 }

@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-03",
- "coletado_em": "2026-12-04T19:54:20Z",
+ "coletado_em": "2026-12-05T00:51:30Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-04T10:53:27.997",
+   "atualizado_em": "2026-12-04T17:37:48.857",
    "sla": "8:00:00",
    "linhas": 443,
    "truncada": false
@@ -140,24 +140,24 @@
   },
   "OptionsPurshase": {
    "titulo": "Ações mais negociadas - opções de compra",
-   "situacao": "atrasado",
-   "atualizado_em": "2026-12-04T08:05:07.447",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T17:43:22.207",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "OptionsSelling": {
    "titulo": "Ações mais negociadas - opções de venda",
-   "situacao": "atrasado",
-   "atualizado_em": "2026-12-04T08:05:07.447",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-04T17:43:24.11",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-04T09:54:28.913",
+   "atualizado_em": "2026-12-04T17:36:56.07",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -332,8 +332,8 @@
   },
   "BTBLendingOpenPosition": {
    "titulo": "Posições em aberto",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-04T01:23:10.707",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-04T17:44:40.743",
    "sla": "8:00:00",
    "linhas": 2972,
    "truncada": false
@@ -380,12 +380,6 @@
   }
  },
  "arquivos": {
-  "TradeInformationConsolidated": {
-   "arquivo": "TradeInformationConsolidatedFile_20261203_1",
-   "bytes": 4327972,
-   "linhas": 65761,
-   "estado": "Final"
-  },
   "TradeInformationConsolidatedAfterHours": {
    "arquivo": "TradeInformationConsolidatedAfterHoursFile_20261203_1",
    "bytes": 3653,
@@ -400,6 +394,7 @@
   }
  },
  "falhas": {
+  "TradeInformationConsolidated": "arquivo TradeInformationConsolidated: download HTTP 401",
   "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
