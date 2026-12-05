@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T21:14:33Z",
+ "gerado_em": "2026-12-05T20:56:03Z",
  "canal": "https://www.youtube.com/@KineaInvestimentos",
  "listagem": "yt-dlp",
  "fora_do_tema": 0,
@@ -101,7 +101,7 @@
    "data": null,
    "descricao": "",
    "coleta": 2,
-   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 5vkhf-BhJlg: Faça login para confirmar que você é uma pessoa. Isso ajuda a proteger nossa comunidade contra bots"
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 5vkhf-BhJlg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
   },
   {
    "id": "2Hkb9GcGwV8",
@@ -221,6 +221,14 @@
    "descricao": "",
    "coleta": 2,
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 2kiNjyZxmq0: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
+  {
+   "id": "bEwMNC2C4GY",
+   "titulo": "Perspectivas do Mercado Imobiliário | Corte do Kafé com Kinea #60 - Horizontes 2027",
+   "aba": "videos",
+   "coleta": 2,
+   "url": "https://www.youtube.com/watch?v=bEwMNC2C4GY",
+   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
   },
   {
    "id": "4zeHPOLKjos",
