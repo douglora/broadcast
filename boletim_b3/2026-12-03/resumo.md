@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 03/12/2026 (quinta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-05T08:23:43Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-05T11:51:37Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -224,9 +224,9 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 03/12) foi I
 | SBSPE3 (Cia Saneamento Basico Est. S) | IPCA+ 7,89% (ANBIMA indicativa de 03/12) | IPCA+ 7,87%, R$ 47,6 mi | +39 pb na duration |
 | CEPEA6 (Companhia Energetica De Pern) | 14,54% pré (ANBIMA indicativa de 03/12) | 14,54% pré, R$ 42,6 mi | - |
 
-**Abriram taxa pela indicativa da ANBIMA:** NTSDA1 +21,9 pb contra 02/12, para IPCA+ 8,04% (R$ 4,0 mi); CGOSA0 +17,4 pb contra 02/12, para IPCA+ 8,58% (R$ 25,3 mi); TIET39 +17,4 pb contra 02/12, para IPCA+ 8,13% (R$ 3,6 mi); AXIAA1 +13,2 pb contra 02/12, para IPCA+ 8,08% (R$ 10,3 mi); RSAN26 +12,7 pb contra 02/12, para IPCA+ 10,14% (R$ 54,6 mi).
+**Abriram taxa pela indicativa da ANBIMA:** NTSDA1 +21,9 pb contra 02/12, para IPCA+ 8,04% (R$ 4,0 mi); TIET39 +17,4 pb contra 02/12, para IPCA+ 8,13% (R$ 3,6 mi); CGOSA0 +17,4 pb contra 02/12, para IPCA+ 8,58% (R$ 25,3 mi); AXIAA1 +13,2 pb contra 02/12, para IPCA+ 8,08% (R$ 10,3 mi); RSAN26 +12,7 pb contra 02/12, para IPCA+ 10,14% (R$ 54,6 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** RDOE18 -12,3 pb contra 02/12, para IPCA+ 7,81% (R$ 19,1 mi); RUMOA2 -6,8 pb contra 02/12, para IPCA+ 8,40% (R$ 4,4 mi); APFD19 -6,6 pb contra 02/12, para IPCA+ 7,80% (R$ 4,1 mi); PETR17 -6,2 pb contra 02/12, para IPCA+ 6,94% (R$ 3,7 mi); SBSPC6 -4,1 pb contra 02/12, para IPCA+ 7,39% (R$ 4,5 mi).
-**Abriram taxa pelos negócios da B3:** 23C0247388 +32 pb contra 01/12, para CDI+ 0,45% (R$ 4,6 mi); 23C0247702 +27 pb contra 02/12, para CDI+ 0,47% (R$ 8,7 mi); 23L1737623 +26 pb contra 02/12, para IPCA+ 8,52% (R$ 3,2 mi); CRA022007EP +22 pb contra 02/12, para IPCA+ 8,38% (R$ 56,5 mi); 22H1422423 +1 pb contra 30/11, para CDI+ 0,25% (R$ 4,3 mi).
+**Abriram taxa pelos negócios da B3:** 23C0247388 +32 pb contra 01/12, para CDI+ 0,45% (R$ 4,6 mi); 23C0247702 +27 pb contra 02/12, para CDI+ 0,47% (R$ 8,7 mi); 23L1737623 +26 pb contra 02/12, para IPCA+ 8,52% (R$ 3,2 mi); CRA022007EP +22 pb contra 02/12, para IPCA+ 8,38% (R$ 56,5 mi); 22K1520003 +1 pb contra 27/11, para CDI+ 0,31% (R$ 4,5 mi).
 **Fecharam taxa pelos negócios da B3:** 23F2455004 -129 pb contra 02/12, para 16,18% pré (R$ 3,6 mi); CRA022006BU -122 pb contra 24/11, para IPCA+ 12,67% (R$ 5,5 mi); 22H1522146 -18 pb contra 28/10, para CDI+ 0,23% (R$ 4,4 mi); CESE11 -16 pb contra 02/12, para IPCA+ 8,36% (R$ 5,7 mi).
 **Prêmio alto:** CRA022006BU a IPCA+ 12,67% (B3 negócios de 03/12), +541 pb no vencimento, R$ 5,5 mi; IRJS15 a IPCA+ 12,76% (ANBIMA indicativa de 03/12), +529 pb na duration, R$ 5,6 mi; NTEN11 a IPCA+ 11,90% (ANBIMA indicativa de 03/12), +481 pb na duration, R$ 10,8 mi.
 

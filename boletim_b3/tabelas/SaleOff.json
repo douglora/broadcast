@@ -6,8 +6,8 @@
  "paginas": 1,
  "colunas": [{"nome": "RptDt", "titulo": "Data referência"}, {"nome": "DtRef", "titulo": "Data referência"}, {"nome": "TckrSymb", "titulo": "Instrumento financeiro"}, {"nome": "RefDt", "titulo": "Data da operação"}, {"nome": "OperationType", "titulo": "Tipo de operação"}, {"nome": "SettlementMethod", "titulo": "Modalidade de liquidação"}, {"nome": "Quantity", "titulo": "Quantidade liquidada"}, {"nome": "Volume", "titulo": "Volume financeiro (R$)"}],
  "texto": ["Informações relacionadas aos volumes de liquidação, que é o processo de conclusão de uma transação financeira, especificamente a transferência de ativos e pagamento correspondente entre as partes da negociação de títulos. Os detalhes sobre as regras utilizadas, bem como a definição de cada um dos campos, estão disponíveis no <a href=\"https://www.b3.com.br/data/files/8E/00/41/EB/8E2AB9109B5E99B9AC094EA8/Glossario_Liquidacao_balcao.pdf\">Glossário</a>."],
- "situacao": "aguardando",
- "atualizado_em": "2026-12-04T00:00:38.01",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-05T05:22:48.803",
  "truncada": false,
  "linhas": [
   ["2026-12-04", "2026-12-04", "CDCA", "2026-12-03", "COMPRA/VENDA DEFINITIVA A TERMO", "BRUTA_STR", 389, 376483.72],
