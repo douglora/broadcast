@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-03",
- "coletado_em": "2026-12-05T00:51:30Z",
+ "coletado_em": "2026-12-05T08:23:09Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -380,6 +380,12 @@
   }
  },
  "arquivos": {
+  "TradeInformationConsolidated": {
+   "arquivo": "TradeInformationConsolidatedFile_20261203_1",
+   "bytes": 4327972,
+   "linhas": 65761,
+   "estado": "Final"
+  },
   "TradeInformationConsolidatedAfterHours": {
    "arquivo": "TradeInformationConsolidatedAfterHoursFile_20261203_1",
    "bytes": 3653,
@@ -394,7 +400,6 @@
   }
  },
  "falhas": {
-  "TradeInformationConsolidated": "arquivo TradeInformationConsolidated: download HTTP 401",
   "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
@@ -404,7 +409,7 @@
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
-  "no_cache": 3978
+  "no_cache": 3983
  },
  "anbima": {
   "situacao": "publicado",

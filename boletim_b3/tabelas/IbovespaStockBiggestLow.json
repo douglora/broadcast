@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-03",
+ "pregao": "2026-12-04",
  "nome": "IbovespaStockBiggestLow",
  "titulo": "Ações do IBOVESPA - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA que apresentaram as maiores quedas de preços em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-03T23:30:46.947",
+ "atualizado_em": "2026-12-04T23:30:05.68",
  "truncada": false,
  "linhas": [
-  ["AZZA3", "ON      NM", 13.87, -7.53],
-  ["MGLU3", "ON  ATZ NM", 9.92, -7.28],
-  ["BRAV3", "ON      NM", 12.27, -6.04],
-  ["DIRR3", "ON      NM", 9.06, -5.62],
-  ["VIVA3", "ON      NM", 15.44, -4.57],
-  ["TOTS3", "ON      NM", 33.47, -4.45],
-  ["BBAS3", "ON      NM", 15.63, -4.22],
-  ["CURY3", "ON      NM", 26.36, -3.97],
-  ["CEAB3", "ON      NM", 7.94, -3.87],
-  ["CXSE3", "ON      NM", 18.8, -3.63]
+  ["POMO4", "PN      N2", 3.16, -7.33],
+  ["VAMO3", "ON      NM", 2.94, -4.23],
+  ["BRAV3", "ON      NM", 11.76, -4.15],
+  ["NATU3", "ON      NM", 4.01, -4.06],
+  ["AURE3", "ON      NM", 11.88, -3.41],
+  ["CSNA3", "ON  ATZ", 3.37, -2.88],
+  ["RENT3", "ON      NM", 28.54, -2.85],
+  ["CMIN3", "ON      N2", 4.85, -2.8],
+  ["ENGI11", "UNT     N2", 51.89, -2.64],
+  ["DIRR3", "ON      NM", 8.83, -2.53]
  ]
 }

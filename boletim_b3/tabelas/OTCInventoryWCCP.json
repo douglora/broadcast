@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-03",
+ "pregao": "2026-12-04",
  "nome": "OTCInventoryWCCP",
  "titulo": "Estoque sem CCP",
  "sla": "8:00:00",
@@ -7,12 +7,12 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Instrumento financeiro"}, {"nome": "TradQty", "titulo": "Quantidade contratos"}, {"nome": "FinancialVol", "titulo": "Volume financeiro (R$)"}],
  "texto": ["Transações realizadas diretamente entre as partes, sem a intermediação de uma Câmara de Compensação Central (CCP). Os detalhes sobre as regras utilizadas, bem como a definição de cada um dos campos, estão disponíveis no <a href=\"https://www.b3.com.br/data/files/70/F3/F6/C4/73E609105FE89209AC094EA8/Glossario%20do%20BDI_v3.pdf\">Glossário</a>."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-04T01:12:48.54",
+ "atualizado_em": "2026-12-05T04:42:39.637",
  "truncada": false,
  "linhas": [
   ["BOX", 82, 7863094600.04],
-  ["Opção Flexível", 461636, 1010369710966.1799],
-  ["Swap", 195478, 3019274838657.99],
-  ["Termo", 128126, 1396179727794.51]
+  ["Opção Flexível", 462934, 1046685958212.5999],
+  ["Swap", 195789, 3028544978792.27],
+  ["Termo", 128084, 1400927250541.72]
  ]
 }
