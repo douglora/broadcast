@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 15h05
+NOTÍCIAS E FATOS · 07/12 16h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 455 veículo fora da lista, 37 sem ativo, 2 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 464 veículo fora da lista, 37 sem ativo, 6 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,16 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal
+Estadao · 07/12 15h05 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/einvestidor/cenarios-e-mercado/xp-corta-preco-alvo-da-petrobras-mas-ve-tres-razoes-para-continuar-apostando-na-estatal/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: PETR4
+Como falar: 'saiu no Estadao: XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal; confirmar o número no texto antes de repassar'
+Fonte: Estadao 07/12 15h05
+id: E05-PETR4-1b32b4b761-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader
 Yahoo Finance · 07/12 13h21 · fonte única · licença: resumo
@@ -155,8 +164,23 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (96)
+## OUTRAS NOTÍCIAS (só manchete) (111)
 
+· ALUP4 Engie, Alupar e CPFL podem ter retornos de até 22% com leilões de baterias (InfoMoney) https://www.infomoney.com.br/mercados/engie-alupar-e-cpfl-podem-ter-retornos-de-ate-22-com-leiloes-de-baterias/
+· VALE3 Vale (VALE3) perde conselheiro independente e deixa vaga em aberto; veja quem saiu (Suno Noticias) https://www.suno.com.br/noticias/vale-vale3-franklin-lee-feder-renuncia-conselho/
+· NVDA Nvidia GPU Rental Rates Drop Up to 40% as Export Controls Disrupt Some China-Linked Capacity (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-gpu-rental-rates-drop-183024294.html
+· KO Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-procter-gamble-colgate-182302726.html
+· MU Micron has become a battleground stock. Here's what's dividing bulls and bears (CNBC) https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html
+· NVDA Nvidia Made 'Secret Agreement' With China To Acquire Israeli Firm: CBS (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-made-secret-agreement-china-180441081.html
+· BBAS3 Banco do Brasil (BBAS3) se torna aposta controversa entre os bancões para 2027 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-se-torna-aposta-controversa-entre-os-bancoes-para-2027/
+· NVDA AMD is under scrutiny over China, but analysts say it’s not another Nvidia (CNBC) https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
+· BTC Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-fall-high-30-174900782.html
+· INTC Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:aeca57cad094b:0
+· BTC The plummeting price of bitcoin has put Trump Media in a difficult spot (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/plummeting-price-bitcoin-put-trump-170003646.html
+· BTC Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-bounces-crypto-market-fear-164602039.html
+· INTC Elon Musk quietly lines up Intel as Tesla's chip backup plan (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/elon-musk-quietly-lines-intel-163300323.html
+· INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://sg.finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
+· BTC Coinbase Soars 7%, Circle Up 5% as Bitcoin Rebounds: Musk Sees “Plenty of Time for Bitcoin” (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVlZNm1vZ3dwN1owZklVMjEtaFNKRGdrU3p2Yi1MZTE4OTZUcG5BN3l6eWVMTmF1S0tBWDE5UlN1Y0djMUtLa2tUcnFoczBrQWE1QWNCR2hPT0RfR0U0NmFlUU9qTm5PNVItRnpUWVlYVi1fOENQaW1ta3huMXQtOXI5bHZtbl84d0JhaDJtN25ITHVo?oc=5
 · BTC Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity (Fortune) https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/
 · BAC Bank of America: An Undervalued Bet On Lower Long-Term Rates (NYSE:BAC) (Seeking Alpha) https://seekingalpha.com/article/4975494-bank-of-america-an-undervalued-bet-on-lower-long-term-rates
 · PETR4 Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao
@@ -202,19 +226,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · NVDA Trump’s fee, Nvidia’s China strategy: inside Jensen Huang’s closed-door grilling (South China Morning Post) https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling?pgtype=live
 · PETR4 Petrobras informa que plataforma P-80 já está no campo de Búzios (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/petrobras-informa-que-plataforma-p-80-ja-esta-no-campo-de-buzios.htm
 · TESOURO Tesouro Direto suspende negociações com taxas em alta à espera do novo ajuste fiscal (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/
-· ETH Bitmine Purchases More Ethereum Despite Volatility (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitmine-purchases-more-ethereum-despite-142000290.html
-· MU A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein’s Downgrade Knock It Lower. Here’s What’s Left of His $490,000 Gain (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-141901207.html
-· BTC Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-bitcoin-unrealized-losses-141200880.html
-· TSLA Tesla, SpaceX call off merger over disagreements on valuation (TechCrunch) https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/
-· BTC Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist (The Wall Street Journal) https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55
-· VALE3 VALE3 detalha resultados de 2025 e metas de crescimento até 2040 (Suno Noticias) https://www.suno.com.br/noticias/vale3-projeta-dobrar-producao-de-cobre-2040/
-· BABA INVESTOR NOTICE: RGRD Law Announces that Alibaba Group (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/07/3416339/0/en/investor-notice-rgrd-law-announces-that-alibaba-group-holding-limited-baba-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline.html
-· USDBRL Tempo real: Ibovespa sobe e volta aos 171 mil pontos com Salto na Fazenda; dólar cai e volta ao nível de R$ 5,60 (Money Times) https://news.google.com/rss/articles/CBMieEFVX3lxTE42OXFjM2Q4UDFuN3ZfeU5JSGFqeEtKN3hraU1FNmRNMEJVb0cwd1ZPTTFZZ0xLelBOalZpcmJ1ZkdCLWpxbmZ4ZG41WXhoMFBiRE50TUFsbmhvODl5NVlnWTJ5VmdRdUlZUVp1eDhaaDM0dHJNdFJTeg?oc=5
-· VALE3 Vale (VALE3), Kepler Weber (KEPL3) e GPA (PCAR3): veja os destaques corporativos desta segunda-feira (7) (Money Times) https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/
-· KO Coca-Cola Company (The) (KO) Stock Forecasts (Yahoo Finance) https://finance.yahoo.com/research/reports/ARGUS_49084_MarketOutlook_1796647362000
-· PETR4 Nova plataforma da Petrobras chega a Búzios para elevar produção (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/07/nova-plataforma-chega-a-buzios-com-capacidade-para-225-mil-barris-por-dia.ghtm
-· ETH Current price of Ethereum for December 7, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-07-2026/
-· BTC Current price of Bitcoin for December 7, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-07-2026/
-· PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera de novo pacote fiscal; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-06-12-26-lils-rens/
-· MU Nvidia leads chip stocks lower as Micron gets a downgrade (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html
-· (+36 manchetes; lista completa em eventos/noticias.json)
+· (+51 manchetes; lista completa em eventos/noticias.json)
