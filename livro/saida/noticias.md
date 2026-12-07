@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 10h05
+NOTÍCIAS E FATOS · 07/12 11h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 452 veículo fora da lista, 49 sem ativo, 21 teto) · cvm ok 1 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 436 veículo fora da lista, 48 sem ativo, 1 teto); 1 falhas · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,32 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
+UOL Economia · 07/12 10h21 · fonte única · licença: manchete
+Link: https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/cade-aprova-aquisicao-da-startup-de-ia-neospace-pelo-itau-unibanco.htm
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: ITUB4
+Como falar: 'saiu no UOL Economia: Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 07/12 10h21
+id: E05-ITUB4-30992e6ecb-2026-12-07 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand
+Yahoo Finance · 07/12 10h12 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Marvell and Lumentum defended their proposed combination as a way to capitalize on growing AI-connectivity demand, citing $1 billion in expected cost synergies and $11 billion in potential revenue synergies.
+  – - Executives projected combined 2030 earnings above $35 per share.
+  – Lumentum's CEO said that would represent about 50% accretion for Lumentum shareholders based on the 4.5-share exchange ratio.
+  – The companies are targeting a 2027 close, subject to regulatory approval.
+  – - Marvell Eyes a Swing for the AI Networking Fences as Markets Weigh Lumentum Price Tag "Our businesses are still very, very strong," Hurlston said, attributing the share-price reaction to valuation multiple compression.
+  – He said Lumentum's opportunity to own approximately one-third of the combined company was "unbelievable" for its shareholders.
+Link: https://finance.yahoo.com/technology/ai/articles/lumentum-marvell-defend-deal-point-131228197.html
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 10h12
+id: E05-MRVL-e040877d32-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook
 Investing.com · 07/12 09h17 · fonte única · licença: manchete
@@ -52,7 +77,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: ALUP4
 Como falar: 'saiu no InfoMoney: Alupar investirá R$ 650 milhões em projeto de armazenamento de energia no Ceará; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 07/12 08h16
-id: E05-ALUP4-6e548f3597-2026-12-07 · status: pendente
+id: E05-ALUP4-6e548f3597-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs
 Yahoo Finance · 07/12 06h56 · fonte única · licença: resumo
@@ -68,7 +93,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 07/12 06h56
-id: E05-NVDA-34a50486fb-2026-12-07 · status: pendente
+id: E05-NVDA-34a50486fb-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir
 Folha de S.Paulo · 06/12 23h00 · fonte única · licença: manchete
@@ -77,11 +102,24 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4 · VALE3
 Como falar: 'saiu no Folha de S.Paulo: Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena invest…; confirmar o número no texto antes de repassar'
 Fonte: Folha de S.Paulo 06/12 23h00
-id: E05-PETR4-4646e92c8e-2026-12-07 · status: pendente
+id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (43)
 
+· VALE3 Vale (VALE3), Kepler Weber (KEPL3) e GPA (PCAR3): veja os destaques corporativos desta segunda-feira (7) (Money Times) https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/
+· KO Coca-Cola Company (The) (KO) Stock Forecasts (Yahoo Finance) https://finance.yahoo.com/research/reports/ARGUS_49084_MarketOutlook_1796647362000
+· PETR4 Nova plataforma da Petrobras chega a Búzios para elevar produção (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/07/nova-plataforma-chega-a-buzios-com-capacidade-para-225-mil-barris-por-dia.ghtm
+· ETH Current price of Ethereum for December 7, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-07-2026/
+· BTC Current price of Bitcoin for December 7, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-07-2026/
+· PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera de novo pacote fiscal; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-06-12-26-lils-rens/
+· MU Nvidia leads chip stocks lower as Micron gets a downgrade (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html
+· ALUP4 Alupar antecipa obras e amplia RAP em R$ 44,2 milhões (CanalEnergia) https://www.canalenergia.com.br/noticias/53362160/alupar-antecipa-obras-e-amplia-rap-em-r-442-milhoes
+· ALUP4 Alupar vence leilão de armazenamento de energia com baterias (ADVFN) https://br.advfn.com/jornal/2026/12/alupar-vence-leilao-de-armazenamento-de-energia-com-baterias
+· BTC MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/microstrategy-buys-bitcoin-lowest-price-130553634.html
+· NVDA Stocks fall before Nvidia earnings, Fed meeting (Reuters) https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/
+· BTC XRP Outperforms Bitcoin and Ethereum in Weekly ETF Flows (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUd2T0hBMk9IS0UxWl8wa19JTWstVnZjS1hCRlZxT2RfU1RnVzZKUTJ1Z2RaR0xLV2gyRXRhZ0JiN1FOYm9na2FEdFhVQXI5Y05HY1p3a1Y2MUFrRFllbzVHWXNTdkM0VXV6Uy1IRjdmcVp5SWJpUmgzSl9rcFBGZTFQdFROdVpHaUQxRXpCejBrWmRZQWs3dXdMMGowTVlYcmlSbDRNLVRvSnNUdFRBR2VCSzM?oc=5
+· NVDA Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxNM2lOdExTd2VsN0FueHFsLWlCc1hPY2E3cDZMY09KcGlTeTNVSFFWUURMWDdaakdSOUt0RGl3enJqWURmemxBMDlsczBybnZoQXl4MWI1TWpTNzh4R3VpdmNKS1ZrT3FCalV1ZEF0MVA0SWxyd1ZydXlyX3Brc2xWQjBGd1RFT0lOTWgwV1FVRGw1Z0Vub1hyWU9XaDJyZw?oc=5
 · SMAL11 BTG vê potencial de alta de até 121% em ações de small caps; veja a carteira para dezembro (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/btg-ve-potencial-de-alta-de-ate-121-em-acoes-de-small-caps-veja-a-carteira-para-dezembro/
 · AXIA3 AXIA3: Axia Energia vende SPE de data center à Ascenty por R$ 50 mi (Suno Noticias) https://www.suno.com.br/noticias/axia3-axia-energia-vende-spe-data-center/
 · ITUB4 Vale tem piso mais claro, mas segue sem gatilho; Gerdau é preferida, diz Itaú BBA (InfoMoney) https://www.infomoney.com.br/mercados/vale-tem-piso-mais-claro-mas-segue-sem-gatilho-gerdau-e-preferida-diz-itau-bba/
