@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 04/12 23h51
+NOTÍCIAS E FATOS · 07/12 08h20
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 492 veículo fora da lista, 28 sem ativo, 29 teto) · cvm ok 3 novos de 18 (8 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 474 veículo fora da lista, 48 sem ativo, 58 teto) · cvm ok 1 novos de 7 (5 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
 [ATENÇÃO] E03 · ALUP4 · Fato Relevante: o Empreendimento está conectado a barramento elegível ao Fator de Localização (fator β = 0,9) previsto nas diretrizes do certame (Portaria Normativa…
 CVM · entregue 04/12/2026 18:01
@@ -15,6 +15,15 @@ Ativos: ALUP4
 Como falar: 'a Alupar publicou fato relevante sobre o Empreendimento está conectado a barramento elegível ao Fator de Loc…'
 Fonte: CVM 04/12
 id: E03-ALUP4-1597121-2026-12-04 · status: expirado · íntegra disponível
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 07/12/2026 07:55 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597314
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 07/12
+id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 [INFO] E03 · VALE3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
 CVM · entregue 04/12/2026 19:54 · Apresentações a analistas/agentes do mercado
@@ -43,35 +52,8 @@ Como falar: 'a Vale publicou comunicado ao mercado sobre Outros Comunicados Não
 Fonte: CVM 04/12
 id: E03-VALE3-1597196-2026-12-04 · status: linha
 
-[INFO] E03 · BBAS3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 04/12/2026 09:25 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1596905
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: BBAS3
-Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 04/12
-id: E03-BBAS3-1596905-2026-12-04 · status: linha
 
-[INFO] E03 · ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 04/12/2026 08:50 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1596885
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: ALUP4
-Como falar: 'a Alupar publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 04/12
-id: E03-ALUP4-1596885-2026-12-04 · status: linha
-
-[INFO] E03 · ITUB4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 03/12/2026 18:28 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1596674
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: ITUB4
-Como falar: 'a Itau Unibanco publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 03/12
-id: E03-ITUB4-1596674-2026-12-03 · status: linha
-
-
-## SEC (8-K, 6-K, 10-Q, 10-K) (2)
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
 [INFO] E04 · AMZN · 8-K: 8.01 outros eventos
 SEC EDGAR · aceito 04/12 19h05 · FORM 8-K
@@ -89,21 +71,44 @@ Como falar: 'a AMZN protocolou 8-K na SEC (8.01 outros eventos)'
 Fonte: SEC EDGAR 2026-12-04
 id: E04-AMZN-26134848-2026-12-04 · status: linha · íntegra disponível
 
-[INFO] E04 · BABA · 6-K: 6-K
-SEC EDGAR · aceito 04/12 08h02 · FORM 6-K
-Do documento:
-  – 6-K  1  tm2631280d1_6k.htm  FORM 6-K  UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
-  – We are furnishing our Monthly Return in respect of November 2026 as Exhibit 99.1 of this Current Report on Form 6-K.
-  – ALIBABA GROUP HOLDING LIMITED   Date: December 4, 2026   By:   /s/ Kevin Jinwei ZHANG   Name:   Kevin Jinwei ZHANG   Title:   Company Secretary   4
-Link: https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/tm2631280d1_6k.htm
-Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
-Ativos: BABA
-Como falar: 'a BABA protocolou 6-K na SEC (6-K)'
-Fonte: SEC EDGAR 2026-12-04
-id: E04-BABA-26134524-2026-12-04 · status: linha · íntegra disponível
-
 
 ## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · ALUP4 · Alupar investirá R$ 650 milhões em projeto de armazenamento de energia no Ceará
+InfoMoney · 07/12 08h16 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O empreendimento prevê investimento de R$ 650 milhões e receita fixa anual contratada de R$ 118,4 milhões, com início do suprimento em agosto de 2028 e contrato de 15 anos.
+Link: https://www.infomoney.com.br/mercados/alupar-investira-r-650-milhoes-em-projeto-de-armazenamento-de-energia-no-ceara/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: ALUP4
+Como falar: 'saiu no InfoMoney: Alupar investirá R$ 650 milhões em projeto de armazenamento de energia no Ceará; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 07/12 08h16
+id: E05-ALUP4-6e548f3597-2026-12-07 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs
+Yahoo Finance · 07/12 06h56 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Citigroup analyst Atif Malik cut his price target on the AI chipmaker to $190 from $240 on Monday, as governance concerns, delayed financial disclosures and potential export restrictions cloud the outlook.
+  – "Governance trumps fundamentals, for now," Malik said.
+  – It reduced its calendar 2028 sales estimate by roughly 6% to 7% and its earnings per share forecast by about 10%, citing expectations of tighter U.S.
+  – Citi maintained its Buy rating but lowered the valuation multiple it is willing to assign the company to 12 times projected 2027 earnings, from 15 times previously.
+  – Nvidia shares fell 2.6% in early trading Monday.
+  – 4 regulatory deadline to file its quarterly Form 10-Q report with the SEC after discovering "material weaknesses" in its internal controls over financial reporting.
+Link: https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 06h56
+id: E05-NVDA-34a50486fb-2026-12-07 · status: pendente
+
+[ATENÇÃO] E05 · PETR4 · Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir
+Folha de S.Paulo · 06/12 23h00 · fonte única · licença: manchete
+Link: https://www1.folha.uol.com.br/mercado/2026/12/petrobras-e-vale-lideram-pagamentos-de-dividendos-em-2026-veja-quando-vale-a-pena-investir.shtml
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4 · VALE3
+Como falar: 'saiu no Folha de S.Paulo: Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena invest…; confirmar o número no texto antes de repassar'
+Fonte: Folha de S.Paulo 06/12 23h00
+id: E05-PETR4-4646e92c8e-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing
 Yahoo Finance · 04/12 21h37 · fonte única · licença: resumo
@@ -213,24 +218,6 @@ Fonte: Folha de S.Paulo 04/12 12h23
 id: E05-SBSP3-de5987bb82-2026-12-04 · status: expirado
 
 [ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
-Investing.com · 04/12 08h42 · fonte única · licença: manchete
-Link: https://uk.investing.com/news/stock-market-news/mizuho-raises-chevron-stock-price-target-to-256-on-2027-budget-outlook-93CH-5018739
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: CVX
-Como falar: 'saiu no Investing.com: Mizuho raises Chevron stock price target to $256 on 2027 budget outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 04/12 08h42
-id: E05-CVX-7c2ae2cb8d-2026-12-04 · status: linha
-
-[ATENÇÃO] E05 · META · Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook
-Investing.com · 04/12 07h29 · fonte única · licença: manchete
-Link: https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: META
-Como falar: 'saiu no Investing.com: Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 04/12 07h29
-id: E05-META-fb9df554a0-2026-12-04 · status: linha
-
-[ATENÇÃO] E05 · CVX · Mizuho raises Chevron stock price target to $256 on 2027 budget outlook
 Investing.com · 04/12 08h48 · fonte única · licença: manchete
 Link: https://in.investing.com/news/stock-market-news/mizuho-raises-chevron-stock-price-target-to-256-on-2027-budget-outlook-93CH-5740204
 Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
@@ -298,23 +285,24 @@ Como falar: 'saiu no Bloomberg: Big Banks See Treasury Rebound in 2027 as Fed Co
 Fonte: Bloomberg 03/12 15h12
 id: E05-UST-30b83685ba-2026-12-03 · status: expirado
 
-[ATENÇÃO] E05 · SAPR4 · Sanepar aprova plano de investimento de R$13,8 bi entre 2027 e 2031
-CNN Brasil · 03/12 09h05 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A companhia paranaense de saneamento Sanepar anunciou nesta quarta-feira que seu conselho de administração aprovou R$13,8 bilhões em investimentos a serem aplicados entre o próximo ano e 2031, segundo fato relevante ao…
-  – A empresa afirmou que o investimento previsto para 2026 ‌é de R$2,6 bilhões, passando a R$2,49 bilhões em 2027, R$2,59 bilhões em 2028, ‌R$3,48 bilhões em ‌2029, R$2,89 bilhões em 2030 e encerrando o período em 2031 com…
-  – Do total do plano, ‌o investimento em água será de R$5,41 bilhões até 2031, enquanto em esgoto a ‌conta será de R$7,53 bilhões, segundo o fato relevante.
-  – Somente em ampliação do mercado atendido pela companhia, os investimentos vão somar R$9,57 bilhões até 2031, do total programado de R$13,8 bilhões.
-Link: https://www.cnnbrasil.com.br/infra/sanepar-aprova-plano-de/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: SAPR4
-Como falar: 'saiu no CNN Brasil: Sanepar aprova plano de investimento de R$13,8 bi entre 2027 e 2031; confirmar o número no texto antes de repassar'
-Fonte: CNN Brasil 03/12 09h05
-id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 
+## OUTRAS NOTÍCIAS (só manchete) (30)
 
-## OUTRAS NOTÍCIAS (só manchete) (108)
-
+· BTC 3 Reasons the Crypto Pain Isn’t Over Yet as Bitcoin Price Rises (Barron's) https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1
+· BTC Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends (Yahoo Finance) https://ca.finance.yahoo.com/news/bitcoin-crash-deutsche-bank-says-watch-these-3-things-before-the-sell-off-ends-110546147.html
+· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/
+· USDBRL Novo pacote fiscal mexe com os mercados às vésperas da última Super Quarta; Ibovespa em dólar sobe nesta segunda-feira (7) (Money Times) https://www.moneytimes.com.br/novo-pacote-fiscal-mexe-com-os-mercados-as-vesperas-da-ultima-super-quarta-ibovespa-em-dolar-sobe-nesta-segunda-feira-7-jcav/
+· BTC BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:d5dfaba22094b:0-btc-price-rebounds-19-from-40-8k-low-three-things-to-know-in-bitcoin-this-week/
+· USDBRL Libra sobe levemente enquanto dólar recua antes do Fed (Investing.com) https://br.investing.com/news/forex-news/libra-sobe-levemente-enquanto-dolar-recua-antes-do-fed-2146670
+· USDBRL Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise (InfoMoney) https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-07122026/
+· ETH Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:ace868a23094b:0-ethereum-price-rebounds-after-1-9-million-eth-change-hands-on-binance/
+· UST Treasury yields hold steady ahead of Fed decision and $119 billion in auctions (CNBC) https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html
+· UST Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed (The Wall Street Journal) https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21
+· VALE3 Mineração brasileira perdeu oportunidade histórica, diz ex-Vale (Brazil Journal) https://braziljournal.com/play/mineracao-brasileira-perdeu-oportunidade-historica-diz-ex-vale
+· JPM OMV stock rating upgraded by JPMorgan on refining strength, gas growth (Investing.com) https://www.investing.com/news/analyst-ratings/omv-stock-rating-upgraded-by-jpmorgan-on-refining-strength-gas-growth-93CH-5070246
+· USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (7) (Money Times) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkdYYWladm84OURxcGhIMlo2VFBRVHNDZHF6M28wQzc1RDVMMkZhaDBadFd5S3JONkhUYnIydHhudGQ2OHpuVkdCRHBRSWRaSjhUWkJleWxFaDhUeDJzcl9CV2NyM09FbnFrTFdGZkFKYnluaHNhajJoX3hELU0weXV3VEFpRkhBamhJUjhHRENFV2V2YTdKbjQ5YloyRE9tT3d1d3p1QTE?oc=5
+· NVDA FOMC Meeting Wednesday, November CPI Release Thursday, Corporate Earnings For This Week, And Nvidia (Seeking Alpha) https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFZxZzVQNWZBSkJlUTd6aWRwYlhkNU1PS2RITzhEVTMzeDJiejg3MHdObGRpY0RNUFQwb1VDUGRPY09FTGQ1eW9DVkc2b3B3M0YyZG9hdzIxb1N6NDZCOTVKbWU1TXA2d3V1V0xZWDZQeUxhV1VQY1M1ZEM0ZG1DZGdrdDM3cHBDYUg3NUJWdnpQNmV3ZDRNdUhhdWlQY1R5U3p2SVZ2MlpkZVhjdlcyMXl5dVA5eHRpWHBBdklvX2F4eEk0VEpYeQ?oc=5
+· NVDA Stocks ease as caution prevails before Nvidia earnings, Fed meeting (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXdzN0NtVkt2U29TNWYyZ2R1RjRFb1JTeGlxemNDNWNMejJEN1pGU2cxeFdMWGpfSEtiVkdGd0FFM283dnlxcnVGUDN0T2N2X01RanBHSXVCZnVlOEVKWTFLQVg3TWkwLWM1WkNzbGVBSjNJRmRfNk84Q3FNejdIM3FUbko1MFVZRzlfdEhPeXZQX052VEhTOGFtT2NHWlozeGhGUm43aC04VWxsS01IYVNlVzRsMm9sWlZNVmxaRXh3c2VXTlZRNVNjQ1FQUVZXOUE?oc=5
 · NVDA Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alibaba-baba-shifts-nvidia-chips-021517894.html
 · BAC Exclusive | Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go (The Wall Street Journal) https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5
 · BTC Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor (Yahoo Finance) https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html
@@ -330,49 +318,3 @@ id: E05-SAPR4-eee8140965-2026-12-03 · status: linha
 · BTC Bitcoin plunges below $43,000 as quantum computing fears mount (Yahoo Finance) https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html
 · NVDA Prediction: Nvidia Will Be a $5 Trillion Company Again. Here's When I Think It'll Happen. (Yahoo Finance) https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0pYR3hleWZvN29vRmJXaTNUanh2azBycWhqM2s5YlBmV0UwbWlIZXNRRHZyTGJjbkVrR0JmcC1rUFkxSWt0RzJrZGVpMmt3aXhvbzRBS1VXWE1BNWpiS2xYeDMtZWNYMkJYdGhrSzNIZkhaYVpnS0FrM19taHFfVTc4RXNYNk9Vb2RfT1ktelBOei0xZ05ib292eXp4Y1lUN0pN?oc=5
 · USDBRL Governo ainda costura pacote, e incerteza leva dólar a R$ 5,70; Bolsa cai 3,5% na semana (O Globo) https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOTduc19SYl94MGpkLS0yVnhUb0xJU2hnSjNxQmpVSEhFOG1VM284VktoNzJldzNVYTduVkVtU3RXbHJWTmMyYXhJdWYtdUVnT3hhWTM4WVhYaTlGZnY5cnpjZnRicm9DSkRzNVJaRTZtRlVQMkx2TDZBQklENERuUS1wVE9zVUFJaTg3cFpRMlVaWXBIYlh6QVNncndGYXR6TGhBQXo3cFlybVZPWTVsdkpIVHJ4cG9KNVIxaG1UQllYVXdEOHVJenRoR25WdF9UOEc4LU1ycXFQVEQ2cVlQajhoOHlidXkxay1YQ1FR0gH8AUFVX3lxTE9kLVdQcHhwMFVlbEE1VGszVkM3dmhzNzUzMElPdXdzYmJ2aVMyS3NxcWxGQW5TQ09mUHJoS0RpaHExOS0xUTlTLVMxQjVzV2VBRVlfTFM1TnFQeGZLNENxQlhOY2hUd0NsTTBqTHdXY1pnOFp3UTZjNy1Tb2RDQ3NkVy1kNkotNmt5TkNiWXp3Y3FBSUNVai13MDJoOGNsaGsxLXBiRFRiWlYxRzlMSmkwb20wRGJXeFZyQTUtVTNjem8zSzRub0NiYVVlczhfUlpBLWtHdGdCenM0aGNleVBUOHFlMndnbTAzNHUyaEdVa1BOaGhfNHowcE9LNA?oc=5
-· BTC Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns (The Wall Street Journal) https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5
-· AMD AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff (Yahoo Finance) https://news.google.com/rss/articles/CBMif0FVX3lxTFAzcVo0Y1FiOXc5aml1bjhRQW9tbGxDZlBjTlh6Nktwb2owcndPSFlRWWhvXzFXdkFvbTluOW9UOHJoOFQxeEZ4b2hGRmpjdDluYTBmblF6aENuRUh0TC1PNk9nVzFUR2dDSDIzd0gycUNvS0JjcEdjU1drdllVNjg?oc=5
-· BAC Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0RlOHZLVXpaX0h5cWwyTkRwbFlnLXRGd19WWmJ6akkzUkVuYkppVk01VjZPc08xeDdZUXVwcy1MMV9PSDZFR1NaQzNaamZSQ0djNXUxck5yZXhJMmFjdkRtY3Z6RXdhX2VtblMyUXFTTkEwZkxMZVdELUw2ZnJ0aFBjS2ZrdUR2SVd2MlZldk5LNXRRWlE?oc=5
-· CVX Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDVqaGU2SERNQ25RY2Qza0tiLTRadThlSENYNHV1cWlZd3Exc0d6N1VSanp5b1ZaT2x4YXlXd0Q5dDY3Y0oyUDd5c3JCa2tqMFYyaVhMVDNrT2t3Mlp4enNQYjdIM2ZCTnBfMWN2ajFVQmkzU3pZbnpkZ0RBZ2xLLXppWFRmTXdGNGd0SFduaVRlaWc?oc=5
-· USDBRL Ibovespa vira para queda com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70 (Estadao) https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5
-· AMD AMD Has Been Dead Money For Long Enough (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4974978-amd-has-been-dead-money-for-long-enough
-· KO Johnny Cash estate drops lawsuit against Coca-Cola over soundalike ad (Reuters) https://www.reuters.com/legal/legalindustry/johnny-cash-estate-drops-lawsuit-against-coca-cola-over-soundalike-ad-2026-12-04/
-· USDBRL Dólar sobe 3,5% na semana e devolve quase todo o alívio do efeito Trabuco (Exame) https://exame.com/invest/mercados/dolar-sobe-35-na-semana-e-devolve-quase-todo-o-alivio-do-efeito-trabuco/
-· MELI34 Mercado Livre (MELI34) fica de fora de novidade da Meta, e analistas veem ameaça ao negócio (Suno Noticias) https://www.suno.com.br/noticias/mercado-livre-meli34-meta-muse-xp-riscos/
-· BTC Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-plunges-security-202800959.html
-· BTC BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan (CoinDesk) https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan
-· AVGO Wall Street Braces for Wild Swing in Broadcom Stock (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ee734aaa2094b:0-wall-street-braces-for-wild-swing-in-broadcom-stock/
-· USDBRL Dólar à vista fecha em alta de 0,51%, a R$5,7081 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-051-a-r57081-na-venda-2145863
-· USDBRL Dólar supera R$ 5,70 e sobe 3,5% na semana; Bolsa cai nesta sexta (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/04/fechamento-dolar-ibovespa-bolsa-4-dezembro-2026.htm
-· USDBRL Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana (Money Times) https://www.moneytimes.com.br/dolar-4-12-26-lils/
-· USDBRL Ouro fecha em alta após payroll pressionar dólar e Treasuries (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ouro-fecha-em-alta-com-rendimentos-dos-treasuries-e-dolar-em-queda-apos-payroll/
-· NVDA Wall Street sinks as Nvidia fuels fresh AI jitters (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5
-· JPM JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point. (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPbjg1VHNwQ2hWT2lVV3pCMWE0cmROUVpEYWlwSkhtTGgwQTUtVE1UQ1liLTZNUm91cnlLSDNxLWhEWjhjTXVmS2EwcG41VEFHRWZrb0ZJYzYzRTdONV96NTVySk5IeC1ac3dYeFA4QUlrU0lINTc5VUpVS2hreHNuS0o0WjlVRk5JZWV4Y3BnZlZhMzlmUzA5T1FxTlQ5QQ?oc=5
-· BTC Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-and-wall-street-buyers?srnd=homepage-europe
-· NVDA Nvidia Shares Lead Renewed Slide in Tech Shares (The Wall Street Journal) https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505
-· BTC MSTR, COIN Stocks Get Upgrades On ‘Potential’ Bitcoin Bottom But Monness Crespi Says Macro Cycle 'Likely Subsumes Any Recovery' (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0cbd9d413094b:0-mstr-coin-stocks-get-upgrades-on-potential-bitcoin-bottom-but-monness-crespi-says-macro-cycle-likely-subsumes-any-recovery/
-· BTC Bitcoin faces a race against time to prepare for quantum threat (CNBC) https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html
-· BTC Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:b0913bd06094b:0-bitcoin-s-2026-price-target-slashed-to-60k-by-standard-chartered-2m-btc-face-quantum-threat-including-satoshi-s-coins/
-· NOK Nokia Factory Upgrade Could Be A Big Moment For Nokian Tyres Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nokia-factory-upgrade-could-big-011101251.html
-· AMZN Citi says Amazon's AWS could hit $1 trillion by 2032 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/citi-says-amazons-aws-could-204700365.html
-· USDBRL Ouro fecha em alta com rendimentos dos Treasuries e dólar em queda após payroll (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/04/ouro-fecha-em-alta-com-rendimentos-dos-treasuries-e-dolar-em-queda-apos-payroll.htm
-· BTC As bitcoin price falls, investors can get a tax break — but there are key things to know (CNBC) https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html
-· TSM Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus (CNBC) https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html
-· INTC Intel Stocks Slide 6.39% as Chip Rout Meets a Stretched Valuation (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ca85a8756094b:0-intel-stocks-slide-6-39-as-chip-rout-meets-a-stretched-valuation/
-· MU A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Ga… (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/64-old-bought-1-000-185228330.html
-· GOOGL Billionaires Sold Alphabet and Piled Into Amazon and Oracle—Why Search Is Losing the Institutional Crowd (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/billionaires-sold-alphabet-piled-amazon-174526025.html
-· BTC Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/already-halved-why-bitcoin-down-172519338.html
-· INTC Elon Musk’s Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI’s Revenue Report Hits Chip Stocks (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/elon-musk-terafab-talked-intel-165558535.html
-· AVGO Broadcom Q4 Earnings Preview: Back To Cash Flow Basics (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4974890-broadcom-q4-earnings-preview-back-to-cash-flow-basics
-· GOOGL Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center? (Yahoo Finance) https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html
-· ITUB4 Petrobras (PETR4), Itaú (ITUB4) e mais: veja 12 ações e fundos recomendados pelo BTG para buscar renda em dezembro (Money Times) https://www.moneytimes.com.br/petrobras-petr4-mais-veja-12-acoes-e-fundos-recomendados-pelo-btg-para-buscar-renda-em-dezembro-igdl/
-· MRVL Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75% (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:abbf46c2a094b:0-marvell-stocks-fall-4-85-despite-data-center-revenue-up-75/
-· AVGO Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bed3c2f85094b:0-broadcom-stocks-drop-6-31-five-days-before-earnings-as-openai-doubts-spread/
-· LITE What Does Lumentum Holdings (LITE) Mean For Future AI And 6G Infrastructure? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/does-lumentum-holdings-lite-mean-181629882.html
-· NVDA Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-stock-ai-platform-leaders-181408472.html
-· USDBRL Dólar oscila e Bolsa perde força com fiscal e EUA no radar (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/04/dolar-bolsa-abertura-4-de-dezembro-2026.ghtm
-· BTC Bitcoin Crashes Below $50,000. Is the Quantum FUD Now Cleared? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50-000-181102917.html
-· BTC Bitcoin’s 2026 Price Target Slashed To $60K By Standard Chartered: 2M BTC Face Quantum Threat Including Satoshi's Coins (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-2026-price-target-slashed-175706143.html
-· NVDA This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/fidelity-value-etf-counts-nvidia-173317848.html
-· MU Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong? (CNBC) https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html
-· (+48 manchetes; lista completa em eventos/noticias.json)
