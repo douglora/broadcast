@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 14h05
+NOTÍCIAS E FATOS · 07/12 15h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 456 veículo fora da lista, 40 sem ativo, 9 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 455 veículo fora da lista, 37 sem ativo, 2 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,23 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · NVDA · NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader
+Yahoo Finance · 07/12 13h21 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter.
+  – Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S.
+  – GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by consumer spending and robust AI infrastructure investments.
+  – The S&P 500 gained 2.3% for the quarter and 17% over the past year, driven by strong corporate earnings that offset 12-year-low consumer confidence.
+  – The Gabelli Growth Fund returned 4.3% during the third quarter, compared with a 0.9% total return for the Russell 1000 Growth Index and a 2.3% total return for the S&P 500 Index.
+  – With a concentrated portfolio of 33 companies, the top five holdings make up 49% and the top ten 68% of assets.
+Link: https://finance.yahoo.com/markets/stocks/articles/nvidia-corp-nvda-70-fy2028-162139425.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for T…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 13h21
+id: E05-NVDA-26d7d27d98-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra
 Money Times · 07/12 12h48 · fonte única · licença: integral
@@ -39,7 +55,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: PETR4
 Como falar: 'saiu no Money Times: XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra; confirmar o número no texto antes de repassar'
 Fonte: Money Times 07/12 12h48
-id: E05-PETR4-1605cbed06-2026-12-07 · status: pendente · íntegra disponível
+id: E05-PETR4-1605cbed06-2026-12-07 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
 TradingView (Reuters) · 07/12 10h00 · fonte única · licença: manchete
@@ -48,7 +64,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): Standard Chartered cuts Bitcoin price target to $60,000 for 2026; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 10h00
-id: E05-BTC-ec1cc5ccc9-2026-12-07 · status: pendente
+id: E05-BTC-ec1cc5ccc9-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
 TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
@@ -139,8 +155,22 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (82)
+## OUTRAS NOTÍCIAS (só manchete) (96)
 
+· BTC Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity (Fortune) https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/
+· BAC Bank of America: An Undervalued Bet On Lower Long-Term Rates (NYSE:BAC) (Seeking Alpha) https://seekingalpha.com/article/4975494-bank-of-america-an-undervalued-bet-on-lower-long-term-rates
+· PETR4 Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao
+· BTC Trump Media faces margin call as Bitcoin price plummets (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:1e190ae2b094b:0-trump-media-faces-margin-call-as-bitcoin-price-plummets/
+· BRENT OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows
+· JPM Microsoft's Bill Gates shares AI warning as Jamie Dimon concerned over cyber threats (Fortune) https://fortune.com/2026/12/07/jamie-dimon-bill-gates-ai-cyber-security-concerns/
+· VALE3 Conselheiro da Vale renuncia ao cargo (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/07/conselheiro-da-vale-renuncia-ao-cargo.ghtml
+· INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
+· NVDA Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal (Yahoo Finance) https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html
+· BTC Bitcoin whales and sharks shed 220K BTC as price slides 38% (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:54f0a6239094b:0-bitcoin-whales-and-sharks-shed-220k-btc-as-price-slides-38/
+· INTC Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:154fa3f81094b:0-intel-stock-falls-44-in-three-months-should-you-buy-in-the-dip/
+· USDBRL Ibovespa sobe e dólar cai quase 1% com expectativa por pacote fiscal do governo (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-semana-da-superquarta-com-uma-conta-fiscal-que-ainda-preocupa-o-mercado/
+· JPM JPMorgan vs. Citigroup: Which Bank Stock Looks Better Going Into 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:a79c0c9a2094b:0-jpmorgan-vs-citigroup-which-bank-stock-looks-better-going-into-2027/
+· USDBRL Dólar cai a R$ 5,63 e Bolsa avança à espera de PEC do ajuste fiscal (Folha de S.Paulo) https://news.google.com/rss/articles/CBMizwFBVV95cUxPWktTMkIxa3U5S05qcEJzaGVhdEtWNmFFNDRwNXlZWFVzX0hCUVY3NkRwbEtCZEVmY1Q3UnpKYWwzbG9LRGU1Wk54Q3FzcHkxdjV3ZWktYkpwSHdEODEwUkxZaXgwNm1sWkxnSDhaQ3p3eVFXSW9US1lSUXdqSDRZRnlkbkVTRmhKZThMYTFLaU9Va2E1SXpYTUktcTVqbG9UMzFRWWZoQ1JyVTVBelVYYncwVzNQSGoybG1MUjI4dm9uUVl3djhqVG9vdlJWOXM?oc=5
 · BTC The plummeting price of bitcoin has put Trump Media in a difficult spot (TechCrunch) https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/
 · PETR4 XP passa a tesoura no preço-alvo da Petrobras (PETR4), mas ainda acha que vale a pena comprar; entenda (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/xp-passa-a-tesoura-no-preco-alvo-da-petrobras-petr4-mas-ainda-acha-que-vale-a-pena-comprar-entenda-mazv/
 · SBSP3 Tarcísio é desafiado a beber "água da Sabesp" durante evento em SP (Poder360) https://www.poder360.com.br/poder-brasil/tarcisio-e-desafiado-a-beber-agua-da-sabesp-durante-evento-em-sp/
@@ -187,18 +217,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · BTC Current price of Bitcoin for December 7, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-07-2026/
 · PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera de novo pacote fiscal; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-06-12-26-lils-rens/
 · MU Nvidia leads chip stocks lower as Micron gets a downgrade (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html
-· ALUP4 Alupar antecipa obras e amplia RAP em R$ 44,2 milhões (CanalEnergia) https://www.canalenergia.com.br/noticias/53362160/alupar-antecipa-obras-e-amplia-rap-em-r-442-milhoes
-· ALUP4 Alupar vence leilão de armazenamento de energia com baterias (ADVFN) https://br.advfn.com/jornal/2026/12/alupar-vence-leilao-de-armazenamento-de-energia-com-baterias
-· BTC MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/microstrategy-buys-bitcoin-lowest-price-130553634.html
-· NVDA Stocks fall before Nvidia earnings, Fed meeting (Reuters) https://www.reuters.com/world/china/global-markets-global-markets-2026-12-07/
-· BTC XRP Outperforms Bitcoin and Ethereum in Weekly ETF Flows (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUd2T0hBMk9IS0UxWl8wa19JTWstVnZjS1hCRlZxT2RfU1RnVzZKUTJ1Z2RaR0xLV2gyRXRhZ0JiN1FOYm9na2FEdFhVQXI5Y05HY1p3a1Y2MUFrRFllbzVHWXNTdkM0VXV6Uy1IRjdmcVp5SWJpUmgzSl9rcFBGZTFQdFROdVpHaUQxRXpCejBrWmRZQWs3dXdMMGowTVlYcmlSbDRNLVRvSnNUdFRBR2VCSzM?oc=5
-· NVDA Prediction: Dec. 17 Will Be a Crucial Moment for Nvidia Stock (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxNM2lOdExTd2VsN0FueHFsLWlCc1hPY2E3cDZMY09KcGlTeTNVSFFWUURMWDdaakdSOUt0RGl3enJqWURmemxBMDlsczBybnZoQXl4MWI1TWpTNzh4R3VpdmNKS1ZrT3FCalV1ZEF0MVA0SWxyd1ZydXlyX3Brc2xWQjBGd1RFT0lOTWgwV1FVRGw1Z0Vub1hyWU9XaDJyZw?oc=5
-· SMAL11 BTG vê potencial de alta de até 121% em ações de small caps; veja a carteira para dezembro (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/btg-ve-potencial-de-alta-de-ate-121-em-acoes-de-small-caps-veja-a-carteira-para-dezembro/
-· AXIA3 AXIA3: Axia Energia vende SPE de data center à Ascenty por R$ 50 mi (Suno Noticias) https://www.suno.com.br/noticias/axia3-axia-energia-vende-spe-data-center/
-· ITUB4 Vale tem piso mais claro, mas segue sem gatilho; Gerdau é preferida, diz Itaú BBA (InfoMoney) https://www.infomoney.com.br/mercados/vale-tem-piso-mais-claro-mas-segue-sem-gatilho-gerdau-e-preferida-diz-itau-bba/
-· BBAS3 Casas Bahia amplia linha com Banco do Brasil para até R$ 1 bilhão (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/07/casas-bahia-amplia-linha-com-banco-do-brasil-para-ate-r-1-bilhao.ghtml
-· NVDA Stocks fall before Nvidia earnings, Fed meeting (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0NI:0-stocks-fall-before-nvidia-earnings-fed-meeting/
-· BTC Bitcoin steadies above near-3-year low, but worries over AI risks persist (Reuters) https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/
-· TSLA VIEW Tesla, SpaceX end merger talks (Reuters) https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/
-· USDBRL Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/
-· (+22 manchetes; lista completa em eventos/noticias.json)
+· (+36 manchetes; lista completa em eventos/noticias.json)

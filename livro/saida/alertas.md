@@ -1,14 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
-TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:6b61c26d851df:0-weekly-recap-marvell-s-115b-deal-and-lumentum-s-growth-5b-design-win/
-Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
-Ativos: MRVL · LITE
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 07/12 08h00
-ids: E05-MRVL-a7e3e18be8-2026-12-07
-
 (pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra
 Money Times · 07/12 12h48 · fonte única · licença: integral
 Do texto:
@@ -34,35 +25,54 @@ Como falar: 'saiu no TradingView (Reuters): Standard Chartered cuts Bitcoin pric
 Fonte: TradingView (Reuters) 07/12 10h00
 ids: E05-BTC-ec1cc5ccc9-2026-12-07
 
+[ATENÇÃO] E05 · NVDA · NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader
+Yahoo Finance · 07/12 13h21 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Gamco Investors, a leading American asset management firm, released its third-quarter 2026 investor letter.
+  – Despite macroeconomic volatility and the 10-year Treasury yield reaching 5.3%, U.S.
+  – GDP growth accelerated from 2.2% in Q2 to 4.6% in Q3, supported by consumer spending and robust AI infrastructure investments.
+  – The S&P 500 gained 2.3% for the quarter and 17% over the past year, driven by strong corporate earnings that offset 12-year-low consumer confidence.
+  – The Gabelli Growth Fund returned 4.3% during the third quarter, compared with a 0.9% total return for the Russell 1000 Growth Index and a 2.3% total return for the S&P 500 Index.
+  – With a concentrated portfolio of 33 companies, the top five holdings make up 49% and the top ten 68% of assets.
+Link: https://finance.yahoo.com/markets/stocks/articles/nvidia-corp-nvda-70-fy2028-162139425.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for T…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 13h21
+Push: [ATENÇÃO] NVDA · NVIDIA Corp. (NVDA) · detalhe na sessão
+ids: E05-NVDA-26d7d27d98-2026-12-07
+
 Info (só linha no Fechamento):
-· E05 BTC · The plummeting price of bitcoin has put Trump Media in a difficult spot
-· E05 PETR4 · XP passa a tesoura no preço-alvo da Petrobras (PETR4), mas ainda acha que vale a pena comprar; entenda
-· E05 SBSP3 · Tarcísio é desafiado a beber "água da Sabesp" durante evento em SP
-· E05 TSLA · Tesla stock sinks after SpaceX merger talks end. What investors can expect next
+· E05 BTC · Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity
+· E05 BAC · Bank of America: An Undervalued Bet On Lower Long-Term Rates (NYSE:BAC)
+· E05 PETR4 · Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção
+· E05 BTC · Trump Media faces margin call as Bitcoin price plummets
+· E05 BRENT · OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows
+· E05 JPM · Microsoft's Bill Gates shares AI warning as Jamie Dimon concerned over cyber threats
+· E05 VALE3 · Conselheiro da Vale renuncia ao cargo
 · E05 INTC · Ex-Intel CEO learned after resignation that leaders need 'time to reflect'
-· E05 USDBRL · Dólar cai mais de 1% e Ibovespa sobe antes de governo detalhar pacote fiscal
-· E05 NVDA · Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ)
-· E05 SBSP3 · Tarcísio diz que “turma ideológica” quer desgastar imagem da Sabesp após privatização
-· E05 USDBRL · Dólar cai mais de 1% em 20 minutos e Ibovespa ganha quase 2 mil pontos com novo nome na Fazenda
-· E05 BTC · Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off
-· E05 BTC · Bitcoin still has as many extreme price movements as a decade ago. Here's what it means
-· E05 SBSP3 · Tarcísio rebate críticas à Sabesp e cita resultados "extraordinários"
-· E05 MU · Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727
+· E05 NVDA · Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal
+· E05 BTC · Bitcoin whales and sharks shed 220K BTC as price slides 38%
 · E05 INTC · Intel Stock Falls 44% in Three Months: Should You Buy in the Dip?
+· E05 USDBRL · Ibovespa sobe e dólar cai quase 1% com expectativa por pacote fiscal do governo
+· E05 JPM · JPMorgan vs. Citigroup: Which Bank Stock Looks Better Going Into 2027?
+· E05 USDBRL · Dólar cai a R$ 5,63 e Bolsa avança à espera de PEC do ajuste fiscal
 
 
 Alertas do dia (todos, com status):
-· pendente  E05 PETR4 — PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e manté
-· pendente  E05 BTC — BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
+· pendente  E05 NVDA — NVDA · NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Bill
+· expirado  E05 PETR4 — PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e manté
+· expirado  E05 BTC — BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
 · expirado  E05 MRVL — MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
 · expirado  E05 ITUB4 — ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
 · expirado  E05 MRVL — MRVL · Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies a
 · expirado  E05 KO — KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth out
 · expirado  E05 MINERIO — MINERIO · Weekly Recap: Iron ore output outlook and 2032 EBITDA target
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · expirado  T13 VIX — VIX cruzou 20: 21,7 (+17% no dia)
 · expirado  E05 ALUP4 — ALUP4 · Alupar investirá R$ 650 milhões em projeto de armazenamento de energia n
 · expirado  E05 NVDA — NVDA · Nvidia stock warning: Citi cuts price target 20% on governance worries an
 · expirado  E05 PETR4 — PETR4 · Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando v
-· linha     F01 USDBRL — Real sobe: USD/BRL 5,6538 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 47.274 (-21% em 7 dias) (parcial, intradia)
-· (+85 notícias só manchete, em noticias.md)
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,6617 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 47.569 (-20% em 7 dias) (parcial, intradia)
+· (+99 notícias só manchete, em noticias.md)
