@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 16h05
+NOTÍCIAS E FATOS · 07/12 17h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 464 veículo fora da lista, 37 sem ativo, 6 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 460 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,25 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · MRVL · Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook
+TradingView (Reuters) · 07/12 16h03 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/gurufocus:767a410e6094b:0-marvell-stocks-fall-5-48-as-chip-rout-overrides-22-billion-outlook/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: MRVL
+Como falar: 'saiu no TradingView (Reuters): Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 07/12 16h03
+id: E05-MRVL-a4f07058b1-2026-12-07 · status: pendente
+
+[ATENÇÃO] E05 · KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook
+Investing.com · 07/12 09h25 · fonte única · licença: manchete
+Link: https://in.investing.com/news/stock-market-news/cocacola-stock-price-target-raised-to-108-by-morgan-stanley-on-growth-outlook-93CH-5743530
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: KO
+Como falar: 'saiu no Investing.com: Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 07/12 09h25
+id: E05-KO-618d046aae-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal
 Estadao · 07/12 15h05 · fonte única · licença: manchete
@@ -48,7 +66,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for T…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 07/12 13h21
-id: E05-NVDA-26d7d27d98-2026-12-07 · status: pendente
+id: E05-NVDA-26d7d27d98-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra
 Money Times · 07/12 12h48 · fonte única · licença: integral
@@ -164,8 +182,16 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (111)
+## OUTRAS NOTÍCIAS (só manchete) (119)
 
+· BTC Bitcoin volatility surpasses FTX collapse turmoil (CNBC) https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html
+· USDBRL Bolsa cai mais de 1% após anúncio do pacote fiscal, e dólar reduz queda. Entenda a reação do mercado (O Globo) https://oglobo.globo.com/economia/financas/noticia/2026/12/07/bolsa-cai-mais-de-1percent-apos-anuncio-do-pacote-fiscal-e-dolar-reduz-queda.ghtml
+· TSLA Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html
+· USDBRL Ibovespa sobe com pacote de Lula, mas cai no detalhamento; dólar também recua (Exame) https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/
+· UST Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares
+· CVX Chevron Corp (CHV.SG) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/CHV.SG/
+· KO The Coca-Cola Company (KO) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/KO/
+· MMM 3M Company Stock: Is MMM Outperforming the Industrial Sector? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3m-company-stock-mmm-outperforming-125733668.html
 · ALUP4 Engie, Alupar e CPFL podem ter retornos de até 22% com leilões de baterias (InfoMoney) https://www.infomoney.com.br/mercados/engie-alupar-e-cpfl-podem-ter-retornos-de-ate-22-com-leiloes-de-baterias/
 · VALE3 Vale (VALE3) perde conselheiro independente e deixa vaga em aberto; veja quem saiu (Suno Noticias) https://www.suno.com.br/noticias/vale-vale3-franklin-lee-feder-renuncia-conselho/
 · NVDA Nvidia GPU Rental Rates Drop Up to 40% as Export Controls Disrupt Some China-Linked Capacity (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-gpu-rental-rates-drop-183024294.html
@@ -218,12 +244,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · TSLA No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4975438-no-deal-whats-next-for-tesla-after-dropping-the-spacex-merger
 · TSLA Tesla’s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President — Sees High Odds Of Deal Being Revisited In Six Months (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:92a439128094b:0-tesla-s-valuation-may-have-derailed-spacex-merger-talks-says-ex-tesla-president-sees-high-odds-of-deal-being-revisited-in-six-months/
 · BABA BABA UPCOMING DEADLINE: Levi & Korsinsky Alerts ALIBABA (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/07/3416526/3080/en/baba-upcoming-deadline-levi-korsinsky-alerts-alibaba-group-holding-limited-stockholders-of-securities-class-action-contact-the-firm.html
-· KO Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-36-making-one-150502318.html
-· JPM Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats (Yahoo Finance) https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5
-· TSLA VIEW Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented (Reuters) https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5
-· LITE Why is Lumentum stock sliding today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5071325
-· MRVL Marvell: You Might Not Find A Better Chance To Double Down Now (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4975417-marvell-you-might-not-find-a-better-chance-to-double-down-now-rating-upgrade
-· NVDA Trump’s fee, Nvidia’s China strategy: inside Jensen Huang’s closed-door grilling (South China Morning Post) https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling?pgtype=live
-· PETR4 Petrobras informa que plataforma P-80 já está no campo de Búzios (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/petrobras-informa-que-plataforma-p-80-ja-esta-no-campo-de-buzios.htm
-· TESOURO Tesouro Direto suspende negociações com taxas em alta à espera do novo ajuste fiscal (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/
-· (+51 manchetes; lista completa em eventos/noticias.json)
+· (+59 manchetes; lista completa em eventos/noticias.json)
