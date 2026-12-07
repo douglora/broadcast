@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 11h05
+NOTÍCIAS E FATOS · 07/12 12h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 436 veículo fora da lista, 48 sem ativo, 1 teto); 1 falhas · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 460 veículo fora da lista, 39 sem ativo, 16 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,16 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
+TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:6b61c26d851df:0-weekly-recap-marvell-s-115b-deal-and-lumentum-s-growth-5b-design-win/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 07/12 08h00
+id: E05-MRVL-a7e3e18be8-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
 UOL Economia · 07/12 10h21 · fonte única · licença: manchete
@@ -57,7 +66,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KO
 Como falar: 'saiu no Investing.com: Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 07/12 09h17
-id: E05-KO-3071048800-2026-12-07 · status: pendente
+id: E05-KO-3071048800-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · MINERIO · Weekly Recap: Iron ore output outlook and 2032 EBITDA target
 TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
@@ -66,7 +75,7 @@ Por que importa: evento operacional afeta producao e custo no trimestre corrente
 Ativos: MINERIO
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Iron ore output outlook and 2032 EBITDA target; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 08h00
-id: E05-MINERIO-bd21a23e30-2026-12-07 · status: pendente
+id: E05-MINERIO-bd21a23e30-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · ALUP4 · Alupar investirá R$ 650 milhões em projeto de armazenamento de energia no Ceará
 InfoMoney · 07/12 08h16 · fonte única · licença: resumo
@@ -105,8 +114,21 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (43)
+## OUTRAS NOTÍCIAS (só manchete) (56)
 
+· LITE Why is Lumentum stock sliding today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5071325
+· MRVL Marvell: You Might Not Find A Better Chance To Double Down Now (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4975417-marvell-you-might-not-find-a-better-chance-to-double-down-now-rating-upgrade
+· NVDA Trump’s fee, Nvidia’s China strategy: inside Jensen Huang’s closed-door grilling (South China Morning Post) https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling?pgtype=live
+· PETR4 Petrobras informa que plataforma P-80 já está no campo de Búzios (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/petrobras-informa-que-plataforma-p-80-ja-esta-no-campo-de-buzios.htm
+· TESOURO Tesouro Direto suspende negociações com taxas em alta à espera do novo ajuste fiscal (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-07122026/
+· ETH Bitmine Purchases More Ethereum Despite Volatility (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitmine-purchases-more-ethereum-despite-142000290.html
+· MU A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein’s Downgrade Knock It Lower. Here’s What’s Left of His $490,000 Gain (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-141901207.html
+· BTC Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-bitcoin-unrealized-losses-141200880.html
+· TSLA Tesla, SpaceX call off merger over disagreements on valuation (TechCrunch) https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/
+· BTC Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist (The Wall Street Journal) https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55
+· VALE3 VALE3 detalha resultados de 2025 e metas de crescimento até 2040 (Suno Noticias) https://www.suno.com.br/noticias/vale3-projeta-dobrar-producao-de-cobre-2040/
+· BABA INVESTOR NOTICE: RGRD Law Announces that Alibaba Group (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/07/3416339/0/en/investor-notice-rgrd-law-announces-that-alibaba-group-holding-limited-baba-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline.html
+· USDBRL Tempo real: Ibovespa sobe e volta aos 171 mil pontos com Salto na Fazenda; dólar cai e volta ao nível de R$ 5,60 (Money Times) https://news.google.com/rss/articles/CBMieEFVX3lxTE42OXFjM2Q4UDFuN3ZfeU5JSGFqeEtKN3hraU1FNmRNMEJVb0cwd1ZPTTFZZ0xLelBOalZpcmJ1ZkdCLWpxbmZ4ZG41WXhoMFBiRE50TUFsbmhvODl5NVlnWTJ5VmdRdUlZUVp1eDhaaDM0dHJNdFJTeg?oc=5
 · VALE3 Vale (VALE3), Kepler Weber (KEPL3) e GPA (PCAR3): veja os destaques corporativos desta segunda-feira (7) (Money Times) https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/
 · KO Coca-Cola Company (The) (KO) Stock Forecasts (Yahoo Finance) https://finance.yahoo.com/research/reports/ARGUS_49084_MarketOutlook_1796647362000
 · PETR4 Nova plataforma da Petrobras chega a Búzios para elevar produção (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/07/nova-plataforma-chega-a-buzios-com-capacidade-para-225-mil-barris-por-dia.ghtm
