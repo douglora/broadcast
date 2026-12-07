@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 17h05
+NOTÍCIAS E FATOS · 07/12 18h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 460 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 469 veículo fora da lista, 32 sem ativo, 7 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -50,7 +50,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: PETR4
 Como falar: 'saiu no Estadao: XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal; confirmar o número no texto antes de repassar'
 Fonte: Estadao 07/12 15h05
-id: E05-PETR4-1b32b4b761-2026-12-07 · status: pendente
+id: E05-PETR4-1b32b4b761-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Billion Target for Tech Leader
 Yahoo Finance · 07/12 13h21 · fonte única · licença: resumo
@@ -182,8 +182,20 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (119)
+## OUTRAS NOTÍCIAS (só manchete) (131)
 
+· NVDA Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia (The Wall Street Journal) https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27
+· INTC Intel’s New AI Strategy: Forget Training And Focus On Inference (Yahoo Finance) https://sg.finance.yahoo.com/news/intel-ai-strategy-forget-training-205817421.html
+· USDBRL Dólar à vista fecha em baixa de 0,24%, a R$5,6941 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-024-a-r56941-na-venda-2147402
+· USDBRL Dólar reduz queda e fecha em R$ 5,69 após anúncio de PEC (Poder360) https://www.poder360.com.br/poder-economia/dolar-reduz-queda-e-fecha-em-r-569-apos-anuncio-de-pec/
+· USDBRL Dólar fecha em queda, mas fica distante das mínimas após apresentação da PEC de ajuste fiscal (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/07/dolar-fecha-em-queda-mas-fica-distante-das-minimas-apos-apresentacao-da-pec-de-ajuste-fiscal.ghtml
+· MRVL Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html
+· JPM JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks (Yahoo Finance) https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html
+· USDBRL Dólar cai a R$ 5,69 com novo pacote fiscal (Money Times) https://www.moneytimes.com.br/dolar-7-12-26-lils/
+· USDBRL Ibovespa perde os 170 mil pontos diante de novos ajustes fiscais; dólar cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-7-dezembro-2026/
+· BTC Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounded-7-8-three-191732222.html
+· BAC Bank of America Spots Major Advantage for Costco Stock (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:5ab945b89094b:0-bank-of-america-spots-major-advantage-for-costco-stock/
+· NVDA Why Nvidia's Drop is a Rare Gift for Patient Investors (TradingView (Reuters)) https://www.tradingview.com/news/zacks:c6848208f094b:0-why-nvidia-s-drop-is-a-rare-gift-for-patient-investors/
 · BTC Bitcoin volatility surpasses FTX collapse turmoil (CNBC) https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html
 · USDBRL Bolsa cai mais de 1% após anúncio do pacote fiscal, e dólar reduz queda. Entenda a reação do mercado (O Globo) https://oglobo.globo.com/economia/financas/noticia/2026/12/07/bolsa-cai-mais-de-1percent-apos-anuncio-do-pacote-fiscal-e-dolar-reduz-queda.ghtml
 · TSLA Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html
@@ -232,16 +244,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · USDBRL Dólar cai mais de 1% em 20 minutos e Ibovespa ganha quase 2 mil pontos com novo nome na Fazenda (Seu Dinheiro) https://www.seudinheiro.com/2026/bolsa-dolar/dolar-cai-em-20-minutos-ibovespa-ganha-quase-2-mil-pontos-com-felipe-salto-na-fazenda-lils/
 · BTC Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strive-buys-34-6m-bitcoin-160800558.html
 · BTC Bitcoin still has as many extreme price movements as a decade ago. Here's what it means (CoinDesk) https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters
-· SBSP3 Tarcísio rebate críticas à Sabesp e cita resultados "extraordinários" (CNN Brasil) https://www.cnnbrasil.com.br/politica/tarcisio-rebate-criticas-a-sabesp-e-cita-resultados-extraordinarios/
-· MU Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/everyone-screams-memory-peak-while-154536640.html
-· INTC Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-stock-falls-44-three-153100779.html
-· NVDA Morning Call Sheet: Nvidia scrutiny, AI security risks and Fed rate outlook (CNBC) https://www.cnbc.com/video/2026/12/07/morning-call-sheet-nvidia-scrutiny-ai-security-risks-and-fed-rate-outlook.html
-· NVDA Nvidia’s stock drops as 10-Q delay raises fresh questions for investors (MarketWatch) https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36
-· MU Micron Technology sheds 8% as chip stocks decline (MU:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4679985-micron-technology-sheds-8-percent-as-chip-stocks-decline
-· AVGO Broadcom Q4 Preview: I'm Still Waiting For The Next Wave Of Upward Revisions (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975442-broadcom-q4-preview-im-still-waiting-for-the-next-wave-of-upward-revisions
-· USDBRL XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB (InfoMoney) https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/
-· BTC Bitcoin's security is becoming a market risk, Deutsche Bank warns (Yahoo Finance) https://uk.finance.yahoo.com/news/bitcoins-security-becoming-market-risk-153000314.html
-· TSLA No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4975438-no-deal-whats-next-for-tesla-after-dropping-the-spacex-merger
-· TSLA Tesla’s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President — Sees High Odds Of Deal Being Revisited In Six Months (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:92a439128094b:0-tesla-s-valuation-may-have-derailed-spacex-merger-talks-says-ex-tesla-president-sees-high-odds-of-deal-being-revisited-in-six-months/
-· BABA BABA UPCOMING DEADLINE: Levi & Korsinsky Alerts ALIBABA (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/07/3416526/3080/en/baba-upcoming-deadline-levi-korsinsky-alerts-alibaba-group-holding-limited-stockholders-of-securities-class-action-contact-the-firm.html
-· (+59 manchetes; lista completa em eventos/noticias.json)
+· (+71 manchetes; lista completa em eventos/noticias.json)
