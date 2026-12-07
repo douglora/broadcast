@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 13h05
+NOTÍCIAS E FATOS · 07/12 14h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 461 veículo fora da lista, 41 sem ativo, 10 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 456 veículo fora da lista, 40 sem ativo, 9 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -57,7 +57,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: MRVL · LITE
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 08h00
-id: E05-MRVL-a7e3e18be8-2026-12-07 · status: pendente
+id: E05-MRVL-a7e3e18be8-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
 UOL Economia · 07/12 10h21 · fonte única · licença: manchete
@@ -139,8 +139,22 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (68)
+## OUTRAS NOTÍCIAS (só manchete) (82)
 
+· BTC The plummeting price of bitcoin has put Trump Media in a difficult spot (TechCrunch) https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/
+· PETR4 XP passa a tesoura no preço-alvo da Petrobras (PETR4), mas ainda acha que vale a pena comprar; entenda (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/xp-passa-a-tesoura-no-preco-alvo-da-petrobras-petr4-mas-ainda-acha-que-vale-a-pena-comprar-entenda-mazv/
+· SBSP3 Tarcísio é desafiado a beber "água da Sabesp" durante evento em SP (Poder360) https://www.poder360.com.br/poder-brasil/tarcisio-e-desafiado-a-beber-agua-da-sabesp-durante-evento-em-sp/
+· TSLA Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC) https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html
+· INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://uk.finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
+· USDBRL Dólar cai mais de 1% e Ibovespa sobe antes de governo detalhar pacote fiscal (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47I0NM:0/
+· NVDA Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680039-nvidia-stock-nears-100-200-day-death-cross-oversold-territory
+· SBSP3 Tarcísio diz que “turma ideológica” quer desgastar imagem da Sabesp após privatização (InfoMoney) https://www.infomoney.com.br/politica/tarcisio-diz-que-turma-ideologica-quer-desgastar-imagem-da-sabesp-apos-privatizacao/
+· USDBRL Dólar cai mais de 1% em 20 minutos e Ibovespa ganha quase 2 mil pontos com novo nome na Fazenda (Seu Dinheiro) https://www.seudinheiro.com/2026/bolsa-dolar/dolar-cai-em-20-minutos-ibovespa-ganha-quase-2-mil-pontos-com-felipe-salto-na-fazenda-lils/
+· BTC Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strive-buys-34-6m-bitcoin-160800558.html
+· BTC Bitcoin still has as many extreme price movements as a decade ago. Here's what it means (CoinDesk) https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters
+· SBSP3 Tarcísio rebate críticas à Sabesp e cita resultados "extraordinários" (CNN Brasil) https://www.cnnbrasil.com.br/politica/tarcisio-rebate-criticas-a-sabesp-e-cita-resultados-extraordinarios/
+· MU Everyone Screams ‘Memory Peak’ While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/everyone-screams-memory-peak-while-154536640.html
+· INTC Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-stock-falls-44-three-153100779.html
 · NVDA Morning Call Sheet: Nvidia scrutiny, AI security risks and Fed rate outlook (CNBC) https://www.cnbc.com/video/2026/12/07/morning-call-sheet-nvidia-scrutiny-ai-security-risks-and-fed-rate-outlook.html
 · NVDA Nvidia’s stock drops as 10-Q delay raises fresh questions for investors (MarketWatch) https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36
 · MU Micron Technology sheds 8% as chip stocks decline (MU:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4679985-micron-technology-sheds-8-percent-as-chip-stocks-decline
@@ -187,18 +201,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · BTC Bitcoin steadies above near-3-year low, but worries over AI risks persist (Reuters) https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/
 · TSLA VIEW Tesla, SpaceX end merger talks (Reuters) https://www.reuters.com/legal/transactional/view-tesla-spacex-end-merger-talks-2026-12-07/
 · USDBRL Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-071222026/
-· BTC Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level
-· KO Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html
-· DI Boletim Focus: mercado piora previsão de inflação às vésperas da última decisão do Copom do ano (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/boletim-focus-mercado-piora-previsao-de-inflacao-as-vesperas-da-ultima-decisao-do-copom-do-ano/
-· USDBRL Dólar sobe com segunda rodada de pacote fiscal e aguardo por Superquarta (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/07/dolar-abertura-7-de-dezembro-2026.ghtm
-· VALE3 Vale (VALE3) informa renúncia de Franklin Lee Feder ao Conselho de Administração (Money Times) https://www.moneytimes.com.br/vale-informa-renuncia-de-franklin-lee-feder-ao-conselho-de-administracao-rens/
-· TSLA Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9% (CoinDesk) https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzR6U3dDV2FOcEUzc1A3VERuUjR3c2t5SHU5aV9KUzAtX2RUbVY4R3NoekZPTmstSFNQQkJ3OVBIT0haUzZQU1ZPcWFON0d5dGU3MVVPNEJEbkpialg5emREUEVrT3ozUVZUTEJYX2tBblpweEVwLXZnbnhzUkw3NHlrQjlKcU9QOXF5YnNjQzFMOHJwNVhjYW9YczRrMWliTjBVSVlLOVNrYVAxRWl1Vk5UTnl0YjgtaDZ6eW44NHhjU3h6M0pVX2d4OEJiOXV2ZTJ2M1R2Yw?oc=5
-· UST Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea (Bloomberg) https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5
-· BTC 3 Reasons the Crypto Pain Isn’t Over Yet as Bitcoin Price Rises (Barron's) https://www.barrons.com/articles/bitcoin-price-ethereum-xrp-ai-0857d0e1
-· BTC Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends (Yahoo Finance) https://ca.finance.yahoo.com/news/bitcoin-crash-deutsche-bank-says-watch-these-3-things-before-the-sell-off-ends-110546147.html
-· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/
-· USDBRL Novo pacote fiscal mexe com os mercados às vésperas da última Super Quarta; Ibovespa em dólar sobe nesta segunda-feira (7) (Money Times) https://www.moneytimes.com.br/novo-pacote-fiscal-mexe-com-os-mercados-as-vesperas-da-ultima-super-quarta-ibovespa-em-dolar-sobe-nesta-segunda-feira-7-jcav/
-· BTC BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:d5dfaba22094b:0-btc-price-rebounds-19-from-40-8k-low-three-things-to-know-in-bitcoin-this-week/
-· USDBRL Libra sobe levemente enquanto dólar recua antes do Fed (Investing.com) https://br.investing.com/news/forex-news/libra-sobe-levemente-enquanto-dolar-recua-antes-do-fed-2146670
-· USDBRL Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise (InfoMoney) https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-07122026/
-· (+8 manchetes; lista completa em eventos/noticias.json)
+· (+22 manchetes; lista completa em eventos/noticias.json)
