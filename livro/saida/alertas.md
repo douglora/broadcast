@@ -1,23 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook
-Investing.com · 07/12 09h17 · fonte única · licença: manchete
-Link: https://www.investing.com/news/analyst-ratings/cocacola-stock-price-target-raised-to-108-by-morgan-stanley-on-growth-outlook-93CH-5070694
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: KO
-Como falar: 'saiu no Investing.com: Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 07/12 09h17
-ids: E05-KO-3071048800-2026-12-07
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MINERIO · Weekly Recap: Iron ore output outlook and 2032 EBITDA target
-TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:1f6d38806b450:0-weekly-recap-iron-ore-output-outlook-and-2032-ebitda-target/
-Por que importa: evento operacional afeta producao e custo no trimestre corrente
-Ativos: MINERIO
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Iron ore output outlook and 2032 EBITDA target; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 07/12 08h00
-ids: E05-MINERIO-bd21a23e30-2026-12-07
-
 (pendente de slot anterior) [ATENÇÃO] E05 · ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
 UOL Economia · 07/12 10h21 · fonte única · licença: manchete
 Link: https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/07/cade-aprova-aquisicao-da-startup-de-ia-neospace-pelo-itau-unibanco.htm
@@ -43,42 +25,68 @@ Como falar: 'saiu no Yahoo Finance: Lumentum and Marvell Defend Deal, Point to $
 Fonte: Yahoo Finance 07/12 10h12
 ids: E05-MRVL-e040877d32-2026-12-07
 
-[ATENÇÃO] E05 · MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
+(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
 TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:6b61c26d851df:0-weekly-recap-marvell-s-115b-deal-and-lumentum-s-growth-5b-design-win/
 Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
 Ativos: MRVL · LITE
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 08h00
-Push: [ATENÇÃO] MRVL · Weekly Recap · detalhe na sessão
 ids: E05-MRVL-a7e3e18be8-2026-12-07
 
+[ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra
+Money Times · 07/12 12h48 · fonte única · licença: integral
+Do texto:
+  – XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra A XP Investimentos reduziu o preço-alvo da Petrobras (PETR4) de R$ 63 para R$ 55, mas manteve a recomendação de compra.
+  – O novo alvo, para o fim de 2027, implica potencial de alta de 32% em relação aos níveis atuais, segundo relatório divulgado no domingo (6).
+  – O alvo anterior valia para o fim de 2026.
+  – O corte reflete o plano de negócios 2027-2031, divulgado pela estatal em 23 de novembro, que prevê investimentos maiores do que o mercado esperava.
+  – Por que a XP cortou o preço-alvo da Petrobras O principal ponto de atenção é o capex (recursos para investimentos) em caixa de US$ 24 bilhões por ano em 2027 e 2028, bem acima dos cerca de US$ 17 bilhões do plano anteri…
+  – Segundo a própria Petrobras, isso deixaria um rendimento de fluxo de caixa livre para o acionista (FCFE yield) de cerca de 7% em 2027, o que torna a companhia menos atrativa para os minoritários.
+Link: https://www.moneytimes.com.br/xp-corta-preco-alvo-da-petrobras-petr4-mas-diverge-do-mercado-e-mantem-compra-mazv/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: PETR4
+Como falar: 'saiu no Money Times: XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra; confirmar o número no texto antes de repassar'
+Fonte: Money Times 07/12 12h48
+Push: intradia: 2 alertas de atenção — E05 PETR4, E05 BTC · detalhe na sessão
+ids: E05-PETR4-1605cbed06-2026-12-07
+
+[ATENÇÃO] E05 · BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
+TradingView (Reuters) · 07/12 10h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/cryptobriefing:8536e3cba094b:0-standard-chartered-cuts-bitcoin-price-target-to-60-000-for-2026/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): Standard Chartered cuts Bitcoin price target to $60,000 for 2026; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 07/12 10h00
+ids: E05-BTC-ec1cc5ccc9-2026-12-07
+
 Info (só linha no Fechamento):
-· E05 LITE · Why is Lumentum stock sliding today?
-· E05 MRVL · Marvell: You Might Not Find A Better Chance To Double Down Now (Rating Upgrade) (NASDAQ:MRVL)
-· E05 NVDA · Trump’s fee, Nvidia’s China strategy: inside Jensen Huang’s closed-door grilling
-· E05 PETR4 · Petrobras informa que plataforma P-80 já está no campo de Búzios
-· E05 TESOURO · Tesouro Direto suspende negociações com taxas em alta à espera do novo ajuste fiscal
-· E05 ETH · Bitmine Purchases More Ethereum Despite Volatility
-· E05 MU · A 65-Year-Old Who Bought 1,000 Micron Shares at $237 a Year Ago Just Saw Bernstein’s Downgrade Knock It Lower. Here’s What’s Left of His $490,000 Gain
-· E05 BTC · Strategy Buys Bitcoin As Unrealized Losses Hit $24 Billion
-· E05 TSLA · Tesla, SpaceX call off merger over disagreements on valuation
-· E05 BTC · Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist
-· E05 VALE3 · VALE3 detalha resultados de 2025 e metas de crescimento até 2040
-· E05 BABA · INVESTOR NOTICE: RGRD Law Announces that Alibaba Group
-· E05 USDBRL · Tempo real: Ibovespa sobe e volta aos 171 mil pontos com Salto na Fazenda; dólar cai e volta ao nível de R$ 5,60
+· E05 NVDA · Morning Call Sheet: Nvidia scrutiny, AI security risks and Fed rate outlook
+· E05 NVDA · Nvidia’s stock drops as 10-Q delay raises fresh questions for investors
+· E05 MU · Micron Technology sheds 8% as chip stocks decline (MU:NASDAQ)
+· E05 AVGO · Broadcom Q4 Preview: I'm Still Waiting For The Next Wave Of Upward Revisions (NASDAQ:AVGO)
+· E05 USDBRL · XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB
+· E05 BTC · Bitcoin's security is becoming a market risk, Deutsche Bank warns
+· E05 TSLA · No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA)
+· E05 TSLA · Tesla’s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President — Sees High Odds Of Deal Being Revisited In Six Months
+· E05 BABA · BABA UPCOMING DEADLINE: Levi & Korsinsky Alerts ALIBABA
+· E05 KO · Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?
+· E05 JPM · Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats
+· E05 TSLA · VIEW Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 PETR4 — PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e manté
+· pendente  E05 BTC — BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
 · pendente  E05 MRVL — MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
-· pendente  E05 ITUB4 — ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
-· pendente  E05 MRVL — MRVL · Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies a
+· expirado  E05 ITUB4 — ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
+· expirado  E05 MRVL — MRVL · Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies a
 · expirado  E05 KO — KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth out
 · expirado  E05 MINERIO — MINERIO · Weekly Recap: Iron ore output outlook and 2032 EBITDA target
 · expirado  T13 VIX — VIX cruzou 20: 21,7 (+17% no dia)
 · expirado  E05 ALUP4 — ALUP4 · Alupar investirá R$ 650 milhões em projeto de armazenamento de energia n
 · expirado  E05 NVDA — NVDA · Nvidia stock warning: Citi cuts price target 20% on governance worries an
 · expirado  E05 PETR4 — PETR4 · Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando v
-· linha     F01 USDBRL — Real sobe: USD/BRL 5,6419 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 46.956 (-21% em 7 dias) (parcial, intradia)
-· (+59 notícias só manchete, em noticias.md)
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,6422 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 47.818 (-20% em 7 dias) (parcial, intradia)
+· (+71 notícias só manchete, em noticias.md)

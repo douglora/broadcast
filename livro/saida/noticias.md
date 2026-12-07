@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 12h05
+NOTÍCIAS E FATOS · 07/12 13h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 460 veículo fora da lista, 39 sem ativo, 16 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 461 veículo fora da lista, 41 sem ativo, 10 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,32 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (10)
+
+[ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra
+Money Times · 07/12 12h48 · fonte única · licença: integral
+Do texto:
+  – XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra A XP Investimentos reduziu o preço-alvo da Petrobras (PETR4) de R$ 63 para R$ 55, mas manteve a recomendação de compra.
+  – O novo alvo, para o fim de 2027, implica potencial de alta de 32% em relação aos níveis atuais, segundo relatório divulgado no domingo (6).
+  – O alvo anterior valia para o fim de 2026.
+  – O corte reflete o plano de negócios 2027-2031, divulgado pela estatal em 23 de novembro, que prevê investimentos maiores do que o mercado esperava.
+  – Por que a XP cortou o preço-alvo da Petrobras O principal ponto de atenção é o capex (recursos para investimentos) em caixa de US$ 24 bilhões por ano em 2027 e 2028, bem acima dos cerca de US$ 17 bilhões do plano anteri…
+  – Segundo a própria Petrobras, isso deixaria um rendimento de fluxo de caixa livre para o acionista (FCFE yield) de cerca de 7% em 2027, o que torna a companhia menos atrativa para os minoritários.
+Link: https://www.moneytimes.com.br/xp-corta-preco-alvo-da-petrobras-petr4-mas-diverge-do-mercado-e-mantem-compra-mazv/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: PETR4
+Como falar: 'saiu no Money Times: XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e mantém compra; confirmar o número no texto antes de repassar'
+Fonte: Money Times 07/12 12h48
+id: E05-PETR4-1605cbed06-2026-12-07 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
+TradingView (Reuters) · 07/12 10h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/cryptobriefing:8536e3cba094b:0-standard-chartered-cuts-bitcoin-price-target-to-60-000-for-2026/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): Standard Chartered cuts Bitcoin price target to $60,000 for 2026; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 07/12 10h00
+id: E05-BTC-ec1cc5ccc9-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
 TradingView (Reuters) · 07/12 08h00 · fonte única · licença: manchete
@@ -41,7 +66,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: ITUB4
 Como falar: 'saiu no UOL Economia: Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco; confirmar o número no texto antes de repassar'
 Fonte: UOL Economia 07/12 10h21
-id: E05-ITUB4-30992e6ecb-2026-12-07 · status: pendente
+id: E05-ITUB4-30992e6ecb-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand
 Yahoo Finance · 07/12 10h12 · fonte única · licença: resumo
@@ -57,7 +82,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: MRVL · LITE
 Como falar: 'saiu no Yahoo Finance: Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies and AI Demand; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 07/12 10h12
-id: E05-MRVL-e040877d32-2026-12-07 · status: pendente
+id: E05-MRVL-e040877d32-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook
 Investing.com · 07/12 09h17 · fonte única · licença: manchete
@@ -114,8 +139,20 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (56)
+## OUTRAS NOTÍCIAS (só manchete) (68)
 
+· NVDA Morning Call Sheet: Nvidia scrutiny, AI security risks and Fed rate outlook (CNBC) https://www.cnbc.com/video/2026/12/07/morning-call-sheet-nvidia-scrutiny-ai-security-risks-and-fed-rate-outlook.html
+· NVDA Nvidia’s stock drops as 10-Q delay raises fresh questions for investors (MarketWatch) https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36
+· MU Micron Technology sheds 8% as chip stocks decline (MU:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4679985-micron-technology-sheds-8-percent-as-chip-stocks-decline
+· AVGO Broadcom Q4 Preview: I'm Still Waiting For The Next Wave Of Upward Revisions (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975442-broadcom-q4-preview-im-still-waiting-for-the-next-wave-of-upward-revisions
+· USDBRL XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB (InfoMoney) https://www.infomoney.com.br/economia/xp-cortes-na-selic-a-partir-de-junho-de-2027/
+· BTC Bitcoin's security is becoming a market risk, Deutsche Bank warns (Yahoo Finance) https://uk.finance.yahoo.com/news/bitcoins-security-becoming-market-risk-153000314.html
+· TSLA No Deal: What’s Next For Tesla After Dropping The SpaceX Merger (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4975438-no-deal-whats-next-for-tesla-after-dropping-the-spacex-merger
+· TSLA Tesla’s Valuation May Have Derailed SpaceX Merger Talks, Says Ex-Tesla President — Sees High Odds Of Deal Being Revisited In Six Months (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:92a439128094b:0-tesla-s-valuation-may-have-derailed-spacex-merger-talks-says-ex-tesla-president-sees-high-odds-of-deal-being-revisited-in-six-months/
+· BABA BABA UPCOMING DEADLINE: Levi & Korsinsky Alerts ALIBABA (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/07/3416526/3080/en/baba-upcoming-deadline-levi-korsinsky-alerts-alibaba-group-holding-limited-stockholders-of-securities-class-action-contact-the-firm.html
+· KO Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-36-making-one-150502318.html
+· JPM Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats (Yahoo Finance) https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5
+· TSLA VIEW Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented (Reuters) https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5
 · LITE Why is Lumentum stock sliding today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5071325
 · MRVL Marvell: You Might Not Find A Better Chance To Double Down Now (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4975417-marvell-you-might-not-find-a-better-chance-to-double-down-now-rating-upgrade
 · NVDA Trump’s fee, Nvidia’s China strategy: inside Jensen Huang’s closed-door grilling (South China Morning Post) https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling?pgtype=live
@@ -164,11 +201,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · BTC BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:d5dfaba22094b:0-btc-price-rebounds-19-from-40-8k-low-three-things-to-know-in-bitcoin-this-week/
 · USDBRL Libra sobe levemente enquanto dólar recua antes do Fed (Investing.com) https://br.investing.com/news/forex-news/libra-sobe-levemente-enquanto-dolar-recua-antes-do-fed-2146670
 · USDBRL Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise (InfoMoney) https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-07122026/
-· ETH Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:ace868a23094b:0-ethereum-price-rebounds-after-1-9-million-eth-change-hands-on-binance/
-· UST Treasury yields hold steady ahead of Fed decision and $119 billion in auctions (CNBC) https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html
-· UST Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed (The Wall Street Journal) https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21
-· VALE3 Mineração brasileira perdeu oportunidade histórica, diz ex-Vale (Brazil Journal) https://braziljournal.com/play/mineracao-brasileira-perdeu-oportunidade-historica-diz-ex-vale
-· JPM OMV stock rating upgraded by JPMorgan on refining strength, gas growth (Investing.com) https://www.investing.com/news/analyst-ratings/omv-stock-rating-upgraded-by-jpmorgan-on-refining-strength-gas-growth-93CH-5070246
-· USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (7) (Money Times) https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkdYYWladm84OURxcGhIMlo2VFBRVHNDZHF6M28wQzc1RDVMMkZhaDBadFd5S3JONkhUYnIydHhudGQ2OHpuVkdCRHBRSWRaSjhUWkJleWxFaDhUeDJzcl9CV2NyM09FbnFrTFdGZkFKYnluaHNhajJoX3hELU0weXV3VEFpRkhBamhJUjhHRENFV2V2YTdKbjQ5YloyRE9tT3d1d3p1QTE?oc=5
-· NVDA FOMC Meeting Wednesday, November CPI Release Thursday, Corporate Earnings For This Week, And Nvidia (Seeking Alpha) https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFZxZzVQNWZBSkJlUTd6aWRwYlhkNU1PS2RITzhEVTMzeDJiejg3MHdObGRpY0RNUFQwb1VDUGRPY09FTGQ1eW9DVkc2b3B3M0YyZG9hdzIxb1N6NDZCOTVKbWU1TXA2d3V1V0xZWDZQeUxhV1VQY1M1ZEM0ZG1DZGdrdDM3cHBDYUg3NUJWdnpQNmV3ZDRNdUhhdWlQY1R5U3p2SVZ2MlpkZVhjdlcyMXl5dVA5eHRpWHBBdklvX2F4eEk0VEpYeQ?oc=5
-· NVDA Stocks ease as caution prevails before Nvidia earnings, Fed meeting (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXdzN0NtVkt2U29TNWYyZ2R1RjRFb1JTeGlxemNDNWNMejJEN1pGU2cxeFdMWGpfSEtiVkdGd0FFM283dnlxcnVGUDN0T2N2X01RanBHSXVCZnVlOEVKWTFLQVg3TWkwLWM1WkNzbGVBSjNJRmRfNk84Q3FNejdIM3FUbko1MFVZRzlfdEhPeXZQX052VEhTOGFtT2NHWlozeGhGUm43aC04VWxsS01IYVNlVzRsMm9sWlZNVmxaRXh3c2VXTlZRNVNjQ1FQUVZXOUE?oc=5
+· (+8 manchetes; lista completa em eventos/noticias.json)
