@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 21h31
+NOTÍCIAS E FATOS · 07/12 23h53
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 401 veículo fora da lista, 26 sem ativo, 17 teto); 3 falhas · cvm ok 3 novos de 11 (6 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 491 veículo fora da lista, 32 sem ativo, 3 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -72,7 +72,16 @@ Fonte: SEC EDGAR 2026-12-07
 id: E04-JPM-26000424-2026-12-07 · status: pendente · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (16)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
+TradingView (Reuters) · 07/12 19h29 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/cryptobriefing:cb808c3cd094b:0-top-investors-sell-bitcoin-as-etfs-face-4-7b-outflows/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): Top investors sell Bitcoin as ETFs face $4.7B outflows; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 07/12 19h29
+id: E05-BTC-4e20cf52a7-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
 Money Times · 07/12 18h33 · + Seu Dinheiro · licença: manchete
@@ -249,8 +258,22 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (146)
+## OUTRAS NOTÍCIAS (só manchete) (160)
 
+· NVDA Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports (Reuters) https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/
+· BTC Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow (CNBC) https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html
+· NVDA Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-5-000-investment-nvidia-012002461.html
+· NVDA Takeaways from Nvidia lawyer's testimony on China chip sales (Reuters) https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/
+· NVDA Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bad-news-nvidia-neoclouds-now-233525609.html
+· TSLA No Deal: Tesla's Safety Net Is Gone, SpaceX Is Next (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4975590-no-deal-tesla-safety-net-is-gone-spacex-is-next
+· NVDA Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-223213290.html
+· TSLA Tesla And SpaceX: Breakup Kills The Bull Thesis (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4975570-tesla-and-spacex-breakup-kills-the-bull-thesis
+· UST U.S. Treasuries End Little Changed as $58 Billion 3-Year Auction Draws Firm Demand (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:3b2d369ec094b:0-u-s-treasuries-end-little-changed-as-58-billion-3-year-auction-draws-firm-demand/
+· BTC Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy (Yahoo Finance) https://uk.finance.yahoo.com/news/bitcoin-bust-sideshow-wall-street-201852161.html
+· BTC BTC news: Quantum-safe bitcoin payments now cost about $1, down from as much as $200 (CoinDesk) https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200
+· CVX Chevron Corporation (CVX) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/CVX/
+· TSLA Elon Musk’s dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks (Fortune) https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/
+· BAC Wells Fargo: Bank of America Faces a Governance Challenge (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUVVTMVpRUXBNYkpqVmhOblZBYlJtX29FcHJmR2tzZkdYaUVKeUFwdkMzSkFnWlhZVlp3dXFkZzRXSkFNYzFpZ1Mya2pxVXFvYjdjeVozMF95WDVoN2xjdkFRdGx4b0NxR1lmREdPYzRLa1pRNEZDX0g2MDBxa3NjS1RmSEhZLXMwRXBNeVNVdVItNTlhRUxPSy1YU0tkdzhIcm90NVhPRGZLNFhNQk5RUndoOHpTOXZScnZv?oc=5
 · USDBRL Ibovespa fecha em queda e dólar quase zera perdas ante real de olho em pacote fiscal (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTE5lZng1V1QyWExXNllrUVBYd2N4Q3dLcUNnT2xjaDNKUHVRaldxaFA4bmdIeDNxZGlzbmN0WUk4RDBwQUNiUWpoT1pnOFpGSTJUM0JPWTJBeFJsSW5MdGt1ZThOYmFhNlhEZzJvbmFkUHVnVzAwOHBB?oc=5
 · TSLA Tesla under pressure to find new growth driver as SpaceX merger talks hit wall (CNBC) https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5
 · NVDA Nvidia lawyer says Megaspeed raised no 'red flags' during customer review (Reuters) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5
@@ -297,18 +320,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · BTC Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-fall-high-30-174900782.html
 · INTC Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:aeca57cad094b:0
 · BTC The plummeting price of bitcoin has put Trump Media in a difficult spot (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/plummeting-price-bitcoin-put-trump-170003646.html
-· BTC Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-bounces-crypto-market-fear-164602039.html
-· INTC Elon Musk quietly lines up Intel as Tesla's chip backup plan (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/elon-musk-quietly-lines-intel-163300323.html
-· INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://sg.finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
-· BTC Coinbase Soars 7%, Circle Up 5% as Bitcoin Rebounds: Musk Sees “Plenty of Time for Bitcoin” (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVlZNm1vZ3dwN1owZklVMjEtaFNKRGdrU3p2Yi1MZTE4OTZUcG5BN3l6eWVMTmF1S0tBWDE5UlN1Y0djMUtLa2tUcnFoczBrQWE1QWNCR2hPT0RfR0U0NmFlUU9qTm5PNVItRnpUWVlYVi1fOENQaW1ta3huMXQtOXI5bHZtbl84d0JhaDJtN25ITHVo?oc=5
-· BTC Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity (Fortune) https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/
-· BAC Bank of America: An Undervalued Bet On Lower Long-Term Rates (NYSE:BAC) (Seeking Alpha) https://seekingalpha.com/article/4975494-bank-of-america-an-undervalued-bet-on-lower-long-term-rates
-· PETR4 Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao
-· BTC Trump Media faces margin call as Bitcoin price plummets (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:1e190ae2b094b:0-trump-media-faces-margin-call-as-bitcoin-price-plummets/
-· BRENT OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/opec-s-crude-production-slipped-on-saudi-setback-survey-shows
-· JPM Microsoft's Bill Gates shares AI warning as Jamie Dimon concerned over cyber threats (Fortune) https://fortune.com/2026/12/07/jamie-dimon-bill-gates-ai-cyber-security-concerns/
-· VALE3 Conselheiro da Vale renuncia ao cargo (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/07/conselheiro-da-vale-renuncia-ao-cargo.ghtml
-· INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
-· NVDA Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal (Yahoo Finance) https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html
-· BTC Bitcoin whales and sharks shed 220K BTC as price slides 38% (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:54f0a6239094b:0-bitcoin-whales-and-sharks-shed-220k-btc-as-price-slides-38/
-· (+86 manchetes; lista completa em eventos/noticias.json)
+· (+100 manchetes; lista completa em eventos/noticias.json)
