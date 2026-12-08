@@ -1,6 +1,27 @@
-NOTÍCIAS E FATOS · 08/12 17h05
+NOTÍCIAS E FATOS · 08/12 19h25
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 430 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 485 veículo fora da lista, 25 sem ativo, 14 teto) · cvm ok 2 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[INFO] E03 · CURY3 · Aviso aos Acionistas: Outros avisos
+CVM · entregue 08/12/2026 18:10 · Outros avisos
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598173
+Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
+Ativos: CURY3
+Como falar: 'a Cury Construtora e Incorporadora publicou aviso aos acionistas sobre Outros avisos'
+Fonte: CVM 08/12
+id: E03-CURY3-1598173-2026-12-08 · status: linha
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 08/12/2026 18:04 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598164
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 08/12
+id: E03-AXIA3-1598164-2026-12-08 · status: linha
+
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -19,7 +40,23 @@ Fonte: SEC EDGAR 2026-12-08
 id: E04-NOK-26135481-2026-12-08 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · NVDA · ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD
+Yahoo Finance · 08/12 16h04 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Jim Cramer tells investors to dump NVIDIA amid filing delays and call AMD a buy, after AMD surged 96% this year while NVIDIA fell 30%.
+  – - AMD's Data Center revenue nearly doubled, and its CFO projects 2027 growth above 80%, while Oracle runs workloads on AMD systems and Broadcom lags.
+  – - AMD trades at 164 times earnings versus NVIDIA's 26, so a 65-year-old holder faces concentration risk and might trim gains rather than swap.
+  – Advanced Micro Devices (NASDAQ:AMD) stock is at $420.27 in afternoon trading, down 2%.
+  – Even after that dip, AMD has gained 96% year to date (YTD).
+  – Consider a 65-year-old who put $100,000 into AMD when it finished trading on December 31, 2025 at $214.16.
+Link: https://finance.yahoo.com/markets/stocks/articles/buy-says-jim-cramer-amd-190447685.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA · AMD
+Como falar: 'saiu no Yahoo Finance: ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Her…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 08/12 16h04
+id: E05-NVDA-e2dda4ba69-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
 Seeking Alpha · 08/12 15h45 · fonte única · licença: manchete
@@ -28,7 +65,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BRENT
 Como falar: 'saiu no Seeking Alpha: Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM); confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 08/12 15h45
-id: E05-BRENT-bb7e7894f7-2026-12-08 · status: pendente
+id: E05-BRENT-bb7e7894f7-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive
 Seeking Alpha · 08/12 13h40 · fonte única · licença: manchete
@@ -147,8 +184,22 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (136)
+## OUTRAS NOTÍCIAS (só manchete) (150)
 
+· USDBRL Ibovespa tem 6ª queda seguida com risco fiscal; dólar sobe e BB dispara (Investing.com) https://br.investing.com/news/stock-market-news/ibovespa-tem-6a-queda-seguida-com-risco-fiscal-dolar-sobe-e-bb-dispara-2148819
+· BTC Crypto Faces Off With AI, Bitcoin’s Dramatic Drop (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-crypto-12-7-2026-video?srnd=phx-technology
+· TSLA Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders. (Yahoo Finance) https://finance.yahoo.com/technology/articles/tesla-selling-29-990-robotaxi-215001156.html
+· NVDA Nvidia's credit rating could be next casualty of Jensen Huang scandal (CNBC) https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
+· INTC Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply (Yahoo Finance) https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html
+· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook By Investing.com (Investing.com) https://za.investing.com/news/stock-market-news/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-4617430
+· USDBRL Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/
+· USDBRL Mercado reage mal a pacote de Lula: Bolsa cai e dólar vai a R$ 5,72 (Poder360) https://www.poder360.com.br/poder-economia/mercado-reage-mal-a-pacote-de-lula-bolsa-cai-e-dolar-vai-a-r-572/
+· NVDA US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China (Reuters) https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/
+· JPM JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries. (Barron's) https://www.barrons.com/articles/jpmorgan-stock-data-leak-claims-jamie-dimon-4fb0c1ed
+· COHR How Investors Are Reacting To Coherent (COHR) AI Optics Growth Outlook (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-reacting-coherent-cohr-ai-200952824.html
+· JPM Rocket Companies Stock Climbs as JPMorgan Upgrades It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:460fc1a46094b:0-rocket-companies-stock-climbs-as-jpmorgan-upgrades-it/
+· NVDA Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/smuggling-nvidia-chips-megaspeed-puts-195852510.html
+· BAC Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2MxTTRvWnVELWpMMFpZV1pBWURiSFBQTXV6RmJuTnZVaVVQaTF4QmE4MDdGb1N3eEpkYTVjRjNvR0o4VjA3RDZUQmN6QURnZ2YycU1zbms4Y19YendDRW8tRjJWTjNFcWtKcTNLYndQSEYzVmFtd1IyYkp4andnSk1mS2ZuT3pBeWJGbUVkdE1ZY19ZWk9xcEc1NXBwM3M?oc=5
 · DI PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic (Money Times) https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/
 · BBAS3 'O Banco do Brasil (BBSA3) sai bem forte': o possível impacto da volta de Rossano Maranhão ao comando (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/o-banco-do-brasil-bbsa3-sai-bem-forte-o-possivel-impacto-da-volta-de-rossano-maranhao-ao-comando-rnda/
 · UST Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut
@@ -195,18 +246,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · TSLA Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead (Barron's) https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d
 · BTC Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-dumps-crypto-says-153006982.html
 · SBSP3 ‘É uma condição estética’, diz diretor da Sabesp ao admitir desconforto de consumidores com água (Estadao) https://www.estadao.com.br/eldorado/e-uma-condicao-estetica-diz-diretor-da-sabesp-ao-admitir-desconforto-de-consumidores-com-agua-ofe/
-· JPM JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:f9b6198d5094b:0-jpmorgan-explores-ai-shopping-can-it-fuel-growth-in-card-revenues/
-· NVDA NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:0887beb14094b:0-nvidia-vs-amd-which-ai-chip-stock-looks-better-heading-into-2027/
-· USDBRL Dólar sobe a até R$ 5,80, e Bolsa cai após frustração com pacote fiscal (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-com-frustracao-com-pacote-fiscal-e-avanco-da-moeda-no-exterior.shtml
-· BTC Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks
-· USDBRL Dólar opera em alta e bate R$ 5,79, com foco em pacote fiscal e à espera da Superquarta; Ibovespa cai (g1) https://news.google.com/rss/articles/CBMieEFVX3lxTE81MWRsR0kweDAyY3FOT2N3V2FaWmJKNEVrQUIxbmxSNHRhV0MwRVB3RE5rNkRrdkNySUVkLVJtX01VQkI1ZDJYaGVYVnBWSWJ6MHYxRlVKMVVTbDYwamxINkhTQXc4Yk81V2VYVVhNRWM2N3FIaDYtedIBhwFBVV95cUxPczVPNFowMEQzYzJoalpTaWM2NFJqXzYtaEVCaDh4SkhiV1Jvc09MVEY5dEFlRW5uaGlvcm5UMm81akt6RXhuZlI1ZXZ5cV9LX3U0QllUUnRZNWF0cG5UaGR2Yk10dkdyNi1RUnNJeUtpT2xaS3RQTE1mWTVCRy1Gc0FISXFHd3c?oc=5
-· GOOGL West Monroe Deepens Collaboration with Google Cloud to Advance Energy and Utilities Transformation (PR Newswire) https://www.prnewswire.com/news-releases/west-monroe-deepens-collaboration-with-google-cloud-to-advance-energy-and-utilities-transformation-302960065.html
-· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://www.investing.com/news/analyst-ratings/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-5074016
-· AMZN Amazon and Microsoft face a major new challenge to their lucrative cloud businesses (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8b0ec58b5094b:0-amazon-and-microsoft-face-a-major-new-challenge-to-their-lucrative-cloud-businesses/
-· AVGO AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/avgo-set-report-q4-earnings-142100497.html
-· NVDA NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-vs-amd-ai-chip-135400810.html
-· TSM Apple Is TSMC Arizona’s “First and Largest Customer,” Says Tim Cook. That Locks In Apple’s Chip Supply (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/apple-tsmc-arizona-first-largest-135034410.html
-· INTC Is Most-Watched Stock Intel Corporation (INTC) Worth Betting on Now? (Yahoo Finance) https://sg.finance.yahoo.com/news/most-watched-stock-intel-corporation-130004703.html
-· USDBRL Dólar sobe mais de 1% com reação ao pacote fiscal do governo; Ibovespa cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026/
-· UST Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path
-· (+76 manchetes; lista completa em eventos/noticias.json)
+· (+90 manchetes; lista completa em eventos/noticias.json)
