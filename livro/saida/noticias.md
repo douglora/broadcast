@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 08/12 15h05
+NOTÍCIAS E FATOS · 08/12 16h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 474 veículo fora da lista, 16 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 454 veículo fora da lista, 18 sem ativo, 11 teto); 1 falhas · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -19,7 +19,16 @@ Fonte: SEC EDGAR 2026-12-08
 id: E04-NOK-26135481-2026-12-08 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+## NOTÍCIAS COM MATERIALIDADE (10)
+
+[ATENÇÃO] E05 · BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
+Seeking Alpha · 08/12 15h45 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4975940-outlook-2027-crude-oil-price-collapse
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BRENT
+Como falar: 'saiu no Seeking Alpha: Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 08/12 15h45
+id: E05-BRENT-bb7e7894f7-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive
 Seeking Alpha · 08/12 13h40 · fonte única · licença: manchete
@@ -53,7 +62,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: BBDC4
 Como falar: 'saiu no Money Times: XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo; confirmar o número no texto antes de repassar'
 Fonte: Money Times 08/12 13h26
-id: E05-BBDC4-17ad0f75fe-2026-12-08 · status: pendente · íntegra disponível
+id: E05-BBDC4-17ad0f75fe-2026-12-08 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · COHR · Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR)
 Seeking Alpha · 08/12 12h27 · fonte única · licença: manchete
@@ -138,8 +147,22 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (110)
+## OUTRAS NOTÍCIAS (só manchete) (124)
 
+· ITUB4 Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml
+· GOOGL Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html
+· NVDA The question Nvidia was built not to ask (Fortune) https://fortune.com/2026/12/08/nvidia-chip-smuggling-china-export-controls-know-your-customer/
+· BTC Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses (Yahoo Finance) https://sg.finance.yahoo.com/news/bitcoins-price-is-trailing-rivals-as-the-crypto-industry-races-to-bolster-its-defenses-181932020.html
+· BABA Alibaba Stocks Rise 1.48% After Launching HappyWan 45-Second AI Video Model (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:33a2904da094b:0-alibaba-stocks-rise-1-48-after-launching-happywan-45-second-ai-video-model/
+· KO Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/warren-buffett-bought-coca-cola-181717758.html
+· GOOGL Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/google-cloud-doubled-stock-fell-181343218.html
+· BBAS3 Banco do Brasil diz que CEO participará de Investor Day do banco em NY de forma online (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_S0N47700N:0/
+· UST US TREASURY 10-YEAR NOTE AUCTION HIGH YIELD 4.977%; 2.64 BID-COVER RATIO IS UPPER RANGE (TradingView (Reuters)) https://www.tradingview.com/news/macenews:b710e72ca094b:0-us-treasury-10-year-note-auction-high-yield-4-977-2-64-bid-cover-ratio-is-upper-range/
+· AMD Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/meta-wants-10-amd-alone-174536060.html
+· AMD AMD's AI Ambitions And Operating Leverage Make The Case For Buying (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4975911-amd-ai-ambitions-and-operating-leverage-make-the-case-for-buying
+· NVDA Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-supposed-submit-10-q-174154098.html
+· BTC Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale” (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-falls-4-bitcoin-slides-174026015.html
+· BTC Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHh6SHlOcVlSdE5SeGt0RVhwX1BFbmsxd1k1REtpVUF0Q2JfN3M0Q1pxSFFCRXRUdGdlVDhkOWlyTnE5T2JxMVFMRGluLVRKM3kxcTRQbEJVcFN3WE5EQU9Yck4zRHFZYnplZTFwR1BXZ1VUSVNNN1BKMVBYQWRrN09VaXVGektZQWZTUzZYRl93bVIwUVZQdktkZGxPMlA0?oc=5
 · BBAS3 Banco do Brasil (BBAS3) leva Tarciana ao Investor Day em meio a rumores de troca no comando (Suno Noticias) https://www.suno.com.br/noticias/banco-do-brasil-bbas3-investor-day/
 · TSLA 'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' (Fortune) https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/
 · JPM JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-explores-direct-171213462.html
@@ -186,18 +209,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · BBAS3 Lula deve escolher Rossano Maranhão para presidir o Banco do Brasil diante de queda nos resultados financeiros (UOL Economia) https://www.redetv.uol.com.br/lula-deve-escolher-rossano-maranhao-para-presidir-o-banco-do-brasil-diante-de-queda-nos-resultados-financeiros/
 · BTC Bitcoin Is Now In The Longest Bear Market In Its History (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-now-longest-bear-market-140500650.html
 · VALE3 VALE3: Vale apresenta estratégia de dois motores de crescimento (Suno Noticias) https://www.suno.com.br/noticias/vale3-dois-motores-crescimento-cobre-minerio-ferro/
-· AMZN InfluxData Announces General Availability of InfluxDB 3 Cloud on Microsoft Azure and AWS (Yahoo Finance) https://uk.finance.yahoo.com/news/influxdata-announces-general-availability-influxdb-140000600.html
-· USDBRL Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta (Exame) https://exame.com/invest/mercados/ibovespa-hoje-08-12-2026/
-· JPM JPMorgan’s Stock Needs Its Returns “to Last for Good.” Here’s What Happens if They Slip Back to 2022’s Level (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWlPOU9yM2lZSzF6dFVpSUgxXzRIUC1kYkNXTkFNMGNSRUN6WEYwVHpXWnBZem41eXZKZXpHZFh0Uzg2UVo3VHRCeEUySVJQRFM4aFI1azEtbWJYYk5Vd1RfX0lMcEpVMUtqTTREbmRzdV80blhnSlpfZFBzeU1Ia2ZfQms2SnRsWVJEd3lXY0lKODE2SGpsY1JmQ1JDMWs?oc=5
-· DI Começa primeira etapa da reunião do Copom, de análise de conjuntura (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/08/comeca-primeira-etapa-da-reuniao-do-copom-de-analise-de-conjuntura.htm
-· ETH Current price of Ethereum for Dec. 8, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-08-2026/
-· BTC Current price of Bitcoin for December 8, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-08-2026/
-· AMD AMD Is Betting on Robots and Self-Driving Cars With Robotec.ai, Its Second “Physical AI” Deal (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amd-betting-robots-self-driving-133721860.html
-· BTC Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:531a83d41094b:0-bitcoin-long-liquidations-on-binance-break-a-5-year-record-by-one-measure/
-· AMZN How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027 (Yahoo Finance) https://sg.finance.yahoo.com/news/hyperlink-infosystem-helps-enterprises-reduce-133000730.html
-· NVDA Corvex Adds New Venture-Backed AI Customer on NVIDIA H200 Capacity, Increasing Revenue on the Same Servers by 76% (TradingView (Reuters)) https://www.tradingview.com/news/prnewswire:c09105bdaaa27:0-corvex-adds-new-venture-backed-ai-customer-on-nvidia-h200-capacity-increasing-revenue-on-the-same-servers-by-76/
-· USDBRL Tesouro sobe com PL do ajuste fiscal e dólar no radar; Prefixado 2032 paga 14,61% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-sobe-com-pl-do-ajuste-fiscal-e-dolar-no-radar-prefixado-2032-paga-1461/
-· BBDC4 Bradesco enfrenta novos obstáculos para se recuperar; XP reduz preço-alvo das ações (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bradesco-enfrenta-novos-obstaculos-para-se-recuperar-e-xp-reduz-preco-alvo-das-acoes/
-· BTC Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/cloudflare-ceo-thinks-something-other-130705107.html
-· NVDA Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video?srnd=phx-technology
-· (+50 manchetes; lista completa em eventos/noticias.json)
+· (+64 manchetes; lista completa em eventos/noticias.json)
