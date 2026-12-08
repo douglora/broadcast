@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 07/12/2026 (segunda)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-08T11:55:30Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-08T22:38:26Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -239,7 +239,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 07/12) foi I
 **Abriram taxa pela indicativa da ANBIMA:** TIMS12 +22,8 pb contra 04/12, para IPCA+ 5,14% (R$ 35,8 mi); COCE18 +20,5 pb contra 04/12, para IPCA+ 9,76% (R$ 13,9 mi); EGIE27 +10,9 pb contra 04/12, para IPCA+ 6,18% (R$ 5,4 mi); CEEBD1 +7,7 pb contra 04/12, para 14,76% pré (R$ 5,0 mi); TPEN11 +6,4 pb contra 04/12, para IPCA+ 7,31% (R$ 7,2 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** CJEN13 -8,9 pb contra 04/12, para IPCA+ 8,66% (R$ 6,9 mi); CERR18 -7,5 pb contra 04/12, para IPCA+ 10,52% (R$ 31,6 mi); UNEG11 -7,2 pb contra 04/12, para IPCA+ 9,80% (R$ 3,6 mi); TIET29 -7 pb contra 04/12, para IPCA+ 7,93% (R$ 4,4 mi); TNHL11 -6,3 pb contra 04/12, para IPCA+ 8,48% (R$ 7,1 mi).
 **Abriram taxa pelos negócios da B3:** SOCS11 +11.091 pb contra 30/10, para IPCA+ 10,91% (R$ 124,3 mi); CRA025008NB +164 pb contra 21/10, para CDI+ 2,75% (R$ 23,6 mi); CRA022006HE +103 pb contra 30/11, para IPCA+ 10,94% (R$ 12,3 mi); WNTY12 +17 pb contra 17/11, para IPCA+ 10,22% (R$ 10,1 mi); CRA0240005O +13 pb contra 30/10, para IPCA+ 10,24% (R$ 4,1 mi).
-**Fecharam taxa pelos negócios da B3:** CRA022002Y2 -68 pb contra 27/10, para IPCA+ 8,73% (R$ 5,4 mi); CRA0240066J -19 pb contra 03/12, para IPCA+ 9,63% (R$ 3,5 mi); 22G0282170 -18 pb contra 04/12, para CDI+ 1,19% (R$ 8,0 mi); CRA020002H1 -14 pb contra 04/12, para IPCA+ 14,82% (R$ 5,1 mi); MEZ511 -14 pb contra 04/12, para IPCA+ 11,84% (R$ 3,1 mi).
+**Fecharam taxa pelos negócios da B3:** CRA022002Y2 -68 pb contra 27/10, para IPCA+ 8,73% (R$ 5,4 mi); CRA0240066J -19 pb contra 03/12, para IPCA+ 9,63% (R$ 3,5 mi); 22G0282170 -18 pb contra 04/12, para CDI+ 1,19% (R$ 8,0 mi); MEZ511 -14 pb contra 04/12, para IPCA+ 11,84% (R$ 3,1 mi); CRA020002H1 -14 pb contra 04/12, para IPCA+ 14,82% (R$ 5,1 mi).
 **Prêmio alto:** 26B5378803 a CDI+ 8,80% (B3 negócios de 07/12), R$ 6,0 mi; CRA020002H1 a IPCA+ 14,82% (B3 negócios de 07/12), +738 pb no vencimento, R$ 5,1 mi; IGSN15 a IPCA+ 13,42% (ANBIMA indicativa de 07/12), +604 pb na duration, R$ 9,2 mi; IRJS15 a IPCA+ 12,81% (ANBIMA indicativa de 07/12), +529 pb na duration, R$ 5,6 mi; CRA026004BL a CDI+ 5,00% (B3 negócios de 07/12), R$ 6,2 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.

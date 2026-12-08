@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T11:51:17Z",
+ "gerado_em": "2026-12-08T22:36:44Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -23,44 +23,6 @@
   "CURY3"
  ],
  "pregoes": {
-  "2026-12-04": {
-   "completo": false,
-   "faltam": [
-    "InstrumentsConsolidated"
-   ],
-   "boletim": "publicado",
-   "sinais": 18,
-   "tabelas": 47,
-   "arquivos": [
-    "DerivativesOpenPosition",
-    "TradeInformationConsolidated",
-    "TradeInformationConsolidatedAfterHours"
-   ],
-   "rf_cadastro": {
-    "papeis_no_dia": 1529,
-    "consultados": 0,
-    "achados": 0,
-    "sem_cadastro": 0,
-    "erros": 0,
-    "ficaram_para_depois": 0,
-    "no_cache": 3996
-   },
-   "anbima": {
-    "situacao": "publicado",
-    "data": "2026-12-04",
-    "papeis": 1260,
-    "publicado_em": "2026-12-04T19:43:27",
-    "comparado_com": "2026-12-03",
-    "tentativas": {
-     "2026-12-04": "publicado",
-     "2026-12-03": "publicado"
-    }
-   },
-   "falhas": {
-    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
-   },
-   "segundos": 116
-  },
   "2026-12-07": {
    "completo": false,
    "faltam": [
@@ -97,10 +59,45 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 136
+   "segundos": 100
+  },
+  "2026-12-08": {
+   "completo": false,
+   "faltam": [
+    "InstrumentsConsolidated",
+    "DerivativesOpenPosition",
+    "BTBLendingOpenPosition",
+    "BTBLoanBalance",
+    "AnalyticalFramework2"
+   ],
+   "boletim": "publicando",
+   "sinais": 5,
+   "tabelas": 47,
+   "arquivos": [
+    "TradeInformationConsolidated",
+    "TradeInformationConsolidatedAfterHours"
+   ],
+   "rf_cadastro": null,
+   "anbima": {
+    "situacao": "anterior",
+    "data": "2026-12-07",
+    "papeis": 1259,
+    "publicado_em": "2026-12-07T19:54:03",
+    "comparado_com": "2026-12-04",
+    "tentativas": {
+     "2026-12-08": "nao publicado",
+     "2026-12-07": "publicado",
+     "2026-12-04": "publicado"
+    }
+   },
+   "falhas": {
+    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
+    "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
+   },
+   "segundos": 61
   }
  },
  "falhas": [],
  "versao": 2,
- "ultimo_pregao": "2026-12-07"
+ "ultimo_pregao": "2026-12-08"
 }

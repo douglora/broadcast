@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-07",
+ "pregao": "2026-12-08",
  "nome": "DailyAverageDerivatives2",
  "titulo": "Derivativos",
  "sla": "6:00:00",
@@ -7,17 +7,17 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Período"}, {"nome": "TotalWithMinis", "titulo": "Total com minis"}, {"nome": "TotalNoMinis", "titulo": "Total sem minis"}, {"nome": "ColOrder", "titulo": "Ordem"}],
  "texto": ["Médias diárias de contratos negociados."],
  "situacao": "republicado",
- "atualizado_em": "2026-12-08T08:42:08.45",
+ "atualizado_em": "2026-12-08T18:50:41.843",
  "truncada": false,
  "linhas": [
-  ["Dia", 46115553, 22107273, 1],
-  ["Mês", 45635736, 23356522.4, 2],
+  ["Dia", null, null, 1],
+  ["Mês", 38029780, 19463768.666666668, 2],
   ["Mês anterior", 58798245.368421055, 34171938.94736842, 3],
   ["Trimestre", 121307148.33333333, 69739061.8095238, 4],
   ["Trimestre anterior", 45510770.24615385, 26562911.353846155, 5],
-  ["Semestre", 50051365.28181818, 29010086.69090909, 6],
+  ["Semestre", 49600452.08108108, 28748734.558558557, 6],
   ["Semestre anterior", 59458480.24590164, 38409709.13934426, 7],
-  ["Ano", 54998210.219827585, 33952991.59913793, 8],
+  ["Ano", 54762166.39914163, 33807270.605150215, 8],
   ["Ano anterior", 49163413.67460317, 31961295.785714287, 9]
  ]
 }

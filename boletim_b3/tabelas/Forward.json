@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-07",
+ "pregao": "2026-12-08",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,15 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "republicado",
- "atualizado_em": "2026-12-08T02:22:03.123",
+ "atualizado_em": "2026-12-08T19:32:46.21",
  "truncada": false,
  "linhas": [
-  ["PETROBRAS   PN  ED  N2", "PN  ED  N2", 16, 42.91, 125500, 5385.205, 2.699678318808133],
-  ["PETROBRAS   PN      N2", "PN      N2", 16, 42.91, 125500, 5385.205, 2.699794471423268],
-  ["PETROBRAS   PN  ED  N2", "PN      N2", 16, 42.91, 125500, 5385.205, 2.699794471423268],
-  ["VALE        ON      NM", "ON      NM", 182, 62, 165900, 10285.8, 3.56873811227306],
-  ["AXIA ENERGIAON      NM", "ON      NM", 60, 48.91, 210000, 10271.1, 4.51739001553552],
-  ["EQUATORIAL  ON  EJ  NM", "ON  EJ  NM", 43, 37.74, 300000, 11322, 6.453414307907885],
-  ["MRV         ON      NM", "ON      NM", 182, 6.19, 1740300, 10772.457, 37.43625640017363]
+  ["VALE        ON      NM", "ON      NM", 64, 59.86, 43000, 2573.98, 1.147009240093041],
+  ["VALE        ON      NM", "ON      NM", 20, 58.98, 43000, 2536.14, 1.1470092400930414],
+  ["XPETFUSTECH CI", "CI", 360, 32.56, 90278, 2939.45168, 2.408132562258595],
+  ["ITAUUNIBANCOPN  EJ  N1", "PN  EJ  N1", 64, 39.91, 640000, 25542.399999999998, 17.071765433942936],
+  ["ASSAI       ON      NM", "ON      NM", 90, 10.42, 770000, 8023.4, 20.539467787712596]
  ]
 }
