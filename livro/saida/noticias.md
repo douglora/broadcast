@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 08/12 16h05
+NOTÍCIAS E FATOS · 08/12 17h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 454 veículo fora da lista, 18 sem ativo, 11 teto); 1 falhas · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 430 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -37,7 +37,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MU
 Como falar: 'saiu no Seeking Alpha: Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive; confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 08/12 13h40
-id: E05-MU-92efa1acea-2026-12-08 · status: pendente
+id: E05-MU-92efa1acea-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · BRENT · Brent Breaks Below $90 as the 2027 Demand Outlook Darkens
 OilPrice.com · 08/12 13h30 · fonte única · licença: manchete
@@ -46,7 +46,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BRENT
 Como falar: 'saiu no OilPrice.com: Brent Breaks Below $90 as the 2027 Demand Outlook Darkens; confirmar o número no texto antes de repassar'
 Fonte: OilPrice.com 08/12 13h30
-id: E05-BRENT-c032bee4f7-2026-12-08 · status: pendente
+id: E05-BRENT-c032bee4f7-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo
 Money Times · 08/12 13h26 · fonte única · licença: integral
@@ -147,8 +147,20 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (124)
+## OUTRAS NOTÍCIAS (só manchete) (136)
 
+· DI PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic (Money Times) https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/
+· BBAS3 'O Banco do Brasil (BBSA3) sai bem forte': o possível impacto da volta de Rossano Maranhão ao comando (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/o-banco-do-brasil-bbsa3-sai-bem-forte-o-possivel-impacto-da-volta-de-rossano-maranhao-ao-comando-rnda/
+· UST Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut
+· AVGO Broadcom, Adobe, Chewy, and more set to report earnings Wednesday (Investing.com) https://www.investing.com/news/stock-market-news/broadcom-adobe-chewy-and-more-set-to-report-earnings-wednesday-93CH-5074432
+· MINERIO Iron ore price slides as China stimulus hopes vanish, supply pressure persists (Mining.com) https://www.mining.com/web/iron-ore-price-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/
+· INTC Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:af994776b094b:0-intel-stocks-fall-4-90-in-chip-rout-with-no-company-news-behind-it/
+· KO Multiple Straight Quarters of Share Gains. Is Coca-Cola (KO) the Ultimate 2027 Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/multiple-straight-quarters-share-gains-181226457.html
+· TSLA TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’ (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:28b96c81c094b:0-tsla-stock-loses-168b-after-spacex-merger-talks-collapse-but-fund-manager-still-won-t-buy-i-can-t-make-the-math-work/
+· JPM JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents (Yahoo Finance) https://au.finance.yahoo.com/news/jpmorgan-chase-jpm-explores-direct-171213462.html
+· AVGO Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975874-broadcom-stock-may-surge-following-quarterly-results-this-week
+· NVDA 114% Upside for NVIDIA? Bank of America Thinks So, and Here’s How (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/114-upside-nvidia-bank-america-150302696.html
+· USDBRL Dólar modera alta a R$ 5,74 e Bolsa cai com pacote fiscal e superquarta (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/08/dolar-abertura-8-de-dezembro-2026.ghtm
 · ITUB4 Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml
 · GOOGL Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html
 · NVDA The question Nvidia was built not to ask (Fortune) https://fortune.com/2026/12/08/nvidia-chip-smuggling-china-export-controls-know-your-customer/
@@ -197,16 +209,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · INTC Is Most-Watched Stock Intel Corporation (INTC) Worth Betting on Now? (Yahoo Finance) https://sg.finance.yahoo.com/news/most-watched-stock-intel-corporation-130004703.html
 · USDBRL Dólar sobe mais de 1% com reação ao pacote fiscal do governo; Ibovespa cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026/
 · UST Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path
-· BTC Bitcoin price: whales shed $10 billion in BTC, is a crash below $40,000 next? (TradingView (Reuters)) https://www.tradingview.com/news/invezz:be84522b9094b:0-bitcoin-price-whales-shed-10-billion-in-btc-is-a-crash-below-40-000-next/
-· AVGO Broadcom's AI boom faces next big test with Q4 earnings (AVGO:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680387-broadcoms-ai-boom-faces-next-big-test-with-q4-earnings
-· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://in.investing.com/news/stock-market-news/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-5746533
-· BBAS3 BBAS3: ação do BB sobe forte com nome de Rossano Maranhão no radar para CEO (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/
-· BBAS3 Ação do Banco do Brasil sobe com chance de Lula indicar Rossano Maranhão como CEO (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47J0QN:0/
-· USDBRL Pacote fiscal frustra: Ibovespa cai mais de 1%, dólar e juros sobem (Investing.com) https://br.investing.com/news/stock-market-news/pacote-fiscal-frustra-ibovespa-cai-mais-de-1-dolar-e-juros-sobem-2148316
-· DI Ibovespa cai mais de 1% com repercussão do pacote fiscal e aguarda decisão do Copom (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/08/ibovespa-cai-mais-de-1-com-repercussao-do-pacote-fiscal-e-aguarda-decisao-do-copom.htm
-· AMD Cathie Wood Makes Surprising Move on SpaceX, AMD Stocks (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e51004fbf094b:0-cathie-wood-makes-surprising-move-on-spacex-amd-stocks/
-· MU Why Stifel, Bernstein both slashed their Micron price targets (Yahoo Finance) https://uk.finance.yahoo.com/video/why-stifel-bernstein-both-slashed-their-micron-price-targets-140632104.html
-· BBAS3 Lula deve escolher Rossano Maranhão para presidir o Banco do Brasil diante de queda nos resultados financeiros (UOL Economia) https://www.redetv.uol.com.br/lula-deve-escolher-rossano-maranhao-para-presidir-o-banco-do-brasil-diante-de-queda-nos-resultados-financeiros/
-· BTC Bitcoin Is Now In The Longest Bear Market In Its History (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-now-longest-bear-market-140500650.html
-· VALE3 VALE3: Vale apresenta estratégia de dois motores de crescimento (Suno Noticias) https://www.suno.com.br/noticias/vale3-dois-motores-crescimento-cobre-minerio-ferro/
-· (+64 manchetes; lista completa em eventos/noticias.json)
+· (+76 manchetes; lista completa em eventos/noticias.json)

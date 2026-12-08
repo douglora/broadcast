@@ -1,21 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo
-Money Times · 08/12 13h26 · fonte única · licença: integral
-Do texto:
-  – XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo A XP Investimentos reduziu o preço-alvo das ações do Bradesco (BBDC4) de R$ 21 para R$ 16, com horizonte no fim de 2027, e mantev…
-  – O novo alvo implica potencial de alta de cerca de 15% em relação aos R$ 13,90 usados no relatório, divulgado nesta terça-feira (8).
-  – A XP manteve praticamente inalterada a estimativa de lucro para 2026, mas cortou em 9% a projeção para 2027, principalmente por causa de custos maiores com calotes e de uma receita menor com juros.
-  – Com isso, a corretora espera que o lucro cresça apenas cerca de 1% no ano que vem, e que o retorno sobre o patrimônio (ROE) caia de 15,4% em 2026 para 14,4% em 2027.
-  – Ainda assim, a corretora projeta que o custo do risco, que mede o quanto o banco reserva para cobrir calotes em proporção à carteira de crédito, vai seguir subindo até o segundo trimestre de 2027, antes de se estabiliza…
-  – A estimativa para o indicador passou de 3,6% da carteira em 2026 para 3,9% em 2027.
-Link: https://www.moneytimes.com.br/xp-corta-preco-alvo-do-bradesco-bbdc4-e-diz-que-caminho-da-recuperacao-ficou-mais-longo-mazv/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: BBDC4
-Como falar: 'saiu no Money Times: XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo; confirmar o número no texto antes de repassar'
-Fonte: Money Times 08/12 13h26
-ids: E05-BBDC4-17ad0f75fe-2026-12-08
-
 (pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive
 Seeking Alpha · 08/12 13h40 · fonte única · licença: manchete
 Link: https://seekingalpha.com/article/4975768-micron-q1-preview-expecting-continuing-earnings-momentum-as-outlook-remains-positive
@@ -34,38 +18,35 @@ Como falar: 'saiu no OilPrice.com: Brent Breaks Below $90 as the 2027 Demand Out
 Fonte: OilPrice.com 08/12 13h30
 ids: E05-BRENT-c032bee4f7-2026-12-08
 
-[ATENÇÃO] E05 · BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
+(pendente de slot anterior) [ATENÇÃO] E05 · BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
 Seeking Alpha · 08/12 15h45 · fonte única · licença: manchete
 Link: https://seekingalpha.com/article/4975940-outlook-2027-crude-oil-price-collapse
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: BRENT
 Como falar: 'saiu no Seeking Alpha: Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM); confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 08/12 15h45
-Push: [ATENÇÃO] BRENT · Outlook 2027 · detalhe na sessão
 ids: E05-BRENT-bb7e7894f7-2026-12-08
 
 Info (só linha no Fechamento):
-· E05 ITUB4 · Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG
-· E05 GOOGL · Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge
-· E05 NVDA · The question Nvidia was built not to ask
-· E05 BTC · Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses
-· E05 BABA · Alibaba Stocks Rise 1.48% After Launching HappyWan 45-Second AI Video Model
-· E05 KO · Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today
-· E05 GOOGL · Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?
-· E05 BBAS3 · Banco do Brasil diz que CEO participará de Investor Day do banco em NY de forma online
-· E05 UST · US TREASURY 10-YEAR NOTE AUCTION HIGH YIELD 4.977%; 2.64 BID-COVER RATIO IS UPPER RANGE
-· E05 AMD · Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock
-· E05 AMD · AMD's AI Ambitions And Operating Leverage Make The Case For Buying (NASDAQ:AMD)
-· E05 NVDA · Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline.
-· E05 BTC · Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale”
-· E05 BTC · Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles
+· E05 DI · PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic
+· E05 BBAS3 · 'O Banco do Brasil (BBSA3) sai bem forte': o possível impacto da volta de Rossano Maranhão ao comando
+· E05 UST · Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut
+· E05 AVGO · Broadcom, Adobe, Chewy, and more set to report earnings Wednesday
+· E05 MINERIO · Iron ore price slides as China stimulus hopes vanish, supply pressure persists
+· E05 INTC · Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It
+· E05 KO · Multiple Straight Quarters of Share Gains. Is Coca-Cola (KO) the Ultimate 2027 Hold?
+· E05 TSLA · TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’
+· E05 JPM · JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents
+· E05 AVGO · Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO)
+· E05 NVDA · 114% Upside for NVIDIA? Bank of America Thinks So, and Here’s How
+· E05 USDBRL · Dólar modera alta a R$ 5,74 e Bolsa cai com pacote fiscal e superquarta
 
 
 Alertas do dia (todos, com status):
-· expirado  F01 USDBRL — Real cai: USD/BRL 5,7219 (cruzou R$ 5,70) (parcial, intradia)
+· expirado  F01 USDBRL — Real cai: USD/BRL 5,7237 (cruzou R$ 5,70) (parcial, intradia)
 · pendente  E05 BRENT — BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
-· pendente  E05 MU — MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remain
-· pendente  E05 BRENT — BRENT · Brent Breaks Below $90 as the 2027 Demand Outlook Darkens
+· expirado  E05 MU — MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remain
+· expirado  E05 BRENT — BRENT · Brent Breaks Below $90 as the 2027 Demand Outlook Darkens
 · expirado  E05 BBDC4 — BBDC4 · XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação
 · expirado  E05 COHR — COHR · Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR)
 · expirado  E05 BAC — BAC · Bank of America or First American Financial: The One Dividend Stock I’d Ho
@@ -76,6 +57,6 @@ Alertas do dia (todos, com status):
 · expirado  E05 JPM — JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the St
 · linha     F06 ETH — ETH cai a US$ 1.408 (-15% em 7 dias) (parcial, intradia)
 · linha     F06 BTC — BTC cai a US$ 47.321 (-21% em 7 dias) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 47.576 (-20% em 7 dias) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 47.735 (-20% em 7 dias) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,6% na semana: 4.502 CNY/t (08/12)
-· (+126 notícias só manchete, em noticias.md)
+· (+138 notícias só manchete, em noticias.md)
