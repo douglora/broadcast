@@ -1,8 +1,43 @@
-NOTÍCIAS E FATOS · 08/12 14h05
+NOTÍCIAS E FATOS · 08/12 15h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 496 veículo fora da lista, 17 sem ativo, 3 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 474 veículo fora da lista, 16 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 1 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+
+[INFO] E04 · NOK · 6-K: 6-K
+SEC EDGAR · aceito 08/12 14h26 · FORM 6-K
+Do documento:
+  – 6-K  1  tm2631494d1_6k.htm  FORM 6-K  UNITED STATES  SECURITIES AND EXCHANGE COMMISSION  Washington, D.C.
+  – The transfer is based on the resolution of the Board of Directors to issue shares held by the company to settle its commitments to participants of the incentive plans as announced on 2 October 2025.
+  – The number of own shares held by Nokia Corporation following the transfer is 77 718 746.
+  – Date: December 8, 2026   Nokia Corporation   By:   /s/ Johanna Mandelin   Name:   Johanna Mandelin   Title:   Global Head of Corporate Legal
+Link: https://www.sec.gov/Archives/edgar/data/924613/000110465926135481/tm2631494d1_6k.htm
+Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
+Ativos: NOK
+Como falar: 'a NOK protocolou 6-K na SEC (6-K)'
+Fonte: SEC EDGAR 2026-12-08
+id: E04-NOK-26135481-2026-12-08 · status: linha · íntegra disponível
+
+
+## NOTÍCIAS COM MATERIALIDADE (9)
+
+[ATENÇÃO] E05 · MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive
+Seeking Alpha · 08/12 13h40 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4975768-micron-q1-preview-expecting-continuing-earnings-momentum-as-outlook-remains-positive
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no Seeking Alpha: Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive; confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 08/12 13h40
+id: E05-MU-92efa1acea-2026-12-08 · status: pendente
+
+[ATENÇÃO] E05 · BRENT · Brent Breaks Below $90 as the 2027 Demand Outlook Darkens
+OilPrice.com · 08/12 13h30 · fonte única · licença: manchete
+Link: https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BRENT
+Como falar: 'saiu no OilPrice.com: Brent Breaks Below $90 as the 2027 Demand Outlook Darkens; confirmar o número no texto antes de repassar'
+Fonte: OilPrice.com 08/12 13h30
+id: E05-BRENT-c032bee4f7-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · BBDC4 · XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo
 Money Times · 08/12 13h26 · fonte única · licença: integral
@@ -27,7 +62,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: COHR
 Como falar: 'saiu no Seeking Alpha: Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR); confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 08/12 12h27
-id: E05-COHR-ec55481e0a-2026-12-08 · status: pendente
+id: E05-COHR-ec55481e0a-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · BAC · Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next 20 Years
 Yahoo Finance · 07/12 12h22 · fonte única · licença: resumo
@@ -103,8 +138,20 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (98)
+## OUTRAS NOTÍCIAS (só manchete) (110)
 
+· BBAS3 Banco do Brasil (BBAS3) leva Tarciana ao Investor Day em meio a rumores de troca no comando (Suno Noticias) https://www.suno.com.br/noticias/banco-do-brasil-bbas3-investor-day/
+· TSLA 'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' (Fortune) https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/
+· JPM JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-explores-direct-171213462.html
+· PETR4 Petrobras tem aval da ANP para retomar produção da P-77 em Búzios Por Reuters (Investing.com) https://br.investing.com/news/stock-market-news/petrobras-tem-aval-da-anp-para-retomar-producaoda-p77-em-buzios-2148533
+· NVDA US charges three men with diverting Nvidia GPUs to sell to Megaspeed (TechCrunch) https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+· TSM $1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/1-000-taiwan-semiconductor-10-161617962.html
+· BBAS3 Rossano Maranhão deve ser presidente do Banco do Brasil: saiba quem é o executivo (O Globo) https://oglobo.globo.com/economia/noticia/2026/12/08/rossano-maranhao-deve-ser-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml
+· TSLA Tesla-SpaceX Merger Off: Which Stock Has the Edge for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:96749b275094b:0-tesla-spacex-merger-off-which-stock-has-the-edge-for-2027/
+· NVDA NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? (Yahoo Finance) https://sg.finance.yahoo.com/news/nvidia-vs-amd-ai-chip-135400810.html
+· TSLA Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse (Reuters) https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/
+· BTC Prediction: Bitcoin Will Be Worth $2 Trillion by 2030 (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzU0Wi13WGE3b281enU4NWhmWTEzNUNBcFQ1RS14bVNGb3dTWTNGOUJEU2F5QmVxS2p4VGY2aU50SWRQQk44WTNfbnRGQ0NzdW51QkFyckFlQnFzSFdBWVZRMzM2T25Fb1N1MU0tTXBiNGVkem5jbmpSbTRsQktRYWxITDJnZ21NUGs0YlRkZ3ZwZVNCVTdwMWZQZTUycGc4dWc?oc=5
+· BTC Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision (CoinDesk) https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5
 · UST FOMC to Announce Rate Decision Tomorrow as Markets Price in About 25-Basis-Point Hike (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:0fa6a006f094b:0-fomc-to-announce-rate-decision-tomorrow-as-markets-price-in-about-25-basis-point-hike/
 · USDBRL Boletim UOL em 8: dólar sobe, Bolsa cai e a crise entre Flávio e Nikolas (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/08/boletim-uol-em-8-dolar-a-r-580-e-racha-entre-flavio-e-nikolas.ghtm
 · PLTR How Much Could You Make if Palantir Reached a $1 Trillion Market Cap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/much-could-palantir-reached-1-160317638.html
@@ -153,16 +200,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · BBDC4 Bradesco enfrenta novos obstáculos para se recuperar; XP reduz preço-alvo das ações (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bradesco-enfrenta-novos-obstaculos-para-se-recuperar-e-xp-reduz-preco-alvo-das-acoes/
 · BTC Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/cloudflare-ceo-thinks-something-other-130705107.html
 · NVDA Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video?srnd=phx-technology
-· AMZN Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says (MarketWatch) https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff
-· DI Reunião do Copom: entenda como funciona e confira o calendário de 2027 (Suno Noticias) https://www.suno.com.br/noticias/banco-central-copom-calendario-selic-1122027/
-· NVDA U.S. Tightens Nvidia Chip Export Compliance as Suppliers Prioritize U.S. Data Centers (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzl4NlFtTDNtM2FhcGM2N05RaTFaU2wzQkRTcHdJNkR3dC1FTzY2MU1Wd3lva0ZfQ2dReEdEbU1RVUVKRXJsdEFpVnhvWXAtaUFlSTZnSldlVkNKTjJaRW1MUV9BMG11QmVDRzVqaWFqX0Zwck5wUXFKX0RUX2RKb1RVTE5pQ0RvUXJ4Y1NrblVJNHlFMHdCZ2U5b1BfdFdaTHA3b01mQTZoNWtHLWlzMUdjUU9HSk5oRV8xMEN5cG5BaF9pUVFIczN0eUFBcTNVYVNybVlFX0c2MWJHeXpV?oc=5
-· VALE3 Na Vale, carbono já entra na conta antes de a mina existir (UOL Economia) https://capitalreset.uol.com.br/conteudo-patrocinado/na-vale-carbono-ja-entra-na-conta-antes-de-a-mina-existir/
-· BTC Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger
-· BBAS3 Rossano Maranhão, ex-presidente do Banco do Brasil, deve voltar ao comando do banco (Estadao) https://www.estadao.com.br/economia/rossano-maranhao-presidencia-banco-do-brasil-lula/
-· USDBRL Dólar sobe a R$ 5,74 com exterior e frustração com pacote fiscal (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/08/dolar-sobe-a-r-574-com-exterior-e-frustracao-com-pacote-fiscal.ghtml
-· NVDA Henrietta Treyz on Nvidia's congressional scrutiny and chip export controls (CNBC) https://www.cnbc.com/video/2026/12/08/henrietta-treyz-on-nvidias-congressional-scrutiny-and-chip-export-controls.html
-· MRVL Marvell: The Premium Is Gone (Rating Upgrade) (MRVL) (Seeking Alpha) https://seekingalpha.com/article/4975752-marvell-the-premium-is-gone-rating-upgrade
-· AMZN Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:18d2704e2094b:0-amazon-microsoft-must-loosen-cloud-exit-terms-in-europe/
-· NVDA Nvidia chip sellers prioritize U.S. data centers as export checks tighten: report (NVDA:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680278-nvidia-chip-sellers-prioritize-u-s-data-centers-as-export-checks-tighten-report
-· TSLA Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook (CNBC) https://www.cnbc.com/video/2026/12/08/morning-call-sheet-ai-spending-tesla-spacex-merger-fallout-and-fed-outlook.html
-· (+38 manchetes; lista completa em eventos/noticias.json)
+· (+50 manchetes; lista completa em eventos/noticias.json)
