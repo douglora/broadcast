@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 07/12 23h53
+NOTÍCIAS E FATOS · 08/12 04h03
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 491 veículo fora da lista, 32 sem ativo, 3 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 488 veículo fora da lista, 28 sem ativo, 4 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -14,7 +14,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: DIRR3
 Como falar: 'a Direcional Engenharia publicou fato relevante sobre A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU CONSTRUTORA…'
 Fonte: CVM 07/12
-id: E03-DIRR3-1597707-2026-12-07 · status: pendente · íntegra disponível
+id: E03-DIRR3-1597707-2026-12-07 · status: expirado · íntegra disponível
 
 [INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 07/12/2026 19:59 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -69,10 +69,26 @@ Por que importa: troca de diretor ou conselheiro reabre a discussao de estrategi
 Ativos: JPM
 Como falar: 'a JPM protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou conselheiro)'
 Fonte: SEC EDGAR 2026-12-07
-id: E04-JPM-26000424-2026-12-07 · status: pendente · íntegra disponível
+id: E04-JPM-26000424-2026-12-07 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## NOTÍCIAS COM MATERIALIDADE (18)
+
+[ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
+Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – JPMorgan Chase (NYSE:JPM) raised its dividend for the fourth quarter to $1.65 per share, a 10% increase over the previous quarter.
+  – It marks the 16th straight year that the U.S.'s largest bank has increased its dividend.
+  – The dividend pays a yield of 2.06%, which is twice as high as the S&P 500 average.
+  – It also has a low payout ratio of 27%, which suggests that JPMorgan Chase has plenty of excess earnings to maintain its dividend.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
+Link: https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-raised-dividend-10-154302047.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below I…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 12h43
+id: E05-JPM-a012a2cf20-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
 TradingView (Reuters) · 07/12 19h29 · fonte única · licença: manchete
@@ -90,7 +106,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4 · BAC
 Como falar: 'saiu no Money Times: Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%; confirmar o número no texto antes de repassar'
 Fonte: Money Times 07/12 18h33
-id: E05-PETR4-92c4e58c19-2026-12-07 · status: pendente
+id: E05-PETR4-92c4e58c19-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · GOOGL · Brave Sues Google Over Alleged Antitrust Violations
 Yahoo Finance · 07/12 17h19 · fonte única · licença: manchete
@@ -99,7 +115,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: GOOGL
 Como falar: 'saiu no Yahoo Finance: Brave Sues Google Over Alleged Antitrust Violations; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 07/12 17h19
-id: E05-GOOGL-ebc2a67b9e-2026-12-07 · status: pendente
+id: E05-GOOGL-ebc2a67b9e-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook
 TradingView (Reuters) · 07/12 16h03 · fonte única · licença: manchete
@@ -258,8 +274,21 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (160)
+## OUTRAS NOTÍCIAS (só manchete) (173)
 
+· BAC Bank of America: Why I'd Buy The 6.4% Preferreds (NYSE:BAC.PR.L) (Seeking Alpha) https://seekingalpha.com/article/4975659-bank-of-america-why-id-buy-the-6-4-percent-preferreds
+· PLTR Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html
+· BTC Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch (CNBC) https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html
+· COHR Coherent: The Healthier Way To Own Optics (NYSE:COHR) (Seeking Alpha) https://seekingalpha.com/article/4975655-coherent-the-healthier-way-to-own-optics
+· MINERIO Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/iron-ore-drops-to-late-november-low-as-china-stimulus-hopes-fade
+· BTC Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:432680aaa094b:0-bitcoin-price-three-red-flags-behind-bitfinex-s-36-000-bear-case/
+· MINERIO China November iron ore imports post annual declines for a third month (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05U:0-china-november-iron-ore-imports-post-annual-declines-for-a-third-month/
+· NVDA Why NVIDIA Fell Even As Profit Rose (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-nvidia-fell-even-profit-031900215.html
+· COHR Coherent (COHR) CFO Sherri Luther Takes Over Chief Accounting Duties (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-cfo-sherri-luther-031921871.html
+· USDBRL Salto anima, pacote fiscal desanima: Ibovespa perde 3,4 mil pontos no fechamento e dólar cai (Seu Dinheiro) https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-7-12-26-lils/
+· TSLA Is Tesla Giving Up on EVs? Longtime Investor Ross Gerber Blasts Musk for Killing 3 Models (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-giving-evs-longtime-investor-223005807.html
+· NOK Nokia Oyj (NOK) stock price, news, quote and history (Yahoo Finance) https://au.finance.yahoo.com/quote/NOK/
+· BABA Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History (Yahoo Finance) https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bG9Bc2YyUFhXM1VzUi1NZE5CUkZDMUVncmktUFBZYUZVNV9VNU1QbzVsell6N3dJLWRVSW9YTE9PaWlEalNmeHEyWDBnVnhJVjBvRklB?oc=5
 · NVDA Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports (Reuters) https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/
 · BTC Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow (CNBC) https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html
 · NVDA Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-5-000-investment-nvidia-012002461.html
@@ -307,17 +336,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · USDBRL Ibovespa sobe com pacote de Lula, mas cai no detalhamento; dólar também recua (Exame) https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/
 · UST Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares
 · CVX Chevron Corp (CHV.SG) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/CHV.SG/
-· KO The Coca-Cola Company (KO) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/KO/
-· MMM 3M Company Stock: Is MMM Outperforming the Industrial Sector? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3m-company-stock-mmm-outperforming-125733668.html
-· ALUP4 Engie, Alupar e CPFL podem ter retornos de até 22% com leilões de baterias (InfoMoney) https://www.infomoney.com.br/mercados/engie-alupar-e-cpfl-podem-ter-retornos-de-ate-22-com-leiloes-de-baterias/
-· VALE3 Vale (VALE3) perde conselheiro independente e deixa vaga em aberto; veja quem saiu (Suno Noticias) https://www.suno.com.br/noticias/vale-vale3-franklin-lee-feder-renuncia-conselho/
-· NVDA Nvidia GPU Rental Rates Drop Up to 40% as Export Controls Disrupt Some China-Linked Capacity (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-gpu-rental-rates-drop-183024294.html
-· KO Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-procter-gamble-colgate-182302726.html
-· MU Micron has become a battleground stock. Here's what's dividing bulls and bears (CNBC) https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html
-· NVDA Nvidia Made 'Secret Agreement' With China To Acquire Israeli Firm: CBS (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-made-secret-agreement-china-180441081.html
-· BBAS3 Banco do Brasil (BBAS3) se torna aposta controversa entre os bancões para 2027 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-se-torna-aposta-controversa-entre-os-bancoes-para-2027/
-· NVDA AMD is under scrutiny over China, but analysts say it’s not another Nvidia (CNBC) https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
-· BTC Could Bitcoin Fall to the High $30,000s? ChatGPT Responds to Benjamin Cowen (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-fall-high-30-174900782.html
-· INTC Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:aeca57cad094b:0
-· BTC The plummeting price of bitcoin has put Trump Media in a difficult spot (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/plummeting-price-bitcoin-put-trump-170003646.html
-· (+100 manchetes; lista completa em eventos/noticias.json)
+· (+113 manchetes; lista completa em eventos/noticias.json)

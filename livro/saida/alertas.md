@@ -1,18 +1,4 @@
-ALERTAS · eventos
-
-(pendente de slot anterior) [CRÍTICO] T08 · 4 ativos: QANT, TSLA, ITUB4, ITSA4
-· QANT entrou em queda de -30% do pico: -31% do pico de 52s (US$ 7,30 em 01/06) a US$ 5,03
-  1m -2,9% · 6m -24% · 12m -
-· TSLA entrou em bear técnico: -25% do pico de 52s (US$ 489,88 em 16/12) a US$ 368,12
-  1m +2,8% · 6m -10% · 12m -19%
-· ITUB4 entrou em bear técnico: -21% do pico de 52s (R$ 50,47 em 09/10) a R$ 39,82
-  1m -1,7% · 6m +4,6% · 12m +7,5%
-· ITSA4 entrou em bear técnico: -21% do pico de 52s (R$ 16,54 em 06/10) a R$ 13,12
-  1m +1,5% · 6m +7,1% · 12m +19%
-Por que importa: -30% do pico é o limiar que a indústria chama de queda de -30% do pico; recuperar o pico exige +45%
-Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
-Fonte: Yahoo Finance fech. 07/12
-ids: T08-QANT--30-2026-12-07, T08-TSLA--20-2026-12-07, T08-ITUB4--20-2026-12-07, T08-ITSA4--20-2026-12-07
+ALERTAS · Fechamento 18h
 
 (pendente de slot anterior) [ATENÇÃO] E03 · DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU CONSTRUTORA S.A. ("Pacaembu e, em conjunto com Direcional, “Companhias”),em cumprimento ao d…
 CVM · entregue 07/12/2026 18:16
@@ -60,31 +46,47 @@ Como falar: 'saiu no Yahoo Finance: Brave Sues Google Over Alleged Antitrust Vio
 Fonte: Yahoo Finance 07/12 17h19
 ids: E05-GOOGL-ebc2a67b9e-2026-12-07
 
-[ATENÇÃO] E05 · BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
 TradingView (Reuters) · 07/12 19h29 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/cryptobriefing:cb808c3cd094b:0-top-investors-sell-bitcoin-as-etfs-face-4-7b-outflows/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): Top investors sell Bitcoin as ETFs face $4.7B outflows; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 19h29
-Push: [ATENÇÃO] BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows · detalhe na sessão
 ids: E05-BTC-4e20cf52a7-2026-12-07
 
+[ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
+Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – JPMorgan Chase (NYSE:JPM) raised its dividend for the fourth quarter to $1.65 per share, a 10% increase over the previous quarter.
+  – It marks the 16th straight year that the U.S.'s largest bank has increased its dividend.
+  – The dividend pays a yield of 2.06%, which is twice as high as the S&P 500 average.
+  – It also has a low payout ratio of 27%, which suggests that JPMorgan Chase has plenty of excess earnings to maintain its dividend.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
+Link: https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-raised-dividend-10-154302047.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below I…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 12h43
+Push: [ATENÇÃO] JPM · JPMorgan Chase Raised Its Dividend 10% in September. S · detalhe na sessão
+ids: E05-JPM-a012a2cf20-2026-12-07
+
 Info (só linha no Fechamento):
-· E05 NVDA · Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports
-· E05 BTC · Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow
-· E05 NVDA · Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst
-· E05 NVDA · Takeaways from Nvidia lawyer's testimony on China chip sales
-· E05 NVDA · Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030
-· E05 TSLA · No Deal: Tesla's Safety Net Is Gone, SpaceX Is Next (NASDAQ:TSLA)
-· E05 NVDA · Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street
-· E05 TSLA · Tesla And SpaceX: Breakup Kills The Bull Thesis (NASDAQ:TSLA)
-· E05 UST · U.S. Treasuries End Little Changed as $58 Billion 3-Year Auction Draws Firm Demand
-· E05 BTC · Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy
-· E05 BTC · BTC news: Quantum-safe bitcoin payments now cost about $1, down from as much as $200
-· E05 CVX · Chevron Corporation (CVX) Stock Price, News, Quote & History
-· E05 TSLA · Elon Musk’s dream to consolidate his business empire hit a wall as Tesla and SpaceX abandon $3.5 trillion merger talks
-· E05 BAC · Wells Fargo: Bank of America Faces a Governance Challenge
+· F05 Celulose (proxy SHFE, fibra longa) -4,6% na semana: 4.502 CNY/t (08/12)
+· E05 BAC · Bank of America: Why I'd Buy The 6.4% Preferreds (NYSE:BAC.PR.L)
+· E05 PLTR · Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role
+· E05 BTC · Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch
+· E05 COHR · Coherent: The Healthier Way To Own Optics (NYSE:COHR)
+· E05 MINERIO · Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade
+· E05 BTC · Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case
+· E05 MINERIO · China November iron ore imports post annual declines for a third month
+· E05 NVDA · Why NVIDIA Fell Even As Profit Rose
+· E05 COHR · Coherent (COHR) CFO Sherri Luther Takes Over Chief Accounting Duties
+· E05 USDBRL · Salto anima, pacote fiscal desanima: Ibovespa perde 3,4 mil pontos no fechamento e dólar cai
+· E05 TSLA · Is Tesla Giving Up on EVs? Longtime Investor Ross Gerber Blasts Musk for Killing 3 Models
+· E05 NOK · Nokia Oyj (NOK) stock price, news, quote and history
+· E05 BABA · Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History
 · C03 Prefixado em nível: Pre 2029 cruzou 14,00% (agora 13,89%) · Pre 2032 cruzou 14,50% (agora 14,40%)
 · T01 VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 180,70 vs MM200 US$ 185,40 (-2,5%)
 · T01 SPY fechou abaixo da média de 200 dias pela 2ª sessão: US$ 721,19 vs MM200 US$ 732,61 (-1,6%)
@@ -101,11 +103,12 @@ Alertas do dia (todos, com status):
 · expirado  T08 TSLA — TSLA entrou em bear técnico: -25% do pico de 52s (US$ 489,88 em 16/12) a US$ 368
 · expirado  T08 ITUB4 — ITUB4 entrou em bear técnico: -21% do pico de 52s (R$ 50,47 em 09/10) a R$ 39,82
 · expirado  T08 ITSA4 — ITSA4 entrou em bear técnico: -21% do pico de 52s (R$ 16,54 em 06/10) a R$ 13,12
+· pendente  E05 JPM — JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the St
 · pendente  E05 BTC — BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
-· pendente  E03 DIRR3 — DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU
-· pendente  E04 JPM — JPM · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
-· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
-· pendente  E05 GOOGL — GOOGL · Brave Sues Google Over Alleged Antitrust Violations
+· expirado  E03 DIRR3 — DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU
+· expirado  E04 JPM — JPM · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
+· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
+· expirado  E05 GOOGL — GOOGL · Brave Sues Google Over Alleged Antitrust Violations
 · linha     C03 TESOURO — Prefixado em nível: Pre 2029 cruzou 14,00% (agora 13,89%) · Pre 2032 cruzou 14,5
 · linha     T01 VWRA — VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) fechou abaixo da média
 · linha     T01 SPY — SPY fechou abaixo da média de 200 dias pela 2ª sessão: US$ 721,19 vs MM200 US$ 7
@@ -130,6 +133,7 @@ Alertas do dia (todos, com status):
 · expirado  E05 ALUP4 — ALUP4 · Alupar investirá R$ 650 milhões em projeto de armazenamento de energia n
 · expirado  E05 NVDA — NVDA · Nvidia stock warning: Citi cuts price target 20% on governance worries an
 · expirado  E05 PETR4 — PETR4 · Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando v
+· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,6% na semana: 4.502 CNY/t (08/12)
 · linha     C06 TESOURO — Inflação implícita: implícita 2029 +225 bps acima do Focus · implícita 2032 +238
 · linha     T01 TSLA — TSLA fechou abaixo da média de 200 dias pela 1ª sessão: US$ 368,12 vs MM200 US$ 
 · linha     T02 IGV — IGV perdeu a MM100 pela 2ª sessão: US$ 98,81, ainda acima da MM200 (tendência lo
@@ -142,5 +146,5 @@ Alertas do dia (todos, com status):
 · linha     T12 CURY3 — CURY3: 6 quedas seguidas (-14% acumulado) a R$ 25,49
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,3% na semana: 4.540 CNY/t (07/12)
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,6743 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 47.659 (-20% em 7 dias)
-· (+166 notícias só manchete, em noticias.md)
+· linha     F06 BTC — BTC sobe a US$ 47.403 (-20% em 7 dias)
+· (+179 notícias só manchete, em noticias.md)
