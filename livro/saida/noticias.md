@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 08/12 19h25
+NOTÍCIAS E FATOS · 08/12 19h52
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 485 veículo fora da lista, 25 sem ativo, 14 teto) · cvm ok 2 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 4 novas (18 consultas; descartadas: 487 veículo fora da lista, 24 sem ativo, 0 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -184,8 +184,12 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (150)
+## OUTRAS NOTÍCIAS (só manchete) (154)
 
+· AVGO Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html
+· USDBRL Dólar sobe para R$5,7245 em meio a críticas do mercado ao pacote fiscal Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-053-a-r57245-na-venda-2148675
+· PLTR What's Going On With Palantir Stock Tuesday (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:b3e498e32094b:0-what-s-going-on-with-palantir-stock-tuesday/
+· NVDA Chinese CEO charged with conspiracy to divert Nvidia tech to China (CNBC) https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
 · USDBRL Ibovespa tem 6ª queda seguida com risco fiscal; dólar sobe e BB dispara (Investing.com) https://br.investing.com/news/stock-market-news/ibovespa-tem-6a-queda-seguida-com-risco-fiscal-dolar-sobe-e-bb-dispara-2148819
 · BTC Crypto Faces Off With AI, Bitcoin’s Dramatic Drop (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-crypto-12-7-2026-video?srnd=phx-technology
 · TSLA Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders. (Yahoo Finance) https://finance.yahoo.com/technology/articles/tesla-selling-29-990-robotaxi-215001156.html
@@ -242,8 +246,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · USDBRL Boletim UOL em 8: dólar sobe, Bolsa cai e a crise entre Flávio e Nikolas (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/08/boletim-uol-em-8-dolar-a-r-580-e-racha-entre-flavio-e-nikolas.ghtm
 · PLTR How Much Could You Make if Palantir Reached a $1 Trillion Market Cap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/much-could-palantir-reached-1-160317638.html
 · BTC UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ubs-taps-galaxy-digital-help-155800170.html
-· BTC Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/graham-stephan-bought-bitcoin-200-154506287.html
-· TSLA Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead (Barron's) https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d
-· BTC Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-dumps-crypto-says-153006982.html
-· SBSP3 ‘É uma condição estética’, diz diretor da Sabesp ao admitir desconforto de consumidores com água (Estadao) https://www.estadao.com.br/eldorado/e-uma-condicao-estetica-diz-diretor-da-sabesp-ao-admitir-desconforto-de-consumidores-com-agua-ofe/
-· (+90 manchetes; lista completa em eventos/noticias.json)
+· (+94 manchetes; lista completa em eventos/noticias.json)
