@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T20:57:02Z",
+ "gerado_em": "2026-12-08T03:01:15Z",
  "fonte": "https://www.kinea.com.br (PDF da Carta do Gestor, texto extraido com pypdf)",
  "desde": "2025-07",
  "cartas": [
@@ -710,7 +710,7 @@
   }
  ],
  "metodos": {
-  "wp-json": 1398,
+  "wp-json": 1598,
   "categoria": 0,
   "padrao": 36,
   "informadas": 0
