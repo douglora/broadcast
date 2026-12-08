@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 04/12/2026 (sexta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-08T00:52:16Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-08T11:18:30Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -195,7 +195,7 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
-| Debêntures incentivadas | R$ 3,2 bi | IPCA+ 8,23% | +80 pb |
+| Debêntures incentivadas | R$ 3,2 bi | IPCA+ 8,23% | +79 pb |
 | CRI | R$ 342,3 mi | IPCA+ 8,62% e CDI+ 1,38% | +155 pb |
 | CRA | R$ 186,3 mi | IPCA+ 9,78% e CDI+ 3,03% | +241 pb |
 

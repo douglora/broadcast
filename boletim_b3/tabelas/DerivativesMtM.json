@@ -6,8 +6,8 @@
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Série"}, {"nome": "XprtnDt", "titulo": "Data do vencimento"}, {"nome": "ClnrDays", "titulo": "Prazo em dias corridos"}, {"nome": "AdjstdQtTax", "titulo": "Taxa de mercado"}, {"nome": "SwpDscntFctr", "titulo": "Fator de desconto"}, {"nome": "MktVal", "titulo": "Valor de mercado"}],
  "texto": ["Mostra a avaliação atual das posições em derivativos, refletindo o valor de mercado das operações."],
- "situacao": "aguardando",
- "atualizado_em": "2026-12-07T00:00:38.013",
+ "situacao": "ignorado",
+ "atualizado_em": "2026-12-08T00:00:44.83",
  "truncada": false,
  "linhas": [
   ["SCSF704", "2027-01-04", 28, 11.685, 1.009088333333333, 49549.6760277],
