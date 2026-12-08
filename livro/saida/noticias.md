@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 08/12 12h05
+NOTÍCIAS E FATOS · 08/12 13h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 470 veículo fora da lista, 18 sem ativo, 11 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 485 veículo fora da lista, 18 sem ativo, 0 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (6)
+
+[ATENÇÃO] E05 · COHR · Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR)
+Seeking Alpha · 08/12 12h27 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4975830-coherent-the-risk-behind-its-60-percent-plus-growth-outlook
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: COHR
+Como falar: 'saiu no Seeking Alpha: Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 08/12 12h27
+id: E05-COHR-ec55481e0a-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · BAC · Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next 20 Years
 Yahoo Finance · 07/12 12h22 · fonte única · licença: resumo
@@ -34,7 +43,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: MU
 Como falar: 'saiu no Yahoo Finance: Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Out…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 08/12 08h24
-id: E05-MU-41f5b6cef1-2026-12-08 · status: pendente
+id: E05-MU-41f5b6cef1-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
 Money Times · 08/12 08h14 · fonte única · licença: integral
@@ -78,8 +87,18 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (75)
+## OUTRAS NOTÍCIAS (só manchete) (85)
 
+· GOOGL West Monroe Deepens Collaboration with Google Cloud to Advance Energy and Utilities Transformation (PR Newswire) https://www.prnewswire.com/news-releases/west-monroe-deepens-collaboration-with-google-cloud-to-advance-energy-and-utilities-transformation-302960065.html
+· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://www.investing.com/news/analyst-ratings/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-5074016
+· AMZN Amazon and Microsoft face a major new challenge to their lucrative cloud businesses (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8b0ec58b5094b:0-amazon-and-microsoft-face-a-major-new-challenge-to-their-lucrative-cloud-businesses/
+· AVGO AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/avgo-set-report-q4-earnings-142100497.html
+· NVDA NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-vs-amd-ai-chip-135400810.html
+· TSM Apple Is TSMC Arizona’s “First and Largest Customer,” Says Tim Cook. That Locks In Apple’s Chip Supply (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/apple-tsmc-arizona-first-largest-135034410.html
+· INTC Is Most-Watched Stock Intel Corporation (INTC) Worth Betting on Now? (Yahoo Finance) https://sg.finance.yahoo.com/news/most-watched-stock-intel-corporation-130004703.html
+· USDBRL Dólar sobe mais de 1% com reação ao pacote fiscal do governo; Ibovespa cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-8-dezembro-2026/
+· UST Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path
+· BTC Bitcoin price: whales shed $10 billion in BTC, is a crash below $40,000 next? (TradingView (Reuters)) https://www.tradingview.com/news/invezz:be84522b9094b:0-bitcoin-price-whales-shed-10-billion-in-btc-is-a-crash-below-40-000-next/
 · AVGO Broadcom's AI boom faces next big test with Q4 earnings (AVGO:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680387-broadcoms-ai-boom-faces-next-big-test-with-q4-earnings
 · BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://in.investing.com/news/stock-market-news/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-5746533
 · BBAS3 BBAS3: ação do BB sobe forte com nome de Rossano Maranhão no radar para CEO (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/
@@ -130,14 +149,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · BTC Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/deutsche-bank-calls-ai-existential-100834281.html
 · UST Bond pros prefer buying Treasury notes with the 10-year yield above 5% (CoinDesk) https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5
 · AMZN Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software (The Wall Street Journal) https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449
-· MU Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-buy-back-entire-company-091849451.html
-· DI Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes (Exame) https://exame.com/economia/copom-deve-manter-selic-em-1375-e-encerrar-2026-sem-sinalizar-novos-cortes/
-· TSM TSMC: The Risks Are Piling Up, Literally (Seeking Alpha) https://seekingalpha.com/article/4975677-tsmc-the-risks-are-piling-up-literally
-· AMZN EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act (AMZN:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680211-eu-designates-amazons-and-microsofts-cloud-services-under-the-digital-markets-act
-· BTC 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/3-signals-put-bitcoin-bottom-082505286.html
-· AVGO Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdGVfU01hTjBZTDFKbTE2UXRubEN3S0ZFNXo2Q0ZERVkzM2ZsZUdHMzZ2QnN0bE93V2dJRG5va0dBWmUtNFNoNFZNbG5LMHoxZGROZ2szelczeHZ1RWYzWnZCRnk4a1N5MzBfejBYMldyMGx2ZWNrR2J0c1ZEQkdkWDUzQmhncEtqS01raDJ2dzl6YktoVDYxMVgyN01HZTdOVExzTnh0SkRHMWppbnhfSDF3cFdsYW1zMXBlTjRTSFJrVTRGT0xsNTJDcWM5LXJUcUZtT1Via3N5Qi1SYmJudlJ2aGs5RHVRblFDU1NjVmc5ZTFYNjBLZTROX3lQMFdaTEx0UGhET1g?oc=5
-· DI Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom? (InfoMoney) https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5
-· BAC Bank of America: Why I'd Buy The 6.4% Preferreds (NYSE:BAC.PR.L) (Seeking Alpha) https://seekingalpha.com/article/4975659-bank-of-america-why-id-buy-the-6-4-percent-preferreds
-· PLTR Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html
-· BTC Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch (CNBC) https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html
-· (+15 manchetes; lista completa em eventos/noticias.json)
+· (+25 manchetes; lista completa em eventos/noticias.json)
