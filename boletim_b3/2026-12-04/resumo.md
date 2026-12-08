@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 04/12/2026 (sexta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros). A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-05T19:29:39Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-08T00:52:16Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -11,9 +11,9 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 
 - **Aluguel mudou.** SAPR4: saldo alugado caiu 26,1% em um pregão, para 1,0 mi de ações, com o preço em +1,33% no dia. _(B3, BTBLendingOpenPosition, 04/12)_
 - **Crédito: taxa abriu.** ELPLA7 (Eletropaulo Metropol. Eletr. de S.P., debênture incentivada): a taxa indicativa da ANBIMA abriu 74,8 pb de 03/12 para 04/12, para IPCA+ 12,75%; na B3, negócios de 04/12 a IPCA+ 13,71% em R$ 23,6 mi. _(ANBIMA, taxa indicativa de debêntures, 04/12)_
-- **Crédito: taxa abriu.** CRA020002H1 (BRF (IPCA, série a confirmar), CRA): taxa média dos negócios da B3 abriu 74 pb contra 03/12, para IPCA+ 14,96%, em R$ 7,7 mi. _(B3, Trade + InstrumentRegistration (preliminar), 04/12)_
-- **Crédito: taxa abriu.** PEAG13 (Pedra Agroindustrial, debênture incentivada): taxa média dos negócios da B3 abriu 70 pb contra 19/11, para IPCA+ 9,14%, em R$ 5,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 04/12)_
-- **Crédito: prêmio alto.** CRA020002H1 (BRF (IPCA, série a confirmar), CRA): negociada a IPCA+ 14,96%, 750 pb acima do juro real de mercado de prazo equivalente, em R$ 7,7 mi. _(B3, Trade + InstrumentRegistration (preliminar), 04/12)_
+- **Crédito: taxa abriu.** CRA020002H1 (BRF (IPCA, série a confirmar), CRA): taxa média dos negócios da B3 abriu 74 pb contra 03/12, para IPCA+ 14,96%, em R$ 7,7 mi. _(B3, Trade + InstrumentRegistration, 04/12)_
+- **Crédito: taxa abriu.** PEAG13 (Pedra Agroindustrial, debênture incentivada): taxa média dos negócios da B3 abriu 70 pb contra 19/11, para IPCA+ 9,14%, em R$ 5,2 mi. _(B3, Trade + InstrumentRegistration, 04/12)_
+- **Crédito: prêmio alto.** CRA020002H1 (BRF (IPCA, série a confirmar), CRA): negociada a IPCA+ 14,96%, 750 pb acima do juro real de mercado de prazo equivalente, em R$ 7,7 mi. _(B3, Trade + InstrumentRegistration, 04/12)_
 - **Crédito: prêmio alto.** ELPLA7 (Eletropaulo Metropol. Eletr. de S.P., debênture incentivada): taxa indicativa da ANBIMA de 04/12 a IPCA+ 12,75%, 528 pb acima do juro real de mercado na duration de 3,7 anos; na B3, negócios de 04/12 a IPCA+ 13,71% em R$ 23,6 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 04/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 1.289 mi líquidos em 02/12; no mês, até 02/12, saldo de -R$ 1.998 mi. _(B3, SharesInvesVolum, 02/12)_
 - **Juros.** A curva de juros abriu: DI1F30 +11 pb, para 14,07%, DI1F32 +14 pb, para 14,33%, DI1F35 +14 pb, para 14,45%. _(B3, TradeInformationConsolidated, 04/12)_
@@ -71,16 +71,16 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,664% | -0,1 pb | - |
-| DI1F28 | 13,765% | +8,4 pb | - |
-| DI1F29 | 13,843% | +9,4 pb | - |
-| DI1F30 | 14,071% | +11,0 pb | - |
-| DI1F32 | 14,332% | +13,9 pb | - |
-| DI1F35 | 14,453% | +13,6 pb | - |
-| DAPQ28 | 7,085% | +2,5 pb | - |
-| DAPK31 | 7,510% | +4,5 pb | - |
-| DOLF27 | 5.718,42 | +0,63% | - |
-| INDZ26 | 170.810,00 | -0,41% | - |
+| DI1F27 | 13,664% | -0,1 pb | 8.978.912 |
+| DI1F28 | 13,765% | +8,4 pb | 5.193.772 |
+| DI1F29 | 13,843% | +9,4 pb | 4.022.394 |
+| DI1F30 | 14,071% | +11,0 pb | 1.979.017 |
+| DI1F32 | 14,332% | +13,9 pb | 1.397.979 |
+| DI1F35 | 14,453% | +13,6 pb | 804.717 |
+| DAPQ28 | 7,085% | +2,5 pb | 536.260 |
+| DAPK31 | 7,510% | +4,5 pb | 172.020 |
+| DOLF27 | 5.718,42 | +0,63% | 802.103 |
+| INDZ26 | 170.810,00 | -0,41% | 200.480 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
 
@@ -191,15 +191,13 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 
 ## Renda fixa: debêntures incentivadas, CRI e CRA
 
-**Preliminar:** a B3 ajusta os negócios de balcão no dia seguinte; volumes e taxas dos negócios deste pregão ainda podem mudar.
-
 **De onde vem cada taxa:** debêntures pela taxa indicativa da ANBIMA de 04/12 (1.260 papéis), com os negócios da B3 de 04/12 ao lado; CRI e CRA só pelos negócios da B3.
 
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
-| Debêntures incentivadas | R$ 3,3 bi | IPCA+ 8,24% | +80 pb |
-| CRI | R$ 396,2 mi | IPCA+ 8,62% e CDI+ 1,38% | +155 pb |
-| CRA | R$ 189,9 mi | IPCA+ 9,83% e CDI+ 3,03% | +248 pb |
+| Debêntures incentivadas | R$ 3,2 bi | IPCA+ 8,23% | +80 pb |
+| CRI | R$ 342,3 mi | IPCA+ 8,62% e CDI+ 1,38% | +155 pb |
+| CRA | R$ 186,3 mi | IPCA+ 9,78% e CDI+ 3,03% | +241 pb |
 
 Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 04/12) foi IPCA+ 8,20%.
 
@@ -209,11 +207,11 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 04/12) foi I
 |---|---:|---:|---:|
 | CGOS16 | IPCA+ 8,71% (ANBIMA indicativa de 04/12) | IPCA+ 8,76%, R$ 167,4 mi | +118 pb na duration |
 | CGOS28 | IPCA+ 8,70% (ANBIMA indicativa de 04/12) | IPCA+ 8,76%, R$ 195,3 mi | +118 pb na duration |
-| 22B0006022 (MRV (CRI em IPCA, única série)) | IPCA+ 14,96% (B3 negócios de 04/12) | R$ 357,5 mil | +777 pb no vencimento |
+| 22B0006022 (MRV (CRI em IPCA, única série)) | IPCA+ 15,42% (B3 negócios de 04/12) | R$ 317,1 mil | +822 pb no vencimento |
 | CRA025003UZ (Cooxupé (% do CDI, única série)) | 124,3% do CDI (B3 negócios de 04/12) | R$ 89,3 mil | - |
 | CRA024007K9 (Cooxupé (CDI+, única série)) | CDI+ 2,09% (B3 negócios de 04/12) | R$ 533,3 mil | - |
 | CRA0240099F (Vale do Tijuco (IPCA, única série)) | IPCA+ 13,17% (B3 negócios de 04/12) | R$ 29,2 mil | +571 pb no vencimento |
-| CRA025007KK (Eldorado Celulose (prefixado, única série)) | 16,05% pré (B3 negócios de 04/12) | R$ 507,7 mil | - |
+| CRA025007KK (Eldorado Celulose (prefixado, única série)) | 16,09% pré (B3 negócios de 04/12) | R$ 487,9 mil | - |
 | CERT11 | IPCA+ 8,83% (ANBIMA indicativa de 04/12) | IPCA+ 8,80%, R$ 7,1 mi | +162 pb na duration |
 | CRA020002H1 (BRF (IPCA, série a confirmar)) | IPCA+ 14,96% (B3 negócios de 04/12) | R$ 7,7 mi | +750 pb no vencimento |
 | CRA0240005O (Cereal (IPCA, série a confirmar)) | IPCA+ 10,06% (B3 negócios de 04/12) | R$ 34,2 mil | +288 pb no vencimento |
@@ -234,16 +232,16 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 04/12) foi I
 | BTCL12 (Brazil Tower Cessao De Infra) | IPCA+ 10,19% (ANBIMA indicativa de 04/12) | IPCA+ 10,15%, R$ 199,3 mi | +264 pb na duration |
 | CGOS28 (Equatorial Goias Distribuido) | IPCA+ 8,70% (ANBIMA indicativa de 04/12) | IPCA+ 8,76%, R$ 195,3 mi | +118 pb na duration |
 | CGOS16 (Equatorial Goias Distribuido) | IPCA+ 8,71% (ANBIMA indicativa de 04/12) | IPCA+ 8,76%, R$ 167,4 mi | +118 pb na duration |
-| AXIA18 (Axia Energia S.A.) | IPCA+ 8,13% (ANBIMA indicativa de 04/12) | IPCA+ 8,14%, R$ 148,8 mi | +59 pb na duration |
-| ENGIB9 (Energisa Sa) | IPCA+ 8,31% (ANBIMA indicativa de 04/12) | IPCA+ 8,34%, R$ 146,5 mi | +78 pb na duration |
+| ENGIB9 (Energisa Sa) | IPCA+ 8,31% (ANBIMA indicativa de 04/12) | IPCA+ 8,34%, R$ 136,5 mi | +78 pb na duration |
+| AXIA18 (Axia Energia S.A.) | IPCA+ 8,13% (ANBIMA indicativa de 04/12) | IPCA+ 8,13%, R$ 114,9 mi | +59 pb na duration |
 | GASC16 (Rumo Malha Paulista S/A) | IPCA+ 9,10% (ANBIMA indicativa de 04/12) | IPCA+ 9,09%, R$ 98,8 mi | +153 pb na duration |
 | BCPSA5 (Claro S/A) | IPCA+ 7,21% (ANBIMA indicativa de 04/12) | IPCA+ 7,18%, R$ 79,2 mi | +3 pb na duration |
 | GASC17 (Rumo Malha Paulista S/A) | IPCA+ 9,20% (ANBIMA indicativa de 04/12) | IPCA+ 9,25%, R$ 75,9 mi | +171 pb na duration |
 
-**Abriram taxa pela indicativa da ANBIMA:** ELPLA7 +74,8 pb contra 03/12, para IPCA+ 12,75% (R$ 23,6 mi); ELPLC8 +29,4 pb contra 03/12, para IPCA+ 11,46% (R$ 17,2 mi); CEROA3 +27,4 pb contra 03/12, para 14,84% pré (R$ 74,7 mi); ELPLA5 +25,8 pb contra 03/12, para IPCA+ 12,06% (R$ 20,4 mi); EKTRA5 +24,7 pb contra 03/12, para 14,86% pré (R$ 5,3 mi).
+**Abriram taxa pela indicativa da ANBIMA:** ELPLA7 +74,8 pb contra 03/12, para IPCA+ 12,75% (R$ 23,6 mi); ELPLC8 +29,4 pb contra 03/12, para IPCA+ 11,46% (R$ 12,1 mi); CEROA3 +27,4 pb contra 03/12, para 14,84% pré (R$ 41,0 mi); ELPLA5 +25,8 pb contra 03/12, para IPCA+ 12,06% (R$ 20,4 mi); EKTRA5 +24,7 pb contra 03/12, para 14,86% pré (R$ 5,3 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** ECER12 -5,5 pb contra 03/12, para IPCA+ 4,98% (R$ 6,8 mi); RSAN44 -2,8 pb contra 03/12, para IPCA+ 9,12% (R$ 5,7 mi); IRJS14 -2,1 pb contra 03/12, para IPCA+ 13,03% (R$ 3,1 mi); TIMS12 -1,6 pb contra 03/12, para IPCA+ 4,92% (R$ 10,4 mi).
-**Abriram taxa pelos negócios da B3:** 23F2455004 +99 pb contra 03/12, para 17,17% pré (R$ 3,3 mi); 25C3830805 +95 pb contra 03/12, para CDI+ 3,49% (R$ 3,2 mi); CRA020002H1 +74 pb contra 03/12, para IPCA+ 14,96% (R$ 7,7 mi); PEAG13 +70 pb contra 19/11, para IPCA+ 9,14% (R$ 5,2 mi); CEEBF3 +32 pb contra 03/12, para 14,53% pré (R$ 4,6 mi).
-**Fecharam taxa pelos negócios da B3:** CRA022006BU -93 pb contra 03/12, para IPCA+ 11,74% (R$ 4,3 mi); 22E1325262 -86 pb contra 03/12, para IPCA+ 7,85% (R$ 10,4 mi); CRA022006N5 -60 pb contra 26/11, para IPCA+ 8,49% (R$ 3,6 mi); 24C2078604 -56 pb contra 27/10, para IPCA+ 9,91% (R$ 29,7 mi); MESA23 -25 pb contra 01/12, para IPCA+ 9,87% (R$ 7,5 mi).
+**Abriram taxa pelos negócios da B3:** 23F2455004 +99 pb contra 03/12, para 17,17% pré (R$ 3,3 mi); 25C3830805 +95 pb contra 03/12, para CDI+ 3,49% (R$ 3,2 mi); CRA020002H1 +74 pb contra 03/12, para IPCA+ 14,96% (R$ 7,7 mi); PEAG13 +70 pb contra 19/11, para IPCA+ 9,14% (R$ 5,2 mi); CEEBF3 +32 pb contra 03/12, para 14,53% pré (R$ 4,4 mi).
+**Fecharam taxa pelos negócios da B3:** CRA022006BU -94 pb contra 03/12, para IPCA+ 11,74% (R$ 4,3 mi); 22E1325262 -86 pb contra 03/12, para IPCA+ 7,85% (R$ 10,4 mi); CRA022006N5 -60 pb contra 26/11, para IPCA+ 8,49% (R$ 3,6 mi); MESA23 -25 pb contra 01/12, para IPCA+ 9,87% (R$ 7,5 mi); 23C0247388 -17 pb contra 03/12, para CDI+ 0,28% (R$ 7,3 mi).
 **Prêmio alto:** CRA0250066B a IPCA+ 15,05% (B3 negócios de 04/12), +763 pb no vencimento, R$ 4,4 mi; CRA020002H1 a IPCA+ 14,96% (B3 negócios de 04/12), +750 pb no vencimento, R$ 7,7 mi; IGSN15 a IPCA+ 13,39% (ANBIMA indicativa de 04/12), +599 pb na duration, R$ 3,7 mi; IRJS14 a IPCA+ 13,03% (ANBIMA indicativa de 04/12), +554 pb na duration, R$ 3,1 mi; IRJS15 a IPCA+ 12,80% (ANBIMA indicativa de 04/12), +529 pb na duration, R$ 8,0 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
@@ -275,10 +273,11 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 ## Lacunas e pendências
 
 - aluguel por corretora: ignorado
-- posições em aberto (opções e futuros): aguardando
 - cadastro de instrumentos: aguardando
-- RepurchaseDealings: aguardando
+- RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 04/12 de MELI nas séries do livro.
+
+Boletim completo em PDF (B3): https://arquivos.b3.com.br/bdi/download/bdi/2026-12-04/BDI_00_20261204.pdf

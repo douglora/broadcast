@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-04",
+ "pregao": "2026-12-07",
  "nome": "InCash",
  "titulo": "Ações mais negociadas - à vista",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Participation", "titulo": "Participação (%)"}],
  "texto": ["Indica as ações que tiveram maior volume de negociação no mercado à vista, refletindo interesse do investidor."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-04T21:30:29.48",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-07T18:50:27.21",
  "truncada": false,
  "linhas": [
-  ["PETR4", "PN      N2", 2357107.136, 9.982442895946194],
-  ["EMBJ3", "ON      NM", 787336.51, 3.334401576801543],
-  ["ITUB4", "PN  EJ  N1", 770092.452, 3.2613723022088315],
-  ["BPAC11", "UNT     N2", 721605.807, 3.056029423416361],
-  ["BOVA11", "CI", 713354.68138, 3.021085576753242]
+  ["PETR4", "PN      N2", 1348469.784, 5.328277006017288],
+  ["ITUB4", "PN  EJ  N1", 1200724.912, 4.74448520469164],
+  ["EMBJ3", "ON      NM", 988124.537, 3.9044265670980574],
+  ["VALE3", "ON      NM", 955602.206, 3.7759194321918863],
+  ["BBDC4", "PN  EJ  N1", 938713.73, 3.7091871409643105]
  ]
 }

@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-04",
+ "pregao": "2026-12-07",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-04T18:52:26.95",
+ "atualizado_em": "2026-12-07T18:50:27.163",
  "truncada": false,
  "linhas": [
-  ["HRDF11", "CI", 2.8, -19.77],
-  ["C1RB34", "DRN", 24.6, -15.11],
-  ["DEFI11", "CI", 11.15, -13.36],
-  ["XBCI11", "CI  ER", 45, -11.73],
-  ["ECOM3", "ON      NM", 0.83, -11.7],
-  ["CRPT11", "CI", 10.01, -10.7],
-  ["OCRE11", "CI  ER", 67, -10.54],
-  ["RGTI34", "DRN", 61.2, -10.19],
-  ["M2ST34", "DRN", 5.24, -9.65],
-  ["JFEN1", "DIR ORD", 0.39, -9.3]
+  ["BIOM16", "BNS ORD N2", 2.2, -36.89],
+  ["KNRE11", "CI", 0.17, -22.72],
+  ["BIED3", "ON", 3.12, -17.46],
+  ["AZUL97", "UNT     N2", 0.5, -16.66],
+  ["RCSL4", "PN", 0.43, -15.68],
+  ["RNEW4", "PN      N2", 0.63, -14.86],
+  ["NUTR3", "ON      MP", 2.9, -14.7],
+  ["GFSA12", "BNS ORD NM", 0.06, -14.28],
+  ["INEP3", "ON", 1.02, -12.82],
+  ["INEP4", "PN", 1.03, -12.71]
  ]
 }

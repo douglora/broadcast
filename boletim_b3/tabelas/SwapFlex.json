@@ -1,18 +1,17 @@
 {
- "pregao": "2026-12-04",
+ "pregao": "2026-12-07",
  "nome": "SwapFlex",
  "titulo": "Swap",
  "sla": "3:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Código IF"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "NmbrBusinesses", "titulo": "Número de negócios"}, {"nome": "NationalVol", "titulo": "Volume (R$)"}, {"nome": "AvrgDailyRate", "titulo": "Taxa média diária"}],
  "texto": ["Informações sobre contratos de swap de renda fixa, incluindo volumes e tipos de operações realizadas. Os detalhes sobre as regras utilizadas, bem como a definição de cada um dos campos, estão disponíveis no <a href=\"https://www.b3.com.br/data/files/70/F3/F6/C4/73E609105FE89209AC094EA8/Glossario%20do%20BDI_v3.pdf\">Glossário</a>."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-04T21:51:03.84",
+ "situacao": "aguardando",
+ "atualizado_em": "2026-12-07T00:00:38.013",
  "truncada": false,
  "linhas": [
-  ["DI1 x PRE", "2033-01-03", 2, 285000, 14.0501],
-  ["DI1 x PRE", "2035-01-02", 15, 2220000, 14.1511],
-  ["DI1 x PRE", "2036-12-04", 3, 500000, 17.508],
-  ["DI1 x PRE", "2041-12-02", 1, 150000, 13.3]
+  ["DI1 x PRE", "2035-01-03", 3, 200000, 13.2425],
+  ["DI1 x PRE", "2036-10-17", 4, 550000, 19.4727],
+  ["DI1 x PRE", "2036-12-08", 23, 3860000, 17.3688]
  ]
 }
