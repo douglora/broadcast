@@ -1,8 +1,38 @@
-NOTÍCIAS E FATOS · 07/12 18h05
+NOTÍCIAS E FATOS · 07/12 21h31
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 469 veículo fora da lista, 32 sem ativo, 7 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 401 veículo fora da lista, 26 sem ativo, 17 teto); 3 falhas · cvm ok 3 novos de 11 (6 cias casadas) · sec ok 1 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
+
+[ATENÇÃO] E03 · DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU CONSTRUTORA S.A. ("Pacaembu e, em conjunto com Direcional, “Companhias”),em cumprimento ao d…
+CVM · entregue 07/12/2026 18:16
+Do documento:
+  – Belo Horizonte / Bauru, 07 de dezembro de 2026.
+  – The information regarding the merger of NewCo into Direcional as required by CVM Resolution  No. 78/2022, as well as other relevant information and documents, will be made available to  shareholders in due course, pursu…
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597707
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: DIRR3
+Como falar: 'a Direcional Engenharia publicou fato relevante sobre A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU CONSTRUTORA…'
+Fonte: CVM 07/12
+id: E03-DIRR3-1597707-2026-12-07 · status: pendente · íntegra disponível
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 07/12/2026 19:59 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597856
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 07/12
+id: E03-AXIA3-1597856-2026-12-07 · status: linha
+
+[INFO] E03 · VALE3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
+CVM · entregue 07/12/2026 19:53 · Apresentações a analistas/agentes do mercado
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597852
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: VALE3
+Como falar: 'a Vale publicou comunicado ao mercado sobre Apresentações a analistas/agentes do mercado'
+Fonte: CVM 07/12
+id: E03-VALE3-1597852-2026-12-07 · status: linha
 
 [INFO] E03 · VALE3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 07/12/2026 08:30 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -23,7 +53,44 @@ Fonte: CVM 07/12
 id: E03-AXIA3-1597314-2026-12-07 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (14)
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+
+[ATENÇÃO] E04 · JPM · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
+SEC EDGAR · aceito 07/12 18h16 · 8-K
+Do documento:
+  – 20549   FORM 8-K   CURRENT REPORT   Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934   Date of Report (date of earliest event reported): December 7, 2026   JPMorgan Chase & Co .
+  – (Exact name of registrant as specified in its charter)   Delaware 1-5805 13-2624428   (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S.
+  – ☐   *Any Issuer Notice to JPMorgan Chase & Co. under SEC Release No. 34-106402 should be delivered to the above principal executive officers with a copy to TSV.Notice@jpmchase.com.
+  – Ryan was the 54th Speaker of the U.S.
+  – House of Representatives from 2015 to 2019 and is a Partner at Solamere Capital, LLC.
+  – A copy of the press release related to this announcement is attached hereto as Exhibit 99.1.
+Link: https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm
+Por que importa: troca de diretor ou conselheiro reabre a discussao de estrategia
+Ativos: JPM
+Como falar: 'a JPM protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou conselheiro)'
+Fonte: SEC EDGAR 2026-12-07
+id: E04-JPM-26000424-2026-12-07 · status: pendente · íntegra disponível
+
+
+## NOTÍCIAS COM MATERIALIDADE (16)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
+Money Times · 07/12 18h33 · + Seu Dinheiro · licença: manchete
+Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDc1OU5LNkVMRDRRaWJlbkQya1FqUmd6STA5bFhYUE9HMVdBc0VpaDVrTlgybWtnOXh4OF9pV01GX2hjbjNtOFhPbDdMblRyXzdlMWkzeVBDaDNVb3drbGFpMGRUWXdiRFVGZDhDLW5jQTlYRnpROGxGMUxWUG5wWnpRTTdDcnBGcEdNQkhCZmNPSDNreURjUjZrLWtZN3VKcFpPQg?oc=5
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4 · BAC
+Como falar: 'saiu no Money Times: Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%; confirmar o número no texto antes de repassar'
+Fonte: Money Times 07/12 18h33
+id: E05-PETR4-92c4e58c19-2026-12-07 · status: pendente
+
+[ATENÇÃO] E05 · GOOGL · Brave Sues Google Over Alleged Antitrust Violations
+Yahoo Finance · 07/12 17h19 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3dQQlRZc055eU9SSHVSVlpSSnZPb1FXN3ZvTXFQRkI2N3FUUnRNU092TlhVakRFX0N2bWpMZjlMM2RjMlVrdS1LM1pFWnloX19NcGFzSmh5LUxmOUJVY29sdkdqejZ3bW43RXJMQ0tfc3V4WUlqMWxEbmROOUs4WDRka3VtX3lGU0JZOTd3LUZaMlR3dHc?oc=5
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: GOOGL
+Como falar: 'saiu no Yahoo Finance: Brave Sues Google Over Alleged Antitrust Violations; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 17h19
+id: E05-GOOGL-ebc2a67b9e-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · MRVL · Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook
 TradingView (Reuters) · 07/12 16h03 · fonte única · licença: manchete
@@ -32,7 +99,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: MRVL
 Como falar: 'saiu no TradingView (Reuters): Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 16h03
-id: E05-MRVL-a4f07058b1-2026-12-07 · status: pendente
+id: E05-MRVL-a4f07058b1-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook
 Investing.com · 07/12 09h25 · fonte única · licença: manchete
@@ -41,7 +108,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KO
 Como falar: 'saiu no Investing.com: Coca-Cola stock price target raised to $108 by Morgan Stanley on growth outlook; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 07/12 09h25
-id: E05-KO-618d046aae-2026-12-07 · status: pendente
+id: E05-KO-618d046aae-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal
 Estadao · 07/12 15h05 · fonte única · licença: manchete
@@ -182,8 +249,23 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (131)
+## OUTRAS NOTÍCIAS (só manchete) (146)
 
+· USDBRL Ibovespa fecha em queda e dólar quase zera perdas ante real de olho em pacote fiscal (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTE5lZng1V1QyWExXNllrUVBYd2N4Q3dLcUNnT2xjaDNKUHVRaldxaFA4bmdIeDNxZGlzbmN0WUk4RDBwQUNiUWpoT1pnOFpGSTJUM0JPWTJBeFJsSW5MdGt1ZThOYmFhNlhEZzJvbmFkUHVnVzAwOHBB?oc=5
+· TSLA Tesla under pressure to find new growth driver as SpaceX merger talks hit wall (CNBC) https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5
+· NVDA Nvidia lawyer says Megaspeed raised no 'red flags' during customer review (Reuters) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5
+· NVDA Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5
+· DIRR3 Direcional (DIRR3) faz acordo para ter 30% da Pacaembu Construtora (Money Times) https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEZBTXRmYm9nZ1VkenlLOEpYdzhhdE9TNThtdUJXZFd6dDUxUVMtNV9vNjZJX2hneDFLZXJrLWtpaTI4cTdHYzZUNjVnUjl6bVZUMGhvMzBsUUlocnNId1FJdVl0ZUlnbEtrdjJaem1aOWFRT20ySkt2Q3VUemkzdmJJTVhZYXVSMTY5clFHbURZSFRxT1JXdDJn?oc=5
+· MRVL 2 AI Stocks to Buy After Earnings: MRVL, NTAP (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGJ0dGlPODRHUEdoU2tjSlEwd0RCT01zekRIT3M2N3lBUmpmaW1qSHU0YWFfUHhYaGszOG9EcjFSS1JMRWJTRUZraE10VjdTQl92QmZJWHJId0hIeDM3VTNJWVVIQWJLdmxJYnhFbGJocWxSZ3ltT3UwMG9NQnk1bTk0MWwxUUd0bHVxc3VZN25lSnM?oc=5
+· NVDA Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed (Reuters) https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5
+· USDBRL Dólar tem leve queda e cai 0,24% com reação a pacote fiscal (Agencia Brasil) https://news.google.com/rss/articles/CBMipgFBVV95cUxQZm1mdjNhRU0wYy1DN2l3SF80RkY4M1NDd2JCdmlpTGlQSG1tYllzNjY3bzJja2xaRnNHSzRrSGloUkxxbl9GX1IwMDNVRFlIQ3B2MklNb0x0VG03MzJLRXFOS1gtblJoSW04UlZXYVc1SEhodF9WTmRrNVpqSWZBelU4WlFRdEY1WmNZOXhwZlk5eUpsNVo1MTNra0ViVHlWNzRKbEJB?oc=5
+· USDBRL Ibovespa cai pelo 5º dia seguido com frustração sobre pacote fiscal; dólar recua (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTE84ZHRyNDlIcWl4Tk55cGJTWWJlUWlmTzluVXlUdWFGVzJianRMMHRZeGhBM0xjMExLU2dQR1g4WlczQ292d0FxOVhhbW9jaTVMc1NMSHAwVl9zMERiVUt3bFQ1WnpiVVMyZWFJ?oc=5
+· NVDA Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5
+· AMD AMD: Too Early To Call The Bottom (NASDAQ:AMD) (Seeking Alpha) https://news.google.com/rss/articles/CBMifkFVX3lxTFAyaVlvVllycUxlV00yWWVjZ0FMNmV0WTFmQ2pRVzY2elBDZ2xaSnBhZkM1SVdQT0pqSUVQVkxyZWdiaXhMWEJHN3lMYjM2V3k3SmFkMTM0WnoxT1c0YXN0Njh3c2lYOU1reXVWOVZYODlEeFpyZjFKMVg5WjNBZw?oc=5
+· TESOURO Tesouro Direto hoje: taxas têm alta com novo pacote fiscal do governo no radar (Estadao) https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTdaZkJSOURUQVhfS1FWYXZnV3ZFT0ZpbkM2LXFnM2hwMWNkOG5Wclk0M29UM19JN1lLVFFoV3h3V29OWGdCRWFNdndSSGVyV0pfbDBUTWt4R2hFeVdaTllicnFnbVltaWdXVFlJRy1aTTJ5TkhJYVMwQ3V0MlFuUHJmaW5xWUExQlRsRS1BRk1vWlBERVUtdWRzVnpMTlpMY1llZXZsbFFwTXdQZ1lxVzJFaWItdEYwOFhqQ2VDLXFuVS1IX1p4NXBB0gHPAUFVX3lxTE9UYVg5T0picHA1ejFHc2wzUGJDLVBpTXFUamNUWEhxRXhPbTgyaUNKaHB5Y1MtRldtRjFtLS1ZVWdOLVJMVFVicDR5LWlWRmRTSFFXUzdILUd6dVNOYzRMc3lkWHktclp5NkY1eXF1Z0NGTlRkWlg2NFY0SF9vYzBSNkZiWWp4X2hTbWFYeG1xR0RnU1BpUUpyMFZ3bzR0Wk1NX3pKRzRQRXdLRjRFNXZSQlNBN0t6T2h1SG9pcUVXeDR1MkZ1RnhFdGdtYVNzUQ?oc=5
+· ITUB4 Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25% (InfoMoney) https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0E1cEpJOFVBSzhZNzdxTkQtNk81ajhjYlg5Q1k3R1A1U0s3R3NXaFNvNEhXdC12T2hlMlE0Zl9US0lfX2J6cEh3bGRGV1JoQjdpU0R5TVNHUXBrSW1vdElJNFF4dEVYRlVndnh5NlF0dk9ac1B5VVo4UUZSakNaek56UzMtZ3Bjd2hLbnY2WE9HbERCQklCaXVoTHRhSWxkMjI4U2VBZl9udzVQSWZrbjBoblLSAboBQVVfeXFMTnRoNUE1Z0RmX3VmcEFyYW5VdjRnTHpmY0lvSnRYbjhHRmpmVWlmdHZRQ2hja3NwOG04bWdoeGRpektyS3IzRDFtRGNqR1RWaTFMX2QxaGdpcmJRVWtUaG5oQ1lFVk5RS2RoSTN4VExwWnM1OS1LUWpMUm1FT3otQ0NOVWlwWGNYNGFkV3hoeDlmWUdhbEZLMjJadU13UUdPaGlMRThxUFZWXzJOOTIyQWk1cFJ3QjNFTGNR?oc=5
+· AVGO Broadcom: A Good Man In The Storm (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMifkFVX3lxTE5fSDlKa3JEbFlFdmF5MG1PaXpYemV4eVFaa25HSjFNRnNiaC1DNkU5TnM2SkNOdHdhOFpRRVFTbk9zR3JzZmJHS3N6UVpuRnVtMzNMZ2xfdElhemNMellHeTN5MUJ5NHA1YU9oeHR5SjYwMkZtcFFkU2hQd1FkZw?oc=5
+· USDBRL Dólar fecha em baixa, mas se afasta das mínimas após pacote fiscal (UOL Economia) https://news.google.com/rss/articles/CBMizwFBVV95cUxNUVFsVTVHbm9OOTl1eG9WcHdPcTF5Mi1ZSEpiZTFTQVdSUzRkLW1QaDJyVVpkaFhqS0VPNTNuaTI5SUs5STYxanhsYUg1Q0drRzhoVEh6VW5LS2ZheFoxZ19xSHBfcWdXTHhSa3pGRC12SlU4LUZERVJLYUU3QWNjY1czT1U3WmFFLXVkbExiREFwZVRmYkJtVGowS01BZDhxTVhFSGZiZVpIQVZLTGIzampoc1c2SXYzQ1BrSmEtNi01MjdtcG5RYzc1OUhZUDQ?oc=5
 · NVDA Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia (The Wall Street Journal) https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27
 · INTC Intel’s New AI Strategy: Forget Training And Focus On Inference (Yahoo Finance) https://sg.finance.yahoo.com/news/intel-ai-strategy-forget-training-205817421.html
 · USDBRL Dólar à vista fecha em baixa de 0,24%, a R$5,6941 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-024-a-r56941-na-venda-2147402
@@ -229,19 +311,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
 · NVDA Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal (Yahoo Finance) https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html
 · BTC Bitcoin whales and sharks shed 220K BTC as price slides 38% (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:54f0a6239094b:0-bitcoin-whales-and-sharks-shed-220k-btc-as-price-slides-38/
-· INTC Intel Stock Falls 44% in Three Months: Should You Buy in the Dip? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:154fa3f81094b:0-intel-stock-falls-44-in-three-months-should-you-buy-in-the-dip/
-· USDBRL Ibovespa sobe e dólar cai quase 1% com expectativa por pacote fiscal do governo (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-semana-da-superquarta-com-uma-conta-fiscal-que-ainda-preocupa-o-mercado/
-· JPM JPMorgan vs. Citigroup: Which Bank Stock Looks Better Going Into 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:a79c0c9a2094b:0-jpmorgan-vs-citigroup-which-bank-stock-looks-better-going-into-2027/
-· USDBRL Dólar cai a R$ 5,63 e Bolsa avança à espera de PEC do ajuste fiscal (Folha de S.Paulo) https://news.google.com/rss/articles/CBMizwFBVV95cUxPWktTMkIxa3U5S05qcEJzaGVhdEtWNmFFNDRwNXlZWFVzX0hCUVY3NkRwbEtCZEVmY1Q3UnpKYWwzbG9LRGU1Wk54Q3FzcHkxdjV3ZWktYkpwSHdEODEwUkxZaXgwNm1sWkxnSDhaQ3p3eVFXSW9US1lSUXdqSDRZRnlkbkVTRmhKZThMYTFLaU9Va2E1SXpYTUktcTVqbG9UMzFRWWZoQ1JyVTVBelVYYncwVzNQSGoybG1MUjI4dm9uUVl3djhqVG9vdlJWOXM?oc=5
-· BTC The plummeting price of bitcoin has put Trump Media in a difficult spot (TechCrunch) https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/
-· PETR4 XP passa a tesoura no preço-alvo da Petrobras (PETR4), mas ainda acha que vale a pena comprar; entenda (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/xp-passa-a-tesoura-no-preco-alvo-da-petrobras-petr4-mas-ainda-acha-que-vale-a-pena-comprar-entenda-mazv/
-· SBSP3 Tarcísio é desafiado a beber "água da Sabesp" durante evento em SP (Poder360) https://www.poder360.com.br/poder-brasil/tarcisio-e-desafiado-a-beber-agua-da-sabesp-durante-evento-em-sp/
-· TSLA Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC) https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html
-· INTC Ex-Intel CEO learned after resignation that leaders need 'time to reflect' (Yahoo Finance) https://uk.finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html
-· USDBRL Dólar cai mais de 1% e Ibovespa sobe antes de governo detalhar pacote fiscal (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47I0NM:0/
-· NVDA Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680039-nvidia-stock-nears-100-200-day-death-cross-oversold-territory
-· SBSP3 Tarcísio diz que “turma ideológica” quer desgastar imagem da Sabesp após privatização (InfoMoney) https://www.infomoney.com.br/politica/tarcisio-diz-que-turma-ideologica-quer-desgastar-imagem-da-sabesp-apos-privatizacao/
-· USDBRL Dólar cai mais de 1% em 20 minutos e Ibovespa ganha quase 2 mil pontos com novo nome na Fazenda (Seu Dinheiro) https://www.seudinheiro.com/2026/bolsa-dolar/dolar-cai-em-20-minutos-ibovespa-ganha-quase-2-mil-pontos-com-felipe-salto-na-fazenda-lils/
-· BTC Strive Buys $34.6M in Bitcoin Despite AI Fears and Market Sell-Off (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strive-buys-34-6m-bitcoin-160800558.html
-· BTC Bitcoin still has as many extreme price movements as a decade ago. Here's what it means (CoinDesk) https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters
-· (+71 manchetes; lista completa em eventos/noticias.json)
+· (+86 manchetes; lista completa em eventos/noticias.json)
