@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 08/12 11h05
+NOTÍCIAS E FATOS · 08/12 12h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 479 veículo fora da lista, 20 sem ativo, 8 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 470 veículo fora da lista, 18 sem ativo, 11 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (4)
+## NOTÍCIAS COM MATERIALIDADE (5)
+
+[ATENÇÃO] E05 · BAC · Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next 20 Years
+Yahoo Finance · 07/12 12h22 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Key Takeaways - Bank of America raised its quarterly dividend 14% to $0.32 a share in July, and First American Financial raised its dividend 11% to an annual rate of $2.44 a share in October.
+  – - First American yields 3.9%, against 2.8% for Bank of America.
+  – - Bank of America paid out 28% of its normalized EPS in 2025, against 36% at First American, whose normalized EPS fell by more than half from 2021 to 2023.
+  – - Bank of America expects net interest income to grow 8% or more in 2027, while First American expects its 2027 revenue to be essentially flat.
+  – Bank of America (BAC:NYSE) and First American Financial (FAF:NYSE) both gave shareholders double-digit dividend raises in 2026: 14% in July for the bank, and 11% in October for the title insurer.
+  – That leaves First American yielding 3.9%, well ahead of Bank of America's 2.8%.
+Link: https://finance.yahoo.com/markets/stocks/articles/bank-america-first-american-financial-152216046.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BAC
+Como falar: 'saiu no Yahoo Finance: Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 07/12 12h22
+id: E05-BAC-2a26e6fa24-2026-12-07 · status: pendente
 
 [ATENÇÃO] E05 · MU · Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.
 Yahoo Finance · 08/12 08h24 · fonte única · licença: resumo
@@ -62,8 +78,22 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (61)
+## OUTRAS NOTÍCIAS (só manchete) (75)
 
+· AVGO Broadcom's AI boom faces next big test with Q4 earnings (AVGO:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680387-broadcoms-ai-boom-faces-next-big-test-with-q4-earnings
+· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://in.investing.com/news/stock-market-news/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-5746533
+· BBAS3 BBAS3: ação do BB sobe forte com nome de Rossano Maranhão no radar para CEO (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-acao-do-banco-do-brasil-sobe-forte-com-nome-de-rossano-maranhao-no-radar-para-ceo/
+· BBAS3 Ação do Banco do Brasil sobe com chance de Lula indicar Rossano Maranhão como CEO (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47J0QN:0/
+· USDBRL Pacote fiscal frustra: Ibovespa cai mais de 1%, dólar e juros sobem (Investing.com) https://br.investing.com/news/stock-market-news/pacote-fiscal-frustra-ibovespa-cai-mais-de-1-dolar-e-juros-sobem-2148316
+· DI Ibovespa cai mais de 1% com repercussão do pacote fiscal e aguarda decisão do Copom (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/08/ibovespa-cai-mais-de-1-com-repercussao-do-pacote-fiscal-e-aguarda-decisao-do-copom.htm
+· AMD Cathie Wood Makes Surprising Move on SpaceX, AMD Stocks (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e51004fbf094b:0-cathie-wood-makes-surprising-move-on-spacex-amd-stocks/
+· MU Why Stifel, Bernstein both slashed their Micron price targets (Yahoo Finance) https://uk.finance.yahoo.com/video/why-stifel-bernstein-both-slashed-their-micron-price-targets-140632104.html
+· BBAS3 Lula deve escolher Rossano Maranhão para presidir o Banco do Brasil diante de queda nos resultados financeiros (UOL Economia) https://www.redetv.uol.com.br/lula-deve-escolher-rossano-maranhao-para-presidir-o-banco-do-brasil-diante-de-queda-nos-resultados-financeiros/
+· BTC Bitcoin Is Now In The Longest Bear Market In Its History (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-now-longest-bear-market-140500650.html
+· VALE3 VALE3: Vale apresenta estratégia de dois motores de crescimento (Suno Noticias) https://www.suno.com.br/noticias/vale3-dois-motores-crescimento-cobre-minerio-ferro/
+· AMZN InfluxData Announces General Availability of InfluxDB 3 Cloud on Microsoft Azure and AWS (Yahoo Finance) https://uk.finance.yahoo.com/news/influxdata-announces-general-availability-influxdb-140000600.html
+· USDBRL Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta (Exame) https://exame.com/invest/mercados/ibovespa-hoje-08-12-2026/
+· JPM JPMorgan’s Stock Needs Its Returns “to Last for Good.” Here’s What Happens if They Slip Back to 2022’s Level (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWlPOU9yM2lZSzF6dFVpSUgxXzRIUC1kYkNXTkFNMGNSRUN6WEYwVHpXWnBZem41eXZKZXpHZFh0Uzg2UVo3VHRCeEUySVJQRFM4aFI1azEtbWJYYk5Vd1RfX0lMcEpVMUtqTTREbmRzdV80blhnSlpfZFBzeU1Ia2ZfQms2SnRsWVJEd3lXY0lKODE2SGpsY1JmQ1JDMWs?oc=5
 · DI Começa primeira etapa da reunião do Copom, de análise de conjuntura (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/08/comeca-primeira-etapa-da-reuniao-do-copom-de-analise-de-conjuntura.htm
 · ETH Current price of Ethereum for Dec. 8, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-08-2026/
 · BTC Current price of Bitcoin for December 8, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-08-2026/
@@ -110,18 +140,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · BAC Bank of America: Why I'd Buy The 6.4% Preferreds (NYSE:BAC.PR.L) (Seeking Alpha) https://seekingalpha.com/article/4975659-bank-of-america-why-id-buy-the-6-4-percent-preferreds
 · PLTR Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html
 · BTC Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch (CNBC) https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html
-· COHR Coherent: The Healthier Way To Own Optics (NYSE:COHR) (Seeking Alpha) https://seekingalpha.com/article/4975655-coherent-the-healthier-way-to-own-optics
-· MINERIO Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/iron-ore-drops-to-late-november-low-as-china-stimulus-hopes-fade
-· BTC Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:432680aaa094b:0-bitcoin-price-three-red-flags-behind-bitfinex-s-36-000-bear-case/
-· MINERIO China November iron ore imports post annual declines for a third month (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47J05U:0-china-november-iron-ore-imports-post-annual-declines-for-a-third-month/
-· NVDA Why NVIDIA Fell Even As Profit Rose (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-nvidia-fell-even-profit-031900215.html
-· COHR Coherent (COHR) CFO Sherri Luther Takes Over Chief Accounting Duties (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-cfo-sherri-luther-031921871.html
-· USDBRL Salto anima, pacote fiscal desanima: Ibovespa perde 3,4 mil pontos no fechamento e dólar cai (Seu Dinheiro) https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-7-12-26-lils/
-· TSLA Is Tesla Giving Up on EVs? Longtime Investor Ross Gerber Blasts Musk for Killing 3 Models (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-giving-evs-longtime-investor-223005807.html
-· NOK Nokia Oyj (NOK) stock price, news, quote and history (Yahoo Finance) https://au.finance.yahoo.com/quote/NOK/
-· BABA Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History (Yahoo Finance) https://news.google.com/rss/articles/CBMiVkFVX3lxTE15bG9Bc2YyUFhXM1VzUi1NZE5CUkZDMUVncmktUFBZYUZVNV9VNU1QbzVsell6N3dJLWRVSW9YTE9PaWlEalNmeHEyWDBnVnhJVjBvRklB?oc=5
-· NVDA Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports (Reuters) https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/
-· BTC Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow (CNBC) https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html
-· NVDA Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-5-000-investment-nvidia-012002461.html
-· NVDA Takeaways from Nvidia lawyer's testimony on China chip sales (Reuters) https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/
-· (+1 manchetes; lista completa em eventos/noticias.json)
+· (+15 manchetes; lista completa em eventos/noticias.json)
