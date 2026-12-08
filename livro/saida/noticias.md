@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 08/12 10h05
+NOTÍCIAS E FATOS · 08/12 11h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 478 veículo fora da lista, 16 sem ativo, 14 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 479 veículo fora da lista, 20 sem ativo, 8 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (3)
+## NOTÍCIAS COM MATERIALIDADE (4)
+
+[ATENÇÃO] E05 · MU · Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.
+Yahoo Finance · 08/12 08h24 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Bernstein analyst Mark Li lowered his rating on Micron from Outperform to Market Perform, slashing his price target by approximately 42%, from $1,300 to $760.
+  – Micron shares fell almost 7% on Monday amid broader market losses.
+  – The downgrade comes amid growing concerns about whether memory manufacturers can sustain the extraordinary pricing power that has helped drive their valuations higher throughout 2026.
+  – Micron's greater exposure to conventional DRAM, previously viewed as a competitive advantage, could become a liability as pricing conditions change in 2027.
+  – "Bernstein is pricing a memory cycle.
+  – Our own AI bills show a memory shift," Nikolaichuk told IBT.
+Link: https://sg.finance.yahoo.com/news/micron-stock-plunged-bernstein-downgrade-112403409.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: MU
+Como falar: 'saiu no Yahoo Finance: Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Out…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 08/12 08h24
+id: E05-MU-41f5b6cef1-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
 Money Times · 08/12 08h14 · fonte única · licença: integral
@@ -18,7 +34,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4
 Como falar: 'saiu no Money Times: Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, seg…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 08/12 08h14
-id: E05-PETR4-d6845874ec-2026-12-08 · status: pendente · íntegra disponível
+id: E05-PETR4-d6845874ec-2026-12-08 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
 TradingView (Reuters) · 08/12 05h00 · fonte única · licença: manchete
@@ -27,7 +43,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BAC
 Como falar: 'saiu no TradingView (Reuters): Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 08/12 05h00
-id: E05-BAC-c2bdb66ada-2026-12-08 · status: pendente
+id: E05-BAC-c2bdb66ada-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
 Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
@@ -46,8 +62,22 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (47)
+## OUTRAS NOTÍCIAS (só manchete) (61)
 
+· DI Começa primeira etapa da reunião do Copom, de análise de conjuntura (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/08/comeca-primeira-etapa-da-reuniao-do-copom-de-analise-de-conjuntura.htm
+· ETH Current price of Ethereum for Dec. 8, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-08-2026/
+· BTC Current price of Bitcoin for December 8, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-08-2026/
+· AMD AMD Is Betting on Robots and Self-Driving Cars With Robotec.ai, Its Second “Physical AI” Deal (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amd-betting-robots-self-driving-133721860.html
+· BTC Bitcoin Long Liquidations on Binance Break a 5-Year Record by One Measure (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:531a83d41094b:0-bitcoin-long-liquidations-on-binance-break-a-5-year-record-by-one-measure/
+· AMZN How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027 (Yahoo Finance) https://sg.finance.yahoo.com/news/hyperlink-infosystem-helps-enterprises-reduce-133000730.html
+· NVDA Corvex Adds New Venture-Backed AI Customer on NVIDIA H200 Capacity, Increasing Revenue on the Same Servers by 76% (TradingView (Reuters)) https://www.tradingview.com/news/prnewswire:c09105bdaaa27:0-corvex-adds-new-venture-backed-ai-customer-on-nvidia-h200-capacity-increasing-revenue-on-the-same-servers-by-76/
+· USDBRL Tesouro sobe com PL do ajuste fiscal e dólar no radar; Prefixado 2032 paga 14,61% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-sobe-com-pl-do-ajuste-fiscal-e-dolar-no-radar-prefixado-2032-paga-1461/
+· BBDC4 Bradesco enfrenta novos obstáculos para se recuperar; XP reduz preço-alvo das ações (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/bradesco-enfrenta-novos-obstaculos-para-se-recuperar-e-xp-reduz-preco-alvo-das-acoes/
+· BTC Cloudflare CEO Thinks Something Other Than Quantum Could Break Bitcoin (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/cloudflare-ceo-thinks-something-other-130705107.html
+· NVDA Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video?srnd=phx-technology
+· AMZN Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says (MarketWatch) https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff
+· DI Reunião do Copom: entenda como funciona e confira o calendário de 2027 (Suno Noticias) https://www.suno.com.br/noticias/banco-central-copom-calendario-selic-1122027/
+· NVDA U.S. Tightens Nvidia Chip Export Compliance as Suppliers Prioritize U.S. Data Centers (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi3wFBVV95cUxONzl4NlFtTDNtM2FhcGM2N05RaTFaU2wzQkRTcHdJNkR3dC1FTzY2MU1Wd3lva0ZfQ2dReEdEbU1RVUVKRXJsdEFpVnhvWXAtaUFlSTZnSldlVkNKTjJaRW1MUV9BMG11QmVDRzVqaWFqX0Zwck5wUXFKX0RUX2RKb1RVTE5pQ0RvUXJ4Y1NrblVJNHlFMHdCZ2U5b1BfdFdaTHA3b01mQTZoNWtHLWlzMUdjUU9HSk5oRV8xMEN5cG5BaF9pUVFIczN0eUFBcTNVYVNybVlFX0c2MWJHeXpV?oc=5
 · VALE3 Na Vale, carbono já entra na conta antes de a mina existir (UOL Economia) https://capitalreset.uol.com.br/conteudo-patrocinado/na-vale-carbono-ja-entra-na-conta-antes-de-a-mina-existir/
 · BTC Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger
 · BBAS3 Rossano Maranhão, ex-presidente do Banco do Brasil, deve voltar ao comando do banco (Estadao) https://www.estadao.com.br/economia/rossano-maranhao-presidencia-banco-do-brasil-lula/
@@ -94,4 +124,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · BTC Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow (CNBC) https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html
 · NVDA Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-5-000-investment-nvidia-012002461.html
 · NVDA Takeaways from Nvidia lawyer's testimony on China chip sales (Reuters) https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/
-· USDBRL Ibovespa fecha em queda e dólar quase zera perdas ante real de olho em pacote fiscal (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTE5lZng1V1QyWExXNllrUVBYd2N4Q3dLcUNnT2xjaDNKUHVRaldxaFA4bmdIeDNxZGlzbmN0WUk4RDBwQUNiUWpoT1pnOFpGSTJUM0JPWTJBeFJsSW5MdGt1ZThOYmFhNlhEZzJvbmFkUHVnVzAwOHBB?oc=5
+· (+1 manchetes; lista completa em eventos/noticias.json)
