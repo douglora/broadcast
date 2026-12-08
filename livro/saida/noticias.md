@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 08/12 04h03
+NOTÍCIAS E FATOS · 08/12 08h24
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 488 veículo fora da lista, 28 sem ativo, 4 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 449 veículo fora da lista, 18 sem ativo, 13 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -72,7 +72,32 @@ Fonte: SEC EDGAR 2026-12-07
 id: E04-JPM-26000424-2026-12-07 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (18)
+## NOTÍCIAS COM MATERIALIDADE (20)
+
+[ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
+Money Times · 08/12 08h14 · fonte única · licença: integral
+Do texto:
+  – Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas A estratégia de buscar renda com dividendos segue firme na bolsa.
+  – Para dezembro, os analistas preferiram não inventar moda e recorreram a um velho conhecido dos investidores: a Petrobras (PETR4).
+  – A estatal liderou com folga o ranking das ações mais indicadas para o mês, aparecendo em 10 carteiras recomendadas.
+  – Em relatório, o BTG Pactual destaca a capacidade de produção da petroleira, que projeta um platô de 2,9 milhões de barris por dia entre 2027 e 2031, além de custos de extração cada vez menores.
+  – O aumento dos investimentos previstos para US$ 122 bilhões levantou dúvidas entre os analistas.
+  – “Isso limita o fluxo de caixa livre, eleva o breakeven do Brent para cerca de US$ 80 por barril a partir de 2027 e leva a companhia a projetar uma dívida líquida maior até 2028”, avalia o BTG.
+Link: https://www.moneytimes.com.br/dividendos-petrobras-petr4-eletrica-e-shopping-as-acoes-para-lucrar-em-dezembro-segundo-15-analistas/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Money Times: Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, seg…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 08/12 08h14
+id: E05-PETR4-d6845874ec-2026-12-08 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
+TradingView (Reuters) · 08/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:4ab9f267cc817:0-key-facts-zoom-sets-0-25-dividend-bank-of-america-backs-fy27-outlook/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BAC
+Como falar: 'saiu no TradingView (Reuters): Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 08/12 05h00
+id: E05-BAC-c2bdb66ada-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
 Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
@@ -97,7 +122,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): Top investors sell Bitcoin as ETFs face $4.7B outflows; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 07/12 19h29
-id: E05-BTC-4e20cf52a7-2026-12-07 · status: pendente
+id: E05-BTC-4e20cf52a7-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
 Money Times · 07/12 18h33 · + Seu Dinheiro · licença: manchete
@@ -274,8 +299,23 @@ Fonte: Folha de S.Paulo 06/12 23h00
 id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (173)
+## OUTRAS NOTÍCIAS (só manchete) (188)
 
+· PETR4 Petrobras, Direcional, WEG, Vibra, Mills e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/
+· BTC Bitcoin Price Falls Again—What History Suggests the Crypto Will Do Next (Barron's) https://www.barrons.com/articles/bitcoin-price-crypto-xrp-selloff-49e4e7a5
+· USDBRL Investidores repercutem pacote fiscal na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8) (Money Times) https://www.moneytimes.com.br/investidores-repercutem-pacote-fiscal-e-na-vespera-da-super-quarta-ibovespa-em-dolar-sobe-nesta-terca-feira-8-jcav/
+· UST U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply (The Wall Street Journal) https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6
+· JPM JPMorgan (JPM) Stock Could Be A Bargain As Settlement Questions Linger (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-stock-could-bargain-101153324.html
+· BTC Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/deutsche-bank-calls-ai-existential-100834281.html
+· UST Bond pros prefer buying Treasury notes with the 10-year yield above 5% (CoinDesk) https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5
+· AMZN Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software (The Wall Street Journal) https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449
+· MU Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-buy-back-entire-company-091849451.html
+· DI Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes (Exame) https://exame.com/economia/copom-deve-manter-selic-em-1375-e-encerrar-2026-sem-sinalizar-novos-cortes/
+· TSM TSMC: The Risks Are Piling Up, Literally (Seeking Alpha) https://seekingalpha.com/article/4975677-tsmc-the-risks-are-piling-up-literally
+· AMZN EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act (AMZN:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680211-eu-designates-amazons-and-microsofts-cloud-services-under-the-digital-markets-act
+· BTC 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/3-signals-put-bitcoin-bottom-082505286.html
+· AVGO Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdGVfU01hTjBZTDFKbTE2UXRubEN3S0ZFNXo2Q0ZERVkzM2ZsZUdHMzZ2QnN0bE93V2dJRG5va0dBWmUtNFNoNFZNbG5LMHoxZGROZ2szelczeHZ1RWYzWnZCRnk4a1N5MzBfejBYMldyMGx2ZWNrR2J0c1ZEQkdkWDUzQmhncEtqS01raDJ2dzl6YktoVDYxMVgyN01HZTdOVExzTnh0SkRHMWppbnhfSDF3cFdsYW1zMXBlTjRTSFJrVTRGT0xsNTJDcWM5LXJUcUZtT1Via3N5Qi1SYmJudlJ2aGs5RHVRblFDU1NjVmc5ZTFYNjBLZTROX3lQMFdaTEx0UGhET1g?oc=5
+· DI Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom? (InfoMoney) https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5
 · BAC Bank of America: Why I'd Buy The 6.4% Preferreds (NYSE:BAC.PR.L) (Seeking Alpha) https://seekingalpha.com/article/4975659-bank-of-america-why-id-buy-the-6-4-percent-preferreds
 · PLTR Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html
 · BTC Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch (CNBC) https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html
@@ -321,19 +361,4 @@ id: E05-PETR4-4646e92c8e-2026-12-07 · status: expirado
 · NVDA Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia (The Wall Street Journal) https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27
 · INTC Intel’s New AI Strategy: Forget Training And Focus On Inference (Yahoo Finance) https://sg.finance.yahoo.com/news/intel-ai-strategy-forget-training-205817421.html
 · USDBRL Dólar à vista fecha em baixa de 0,24%, a R$5,6941 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-024-a-r56941-na-venda-2147402
-· USDBRL Dólar reduz queda e fecha em R$ 5,69 após anúncio de PEC (Poder360) https://www.poder360.com.br/poder-economia/dolar-reduz-queda-e-fecha-em-r-569-apos-anuncio-de-pec/
-· USDBRL Dólar fecha em queda, mas fica distante das mínimas após apresentação da PEC de ajuste fiscal (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/07/dolar-fecha-em-queda-mas-fica-distante-das-minimas-apos-apresentacao-da-pec-de-ajuste-fiscal.ghtml
-· MRVL Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html
-· JPM JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks (Yahoo Finance) https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html
-· USDBRL Dólar cai a R$ 5,69 com novo pacote fiscal (Money Times) https://www.moneytimes.com.br/dolar-7-12-26-lils/
-· USDBRL Ibovespa perde os 170 mil pontos diante de novos ajustes fiscais; dólar cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-7-dezembro-2026/
-· BTC Bitcoin Rebounded 7.8% After a Three-Day Crash. Is It a Bull Trap? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounded-7-8-three-191732222.html
-· BAC Bank of America Spots Major Advantage for Costco Stock (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:5ab945b89094b:0-bank-of-america-spots-major-advantage-for-costco-stock/
-· NVDA Why Nvidia's Drop is a Rare Gift for Patient Investors (TradingView (Reuters)) https://www.tradingview.com/news/zacks:c6848208f094b:0-why-nvidia-s-drop-is-a-rare-gift-for-patient-investors/
-· BTC Bitcoin volatility surpasses FTX collapse turmoil (CNBC) https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html
-· USDBRL Bolsa cai mais de 1% após anúncio do pacote fiscal, e dólar reduz queda. Entenda a reação do mercado (O Globo) https://oglobo.globo.com/economia/financas/noticia/2026/12/07/bolsa-cai-mais-de-1percent-apos-anuncio-do-pacote-fiscal-e-dolar-reduz-queda.ghtml
-· TSLA Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html
-· USDBRL Ibovespa sobe com pacote de Lula, mas cai no detalhamento; dólar também recua (Exame) https://exame.com/invest/mercados/ibovespa-hoje-07-12-2026/
-· UST Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-07/treasuries-hold-jobs-report-gains-amid-pressure-on-tech-shares
-· CVX Chevron Corp (CHV.SG) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/CHV.SG/
-· (+113 manchetes; lista completa em eventos/noticias.json)
+· (+128 manchetes; lista completa em eventos/noticias.json)

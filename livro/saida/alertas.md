@@ -1,50 +1,4 @@
-ALERTAS · Fechamento 18h
-
-(pendente de slot anterior) [ATENÇÃO] E03 · DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU CONSTRUTORA S.A. ("Pacaembu e, em conjunto com Direcional, “Companhias”),em cumprimento ao d…
-CVM · entregue 07/12/2026 18:16
-Do documento:
-  – Belo Horizonte / Bauru, 07 de dezembro de 2026.
-  – The information regarding the merger of NewCo into Direcional as required by CVM Resolution  No. 78/2022, as well as other relevant information and documents, will be made available to  shareholders in due course, pursu…
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1597707
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: DIRR3
-Como falar: 'a Direcional Engenharia publicou fato relevante sobre A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU CONSTRUTORA…'
-Fonte: CVM 07/12
-ids: E03-DIRR3-1597707-2026-12-07
-
-(pendente de slot anterior) [ATENÇÃO] E04 · JPM · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
-SEC EDGAR · aceito 07/12 18h16 · 8-K
-Do documento:
-  – 20549   FORM 8-K   CURRENT REPORT   Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934   Date of Report (date of earliest event reported): December 7, 2026   JPMorgan Chase & Co .
-  – (Exact name of registrant as specified in its charter)   Delaware 1-5805 13-2624428   (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S.
-  – ☐   *Any Issuer Notice to JPMorgan Chase & Co. under SEC Release No. 34-106402 should be delivered to the above principal executive officers with a copy to TSV.Notice@jpmchase.com.
-  – Ryan was the 54th Speaker of the U.S.
-  – House of Representatives from 2015 to 2019 and is a Partner at Solamere Capital, LLC.
-  – A copy of the press release related to this announcement is attached hereto as Exhibit 99.1.
-Link: https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm
-Por que importa: troca de diretor ou conselheiro reabre a discussao de estrategia
-Ativos: JPM
-Como falar: 'a JPM protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou conselheiro)'
-Fonte: SEC EDGAR 2026-12-07
-ids: E04-JPM-26000424-2026-12-07
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
-Money Times · 07/12 18h33 · + Seu Dinheiro · licença: manchete
-Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDc1OU5LNkVMRDRRaWJlbkQya1FqUmd6STA5bFhYUE9HMVdBc0VpaDVrTlgybWtnOXh4OF9pV01GX2hjbjNtOFhPbDdMblRyXzdlMWkzeVBDaDNVb3drbGFpMGRUWXdiRFVGZDhDLW5jQTlYRnpROGxGMUxWUG5wWnpRTTdDcnBGcEdNQkhCZmNPSDNreURjUjZrLWtZN3VKcFpPQg?oc=5
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4 · BAC
-Como falar: 'saiu no Money Times: Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%; confirmar o número no texto antes de repassar'
-Fonte: Money Times 07/12 18h33
-ids: E05-PETR4-92c4e58c19-2026-12-07
-
-(pendente de slot anterior) [ATENÇÃO] E05 · GOOGL · Brave Sues Google Over Alleged Antitrust Violations
-Yahoo Finance · 07/12 17h19 · fonte única · licença: manchete
-Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3dQQlRZc055eU9SSHVSVlpSSnZPb1FXN3ZvTXFQRkI2N3FUUnRNU092TlhVakRFX0N2bWpMZjlMM2RjMlVrdS1LM1pFWnloX19NcGFzSmh5LUxmOUJVY29sdkdqejZ3bW43RXJMQ0tfc3V4WUlqMWxEbmROOUs4WDRka3VtX3lGU0JZOTd3LUZaMlR3dHc?oc=5
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: GOOGL
-Como falar: 'saiu no Yahoo Finance: Brave Sues Google Over Alleged Antitrust Violations; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 07/12 17h19
-ids: E05-GOOGL-ebc2a67b9e-2026-12-07
+ALERTAS · Manhã 08h30
 
 (pendente de slot anterior) [ATENÇÃO] E05 · BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
 TradingView (Reuters) · 07/12 19h29 · fonte única · licença: manchete
@@ -55,7 +9,7 @@ Como falar: 'saiu no TradingView (Reuters): Top investors sell Bitcoin as ETFs f
 Fonte: TradingView (Reuters) 07/12 19h29
 ids: E05-BTC-4e20cf52a7-2026-12-07
 
-[ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
+(pendente de slot anterior) [ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
 Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – JPMorgan Chase (NYSE:JPM) raised its dividend for the fourth quarter to $1.65 per share, a 10% increase over the previous quarter.
@@ -69,42 +23,73 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: JPM
 Como falar: 'saiu no Yahoo Finance: JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below I…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 07/12 12h43
-Push: [ATENÇÃO] JPM · JPMorgan Chase Raised Its Dividend 10% in September. S · detalhe na sessão
 ids: E05-JPM-a012a2cf20-2026-12-07
 
-Info (só linha no Fechamento):
-· F05 Celulose (proxy SHFE, fibra longa) -4,6% na semana: 4.502 CNY/t (08/12)
-· E05 BAC · Bank of America: Why I'd Buy The 6.4% Preferreds (NYSE:BAC.PR.L)
-· E05 PLTR · Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role
-· E05 BTC · Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch
-· E05 COHR · Coherent: The Healthier Way To Own Optics (NYSE:COHR)
-· E05 MINERIO · Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade
-· E05 BTC · Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case
-· E05 MINERIO · China November iron ore imports post annual declines for a third month
-· E05 NVDA · Why NVIDIA Fell Even As Profit Rose
-· E05 COHR · Coherent (COHR) CFO Sherri Luther Takes Over Chief Accounting Duties
-· E05 USDBRL · Salto anima, pacote fiscal desanima: Ibovespa perde 3,4 mil pontos no fechamento e dólar cai
-· E05 TSLA · Is Tesla Giving Up on EVs? Longtime Investor Ross Gerber Blasts Musk for Killing 3 Models
-· E05 NOK · Nokia Oyj (NOK) stock price, news, quote and history
-· E05 BABA · Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History
-· C03 Prefixado em nível: Pre 2029 cruzou 14,00% (agora 13,89%) · Pre 2032 cruzou 14,50% (agora 14,40%)
-· T01 VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 180,70 vs MM200 US$ 185,40 (-2,5%)
-· T01 SPY fechou abaixo da média de 200 dias pela 2ª sessão: US$ 721,19 vs MM200 US$ 732,61 (-1,6%)
-· T03 SMH formou death cross: MM50 US$ 521,10 cruzou abaixo da MM200 US$ 527,01 pela 2ª sessão; preço US$ 423,32, -20% da MM200, +17% em 12m
-· T03 SOXX formou death cross: MM50 US$ 159,63 cruzou abaixo da MM200 US$ 161,81 pela 2ª sessão; preço US$ 131,86, -19% da MM200, +28% em 12m
-· T04 BAC fechou na mínima de 52 semanas: US$ 46,56, -5,2% em 1m e -12% em 12m
-· T04 KLBN4 fechou na mínima de 52 semanas: R$ 3,08, -12% em 1m e -12% em 12m
-· T06 KLBN4 -8,6% em 5 sessões a R$ 3,08: movimento de 2,7 desvios para a vol de 20 dias
+[ATENÇÃO] E01 · AVGO: resultado sai na próxima sessão (09/12)
+qua 09/12 · horário não confirmado · estimado (Yahoo)
+Vol de 20 dias +83% a.a. ⇒ movimento típico de 1 dia ±5,2%
+Chega ao resultado com 1m +5,6% · 6m -22% · YTD -9,9%
+Consenso: não disponível (sem fonte licenciada); usar o release e o guidance anterior
+Por que importa: resultado é o evento que mais move o papel em um dia; a vol implícita e o posicionamento sobem antes e caem depois
+Como falar: 'o resultado sai amanhã; o movimento típico do papel num dia é o da vol acima, e o mercado costuma exagerar na abertura'
+Fonte: Yahoo
+Push: Manhã 08h30: 3 alertas de atenção — E01 AVGO, E05 PETR4, E05 BAC · detalhe na sessão
+ids: E01-AVGO-D-1-2026-12-08
 
-Suprimidos pelo teto (viram linha do Fechamento): C03-TESOURO-td-2026-12-07 (teto de atenção), T01-VWRA-perda-2026-12-07 (teto de atenção), T01-SPY-perda-2026-12-07 (teto de atenção), T03-SMH-death-2026-12-07 (teto de atenção), T03-SOXX-death-2026-12-07 (teto de atenção), T04-BAC-minima-2026-12-07 (teto de atenção), T04-KLBN4-minima-2026-12-07 (teto de atenção), T06-KLBN4-queda-2026-12-07 (teto de atenção)
+[ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
+Money Times · 08/12 08h14 · fonte única · licença: integral
+Do texto:
+  – Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas A estratégia de buscar renda com dividendos segue firme na bolsa.
+  – Para dezembro, os analistas preferiram não inventar moda e recorreram a um velho conhecido dos investidores: a Petrobras (PETR4).
+  – A estatal liderou com folga o ranking das ações mais indicadas para o mês, aparecendo em 10 carteiras recomendadas.
+  – Em relatório, o BTG Pactual destaca a capacidade de produção da petroleira, que projeta um platô de 2,9 milhões de barris por dia entre 2027 e 2031, além de custos de extração cada vez menores.
+  – O aumento dos investimentos previstos para US$ 122 bilhões levantou dúvidas entre os analistas.
+  – “Isso limita o fluxo de caixa livre, eleva o breakeven do Brent para cerca de US$ 80 por barril a partir de 2027 e leva a companhia a projetar uma dívida líquida maior até 2028”, avalia o BTG.
+Link: https://www.moneytimes.com.br/dividendos-petrobras-petr4-eletrica-e-shopping-as-acoes-para-lucrar-em-dezembro-segundo-15-analistas/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Money Times: Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, seg…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 08/12 08h14
+ids: E05-PETR4-d6845874ec-2026-12-08
+
+[ATENÇÃO] E05 · BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
+TradingView (Reuters) · 08/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:4ab9f267cc817:0-key-facts-zoom-sets-0-25-dividend-bank-of-america-backs-fy27-outlook/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BAC
+Como falar: 'saiu no TradingView (Reuters): Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 08/12 05h00
+ids: E05-BAC-c2bdb66ada-2026-12-08
+
+Info (só linha no Fechamento):
+· M01 Agenda: FOMC: decisao de juros com projecoes (dot plot) amanhã às 16:00 (09/12)
+· E05 PETR4 · Petrobras, Direcional, WEG, Vibra, Mills e mais ações para acompanhar hoje
+· E05 BTC · Bitcoin Price Falls Again—What History Suggests the Crypto Will Do Next
+· E05 USDBRL · Investidores repercutem pacote fiscal na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8)
+· E05 UST · U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply
+· E05 JPM · JPMorgan (JPM) Stock Could Be A Bargain As Settlement Questions Linger
+· E05 BTC · Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report
+· E05 UST · Bond pros prefer buying Treasury notes with the 10-year yield above 5%
+· E05 AMZN · Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software
+· E05 MU · Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring
+· E05 DI · Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes
+· E05 TSM · TSMC: The Risks Are Piling Up, Literally
+· E05 AMZN · EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act (AMZN:NASDAQ)
+· E05 BTC · 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet
+· E05 AVGO · Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?
+· E05 DI · Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?
+
 
 Alertas do dia (todos, com status):
 · expirado  T08 QANT — QANT entrou em queda de -30% do pico: -31% do pico de 52s (US$ 7,30 em 01/06) a 
 · expirado  T08 TSLA — TSLA entrou em bear técnico: -25% do pico de 52s (US$ 489,88 em 16/12) a US$ 368
 · expirado  T08 ITUB4 — ITUB4 entrou em bear técnico: -21% do pico de 52s (R$ 50,47 em 09/10) a R$ 39,82
 · expirado  T08 ITSA4 — ITSA4 entrou em bear técnico: -21% do pico de 52s (R$ 16,54 em 06/10) a R$ 13,12
+· pendente  E01 AVGO — AVGO: resultado sai na próxima sessão (09/12)
+· pendente  E05 PETR4 — PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar
+· pendente  E05 BAC — BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
 · pendente  E05 JPM — JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the St
-· pendente  E05 BTC — BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
+· expirado  E05 BTC — BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
 · expirado  E03 DIRR3 — DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU
 · expirado  E04 JPM — JPM · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
@@ -147,4 +132,4 @@ Alertas do dia (todos, com status):
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,3% na semana: 4.540 CNY/t (07/12)
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,6743 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F06 BTC — BTC sobe a US$ 47.403 (-20% em 7 dias)
-· (+179 notícias só manchete, em noticias.md)
+· (+195 notícias só manchete, em noticias.md)
