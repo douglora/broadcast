@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T11:15:04Z",
+ "gerado_em": "2026-12-08T11:51:17Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -43,7 +43,7 @@
     "sem_cadastro": 0,
     "erros": 0,
     "ficaram_para_depois": 0,
-    "no_cache": 3995
+    "no_cache": 3996
    },
    "anbima": {
     "situacao": "publicado",
@@ -59,7 +59,7 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 206
+   "segundos": 116
   },
   "2026-12-07": {
    "completo": false,
@@ -76,8 +76,8 @@
    ],
    "rf_cadastro": {
     "papeis_no_dia": 1603,
-    "consultados": 2,
-    "achados": 2,
+    "consultados": 0,
+    "achados": 0,
     "sem_cadastro": 0,
     "erros": 0,
     "ficaram_para_depois": 0,
@@ -97,7 +97,7 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 109
+   "segundos": 136
   }
  },
  "falhas": [],
