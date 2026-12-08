@@ -1,13 +1,15 @@
-ALERTAS · Manhã 08h30
+ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
-TradingView (Reuters) · 07/12 19h29 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/cryptobriefing:cb808c3cd094b:0-top-investors-sell-bitcoin-as-etfs-face-4-7b-outflows/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no TradingView (Reuters): Top investors sell Bitcoin as ETFs face $4.7B outflows; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 07/12 19h29
-ids: E05-BTC-4e20cf52a7-2026-12-07
+[CRÍTICO] F01 · Real cai: USD/BRL 5,7644 (+3,2% em 5 sessões · 3 dias seguidos de movimento doméstico) (parcial, intradia)
+DXY +0,2% no dia: movimento doméstico (risco Brasil), resíduo +1,2%
+PTAX 07/12: 5,6706
+1m +4,6% · 6m +11% · YTD +5,3%
+Por que importa: BRL e DI piorando juntos com DXY fraco é prêmio de risco Brasil; só reverte com sinal fiscal
+Ativos: UCITS em R$ ↑ · exportadoras (VALE3, KLBN4) ↑
+Como falar: 'o dólar subiu por Brasil, não pelo mundo: é prêmio de risco doméstico'
+Fonte: Yahoo Finance 08/12; BCB PTAX
+Push: [CRÍTICO] USDBRL Real cai · detalhe na sessão
+ids: F01-USDBRL-alta-2026-12-08
 
 (pendente de slot anterior) [ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
 Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
@@ -25,7 +27,7 @@ Como falar: 'saiu no Yahoo Finance: JPMorgan Chase Raised Its Dividend 10% in Se
 Fonte: Yahoo Finance 07/12 12h43
 ids: E05-JPM-a012a2cf20-2026-12-07
 
-[ATENÇÃO] E01 · AVGO: resultado sai na próxima sessão (09/12)
+(pendente de slot anterior) [ATENÇÃO] E01 · AVGO: resultado sai na próxima sessão (09/12)
 qua 09/12 · horário não confirmado · estimado (Yahoo)
 Vol de 20 dias +83% a.a. ⇒ movimento típico de 1 dia ±5,2%
 Chega ao resultado com 1m +5,6% · 6m -22% · YTD -9,9%
@@ -33,10 +35,9 @@ Consenso: não disponível (sem fonte licenciada); usar o release e o guidance a
 Por que importa: resultado é o evento que mais move o papel em um dia; a vol implícita e o posicionamento sobem antes e caem depois
 Como falar: 'o resultado sai amanhã; o movimento típico do papel num dia é o da vol acima, e o mercado costuma exagerar na abertura'
 Fonte: Yahoo
-Push: Manhã 08h30: 3 alertas de atenção — E01 AVGO, E05 PETR4, E05 BAC · detalhe na sessão
 ids: E01-AVGO-D-1-2026-12-08
 
-[ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
+(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
 Money Times · 08/12 08h14 · fonte única · licença: integral
 Do texto:
   – Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas A estratégia de buscar renda com dividendos segue firme na bolsa.
@@ -52,7 +53,7 @@ Como falar: 'saiu no Money Times: Dividendos: Petrobras (PETR4), elétrica e sho
 Fonte: Money Times 08/12 08h14
 ids: E05-PETR4-d6845874ec-2026-12-08
 
-[ATENÇÃO] E05 · BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
+(pendente de slot anterior) [ATENÇÃO] E05 · BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
 TradingView (Reuters) · 08/12 05h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:4ab9f267cc817:0-key-facts-zoom-sets-0-25-dividend-bank-of-america-backs-fy27-outlook/
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
@@ -62,74 +63,29 @@ Fonte: TradingView (Reuters) 08/12 05h00
 ids: E05-BAC-c2bdb66ada-2026-12-08
 
 Info (só linha no Fechamento):
-· M01 Agenda: FOMC: decisao de juros com projecoes (dot plot) amanhã às 16:00 (09/12)
-· E05 PETR4 · Petrobras, Direcional, WEG, Vibra, Mills e mais ações para acompanhar hoje
-· E05 BTC · Bitcoin Price Falls Again—What History Suggests the Crypto Will Do Next
-· E05 USDBRL · Investidores repercutem pacote fiscal na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8)
-· E05 UST · U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply
-· E05 JPM · JPMorgan (JPM) Stock Could Be A Bargain As Settlement Questions Linger
-· E05 BTC · Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report
-· E05 UST · Bond pros prefer buying Treasury notes with the 10-year yield above 5%
-· E05 AMZN · Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software
-· E05 MU · Micron Should Buy Back Entire Company, Investor Says — Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring
-· E05 DI · Copom deve manter Selic em 13,75% e encerrar 2026 sem sinalizar novos cortes
-· E05 TSM · TSMC: The Risks Are Piling Up, Literally
-· E05 AMZN · EU designates Amazon's and Microsoft's cloud services under the Digital Markets Act (AMZN:NASDAQ)
-· E05 BTC · 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet
-· E05 AVGO · Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?
-· E05 DI · Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?
+· F06 BTC sobe a US$ 47.533 (-20% em 7 dias) (parcial, intradia)
+· E05 VALE3 · Na Vale, carbono já entra na conta antes de a mina existir
+· E05 BTC · Bitcoin Price Descent Is Now Longest on Record as AI Fears Linger
+· E05 BBAS3 · Rossano Maranhão, ex-presidente do Banco do Brasil, deve voltar ao comando do banco
+· E05 USDBRL · Dólar sobe a R$ 5,74 com exterior e frustração com pacote fiscal
+· E05 NVDA · Henrietta Treyz on Nvidia's congressional scrutiny and chip export controls
+· E05 MRVL · Marvell: The Premium Is Gone (Rating Upgrade) (MRVL)
+· E05 AMZN · Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe
+· E05 NVDA · Nvidia chip sellers prioritize U.S. data centers as export checks tighten: report (NVDA:NASDAQ)
+· E05 TSLA · Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook
+· E05 USDBRL · Dólar sobe no exterior e opera nos maiores níveis desde fevereiro de 2025 à espera do Fed
+· E05 USDBRL · Tempo real: Dólar sobe e opera acima de R$ 5,71 com pacote fiscal e na véspera da 'Super Quarta'
+· E05 USDBRL · Dólar abre em alta, com foco em pacote fiscal e à espera da Superquarta
+· E05 NVDA · Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC
+· E05 VALE3 · Vale cai 35% desde o pico em fevereiro, enfrenta ‘tempestade perfeita‘ e o pior: sem carta na manga
 
 
 Alertas do dia (todos, com status):
-· expirado  T08 QANT — QANT entrou em queda de -30% do pico: -31% do pico de 52s (US$ 7,30 em 01/06) a 
-· expirado  T08 TSLA — TSLA entrou em bear técnico: -25% do pico de 52s (US$ 489,88 em 16/12) a US$ 368
-· expirado  T08 ITUB4 — ITUB4 entrou em bear técnico: -21% do pico de 52s (R$ 50,47 em 09/10) a R$ 39,82
-· expirado  T08 ITSA4 — ITSA4 entrou em bear técnico: -21% do pico de 52s (R$ 16,54 em 06/10) a R$ 13,12
+· pendente  F01 USDBRL — Real cai: USD/BRL 5,7644 (+3,2% em 5 sessões · 3 dias seguidos de movimento domé
 · pendente  E01 AVGO — AVGO: resultado sai na próxima sessão (09/12)
 · pendente  E05 PETR4 — PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar
 · pendente  E05 BAC — BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
-· pendente  E05 JPM — JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the St
-· expirado  E05 BTC — BTC · Top investors sell Bitcoin as ETFs face $4.7B outflows
-· expirado  E03 DIRR3 — DIRR3 · Fato Relevante: A DIRECIONAL ENGENHARIA S.A. ("Direcional") e a PACAEMBU
-· expirado  E04 JPM — JPM · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
-· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4): BofA corta preço-alvo, mas projeta dividendos de 14%
-· expirado  E05 GOOGL — GOOGL · Brave Sues Google Over Alleged Antitrust Violations
-· linha     C03 TESOURO — Prefixado em nível: Pre 2029 cruzou 14,00% (agora 13,89%) · Pre 2032 cruzou 14,5
-· linha     T01 VWRA — VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) fechou abaixo da média
-· linha     T01 SPY — SPY fechou abaixo da média de 200 dias pela 2ª sessão: US$ 721,19 vs MM200 US$ 7
-· linha     T03 SMH — SMH formou death cross: MM50 US$ 521,10 cruzou abaixo da MM200 US$ 527,01 pela 2
-· linha     T03 SOXX — SOXX formou death cross: MM50 US$ 159,63 cruzou abaixo da MM200 US$ 161,81 pela 
-· linha     T04 BAC — BAC fechou na mínima de 52 semanas: US$ 46,56, -5,2% em 1m e -12% em 12m
-· linha     T04 KLBN4 — KLBN4 fechou na mínima de 52 semanas: R$ 3,08, -12% em 1m e -12% em 12m
-· linha     T06 KLBN4 — KLBN4 -8,6% em 5 sessões a R$ 3,08: movimento de 2,7 desvios para a vol de 20 di
-· expirado  E05 MRVL — MRVL · Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook
-· expirado  E05 KO — KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth out
-· expirado  E05 PETR4 — PETR4 · XP corta preço-alvo da Petrobras, mas vê três razões para continuar apos
-· expirado  E05 NVDA — NVDA · NVIDIA Corp. (NVDA): 70% FY2028 Revenue Growth Guidance Signals $700 Bill
-· expirado  E05 PETR4 — PETR4 · XP corta preço-alvo da Petrobras (PETR4), mas diverge do mercado e manté
-· expirado  E05 BTC — BTC · Standard Chartered cuts Bitcoin price target to $60,000 for 2026
-· expirado  E05 MRVL — MRVL · Weekly Recap: Marvell's $115B deal and Lumentum's growth, $5B design win
-· expirado  E05 ITUB4 — ITUB4 · Cade aprova aquisição da startup de IA Neospace pelo Itaú Unibanco
-· expirado  E05 MRVL — MRVL · Lumentum and Marvell Defend Deal, Point to $1 Billion in Cost Synergies a
-· expirado  E05 KO — KO · Coca-Cola stock price target raised to $108 by Morgan Stanley on growth out
-· expirado  E05 MINERIO — MINERIO · Weekly Recap: Iron ore output outlook and 2032 EBITDA target
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  T13 VIX — VIX cruzou 20: 21,7 (+17% no dia)
-· expirado  E05 ALUP4 — ALUP4 · Alupar investirá R$ 650 milhões em projeto de armazenamento de energia n
-· expirado  E05 NVDA — NVDA · Nvidia stock warning: Citi cuts price target 20% on governance worries an
-· expirado  E05 PETR4 — PETR4 · Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando v
+· expirado  E05 JPM — JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the St
+· linha     F06 BTC — BTC sobe a US$ 47.533 (-20% em 7 dias) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,6% na semana: 4.502 CNY/t (08/12)
-· linha     C06 TESOURO — Inflação implícita: implícita 2029 +225 bps acima do Focus · implícita 2032 +238
-· linha     T01 TSLA — TSLA fechou abaixo da média de 200 dias pela 1ª sessão: US$ 368,12 vs MM200 US$ 
-· linha     T02 IGV — IGV perdeu a MM100 pela 2ª sessão: US$ 98,81, ainda acima da MM200 (tendência lo
-· linha     T02 WQTMUS — WQTMUS perdeu a MM50 pela 2ª sessão: US$ 25,68, já abaixo da MM200 (confirma ten
-· linha     T02 AVGO — AVGO perdeu a MM50 pela 2ª sessão: US$ 310,22, já abaixo da MM200 (confirma tend
-· linha     T02 COHR — COHR perdeu a MM100 pela 2ª sessão: US$ 238,89, já abaixo da MM200 (confirma ten
-· linha     T02 PLTR — PLTR perdeu a MM50 pela 2ª sessão: US$ 177,56, ainda acima da MM200 (tendência l
-· linha     T12 BBDC4 — BBDC4: 6 quedas seguidas (-13% acumulado) a R$ 14,01
-· linha     T12 DIRR3 — DIRR3: 6 quedas seguidas (-15% acumulado) a R$ 8,74
-· linha     T12 CURY3 — CURY3: 6 quedas seguidas (-14% acumulado) a R$ 25,49
-· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,3% na semana: 4.540 CNY/t (07/12)
-· linha     F01 USDBRL — Real sobe: USD/BRL 5,6743 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 47.403 (-20% em 7 dias)
-· (+195 notícias só manchete, em noticias.md)
+· (+48 notícias só manchete, em noticias.md)
