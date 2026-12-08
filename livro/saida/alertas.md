@@ -1,13 +1,12 @@
-ALERTAS · Fechamento 18h
+ALERTAS · eventos
 
-[CRÍTICO] T08 · COHR entrou em queda de -45% do pico: -46% do pico de 52s (US$ 426,89 em 02/06) a US$ 230,50
+(pendente de slot anterior) [CRÍTICO] T08 · COHR entrou em queda de -45% do pico: -46% do pico de 52s (US$ 426,89 em 02/06) a US$ 230,50
 1m +20% · 6m -35% · 12m +24%
 PHLX Semiconductor: 1m -4,9% · 6m -29%: o mercado caiu junto
 Por que importa: -45% do pico é o limiar que a indústria chama de queda de -45% do pico; recuperar o pico exige +85%
 Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
 Anula/Confirma: rearma acima de -40% do pico
 Fonte: Yahoo Finance fech. 08/12
-Push: [CRÍTICO] COHR entrou em queda de -45% do pico · detalhe na sessão
 ids: T08-COHR--45-2026-12-08
 
 (pendente de slot anterior) [ATENÇÃO] E05 · NVDA · ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD
@@ -27,17 +26,20 @@ Fonte: Yahoo Finance 08/12 16h04
 ids: E05-NVDA-e2dda4ba69-2026-12-08
 
 Info (só linha no Fechamento):
-· C08 UST 2s10s +18 bps: na mínima de 252 pregões (08/12)
-· T02 QNTM perdeu a MM50 pela 2ª sessão: US$ 24,12, já abaixo da MM200 (confirma tendência de baixa)
-· T02 WQTM perdeu a MM50 pela 2ª sessão: US$ 30,01, já abaixo da MM200 (confirma tendência de baixa)
-· T12 EQTL3: 6 quedas seguidas (-7,9% acumulado) a R$ 35,57
-· T12 KLBN4: 6 quedas seguidas (-9,2% acumulado) a R$ 3,06
-· T12 AXIA3: 6 quedas seguidas (-7,1% acumulado) a R$ 47,34
-· T12 SMAL11: 6 quedas seguidas (-9,5% acumulado) a R$ 100,60
+· E03 BBAS3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E05 JPM · JPMorgan Chase Declares Common Stock Dividend
+· E05 USDBRL · Dólar sobe a R$ 5,72 com reação ao pacote fiscal
+· E05 USDBRL · Ibovespa fecha em queda e dólar sobe em meio a críticas do mercado ao pacote fiscal
+· E05 NOK · Nokia Oyj (HLSE:NOKIA) Completes First AI RAN 5G Call
+· E05 USDBRL · Alta do dólar fecha rotas de aviação no Brasil, diz associação
+· E05 DI · Indefinição da política fiscal do governo Lula 4 põe o Copom na retranca sobre a taxa de juro
+· E05 MU · Micron (MU) Stock Declines While Market Improves: Some Information for Investors
 · E05 AVGO · Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?
-· E05 USDBRL · Dólar sobe para R$5,7245 em meio a críticas do mercado ao pacote fiscal Por Reuters
-· E05 PLTR · What's Going On With Palantir Stock Tuesday
-· E05 NVDA · Chinese CEO charged with conspiracy to divert Nvidia tech to China
+· E05 ETH · BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee
+· E05 USDBRL · Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros
+· E05 PLTR · This Is Why Palantir Stock Could Easily Retest $200 Before the Year Ends
+· E05 AMZN · How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027
+· E05 UST · Treasury yields edge higher ahead of Fed’s December meeting
 · C02 Inclinação da curva DI: F35-F28 +12 bps no dia: bear steepening (longo abriu mais) · F30-F28 +12 bps no dia: bear steepening (longo abriu mais)
 · C03 DI em nível: F35 cruzou 14,50% (para cima, agora 14,54%)
 · C03 Prefixado em nível: Pre 2029 cruzou 14,00% (agora 14,07%) · Pre 2032 cruzou 14,50% (agora 14,53%)
@@ -56,7 +58,7 @@ Alertas do dia (todos, com status):
 · linha     C06 TESOURO — Inflação implícita: implícita 2029 +226 bps acima do Focus · implícita 2032 +35 
 · linha     T01 CSPX — CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 di
 · linha     T04 CURY3 — CURY3 fechou na mínima de 52 semanas: R$ 24,24, -8,5% em 1m e -24% em 12m
-· pendente  E05 NVDA — NVDA · ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to 
+· expirado  E05 NVDA — NVDA · ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to 
 · expirado  E05 BRENT — BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
 · expirado  E05 MU — MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remain
 · expirado  E05 BRENT — BRENT · Brent Breaks Below $90 as the 2027 Demand Outlook Darkens
@@ -79,4 +81,4 @@ Alertas do dia (todos, com status):
 · linha     F06 BTC — BTC cai a US$ 47.321 (-21% em 7 dias) (parcial, intradia)
 · linha     F06 BTC — BTC sobe a US$ 47.473 (-20% em 7 dias)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,6% na semana: 4.502 CNY/t (08/12)
-· (+158 notícias só manchete, em noticias.md)
+· (+172 notícias só manchete, em noticias.md)

@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 08/12 19h52
+NOTÍCIAS E FATOS · 08/12 20h59
 
-Pernas: noticias ok 4 novas (18 consultas; descartadas: 487 veículo fora da lista, 24 sem ativo, 0 teto) · cvm ok 0 novos de 7 (4 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 493 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 1 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+
+[INFO] E03 · BBAS3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 08/12/2026 20:52 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598375
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: BBAS3
+Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 08/12
+id: E03-BBAS3-1598375-2026-12-08 · status: linha
 
 [INFO] E03 · CURY3 · Aviso aos Acionistas: Outros avisos
 CVM · entregue 08/12/2026 18:10 · Outros avisos
@@ -56,7 +65,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA · AMD
 Como falar: 'saiu no Yahoo Finance: ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Her…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 08/12 16h04
-id: E05-NVDA-e2dda4ba69-2026-12-08 · status: pendente
+id: E05-NVDA-e2dda4ba69-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
 Seeking Alpha · 08/12 15h45 · fonte única · licença: manchete
@@ -184,8 +193,21 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (154)
+## OUTRAS NOTÍCIAS (só manchete) (167)
 
+· JPM JPMorgan Chase Declares Common Stock Dividend (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_TUA5RFXYB:0-jpmorgan-chase-declares-common-stock-dividend/
+· USDBRL Dólar sobe a R$ 5,72 com reação ao pacote fiscal (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal
+· USDBRL Ibovespa fecha em queda e dólar sobe em meio a críticas do mercado ao pacote fiscal (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47J10Y:0/
+· NOK Nokia Oyj (HLSE:NOKIA) Completes First AI RAN 5G Call (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nokia-oyj-hlse-nokia-completes-232458884.html
+· USDBRL Alta do dólar fecha rotas de aviação no Brasil, diz associação (Poder360) https://www.poder360.com.br/poder-economia/alta-do-dolar-fecha-rotas-de-aviacao-no-brasil-diz-associacao/
+· DI Indefinição da política fiscal do governo Lula 4 põe o Copom na retranca sobre a taxa de juro (Estadao) https://www.estadao.com.br/economia/fabio-alves/indefinicao-da-politica-fiscal-do-governo-lula-4-poe-o-copom-na-retranca-sobre-a-taxa-de-juro/
+· MU Micron (MU) Stock Declines While Market Improves: Some Information for Investors (Yahoo Finance) https://au.finance.yahoo.com/news/micron-mu-stock-declines-while-214502840.html
+· AVGO Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:eb5acaf83094b:0-can-adobe-or-broadcom-stock-rebound-as-q4-earnings-approach/
+· ETH BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bmnr-stock-hits-lowest-level-185118087.html
+· USDBRL Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros (ADVFN) https://br.advfn.com/jornal/2026/12/copom-inicia-ultima-reuniao-de-2026-com-selic-em-13-75-no-radar-inflacao-e-dolar-dificultam-cortes-de-juros
+· PLTR This Is Why Palantir Stock Could Easily Retest $200 Before the Year Ends (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-palantir-stock-could-easily-164207623.html
+· AMZN How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027 (Yahoo Finance) https://finance.yahoo.com/technology/articles/hyperlink-infosystem-helps-enterprises-reduce-133000730.html
+· UST Treasury yields edge higher ahead of Fed’s December meeting (CNBC) https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html
 · AVGO Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html
 · USDBRL Dólar sobe para R$5,7245 em meio a críticas do mercado ao pacote fiscal Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-053-a-r57245-na-venda-2148675
 · PLTR What's Going On With Palantir Stock Tuesday (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:b3e498e32094b:0-what-s-going-on-with-palantir-stock-tuesday/
@@ -233,17 +255,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · BBAS3 Banco do Brasil (BBAS3) leva Tarciana ao Investor Day em meio a rumores de troca no comando (Suno Noticias) https://www.suno.com.br/noticias/banco-do-brasil-bbas3-investor-day/
 · TSLA 'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' (Fortune) https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/
 · JPM JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-explores-direct-171213462.html
-· PETR4 Petrobras tem aval da ANP para retomar produção da P-77 em Búzios Por Reuters (Investing.com) https://br.investing.com/news/stock-market-news/petrobras-tem-aval-da-anp-para-retomar-producaoda-p77-em-buzios-2148533
-· NVDA US charges three men with diverting Nvidia GPUs to sell to Megaspeed (TechCrunch) https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
-· TSM $1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/1-000-taiwan-semiconductor-10-161617962.html
-· BBAS3 Rossano Maranhão deve ser presidente do Banco do Brasil: saiba quem é o executivo (O Globo) https://oglobo.globo.com/economia/noticia/2026/12/08/rossano-maranhao-deve-ser-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml
-· TSLA Tesla-SpaceX Merger Off: Which Stock Has the Edge for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:96749b275094b:0-tesla-spacex-merger-off-which-stock-has-the-edge-for-2027/
-· NVDA NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? (Yahoo Finance) https://sg.finance.yahoo.com/news/nvidia-vs-amd-ai-chip-135400810.html
-· TSLA Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse (Reuters) https://www.reuters.com/legal/transactional/tesla-faces-pressure-prove-cybercab-optimus-plans-after-spacex-deal-collapse-2026-12-07/
-· BTC Prediction: Bitcoin Will Be Worth $2 Trillion by 2030 (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzU0Wi13WGE3b281enU4NWhmWTEzNUNBcFQ1RS14bVNGb3dTWTNGOUJEU2F5QmVxS2p4VGY2aU50SWRQQk44WTNfbnRGQ0NzdW51QkFyckFlQnFzSFdBWVZRMzM2T25Fb1N1MU0tTXBiNGVkem5jbmpSbTRsQktRYWxITDJnZ21NUGs0YlRkZ3ZwZVNCVTdwMWZQZTUycGc4dWc?oc=5
-· BTC Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision (CoinDesk) https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5
-· UST FOMC to Announce Rate Decision Tomorrow as Markets Price in About 25-Basis-Point Hike (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:0fa6a006f094b:0-fomc-to-announce-rate-decision-tomorrow-as-markets-price-in-about-25-basis-point-hike/
-· USDBRL Boletim UOL em 8: dólar sobe, Bolsa cai e a crise entre Flávio e Nikolas (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/08/boletim-uol-em-8-dolar-a-r-580-e-racha-entre-flavio-e-nikolas.ghtm
-· PLTR How Much Could You Make if Palantir Reached a $1 Trillion Market Cap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/much-could-palantir-reached-1-160317638.html
-· BTC UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ubs-taps-galaxy-digital-help-155800170.html
-· (+94 manchetes; lista completa em eventos/noticias.json)
+· (+107 manchetes; lista completa em eventos/noticias.json)
