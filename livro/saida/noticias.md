@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 08/12 13h05
+NOTÍCIAS E FATOS · 08/12 14h05
 
-Pernas: noticias ok 11 novas (18 consultas; descartadas: 485 veículo fora da lista, 18 sem ativo, 0 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 496 veículo fora da lista, 17 sem ativo, 3 teto) · cvm ok 0 novos de 5 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (6)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · BBDC4 · XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo
+Money Times · 08/12 13h26 · fonte única · licença: integral
+Do texto:
+  – XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo A XP Investimentos reduziu o preço-alvo das ações do Bradesco (BBDC4) de R$ 21 para R$ 16, com horizonte no fim de 2027, e mantev…
+  – O novo alvo implica potencial de alta de cerca de 15% em relação aos R$ 13,90 usados no relatório, divulgado nesta terça-feira (8).
+  – A XP manteve praticamente inalterada a estimativa de lucro para 2026, mas cortou em 9% a projeção para 2027, principalmente por causa de custos maiores com calotes e de uma receita menor com juros.
+  – Com isso, a corretora espera que o lucro cresça apenas cerca de 1% no ano que vem, e que o retorno sobre o patrimônio (ROE) caia de 15,4% em 2026 para 14,4% em 2027.
+  – Ainda assim, a corretora projeta que o custo do risco, que mede o quanto o banco reserva para cobrir calotes em proporção à carteira de crédito, vai seguir subindo até o segundo trimestre de 2027, antes de se estabiliza…
+  – A estimativa para o indicador passou de 3,6% da carteira em 2026 para 3,9% em 2027.
+Link: https://www.moneytimes.com.br/xp-corta-preco-alvo-do-bradesco-bbdc4-e-diz-que-caminho-da-recuperacao-ficou-mais-longo-mazv/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: BBDC4
+Como falar: 'saiu no Money Times: XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo; confirmar o número no texto antes de repassar'
+Fonte: Money Times 08/12 13h26
+id: E05-BBDC4-17ad0f75fe-2026-12-08 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · COHR · Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR)
 Seeking Alpha · 08/12 12h27 · fonte única · licença: manchete
@@ -27,7 +43,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BAC
 Como falar: 'saiu no Yahoo Finance: Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 07/12 12h22
-id: E05-BAC-2a26e6fa24-2026-12-07 · status: pendente
+id: E05-BAC-2a26e6fa24-2026-12-07 · status: expirado
 
 [ATENÇÃO] E05 · MU · Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.
 Yahoo Finance · 08/12 08h24 · fonte única · licença: resumo
@@ -87,8 +103,21 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (85)
+## OUTRAS NOTÍCIAS (só manchete) (98)
 
+· UST FOMC to Announce Rate Decision Tomorrow as Markets Price in About 25-Basis-Point Hike (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:0fa6a006f094b:0-fomc-to-announce-rate-decision-tomorrow-as-markets-price-in-about-25-basis-point-hike/
+· USDBRL Boletim UOL em 8: dólar sobe, Bolsa cai e a crise entre Flávio e Nikolas (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/08/boletim-uol-em-8-dolar-a-r-580-e-racha-entre-flavio-e-nikolas.ghtm
+· PLTR How Much Could You Make if Palantir Reached a $1 Trillion Market Cap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/much-could-palantir-reached-1-160317638.html
+· BTC UBS Taps Galaxy Digital to Help Wealthy US Clients Move Bitcoin Into ETPs (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ubs-taps-galaxy-digital-help-155800170.html
+· BTC Graham Stephan Bought Bitcoin After a $200 Billion Crypto Wipeout, Says AI Fears Are Overblown (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/graham-stephan-bought-bitcoin-200-154506287.html
+· TSLA Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead (Barron's) https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d
+· BTC Robert Kiyosaki Dumps All Crypto, Says AI Could Hack Bitcoin: ‘I Am 100% Out’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-dumps-crypto-says-153006982.html
+· SBSP3 ‘É uma condição estética’, diz diretor da Sabesp ao admitir desconforto de consumidores com água (Estadao) https://www.estadao.com.br/eldorado/e-uma-condicao-estetica-diz-diretor-da-sabesp-ao-admitir-desconforto-de-consumidores-com-agua-ofe/
+· JPM JPMorgan Explores AI Shopping: Can it Fuel Growth in Card Revenues? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:f9b6198d5094b:0-jpmorgan-explores-ai-shopping-can-it-fuel-growth-in-card-revenues/
+· NVDA NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:0887beb14094b:0-nvidia-vs-amd-which-ai-chip-stock-looks-better-heading-into-2027/
+· USDBRL Dólar sobe a até R$ 5,80, e Bolsa cai após frustração com pacote fiscal (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-com-frustracao-com-pacote-fiscal-e-avanco-da-moeda-no-exterior.shtml
+· BTC Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks
+· USDBRL Dólar opera em alta e bate R$ 5,79, com foco em pacote fiscal e à espera da Superquarta; Ibovespa cai (g1) https://news.google.com/rss/articles/CBMieEFVX3lxTE81MWRsR0kweDAyY3FOT2N3V2FaWmJKNEVrQUIxbmxSNHRhV0MwRVB3RE5rNkRrdkNySUVkLVJtX01VQkI1ZDJYaGVYVnBWSWJ6MHYxRlVKMVVTbDYwamxINkhTQXc4Yk81V2VYVVhNRWM2N3FIaDYtedIBhwFBVV95cUxPczVPNFowMEQzYzJoalpTaWM2NFJqXzYtaEVCaDh4SkhiV1Jvc09MVEY5dEFlRW5uaGlvcm5UMm81akt6RXhuZlI1ZXZ5cV9LX3U0QllUUnRZNWF0cG5UaGR2Yk10dkdyNi1RUnNJeUtpT2xaS3RQTE1mWTVCRy1Gc0FISXFHd3c?oc=5
 · GOOGL West Monroe Deepens Collaboration with Google Cloud to Advance Energy and Utilities Transformation (PR Newswire) https://www.prnewswire.com/news-releases/west-monroe-deepens-collaboration-with-google-cloud-to-advance-energy-and-utilities-transformation-302960065.html
 · BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://www.investing.com/news/analyst-ratings/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-5074016
 · AMZN Amazon and Microsoft face a major new challenge to their lucrative cloud businesses (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8b0ec58b5094b:0-amazon-and-microsoft-face-a-major-new-challenge-to-their-lucrative-cloud-businesses/
@@ -136,17 +165,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · AMZN Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:18d2704e2094b:0-amazon-microsoft-must-loosen-cloud-exit-terms-in-europe/
 · NVDA Nvidia chip sellers prioritize U.S. data centers as export checks tighten: report (NVDA:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4680278-nvidia-chip-sellers-prioritize-u-s-data-centers-as-export-checks-tighten-report
 · TSLA Morning Call Sheet: AI spending, Tesla-SpaceX merger fallout and Fed outlook (CNBC) https://www.cnbc.com/video/2026/12/08/morning-call-sheet-ai-spending-tesla-spacex-merger-fallout-and-fed-outlook.html
-· USDBRL Dólar sobe no exterior e opera nos maiores níveis desde fevereiro de 2025 à espera do Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/08/dlar-sobe-no-exterior-e-opera-nos-maiores-nveis-desde-fevereiro-de-2025-espera-do-fed.ghtml
-· USDBRL Tempo real: Dólar sobe e opera acima de R$ 5,71 com pacote fiscal e na véspera da 'Super Quarta' (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/
-· USDBRL Dólar abre em alta, com foco em pacote fiscal e à espera da Superquarta (g1) https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml
-· NVDA Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC (CNBC) https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html
-· VALE3 Vale cai 35% desde o pico em fevereiro, enfrenta ‘tempestade perfeita‘ e o pior: sem carta na manga (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/vale-cai-35-desde-o-pico-em-fevereiro-enfrenta-tempestade-perfeita-e-o-pior-sem-carta-na-manga/
-· PETR4 Petrobras, Direcional, WEG, Vibra, Mills e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-direcional-weg-vibra-mills-e-mais-acoes-para-acompanhar-hoje/
-· BTC Bitcoin Price Falls Again—What History Suggests the Crypto Will Do Next (Barron's) https://www.barrons.com/articles/bitcoin-price-crypto-xrp-selloff-49e4e7a5
-· USDBRL Investidores repercutem pacote fiscal na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8) (Money Times) https://www.moneytimes.com.br/investidores-repercutem-pacote-fiscal-e-na-vespera-da-super-quarta-ibovespa-em-dolar-sobe-nesta-terca-feira-8-jcav/
-· UST U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply (The Wall Street Journal) https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6
-· JPM JPMorgan (JPM) Stock Could Be A Bargain As Settlement Questions Linger (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-stock-could-bargain-101153324.html
-· BTC Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/deutsche-bank-calls-ai-existential-100834281.html
-· UST Bond pros prefer buying Treasury notes with the 10-year yield above 5% (CoinDesk) https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5
-· AMZN Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software (The Wall Street Journal) https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449
-· (+25 manchetes; lista completa em eventos/noticias.json)
+· (+38 manchetes; lista completa em eventos/noticias.json)
