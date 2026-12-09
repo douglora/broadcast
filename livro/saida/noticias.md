@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 12h05
+NOTÍCIAS E FATOS · 09/12 13h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 482 veículo fora da lista, 30 sem ativo, 6 teto) · cvm ok 1 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 476 veículo fora da lista, 31 sem ativo, 7 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,23 @@ Fonte: CVM 09/12
 id: E03-BBAS3-1598556-2026-12-09 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (9)
+
+[ATENÇÃO] E05 · MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%
+Yahoo Finance · 09/12 11h38 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33% - RBC said steady AI demand, more HBM in production and smaller gains from node shifts are supportin…
+  – - Goldman, which upgraded the stock last week, sees AI server demand keeping DRAM supply tight through 2027.
+  – - Melius Research's Ben Reitzes said Micron could buy back shares worth 15% of its market value over the next 12 months.
+  – Micron Technology Inc. (MU) saw its price target cut by 33% by RBC Capital Markets on Wednesday, with analyst Srini Pajjuri saying the risk of excess memory supply remains limited despite moderating share price gains.
+  – The analyst maintained an 'Outperform' rating on the stock and lowered the target to $1,000 from $1,500 earlier, reflecting declining valuation multiples across the semiconductor sector, according to the note cited by T…
+  – RBC Sees Micron Valuation Pricing In A Downturn Micron trades at 3.6 times expected forward earnings, a valuation that RBC believes already reflects a meaningful cyclical correction, per TheFly.
+Link: https://finance.yahoo.com/markets/stocks/articles/micron-faces-limited-memory-oversupply-143828592.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: MU
+Como falar: 'saiu no Yahoo Finance: Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 09/12 11h38
+id: E05-MU-9810781abb-2026-12-09 · status: pendente
 
 [ATENÇÃO] E05 · VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 3T26
 Money Times · 09/12 10h00 · fonte única · licença: integral
@@ -103,8 +119,22 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (67)
+## OUTRAS NOTÍCIAS (só manchete) (81)
 
+· DI Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções (Money Times) https://www.moneytimes.com.br/mercado-bate-o-martelo-sobre-ultimo-copom-de-2026-mas-diverge-sobre-juros-em-2027-veja-projecoes-jcav/
+· BBAS3 Banco do Brasil vê chance de melhora em resultado em 2027; desafio é controle do custo do crédito (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_S0N47700W:0/
+· BBAS3 Ações do Banco do Brasil caem 2% em meio aos esforços de reaproximação com o agronegócio (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/acoes-do-banco-do-brasil-caem-2-em-meio-aos-esforcos-de-reaproximacao-com-o-agronegocio/
+· MU Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch (Yahoo Finance) https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html
+· MINERIO Labrador Iron Ore Royalty: Perhaps A Contrarian Buy (TSX:LIF:CA) (Seeking Alpha) https://seekingalpha.com/article/4975927-labrador-iron-ore-royalty-perhaps-contrarian-buy
+· BTC Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-152037149.html
+· AVGO Broadcom At $312: Can Its 66% Margin Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-312-66-margin-hold-150616587.html
+· GOOGL Supermetrics Connects with Google Cloud's Gemini agent (Yahoo Finance) https://uk.finance.yahoo.com/news/supermetrics-connects-google-clouds-gemini-150000956.html
+· BTC Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html
+· INTC House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks (CNBC) https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html
+· GOOGL Dun & Bradstreet Launches D&B Growth Plugin for Google Cloud's Gemini Agents (PR Newswire) https://www.prnewswire.com/news-releases/dun--bradstreet-launches-db-growth-plugin-for-google-clouds-gemini-agents-302962080.html
+· AVGO Fed, Broadcom and CPI: The 18 Hours That Could Define Year-End (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/fed-broadcom-cpi-18-hours-143000841.html
+· KO Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-quietly-outrun-ai-134830042.html
+· NVDA The surprise loser of the Nvidia scandal could be Europe’s most valuable company (MarketWatch) https://news.google.com/rss/articles/CBMivwFBVV95cUxQdXpoNGNSYUNBS2l4SkNRY1ZrWjFIMEQxejktS3g2VnRRMldxLVgwci1ERVozTk1kQUJYalR1X2J0Q1hnc1J3NmdRTTRBU0dRSnpsVzVtdnFRbnh4RnI1UG5aLXdCZjcyMjJtY2dOSXdoZGdNS3gta01vT2NlZlVlX2NrRWVyRC1jN1pFZkxsZHU5Y0JINnFCUTRSRGh6NTFUbXdUeFh2VUpCbk05OW4tMVZabjJLVXVWOW5xNW5nOA?oc=5
 · MU Micron: A Look At Memory Ahead Of Q1 2027 Earnings (Seeking Alpha) https://seekingalpha.com/article/4976290-micron-a-look-at-memory-ahead-of-q1-2027-earnings
 · GOOGL Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers (CNBC) https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
 · MMM Artea Bankas AB (ROE1L) Acquires 3M Shares for Employee Grants (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:c67e1e587f174:0-artea-bankas-ab-roe1l-acquires-3m-shares-for-employee-grants/
@@ -151,18 +181,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · NVDA Nvidia's legal headache may only be beginning: Expert (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html
 · UST Gold Climbs Above $3,780 Ahead of Federal Reserve Rate Announcement and US Inflation Data (Yahoo Finance) https://uk.finance.yahoo.com/news/gold-climbs-above-3-780-102538844.html
 · NVDA Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq (Yahoo Finance) https://uk.finance.yahoo.com/news/wall-street-futures-slip-nvidia-101739468.html
-· TSLA Tesla posts sales rebound in China, easing concern in world’s largest EV market (South China Morning Post) https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market
-· UST U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike (The Wall Street Journal) https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0
-· UST Treasury yields edge lower ahead of the Federal Reserve's interest rate decision (CNBC) https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html
-· BRENT Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms (OilPrice.com) https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWJfTHRKdHVMY0FpcndjODVFRE5fWmNXWEhRdHBQUFh3WVFnYTRPV2h5LTJOTE9LcXZhYVRRdUNoZ085QXF0SlRoZjltcmRvUzk1bjg2d1pqN3dndGttU2ZURW16QWpvanBNTDE0TThnRWxSRHA0NUx4Rk52OHpvRExVbFpPMm8zYnA3RFpCNlRDRmF3WndmeUxfM2tfVmNMSFRUcW9BNTBkanlMbHpvQzFGWnhCbFZjUTVDWdIBwgFBVV95cUxQZWpzTlY5OW5XYjZWcFBER1UzcnNrZkpyLTRJUUt2UVF0VVpCOTVpWHZMYUFfMTBkUjItQkp5WXdKd2tkZi1COHQ1YTVSZnludHpNZDdrNl9ROFFZelNzV1gwT3hOVzZZX2N5cVJidmlKaWR4Qjh4RGhSbGpqeF9OU05zX0JZb3Z4UDZ3QksxRm5fZndqaEg2QTc4Q2JLVVNvYlFjYVIwTE5tbTUxM1VTb0NzYWNSMkZLSWlxcjd2ZldlUQ?oc=5
-· UST Eurozone Bond Yields Hold Near Four-Month Lows Ahead of Federal Reserve Decision and ECB Comments (Yahoo Finance) https://news.google.com/rss/articles/CBMihgFBVV95cUxON3ZXUEY2UTFaVzFSQmRta1MyNlVMRWZ3QVZ6Q0pOaHc1V0pyX3pLcG9qUGpLMTQ5b29tUFVxZzkzbWRXU2xScnI0WUt2M2lscFNmcEtjX3ptMF8xZGxqUkwteDZRbE54QnN0VnVfZFlKNFMwQWszYml5aUIzRkJVblViVU9sZw?oc=5
-· NVDA Nvidia Stock: Hold Your Nose and Wait. (Barron's) https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5
-· MMM 3M: A Brighter Future, But A Costly Past (Seeking Alpha) https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlhMM3dGcjlGVzRGMi1vTTZzc1RCd0xyMlRJN29iX3ozSFlJWG1UZUZOMFByVjRBMzRSRU5oY3BOZWFyVHZzTlRiYmF6U3N6ODdXMmdvRjQ4bWRIRllDSnlROUw3THE3OF9CMFk3V0FHUnQxZi1VM2loOUxiQ0VwVXVVVi1mQQ?oc=5
-· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTlN5WFg1bTZVeTM1RmJsZUR3WTM3RmZZQmZfT25oNE1felFpeFYtSjZFRExHV1pCT2lxTU5wbWo1cWx2ZnhvRUpaYWZjYVl1aGNmUTkyU3NmcWItLXJCZ0E4ZHFseEN2WW5DcUJVN01nSjAxQno4My1wMWtJNEVRMkdsbUJsdm1sSlEwN29VVTFoTlA5MGJEWGJ0UGFzQWVHcTNndUpaWWFpSW1mYWZiNTY1LTRwUjI1OXVNZHlvdV9kby1tejhpSzN5dWZ3Q2RlY2c?oc=5
-· AMD AMD: The Best May Still Be Ahead (Seeking Alpha) https://news.google.com/rss/articles/CBMifEFVX3lxTE5JVXFqU1k1UXVPWUpRWkN6NXBNcl9wRk9pTVZKSU1naExVN1lwSkZDUlByX3ExSE5NYzBmRnZOZm93UndNVGtWb2VXUUFkcHVCelFaTG5NYmZzYmlGeTh5Q00tX3hJYkp2SmloaUZ1UlRVNlF3bGRuZndtS1Q?oc=5
-· NVDA INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity (TradingView (Reuters)) https://news.google.com/rss/articles/CBMijgJBVV95cUxOMU5tQmxNajRHNFNjTjQxQk90YkM5QTU0Szg2ZjkwZGNOVmd4U2t2SW5nT1FUVzhTSmJBVXMxZHhjejdOMUdTRWpkSDlIcTcwNFdhWWk2X2tON3ZUWE5lLTN4a3pfWnJ1TFpMQXR3VjB0S000S1VmV2VoSF9pbTVWYzZGeWxsM1BPMGQwOUJEX1NBM29aYkludk0zcjdOYVFvdmYxbzJWSHFUMkJwYUVQZThMbnRyUlFKb0NzQk1JLWxLbVY2VUhTT2lJWC1yYXF0ai1xVnJ4MHROS0FaMzFBVkFmNjJncHAzUmI5NGh6U25MR1BVeTVVMl9tMEY3emVEdllwS1A4d2FxZjVwUmc?oc=5
-· BTC On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms (Yahoo Finance) https://news.google.com/rss/articles/CBMigwFBVV95cUxObWtENXpvdXJvRHhHUFpTVEpwWTc0cjlvVzZpVzdiR0ZvdV8tNE9EZnJuNG9ZYjR1WlJnWWROUUxCeTRCU1Y0WjBOZ0l4c0hFcHhpTEd6SHdBVU9VVVZiWXE2aTJkakVGRDIycDRscW1WZlF6N3VFOXNIcXZ1OG5qR3Rqdw?oc=5
-· DI Mesmo com novo pacote fiscal, BC deve manter hoje Selic em 13,75% (O Globo) https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUVaUWZZNWFXZEhNb2pPcW9KZmYwZGtJZFVSTWg4LV9wYVk1YXROWlVyVXFiUjhsZUp1YWdiLXdUN19mbzU1T2tBQTlTS3daR0J1OVBQdW5nUFJTYndBcVk3cEU2Z1hMdl80cm9FZU1YOXU5Smh3YklNcGZJcGgwSmNWVTR3dFNvTU5mN1BHYXVYUjZ0d053MkxtUko3eTYtZnE5MDVQTDgxSk16N3B2M2xkRXkyM2NlWFlOdzdVVmFMV09FcWpKbnE4RVZTT0ZuUzdqMVFYMmJmbUhfYjZ1X2NB0gHiAUFVX3lxTE5tRVpRZlk1YVdkSE1vak9xb0pmZjBka0lkVVJNaDgtX3BhWTVhdE5aVXJVcWJSOGxlSnVhZ2Itd1Q3X2ZvNTVPa0FBOVNLd1pHQnU5UFB1bmdQUlNid0FxWTdwRTZnWEx2XzRyb0VlTVg5dTlKaHdiSU1wZklwaDBKY1ZVNHd0U29NTmY3UEdhdVhSNnR3TncyTG1SSjd5Ni1mcTkwNVBMODFKTXo3cHYzbGRFeTIzY2VYWU53N1VWYUxXT0VxakpucThFVlNPRm5TN2oxUVgyYmZtSF9iNnVfY0E?oc=5
-· USDBRL Superquarta: além do Brasil, EUA definem juros hoje. Entenda como deve impactar o dólar (O Globo) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGNlN1RtTnJzNG8tRnZTT0kxNTI5VlFqbm5YOUtYM0ZqTEkyNEhjb3VnN1FGbXl6dnhhTUdTbVNGNlVXWWlBWWp4QzRBUTI2TEw5d0prVW9pcFFoOXlDdHpRZWxOX1p0MUxMRTVwSjh5OExVXzV3UzYyU1VKeVByXzBXLU5NLTdpcW1lV0llbkFnRnUyZ200S0hXdjVkVDZ0eWNOZTZiQlhQRkZYT2t5aVFqZmhXMFBmZDJWSXp0REhNSDE4TkxLdGgxcGRyMzllb3lXOTJwM3NjOUREMlpQYUZFakJwbzTSAfYBQVVfeXFMUGhLcjgwaGFXb2YzckpTMUhtUG5oVmg1NjA5dVg4dGFfcExNbWZ5a0FPZFJPVWgyZzFQZ21CVEtZYlNtVExnazlueU05VDRERkwzc3FNOWpaeTAwR3Z2OEpuMUc5TjY2OHllTXMxRER2OTFJVVBKYW5CcUQzX2lNTDBQRlRfT1JLU2Z2UVljcW5FOWZmbm85d29TaGVhZU1EZjVRNTlmSktYeVJiOXdzblBidXA1dlljVzgyNlg3SDA5TlRvSXpkb2d3dkpONDFIc3JfNldLdUhodVBIbEVGQnNELTJ0R19Zc0h1VTZ4UGRJU1FrbU53?oc=5
-· BABA Alibaba Group Holding Limited Notice of January 19, 2027 (GlobeNewswire) https://news.google.com/rss/articles/CBMi6gJBVV95cUxPRGZhT3gxOWZpSW9aT3RKS3dJQTg3RlpxSVNxdnljWTYxRk5XLVdaUWdub21UOWtUeFFxLTNjWFp6a1N5aVFwbTFRS2xPMXdmTVJYcDhacDY3MTdrckNKSEJwY3NpMTFaazRjdkE0VUlwQWFhN09INHB4dHZ4Q2FmblRqdFlkYlZtRHEydWoteUJCWEZiZW51S1hZVlVFMlZMalhCVTlUV1BIOWJmcUM2bk5BQ0NZYkxCdnh3RkxhTXFBdEtaZm55cGxZeTB1TU5SaVQ1dGgxQ2hZOHl4elV2QXY2bUxKb21tOXRsTlZYRE1SY1VhNGFvSWZ5RExDNFhVV3l6WnAxM290cFdMbWJaa29SRWdldURwaUdqeEl4SWFxRnEzQmd4TkpJVHhEMkJLOTNIbkd3dkVzcDNwN0FlaEttZ2tCaXJKWFJLNjg0cmRMa2gyQVFNOThJNkhjel9VQmdpb3p5eVA4UQ?oc=5
-· (+7 manchetes; lista completa em eventos/noticias.json)
+· (+21 manchetes; lista completa em eventos/noticias.json)
