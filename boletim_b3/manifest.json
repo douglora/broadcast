@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T22:36:44Z",
+ "gerado_em": "2026-12-09T11:51:21Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -59,42 +59,45 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 100
+   "segundos": 74
   },
   "2026-12-08": {
    "completo": false,
    "faltam": [
-    "InstrumentsConsolidated",
-    "DerivativesOpenPosition",
-    "BTBLendingOpenPosition",
-    "BTBLoanBalance",
-    "AnalyticalFramework2"
+    "InstrumentsConsolidated"
    ],
-   "boletim": "publicando",
-   "sinais": 5,
+   "boletim": "publicado",
+   "sinais": 15,
    "tabelas": 47,
    "arquivos": [
+    "DerivativesOpenPosition",
     "TradeInformationConsolidated",
     "TradeInformationConsolidatedAfterHours"
    ],
-   "rf_cadastro": null,
+   "rf_cadastro": {
+    "papeis_no_dia": 1731,
+    "consultados": 15,
+    "achados": 15,
+    "sem_cadastro": 0,
+    "erros": 0,
+    "ficaram_para_depois": 0,
+    "no_cache": 4005
+   },
    "anbima": {
-    "situacao": "anterior",
-    "data": "2026-12-07",
+    "situacao": "publicado",
+    "data": "2026-12-08",
     "papeis": 1259,
-    "publicado_em": "2026-12-07T19:54:03",
-    "comparado_com": "2026-12-04",
+    "publicado_em": "2026-12-08T19:56:05",
+    "comparado_com": "2026-12-07",
     "tentativas": {
-     "2026-12-08": "nao publicado",
-     "2026-12-07": "publicado",
-     "2026-12-04": "publicado"
+     "2026-12-08": "publicado",
+     "2026-12-07": "publicado"
     }
    },
    "falhas": {
-    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
-    "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
+    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 61
+   "segundos": 82
   }
  },
  "falhas": [],
