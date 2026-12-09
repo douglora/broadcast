@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 16h05
+NOTÍCIAS E FATOS · 09/12 17h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 438 veículo fora da lista, 34 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 462 veículo fora da lista, 35 sem ativo, 6 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,41 @@ Fonte: CVM 09/12
 id: E03-BBAS3-1598556-2026-12-09 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · MU · Micron Stock Soars as Major Buyback Restriction Expires Ahead of Earnings
+TradingView (Reuters) · 09/12 16h21 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/gurufocus:1b3de502b094b:0-micron-stock-soars-as-major-buyback-restriction-expires-ahead-of-earnings/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no TradingView (Reuters): Micron Stock Soars as Major Buyback Restriction Expires Ahead of Earnings; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 09/12 16h21
+id: E05-MU-66b170dcf2-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · JPM · JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow
+Yahoo Finance · 09/12 15h12 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - JPMorgan raised its 2027 expense outlook to $116 billion–$117 billion, citing new investment opportunities—especially in consumer banking—and spending on infrastructure and cybersecurity, including post-quantum crypto…
+  – - The bank reaffirmed its preliminary 2027 net interest income forecast of about $107 billion; CFO Jeremy Barnum said higher expenses reflect investment plans, not a stronger revenue outlook.
+  – Barnum also reaffirmed the bank's preliminary 2027 forecast for net interest income excluding markets of about $107 billion.
+  – - 3 Dividend ETFs Offering Steadier Footing in a Shaky Market Speaking at a conference, Barnum said the bank had essentially completed its budget.
+  – In October, he had said an analyst estimate of $114 billion in 2027 expenses was not far from the bank's preliminary view.
+  – This ETF Offers a Surprising Alternative Barnum said the $107 billion net interest income forecast remained the bank's preliminary central case, with a more detailed update due alongside fourth-quarter earnings.
+Link: https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-raises-2027-181229810.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 09/12 15h12
+id: E05-JPM-3cf38e11da-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · JPM · JPMorgan Investment Funds - Europe Strategic Dividend Fund (BBL9.MU) Seasonal Returns Chart - Yahoo Finance
+Yahoo Finance · 09/12 07h05 · fonte única · licença: resumo
+Link: https://ca.finance.yahoo.com/quote/BBL9.MU/seasonality/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: JPMorgan Investment Funds - Europe Strategic Dividend Fund (BBL9.MU) Seasonal Returns Cha…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 09/12 07h05
+id: E05-JPM-fcb2ac9aa7-2026-12-09 · status: pendente
 
 [ATENÇÃO] E05 · JPM · Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors
 Fortune · 09/12 14h56 · fonte única · licença: manchete
@@ -23,7 +57,7 @@ Por que importa: evento operacional afeta producao e custo no trimestre corrente
 Ativos: JPM
 Como falar: 'saiu no Fortune: Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times m…; confirmar o número no texto antes de repassar'
 Fonte: Fortune 09/12 14h56
-id: E05-JPM-05d94d5910-2026-12-09 · status: pendente
+id: E05-JPM-05d94d5910-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · BTC · YieldMax Bitcoin Option Income Strategy ETF declares $0.0908 dividend
 TradingView (Reuters) · 09/12 14h00 · fonte única · licença: manchete
@@ -32,7 +66,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): YieldMax Bitcoin Option Income Strategy ETF declares $0.0908 dividend; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 09/12 14h00
-id: E05-BTC-f3d7cc01e6-2026-12-09 · status: pendente
+id: E05-BTC-f3d7cc01e6-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%
 Yahoo Finance · 09/12 11h38 · fonte única · licença: resumo
@@ -137,8 +171,23 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (117)
+## OUTRAS NOTÍCIAS (só manchete) (132)
 
+· USDBRL Dólar cai a R$ 5,68 na última 'Super Quarta' do ano com novas altas nos juros nos EUA no radar (Money Times) https://www.moneytimes.com.br/dolar-9-12-26-lils/
+· BTC CryptoQuant says Bitcoin's price outlook depends on quantum-resistant cryptography progress (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:f01d2980a094b:0-cryptoquant-says-bitcoin-s-price-outlook-depends-on-quantum-resistant-cryptography-progress/
+· MRVL Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) (Seeking Alpha) https://seekingalpha.com/article/4976407-your-guide-to-navigating-the-lumentum-marvell-merger-arbitrage
+· AMD AMD Stocks Rise 1.55% After Papermaster Promotion Reshapes AI and Data Center Leadership (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:09a04c458094b:0-amd-stocks-rise-1-55-after-papermaster-promotion-reshapes-ai-and-data-center-leadership/
+· AMD AMD: Strong AI demand meets tight supply as data center and server growth accelerate (TradingView (Reuters)) https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5203146:0-amd-strong-ai-demand-meets-tight-supply-as-data-center-and-server-growth-accelerate/
+· MRVL Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/marvell-technology-sees-ai-growth-191227095.html
+· NVDA Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-looking-3-191157319.html
+· AMD AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-more-doubled-2026-just-185821458.html
+· NVDA US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing
+· NVDA Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings (CNBC) https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html
+· NVDA AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/avgo-stock-faces-high-earnings-183332612.html
+· GOOGL Prediction: This Will Be Alphabet's Stock Price at the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-alphabets-stock-price-end-182501967.html
+· USDBRL Dólar cai a R$ 5,69 e Ibovespa sobe antes das decisões de juros (UOL Economia) https://news.google.com/rss/articles/CBMisAFBVV95cUxOLURLT3RBWU1fR18yQnJJeVdOT3JKQTdtUnNCZ01RQ2NrRUpnd1hkMzF2dVpyRnRyYldkU1hIa3BFTjBDVk9TSUJ3MzVPUVhxSTYxZEdJVkdURGlIaWlRMWlWalZ5ZFVpMklsdU1BT1N6dUtWbW11NnBDcWZzWHBBRUptb2k5QWswQVRseVFNOUY4QjFPV1BUU0hNYXFjRjJGNS1Tc0JnTUJTRVRQWnBYdA?oc=5
+· JPM JPMorgan Sees 2027 Expenses as High as $117 Billion, CFO Says (Bloomberg) https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmZxMTJUOTdhaTJsLWViNG0tYUpYeUZQRHFPYUotVFF4SHlPR192dDdhYzFZM0g0MTl0YklOSlgwMjc5N0NfVzZXcGIzeVVla05Zc0hsQ1B4M0JtY2thOElkb0RNUnIwVVFycU5IYlFlUXpNWDFLNm1wbmd5OG9mTUVUdzV2amEzeldrY2ROMG9VcmotS3BfRVJ5cmNsMnVuSDRVWmctR18tLWpOSGFN?oc=5
+· GOOGL Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps (PR Newswire) https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRk1hM1NHWThSdnhQeWI0dmsxN21fdUViVFBid3k5R1NXRXBqVXh5RVdib2ItOFJGb1ZlcEREZDhxTU14b3M5YUZQTzJfOGZBSDVVZ3dXNTM5NGZtWVVTTHJ6VnRjNDJQbGN6X2Vzc3JYd205TTB2aHJfWWM0SFZ5cVdvN1RhN0t2U1JucFJDUTBubU1ZSDZLTEQyMTFOdW0tWWxhZEE5UmFrT2NJT28wR3c3LV9qdnRxNFJ3V1plYzlRS29LRHA2VWd3dUJaSWVZX1hWQ2QzRXNxdFVyQ1h4dGx4MDd0NFYzVXFaZWlKQW1mYmNMS3FKbQ?oc=5
 · AVGO What investors are looking for from Broadcom's earnings today (Yahoo Finance) https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html
 · MU Micron: The Market Is Pricing In An Earnings Collapse (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4976388-micron-the-market-is-pricing-in-an-earnings-collapse
 · NVDA AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:69337c6bf094b:0-avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/
@@ -184,19 +233,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · AVGO Broadcom At $312: Can Its 66% Margin Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-312-66-margin-hold-150616587.html
 · GOOGL Supermetrics Connects with Google Cloud's Gemini agent (Yahoo Finance) https://uk.finance.yahoo.com/news/supermetrics-connects-google-clouds-gemini-150000956.html
 · BTC Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html
-· INTC House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks (CNBC) https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html
-· GOOGL Dun & Bradstreet Launches D&B Growth Plugin for Google Cloud's Gemini Agents (PR Newswire) https://www.prnewswire.com/news-releases/dun--bradstreet-launches-db-growth-plugin-for-google-clouds-gemini-agents-302962080.html
-· AVGO Fed, Broadcom and CPI: The 18 Hours That Could Define Year-End (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/fed-broadcom-cpi-18-hours-143000841.html
-· KO Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-quietly-outrun-ai-134830042.html
-· NVDA The surprise loser of the Nvidia scandal could be Europe’s most valuable company (MarketWatch) https://news.google.com/rss/articles/CBMivwFBVV95cUxQdXpoNGNSYUNBS2l4SkNRY1ZrWjFIMEQxejktS3g2VnRRMldxLVgwci1ERVozTk1kQUJYalR1X2J0Q1hnc1J3NmdRTTRBU0dRSnpsVzVtdnFRbnh4RnI1UG5aLXdCZjcyMjJtY2dOSXdoZGdNS3gta01vT2NlZlVlX2NrRWVyRC1jN1pFZkxsZHU5Y0JINnFCUTRSRGh6NTFUbXdUeFh2VUpCbk05OW4tMVZabjJLVXVWOW5xNW5nOA?oc=5
-· MU Micron: A Look At Memory Ahead Of Q1 2027 Earnings (Seeking Alpha) https://seekingalpha.com/article/4976290-micron-a-look-at-memory-ahead-of-q1-2027-earnings
-· GOOGL Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers (CNBC) https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
-· MMM Artea Bankas AB (ROE1L) Acquires 3M Shares for Employee Grants (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:c67e1e587f174:0-artea-bankas-ab-roe1l-acquires-3m-shares-for-employee-grants/
-· ETH Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in 'war mode' (The Block) https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585
-· DI Taxas do Tesouro caem após duas altas seguidas, à espera de Copom e Fed (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-09122026/
-· PLTR Alex Karp’s Palantir Stake Has Lost $2.3 Billion Since October. 3 Million of His Shares Are Now Pledged (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alex-karp-palantir-stake-lost-135544278.html
-· DI Ibovespa tem leve alta com alívio nos juros futuros antes das decisões do Fed e do Copom (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/09/ibovespa-tem-leve-alta-com-alivio-nos-juros-futuros-antes-das-decisoes-do-fed-e-do-copom.ghtml
-· DI Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/09/copom-decide-hoje-taxa-de-juros-selic-dez-26.htm
-· BTC Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 (CNBC) https://www.cnbc.com/video/2026/12/09/standard-chartereds-geoff-kendrick-on-cutting-his-year-end-bitcoin-price-target-to-60000.html
-· BTC Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-recaptures-48k-ahead-fed-130854334.html
-· (+57 manchetes; lista completa em eventos/noticias.json)
+· (+72 manchetes; lista completa em eventos/noticias.json)
