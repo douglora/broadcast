@@ -1,54 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] C05 · Pre 2029 ABRE 17 bps (PU -0,3%) · Pre 2031 ABRE 16 bps (PU -0,5%) · IPCA+ 2050 PU -3,3% em 5 datas-base (base 08/12)
-TD Pre 2029 14,12 (+17) · Pre 2031 14,50 (+16) PU -0,5% · IPCA+ 2032 7,63 (+10) · IPCA+ 2035 7,62 (+10) PU -0,7% · IPCA+ 2040 7,30 (+7) PU -0,8% · IPCA+ 2050 7,26 (+6) PU -1,3% · IPCA+ 2029 7,35 (+11) · Pre 2032 14,61 (+14) PU -0,6%
-Por que importa: abertura crescente com o prazo é venda de duration, não revisão de inflação; o cliente vê o PU cair no extrato
-Como falar: 'quem comprou para carregar não perdeu nada: o PU marca a mercado, a taxa contratada é a mesma'
-Fonte: Tesouro Transparente, base 08/12
-ids: C05-TESOURO-abriu-2026-12-08
-
-(pendente de slot anterior) [ATENÇÃO] M01 · Agenda: Copom: decisao da Selic (ultima de 2026) hoje às 18:30 (09/12)
-O que está no preço: F28 13,79% · F35 14,54% · implícita 2029 6,31% · Focus IPCA 2027 5,32%
-Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
-Ativos: DI · Tesouro · USD/BRL
-Como falar: 'Copom: decisao da Selic sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
-Fonte: config/calendario.yaml
-ids: M01-MACRO-D0_0912-2026-12-09
-
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus
-TradingView (Reuters) · 09/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:825fbd99cb9ee:0-key-facts-nvidia-10-q-delayed-revenue-up-103-outlook-in-focus/
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: NVDA
-Como falar: 'saiu no TradingView (Reuters): Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 09/12 05h00
-ids: E05-NVDA-aa72857a0c-2026-12-09
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business
-Yahoo Finance · 09/12 04h21 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – - Marvell CEO Matt Murphy said the combined Marvell-Lumentum revenue outlook has doubled to $33 billion.
-  – - Murphy expects the deal to give $3 billion in savings and over $5 in earnings per share by 2030.
-  – Marvell Technology Inc. (MRVL) CEO Matt Murphy has vouched for the company's proposed deal with Lumentum Holdings Inc. (LITE), saying the combined business could generate more than $5 in earnings per share.
-  – He also pointed to a stronger revenue outlook and savings through 2030.
-  – Both Marvell Technology and Lumentum stocks traded 2% lower overnight, ahead of Wednesday.
-  – He recalled that the company had previously estimated revenue of $10 billion for the current year and $13 billion for 2027.
-Link: https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-matt-murphy-makes-072149123.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MRVL · LITE
-Como falar: 'saiu no Yahoo Finance: Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Sh…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 09/12 04h21
-ids: E05-MRVL-54b1bf28a8-2026-12-09
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MRVL · Marvell CEO Defends Lumentum Deal, Citing $40 EPS Potential Amid Stock Sell-Off
-TradingView (Reuters) · 08/12 21h34 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/binance_news:e4e9dfa36094b:0-marvell-ceo-defends-lumentum-deal-citing-40-eps-potential-amid-stock-sell-off/
-Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
-Ativos: MRVL · LITE
-Como falar: 'saiu no TradingView (Reuters): Marvell CEO Defends Lumentum Deal, Citing $40 EPS Potential Amid Stock Sell-Off; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 08/12 21h34
-ids: E05-MRVL-0a000db59b-2026-12-09
-
 (pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 3T26
 Money Times · 09/12 10h00 · fonte única · licença: integral
 Do texto:
@@ -75,22 +26,29 @@ Fonte: TradingView (Reuters) 09/12 04h21
 ids: E05-MRVL-dd90946224-2026-12-09
 
 Info (só linha no Fechamento):
-· F06 BTC sobe a US$ 49.689 (-16% em 7 dias) (parcial, intradia)
-· E05 JPM · JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report
-· E05 AVGO · Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade) (NASDAQ:AVGO)
-· E05 UGPA3 · Cosan vende fatia da Rumo por R$ 3,4 bi e ações caem; Vibra e Ultrapar sobem na Bolsa
-· E05 PETR4 · Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera do Fed e Copom; dólar cai
-· E05 GOOGL · Own Alphabet? Its AI Dollars Beat Amazon's So Far
-· E05 NVDA · Morning Call Sheet: Broadcom earnings, Nvidia scrutiny and Fed outlook
-· E05 MCHI · HANG SENG INDEX (^HSI) charts, data and news
-· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
+· F01 Real sobe: USD/BRL 5,6750 (cruzou R$ 5,70) (parcial, intradia)
+· F06 ETH sobe a US$ 1.529 (cruzou US$ 1.500) (parcial, intradia)
+· E03 BBAS3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
+· E05 MU · Micron: A Look At Memory Ahead Of Q1 2027 Earnings
+· E05 GOOGL · Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers
+· E05 MMM · Artea Bankas AB (ROE1L) Acquires 3M Shares for Employee Grants
+· E05 ETH · Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in 'war mode'
+· E05 DI · Taxas do Tesouro caem após duas altas seguidas, à espera de Copom e Fed
+· E05 PLTR · Alex Karp’s Palantir Stake Has Lost $2.3 Billion Since October. 3 Million of His Shares Are Now Pledged
+· E05 DI · Ibovespa tem leve alta com alívio nos juros futuros antes das decisões do Fed e do Copom
+· E05 DI · Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal
+· E05 BTC · Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000
+· E05 BTC · Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down
+· E05 DI · Efeito Trabuco leva gestores a retomarem ‘Kit Brasil’ antes do Copom, aponta XP
+· E05 BTC · BlackRock and Fidelity Buy $418 Million of Bitcoin After Prolonged Selling Streak
+· E05 USDBRL · Dólar recua à espera de decisões de juros no Brasil e nos EUA; Bolsa avança
+· E05 ETH · Current price of Ethereum for Dec. 9, 2026
+· E05 BTC · Current price of Bitcoin for Dec. 9, 2026
 
-Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-09 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· pendente  E05 VALE3 — VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 
-· pendente  E05 MRVL — MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In
+· expirado  E05 VALE3 — VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 
+· expirado  E05 MRVL — MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In
 · expirado  M01 MACRO — Agenda: Copom: decisao da Selic (ultima de 2026) hoje às 18:30 (09/12)
 · expirado  E05 NVDA — NVDA · Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus
 · expirado  E05 MRVL — MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In
@@ -98,7 +56,9 @@ Alertas do dia (todos, com status):
 · expirado  E05 BTC — BTC · The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin 
 · expirado  E05 JPM — JPM · Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fire
 · expirado  E05 NVDA — NVDA · Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises 
-· linha     F06 BTC — BTC sobe a US$ 49.689 (-16% em 7 dias) (parcial, intradia)
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,6750 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 ETH — ETH sobe a US$ 1.529 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 50.648 (+7,1% em 24h · cruzou US$ 50.000) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,9% na semana: 4.494 CNY/t (09/12)
-· (+55 notícias só manchete, em noticias.md)
+· (+71 notícias só manchete, em noticias.md)
 

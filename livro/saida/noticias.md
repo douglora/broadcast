@@ -1,6 +1,18 @@
-NOTÍCIAS E FATOS · 09/12 11h05
+NOTÍCIAS E FATOS · 09/12 12h05
 
-Pernas: noticias ok 7 novas (18 consultas; descartadas: 265 veículo fora da lista, 19 sem ativo, 0 teto); 8 falhas · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 482 veículo fora da lista, 30 sem ativo, 6 teto) · cvm ok 1 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[INFO] E03 · BBAS3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
+CVM · entregue 09/12/2026 11:11 · Apresentações a analistas/agentes do mercado
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598556
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: BBAS3
+Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Apresentações a analistas/agentes do mercado'
+Fonte: CVM 09/12
+id: E03-BBAS3-1598556-2026-12-09 · status: linha
+
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -18,7 +30,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: VALE3
 Como falar: 'saiu no Money Times: Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 3T26; confirmar o número no texto antes de repassar'
 Fonte: Money Times 09/12 10h00
-id: E05-VALE3-801973bbeb-2026-12-09 · status: pendente · íntegra disponível
+id: E05-VALE3-801973bbeb-2026-12-09 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business
 TradingView (Reuters) · 09/12 04h21 · fonte única · licença: manchete
@@ -27,7 +39,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MRVL · LITE
 Como falar: 'saiu no TradingView (Reuters): Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Sh…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 09/12 04h21
-id: E05-MRVL-dd90946224-2026-12-09 · status: pendente
+id: E05-MRVL-dd90946224-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus
 TradingView (Reuters) · 09/12 05h00 · fonte única · licença: manchete
@@ -91,8 +103,23 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (52)
+## OUTRAS NOTÍCIAS (só manchete) (67)
 
+· MU Micron: A Look At Memory Ahead Of Q1 2027 Earnings (Seeking Alpha) https://seekingalpha.com/article/4976290-micron-a-look-at-memory-ahead-of-q1-2027-earnings
+· GOOGL Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers (CNBC) https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html
+· MMM Artea Bankas AB (ROE1L) Acquires 3M Shares for Employee Grants (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:c67e1e587f174:0-artea-bankas-ab-roe1l-acquires-3m-shares-for-employee-grants/
+· ETH Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in 'war mode' (The Block) https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585
+· DI Taxas do Tesouro caem após duas altas seguidas, à espera de Copom e Fed (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-09122026/
+· PLTR Alex Karp’s Palantir Stake Has Lost $2.3 Billion Since October. 3 Million of His Shares Are Now Pledged (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alex-karp-palantir-stake-lost-135544278.html
+· DI Ibovespa tem leve alta com alívio nos juros futuros antes das decisões do Fed e do Copom (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/09/ibovespa-tem-leve-alta-com-alivio-nos-juros-futuros-antes-das-decisoes-do-fed-e-do-copom.ghtml
+· DI Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/09/copom-decide-hoje-taxa-de-juros-selic-dez-26.htm
+· BTC Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 (CNBC) https://www.cnbc.com/video/2026/12/09/standard-chartereds-geoff-kendrick-on-cutting-his-year-end-bitcoin-price-target-to-60000.html
+· BTC Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-recaptures-48k-ahead-fed-130854334.html
+· DI Efeito Trabuco leva gestores a retomarem ‘Kit Brasil’ antes do Copom, aponta XP (InfoMoney) https://www.infomoney.com.br/economia/retomada-kit-brasil-fundos-multimercados-copom-xp/
+· BTC BlackRock and Fidelity Buy $418 Million of Bitcoin After Prolonged Selling Streak (TradingView (Reuters)) https://www.tradingview.com/news/u_today:5540246f9094b:0-blackrock-and-fidelity-buy-418-million-of-bitcoin-after-prolonged-selling-streak/
+· USDBRL Dólar recua à espera de decisões de juros no Brasil e nos EUA; Bolsa avança (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-a-espera-de-decisoes-de-juros-no-brasil-e-nos-eua.shtml
+· ETH Current price of Ethereum for Dec. 9, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-09-2026/
+· BTC Current price of Bitcoin for Dec. 9, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-09-2026/
 · JPM JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:72ae20b51094b:0-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trump-s-ai-taskforce-roundtable-report/
 · AVGO Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade) (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975676-broadcom-stock-and-fight-for-inside-of-rack-rating-upgrade
 · UGPA3 Cosan vende fatia da Rumo por R$ 3,4 bi e ações caem; Vibra e Ultrapar sobem na Bolsa (InfoMoney) https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/
@@ -138,10 +165,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · DI Mesmo com novo pacote fiscal, BC deve manter hoje Selic em 13,75% (O Globo) https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUVaUWZZNWFXZEhNb2pPcW9KZmYwZGtJZFVSTWg4LV9wYVk1YXROWlVyVXFiUjhsZUp1YWdiLXdUN19mbzU1T2tBQTlTS3daR0J1OVBQdW5nUFJTYndBcVk3cEU2Z1hMdl80cm9FZU1YOXU5Smh3YklNcGZJcGgwSmNWVTR3dFNvTU5mN1BHYXVYUjZ0d053MkxtUko3eTYtZnE5MDVQTDgxSk16N3B2M2xkRXkyM2NlWFlOdzdVVmFMV09FcWpKbnE4RVZTT0ZuUzdqMVFYMmJmbUhfYjZ1X2NB0gHiAUFVX3lxTE5tRVpRZlk1YVdkSE1vak9xb0pmZjBka0lkVVJNaDgtX3BhWTVhdE5aVXJVcWJSOGxlSnVhZ2Itd1Q3X2ZvNTVPa0FBOVNLd1pHQnU5UFB1bmdQUlNid0FxWTdwRTZnWEx2XzRyb0VlTVg5dTlKaHdiSU1wZklwaDBKY1ZVNHd0U29NTmY3UEdhdVhSNnR3TncyTG1SSjd5Ni1mcTkwNVBMODFKTXo3cHYzbGRFeTIzY2VYWU53N1VWYUxXT0VxakpucThFVlNPRm5TN2oxUVgyYmZtSF9iNnVfY0E?oc=5
 · USDBRL Superquarta: além do Brasil, EUA definem juros hoje. Entenda como deve impactar o dólar (O Globo) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGNlN1RtTnJzNG8tRnZTT0kxNTI5VlFqbm5YOUtYM0ZqTEkyNEhjb3VnN1FGbXl6dnhhTUdTbVNGNlVXWWlBWWp4QzRBUTI2TEw5d0prVW9pcFFoOXlDdHpRZWxOX1p0MUxMRTVwSjh5OExVXzV3UzYyU1VKeVByXzBXLU5NLTdpcW1lV0llbkFnRnUyZ200S0hXdjVkVDZ0eWNOZTZiQlhQRkZYT2t5aVFqZmhXMFBmZDJWSXp0REhNSDE4TkxLdGgxcGRyMzllb3lXOTJwM3NjOUREMlpQYUZFakJwbzTSAfYBQVVfeXFMUGhLcjgwaGFXb2YzckpTMUhtUG5oVmg1NjA5dVg4dGFfcExNbWZ5a0FPZFJPVWgyZzFQZ21CVEtZYlNtVExnazlueU05VDRERkwzc3FNOWpaeTAwR3Z2OEpuMUc5TjY2OHllTXMxRER2OTFJVVBKYW5CcUQzX2lNTDBQRlRfT1JLU2Z2UVljcW5FOWZmbm85d29TaGVhZU1EZjVRNTlmSktYeVJiOXdzblBidXA1dlljVzgyNlg3SDA5TlRvSXpkb2d3dkpONDFIc3JfNldLdUhodVBIbEVGQnNELTJ0R19Zc0h1VTZ4UGRJU1FrbU53?oc=5
 · BABA Alibaba Group Holding Limited Notice of January 19, 2027 (GlobeNewswire) https://news.google.com/rss/articles/CBMi6gJBVV95cUxPRGZhT3gxOWZpSW9aT3RKS3dJQTg3RlpxSVNxdnljWTYxRk5XLVdaUWdub21UOWtUeFFxLTNjWFp6a1N5aVFwbTFRS2xPMXdmTVJYcDhacDY3MTdrckNKSEJwY3NpMTFaazRjdkE0VUlwQWFhN09INHB4dHZ4Q2FmblRqdFlkYlZtRHEydWoteUJCWEZiZW51S1hZVlVFMlZMalhCVTlUV1BIOWJmcUM2bk5BQ0NZYkxCdnh3RkxhTXFBdEtaZm55cGxZeTB1TU5SaVQ1dGgxQ2hZOHl4elV2QXY2bUxKb21tOXRsTlZYRE1SY1VhNGFvSWZ5RExDNFhVV3l6WnAxM290cFdMbWJaa29SRWdldURwaUdqeEl4SWFxRnEzQmd4TkpJVHhEMkJLOTNIbkd3dkVzcDNwN0FlaEttZ2tCaXJKWFJLNjg0cmRMa2gyQVFNOThJNkhjel9VQmdpb3p5eVA4UQ?oc=5
-· BTC GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 (Yahoo Finance) https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWx3RF9pSXAzcVJBZkhFTjAzVEltUFVWbGI3Zmd2UGtqdjY3Szc5VmY1bV84eWNVZXhQTEM3MnNyRjdOZkFIWDlpUms0eUFxZjZ3ZzQ4MkFMMW1yMVFuRmhacnZqOTRXeW5sY0pXR1VmaGdMZFFPeHBmeGh5Zks1NzBLQ09XN1k?oc=5
-· NVDA U.S. stock futures dip with Fed rate hike, Nvidia filing in focus (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5
-· MINERIO COMMODITIES 2027: Simandou ramp-up to test iron ore balance, strengthen China buyer leverage (S&P Global) https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTXZlVHZjNHl3czlzQXFhVmRpa1BDN2FxZE5YOFlveWRZTER1cjhwdk9YaFV0QmRCVVMxdXdYRlQtZjhxd1lYVFhTemIwS0c3bkd3OTJwdDVhdFQxZHp4YzZDLXplM3FMRFp3aS1RNml6QnlLd25sMlEwMjNXSG0waV80TktiS2ZDWWhJVHhyWkhzYzc4SXVHZGVtbDg1ZXAxQjIzZ29aZko0elZnU0ZDMVJCNTRXM1lHSjFNRFpvb21CMVd1QzZpWm8yZkp2OVQxSUlHTURRZjVDTW1IeDFfOU1DOHo2RlZ4azF6S2dlR3ZSTFZJcDc0Zw?oc=5
-· BTC Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjgxMm5nUlNhNEVqTGRnMHdvUDJpR0hGX0psYjNiVHQ3RUwtcnFRZ2dBbmYwSHB4YXBTVFdzUkZRWVltOXlyRXZJU0Y5ZEoxZ25MS2lmeDFmalZYemJKUUM2VzcxNjJ5NDNCb0hJTUxOWHVRUUxFZTVLQ2dLbXhvUDVjb3labDRWVTE2RDRuLWRuVWxUeEhkYms4QQ?oc=5
-· KO Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks No… (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxOMy1KYVhvUk9XeGJqemhBUVFlYTY1RVA2czdEdmMyejN6eTlmLWZPYVllSVl1VG5JNEtVdHA0WjI3ZGdxcU5BQlY3VVd1YUhZWGxjZDNQWXpUOVZzVzNsdVdyS3RoRTRkeGNHdXRjOFNaUFl4dDBMMWpRMmhnRzM3MlB0MF9KbFFlVURJVmU5SHpYMEdVSWxCcFM3RQ?oc=5
-· MRVL Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago (CNBC) https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTJRZU56czZsQWpiX0Y0SGtXVkwyeVFHLVA3UVNDVjlYUHlobUE3endkb3ZpakNWZGhQdlFvNWZ6R3YwcVBaNHlPamJic2dNVWtMMVBYczFkLWNjMnZMYi1CRWFPWmR0Wkdfa3llSktFNzdRTkhJNTN6OVJEOENzNTEwcjZJblExV1Z4VjNkdHRwcEFzZ3RCaENyWUpiUlNrYl8xZWljbURMV05NSDQtYk54LTJHcUtyMFJpSXJJTjRQMmVBWGptQzh6TXV0Z2NpQWY3Y3I0Yw?oc=5
-· MRVL Marvell Technology CEO Matt Murphy goes one-on-one with Jim Cramer (CNBC) https://news.google.com/rss/articles/CBMirgFBVV95cUxQckRsd0ZKWmtYM2pPdGpBaDFmTjFfZlBfLXdCSHVBQ05uQmliZ2hVNVo1Um9NQ3o5SkZ5MUU0aEpUVGtTYzhSeEp5RnY2RnpCYS1FVTZpRWxFTzZfRmNRLXFORUNWaUVFRjE1VXR6bnNuNEp2dTFYRl9UbVJjSmt0bUp1cnNldG5Bcmt4TFprX0RFV0k1elhBMlZWcVhBZnZmRzlQcUNYMW0zcDZOQlE?oc=5
+· (+7 manchetes; lista completa em eventos/noticias.json)
