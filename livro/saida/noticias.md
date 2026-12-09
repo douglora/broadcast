@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 02h32
+NOTÍCIAS E FATOS · 09/12 08h20
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 477 veículo fora da lista, 25 sem ativo, 13 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 465 veículo fora da lista, 32 sem ativo, 24 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -49,7 +49,41 @@ Fonte: SEC EDGAR 2026-12-08
 id: E04-NOK-26135481-2026-12-08 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (14)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · NVDA · Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus
+TradingView (Reuters) · 09/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:825fbd99cb9ee:0-key-facts-nvidia-10-q-delayed-revenue-up-103-outlook-in-focus/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no TradingView (Reuters): Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 09/12 05h00
+id: E05-NVDA-aa72857a0c-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business
+Yahoo Finance · 09/12 04h21 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Marvell CEO Matt Murphy said the combined Marvell-Lumentum revenue outlook has doubled to $33 billion.
+  – - Murphy expects the deal to give $3 billion in savings and over $5 in earnings per share by 2030.
+  – Marvell Technology Inc. (MRVL) CEO Matt Murphy has vouched for the company's proposed deal with Lumentum Holdings Inc. (LITE), saying the combined business could generate more than $5 in earnings per share.
+  – He also pointed to a stronger revenue outlook and savings through 2030.
+  – Both Marvell Technology and Lumentum stocks traded 2% lower overnight, ahead of Wednesday.
+  – He recalled that the company had previously estimated revenue of $10 billion for the current year and $13 billion for 2027.
+Link: https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-matt-murphy-makes-072149123.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Sh…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 09/12 04h21
+id: E05-MRVL-54b1bf28a8-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · Marvell CEO Defends Lumentum Deal, Citing $40 EPS Potential Amid Stock Sell-Off
+TradingView (Reuters) · 08/12 21h34 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/binance_news:e4e9dfa36094b:0-marvell-ceo-defends-lumentum-deal-citing-40-eps-potential-amid-stock-sell-off/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): Marvell CEO Defends Lumentum Deal, Citing $40 EPS Potential Amid Stock Sell-Off; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 08/12 21h34
+id: E05-MRVL-0a000db59b-2026-12-09 · status: pendente
 
 [ATENÇÃO] E05 · BTC · The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.
 Yahoo Finance · 08/12 21h09 · fonte única · licença: manchete
@@ -220,8 +254,23 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (182)
+## OUTRAS NOTÍCIAS (só manchete) (197)
 
+· NVDA Broadcom Earnings Are Wednesday. How It Could Win From Nvidia’s Turmoil. (Barron's) https://www.barrons.com/articles/broadcom-earnings-stock-price-ef340dc5
+· TSLA Tesla CEO and Republican megadonor Elon Musk says monarchy is 'starting to look better all the time' (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/tesla-ceo-republican-megadonor-elon-111500815.html
+· BTC XBCI: Bitcoin Income Fell To BTCI's Level, With A Third Less Capital Left (Seeking Alpha) https://seekingalpha.com/article/4976179-xbci-bitcoin-income-fell-to-btcis-level-with-a-third-less-capital-left?source=feed_tag_etf_analysis
+· DI Copom deve manter Selic em 13,75% na última reunião do ano (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano
+· USDBRL Dólar e juros futuros sobem com decepção com pacote; corte de emendas cai de R$ 17 bi para R$ 11 bi (Valor Economico) https://valor.globo.com/impresso/noticia/2026/12/09/dolar-e-juros-futuros-sobem-com-decepcao-com-pacote-corte-de-emendas-cai-de-r-17-bi-para-r-11-bi.ghtml
+· NVDA Bom dia ADVFN – Fed anuncia decisão de política monetária, Nvidia no radar, Copom anuncia decisão sobre a Selic e mais (ADVFN) https://br.advfn.com/jornal/2026/12/bom-dia-advfn-fed-anuncia-decisao-de-politica-monetaria-nvidia-no-radar-copom-anuncia-decisao-sobre-a-selic-e-mais
+· NVDA Nvidia's legal headache may only be beginning: Expert (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html
+· UST Gold Climbs Above $3,780 Ahead of Federal Reserve Rate Announcement and US Inflation Data (Yahoo Finance) https://uk.finance.yahoo.com/news/gold-climbs-above-3-780-102538844.html
+· NVDA Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq (Yahoo Finance) https://uk.finance.yahoo.com/news/wall-street-futures-slip-nvidia-101739468.html
+· TSLA Tesla posts sales rebound in China, easing concern in world’s largest EV market (South China Morning Post) https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market
+· UST U.S. Treasury Yields Fall Ahead of Expected Fed Rate Hike (The Wall Street Journal) https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0
+· UST Treasury yields edge lower ahead of the Federal Reserve's interest rate decision (CNBC) https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html
+· BRENT Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms (OilPrice.com) https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWJfTHRKdHVMY0FpcndjODVFRE5fWmNXWEhRdHBQUFh3WVFnYTRPV2h5LTJOTE9LcXZhYVRRdUNoZ085QXF0SlRoZjltcmRvUzk1bjg2d1pqN3dndGttU2ZURW16QWpvanBNTDE0TThnRWxSRHA0NUx4Rk52OHpvRExVbFpPMm8zYnA3RFpCNlRDRmF3WndmeUxfM2tfVmNMSFRUcW9BNTBkanlMbHpvQzFGWnhCbFZjUTVDWdIBwgFBVV95cUxQZWpzTlY5OW5XYjZWcFBER1UzcnNrZkpyLTRJUUt2UVF0VVpCOTVpWHZMYUFfMTBkUjItQkp5WXdKd2tkZi1COHQ1YTVSZnludHpNZDdrNl9ROFFZelNzV1gwT3hOVzZZX2N5cVJidmlKaWR4Qjh4RGhSbGpqeF9OU05zX0JZb3Z4UDZ3QksxRm5fZndqaEg2QTc4Q2JLVVNvYlFjYVIwTE5tbTUxM1VTb0NzYWNSMkZLSWlxcjd2ZldlUQ?oc=5
+· UST Eurozone Bond Yields Hold Near Four-Month Lows Ahead of Federal Reserve Decision and ECB Comments (Yahoo Finance) https://news.google.com/rss/articles/CBMihgFBVV95cUxON3ZXUEY2UTFaVzFSQmRta1MyNlVMRWZ3QVZ6Q0pOaHc1V0pyX3pLcG9qUGpLMTQ5b29tUFVxZzkzbWRXU2xScnI0WUt2M2lscFNmcEtjX3ptMF8xZGxqUkwteDZRbE54QnN0VnVfZFlKNFMwQWszYml5aUIzRkJVblViVU9sZw?oc=5
+· NVDA Nvidia Stock: Hold Your Nose and Wait. (Barron's) https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUY0alhiSC1nZ29jTko3U0VUTmx4WjJvNlFtTHlEcktrSFZ0YllZa0hjYlJDZXVVNld6dzJLT2ZveTl0bjlBYkE4emxvNl9LNDNPWjZET3hQaGhVSk9EYVoxMUxsUWZVUnQzM3Q3WGE3SlVqY1duQURwYkFRb0s2ek5TUDM?oc=5
 · MMM 3M: A Brighter Future, But A Costly Past (Seeking Alpha) https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlhMM3dGcjlGVzRGMi1vTTZzc1RCd0xyMlRJN29iX3ozSFlJWG1UZUZOMFByVjRBMzRSRU5oY3BOZWFyVHZzTlRiYmF6U3N6ODdXMmdvRjQ4bWRIRllDSnlROUw3THE3OF9CMFk3V0FHUnQxZi1VM2loOUxiQ0VwVXVVVi1mQQ?oc=5
 · BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTlN5WFg1bTZVeTM1RmJsZUR3WTM3RmZZQmZfT25oNE1felFpeFYtSjZFRExHV1pCT2lxTU5wbWo1cWx2ZnhvRUpaYWZjYVl1aGNmUTkyU3NmcWItLXJCZ0E4ZHFseEN2WW5DcUJVN01nSjAxQno4My1wMWtJNEVRMkdsbUJsdm1sSlEwN29VVTFoTlA5MGJEWGJ0UGFzQWVHcTNndUpaWWFpSW1mYWZiNTY1LTRwUjI1OXVNZHlvdV9kby1tejhpSzN5dWZ3Q2RlY2c?oc=5
 · AMD AMD: The Best May Still Be Ahead (Seeking Alpha) https://news.google.com/rss/articles/CBMifEFVX3lxTE5JVXFqU1k1UXVPWUpRWkN6NXBNcl9wRk9pTVZKSU1naExVN1lwSkZDUlByX3ExSE5NYzBmRnZOZm93UndNVGtWb2VXUUFkcHVCelFaTG5NYmZzYmlGeTh5Q00tX3hJYkp2SmloaUZ1UlRVNlF3bGRuZndtS1Q?oc=5
@@ -267,19 +316,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · COHR How Investors Are Reacting To Coherent (COHR) AI Optics Growth Outlook (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-reacting-coherent-cohr-ai-200952824.html
 · JPM Rocket Companies Stock Climbs as JPMorgan Upgrades It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:460fc1a46094b:0-rocket-companies-stock-climbs-as-jpmorgan-upgrades-it/
 · NVDA Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/smuggling-nvidia-chips-megaspeed-puts-195852510.html
-· BAC Why Some Investors Want Brian Moynihan Out as Bank of America Stock Lags Top Peers (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2MxTTRvWnVELWpMMFpZV1pBWURiSFBQTXV6RmJuTnZVaVVQaTF4QmE4MDdGb1N3eEpkYTVjRjNvR0o4VjA3RDZUQmN6QURnZ2YycU1zbms4Y19YendDRW8tRjJWTjNFcWtKcTNLYndQSEYzVmFtd1IyYkp4andnSk1mS2ZuT3pBeWJGbUVkdE1ZY19ZWk9xcEc1NXBwM3M?oc=5
-· DI PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic (Money Times) https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/
-· BBAS3 'O Banco do Brasil (BBSA3) sai bem forte': o possível impacto da volta de Rossano Maranhão ao comando (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/o-banco-do-brasil-bbsa3-sai-bem-forte-o-possivel-impacto-da-volta-de-rossano-maranhao-ao-comando-rnda/
-· UST Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut
-· AVGO Broadcom, Adobe, Chewy, and more set to report earnings Wednesday (Investing.com) https://www.investing.com/news/stock-market-news/broadcom-adobe-chewy-and-more-set-to-report-earnings-wednesday-93CH-5074432
-· MINERIO Iron ore price slides as China stimulus hopes vanish, supply pressure persists (Mining.com) https://www.mining.com/web/iron-ore-price-slides-as-china-stimulus-hopes-vanish-supply-pressure-persists/
-· INTC Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:af994776b094b:0-intel-stocks-fall-4-90-in-chip-rout-with-no-company-news-behind-it/
-· KO Multiple Straight Quarters of Share Gains. Is Coca-Cola (KO) the Ultimate 2027 Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/multiple-straight-quarters-share-gains-181226457.html
-· TSLA TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’ (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:28b96c81c094b:0-tsla-stock-loses-168b-after-spacex-merger-talks-collapse-but-fund-manager-still-won-t-buy-i-can-t-make-the-math-work/
-· JPM JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents (Yahoo Finance) https://au.finance.yahoo.com/news/jpmorgan-chase-jpm-explores-direct-171213462.html
-· AVGO Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975874-broadcom-stock-may-surge-following-quarterly-results-this-week
-· NVDA 114% Upside for NVIDIA? Bank of America Thinks So, and Here’s How (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/114-upside-nvidia-bank-america-150302696.html
-· USDBRL Dólar modera alta a R$ 5,74 e Bolsa cai com pacote fiscal e superquarta (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/08/dolar-abertura-8-de-dezembro-2026.ghtm
-· ITUB4 Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml
-· GOOGL Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html
-· (+122 manchetes; lista completa em eventos/noticias.json)
+· (+137 manchetes; lista completa em eventos/noticias.json)
