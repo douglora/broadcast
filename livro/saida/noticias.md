@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 13h05
+NOTÍCIAS E FATOS · 09/12 14h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 476 veículo fora da lista, 31 sem ativo, 7 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 473 veículo fora da lista, 33 sem ativo, 0 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -119,8 +119,20 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (81)
+## OUTRAS NOTÍCIAS (só manchete) (93)
 
+· BBAS3 Banco do Brasil (BBSA3): eleições pioraram calotes no agro; 'criou-se a expectativa de melhores condições' (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbsa3-eleicoes-pioraram-calotes-no-agro-criou-se-a-expectativa-de-melhores-condicoes/
+· BBAS3 O plano do Banco do Brasil (BBSA3) para virar o jogo em 2027: CFO aposta em três frentes (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/o-plano-do-banco-do-brasil-bbsa3-para-virar-o-jogo-em-2027-cfo-aposta-em-tres-frentes/
+· USDBRL Ibovespa sobe após seis sessões e dólar cai antes de decisões do Fed e do BC (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47K0PO:0/
+· AMZN How Can ETFs Cushion Amazon Risk After New EU Cloud Rules? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/etfs-cushion-amazon-risk-eu-161114076.html
+· NVDA US House to consider bill with new China tech curbs amid Nvidia scandal (Reuters) https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/
+· BTC K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/k33-says-bitcoin-may-hit-160300341.html
+· NVDA Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-may-not-grow-154634901.html
+· BTC Bitcoin’s Quantum Computing Risk Raises New Questions for BlackRock, Fidelity ETF Investors (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:78fa6330c094b:0-bitcoin-s-quantum-computing-risk-raises-new-questions-for-blackrock-fidelity-etf-investors/
+· LITE Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-may-bargain-141227474.html
+· AXIA3 AXIA3: companhia informa resultado da conversão e resgate de ações PNC (Suno Noticias) https://www.suno.com.br/noticias/axia3-conversao-resgate-acoes-pnc/
+· BTC Bitcoin options market shows signs of easing downside fears (CoinDesk) https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170
+· BRENT Brent Climbs Back Above $90 as Middle East Tensions Rise (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html
 · DI Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções (Money Times) https://www.moneytimes.com.br/mercado-bate-o-martelo-sobre-ultimo-copom-de-2026-mas-diverge-sobre-juros-em-2027-veja-projecoes-jcav/
 · BBAS3 Banco do Brasil vê chance de melhora em resultado em 2027; desafio é controle do custo do crédito (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_S0N47700W:0/
 · BBAS3 Ações do Banco do Brasil caem 2% em meio aos esforços de reaproximação com o agronegócio (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/acoes-do-banco-do-brasil-caem-2-em-meio-aos-esforcos-de-reaproximacao-com-o-agronegocio/
@@ -169,16 +181,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/
 · USDBRL Dólar abre em queda, à espera de decisões de juros no Brasil e nos EUA (g1) https://g1.globo.com/economia/noticia/2026/12/09/dolar-ibovespa.ghtml
 · DI Selic alta favorece fundos de renda fixa grau de investimento (Valor Economico) https://valor.globo.com/publicacoes/especiais/guia-de-previdencia/noticia/2026/12/09/selic-alta-favorece-fundos-de-renda-fixa-grau-de-investimento.ghtml
-· TSLA Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Revenue. Asked When Friends Can Have One, He Said “Probably In… (Yahoo Finance) https://finance.yahoo.com/technology/articles/elon-musk-predicts-humanoid-robots-114736586.html
-· USDBRL Ibovespa cai e dólar fecha em R$ 5,72 diante de cautela do mercado com o pacote fiscal (Estadao) https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZGU3by1uWnlNMWZlb0s0dFpmRTVFWUJPRTJuOVpzUkI5TTc5LXBGUXhOYVlIaUY0MDFPRlQ5NVlibklPMjNWenVRbTRFMWU0WW5UUGQwVFFRcEE0WUdPQnRnd0hHV1FsRUxLVGctV1BhYmZjYmlYMFp5QVBZamE3cHhHS0ZCc1dkanJHeWpCaWZPN1pYUDFCUUN3N2t4N2pJZ0ZXLTdfdXAwb0Y0LTQxOHF6UWRNak55US1vN05oMXc4Z0U0WlhYdDl3cGd0SS12cWE5NEh1UE5UbFQtQktqS1kyRE9iVmJUOXc?oc=5
-· BTC Betting markets see little chance of bitcoin recovery this month (Yahoo Finance) https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXJOQURNdTA2dGRqdWRvZk1FQzJmTl9UN2E5ZkNJOE1BSEJfVFBnYXVUX2lNNTA4Wmg0ZUs0cHpEMnZaT0ppSU5xVnMzeXlTdzVMdE1FcFZmRkVhWTFuT3lQOHp2a1VHenQybWxRVXkyQkx0SFJxc1Q3dEtZY2ZqZ0ZOMDRFa3lzSlE?oc=5
-· NVDA Broadcom Earnings Are Wednesday. How It Could Win From Nvidia’s Turmoil. (Barron's) https://www.barrons.com/articles/broadcom-earnings-stock-price-ef340dc5
-· TSLA Tesla CEO and Republican megadonor Elon Musk says monarchy is 'starting to look better all the time' (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/tesla-ceo-republican-megadonor-elon-111500815.html
-· BTC XBCI: Bitcoin Income Fell To BTCI's Level, With A Third Less Capital Left (Seeking Alpha) https://seekingalpha.com/article/4976179-xbci-bitcoin-income-fell-to-btcis-level-with-a-third-less-capital-left?source=feed_tag_etf_analysis
-· DI Copom deve manter Selic em 13,75% na última reunião do ano (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano
-· USDBRL Dólar e juros futuros sobem com decepção com pacote; corte de emendas cai de R$ 17 bi para R$ 11 bi (Valor Economico) https://valor.globo.com/impresso/noticia/2026/12/09/dolar-e-juros-futuros-sobem-com-decepcao-com-pacote-corte-de-emendas-cai-de-r-17-bi-para-r-11-bi.ghtml
-· NVDA Bom dia ADVFN – Fed anuncia decisão de política monetária, Nvidia no radar, Copom anuncia decisão sobre a Selic e mais (ADVFN) https://br.advfn.com/jornal/2026/12/bom-dia-advfn-fed-anuncia-decisao-de-politica-monetaria-nvidia-no-radar-copom-anuncia-decisao-sobre-a-selic-e-mais
-· NVDA Nvidia's legal headache may only be beginning: Expert (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html
-· UST Gold Climbs Above $3,780 Ahead of Federal Reserve Rate Announcement and US Inflation Data (Yahoo Finance) https://uk.finance.yahoo.com/news/gold-climbs-above-3-780-102538844.html
-· NVDA Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq (Yahoo Finance) https://uk.finance.yahoo.com/news/wall-street-futures-slip-nvidia-101739468.html
-· (+21 manchetes; lista completa em eventos/noticias.json)
+· (+33 manchetes; lista completa em eventos/noticias.json)

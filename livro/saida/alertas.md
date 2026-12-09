@@ -1,6 +1,6 @@
 ALERTAS · intradia
 
-[ATENÇÃO] E05 · MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%
+(pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%
 Yahoo Finance · 09/12 11h38 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33% - RBC said steady AI demand, more HBM in production and smaller gains from node shifts are supportin…
@@ -14,28 +14,26 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: MU
 Como falar: 'saiu no Yahoo Finance: Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 09/12 11h38
-Push: [ATENÇÃO] MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Stro · detalhe na sessão
 ids: E05-MU-9810781abb-2026-12-09
 
 Info (só linha no Fechamento):
-· E05 DI · Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções
-· E05 BBAS3 · Banco do Brasil vê chance de melhora em resultado em 2027; desafio é controle do custo do crédito
-· E05 BBAS3 · Ações do Banco do Brasil caem 2% em meio aos esforços de reaproximação com o agronegócio
-· E05 MU · Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch
-· E05 MINERIO · Labrador Iron Ore Royalty: Perhaps A Contrarian Buy (TSX:LIF:CA)
-· E05 BTC · Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next
-· E05 AVGO · Broadcom At $312: Can Its 66% Margin Hold?
-· E05 GOOGL · Supermetrics Connects with Google Cloud's Gemini agent
-· E05 BTC · Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market
-· E05 INTC · House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks
-· E05 GOOGL · Dun & Bradstreet Launches D&B Growth Plugin for Google Cloud's Gemini Agents
-· E05 AVGO · Fed, Broadcom and CPI: The 18 Hours That Could Define Year-End
-· E05 KO · Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now?
-· E05 NVDA · The surprise loser of the Nvidia scandal could be Europe’s most valuable company
+· E05 BBAS3 · Banco do Brasil (BBSA3): eleições pioraram calotes no agro; 'criou-se a expectativa de melhores condições'
+· E05 BBAS3 · O plano do Banco do Brasil (BBSA3) para virar o jogo em 2027: CFO aposta em três frentes
+· E05 USDBRL · Ibovespa sobe após seis sessões e dólar cai antes de decisões do Fed e do BC
+· E05 AMZN · How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?
+· E05 NVDA · US House to consider bill with new China tech curbs amid Nvidia scandal
+· E05 BTC · K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000
+· E05 NVDA · Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year
+· E05 BTC · Bitcoin’s Quantum Computing Risk Raises New Questions for BlackRock, Fidelity ETF Investors
+· E05 LITE · Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears
+· E05 AXIA3 · AXIA3: companhia informa resultado da conversão e resgate de ações PNC
+· E05 BTC · Bitcoin options market shows signs of easing downside fears
+· E05 BRENT · Brent Climbs Back Above $90 as Middle East Tensions Rise
 
 
 Alertas do dia (todos, com status):
 · pendente  E05 MU — MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says R
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · expirado  E05 VALE3 — VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 
 · expirado  E05 MRVL — MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In
 · expirado  M01 MACRO — Agenda: Copom: decisao da Selic (ultima de 2026) hoje às 18:30 (09/12)
@@ -47,6 +45,6 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises 
 · linha     F01 USDBRL — Real sobe: USD/BRL 5,6775 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F06 ETH — ETH sobe a US$ 1.525 (cruzou US$ 1.500) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 50.608 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 50.819 (+7,4% em 24h · cruzou US$ 50.000) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,9% na semana: 4.494 CNY/t (09/12)
-· (+85 notícias só manchete, em noticias.md)
+· (+97 notícias só manchete, em noticias.md)
