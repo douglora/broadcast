@@ -1,4 +1,4 @@
-## Fechamento do livro · ter 08/12 · 19h52 BRT
+## Fechamento do livro · ter 08/12 · 02h32 de 09/12 BRT
 
 ---
 
@@ -21,7 +21,7 @@
 > *Por que importa:* separar dólar global de risco Brasil é a primeira resposta ao cliente quando o câmbio mexe
 
 
-*Mais 17 sinais de baixa prioridade em `alertas.md`.*
+*Mais 18 sinais de baixa prioridade em `alertas.md`.*
 
 ---
 
@@ -36,11 +36,11 @@
 
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
-| **BBAS3** | +7,4% | descolou do setor (bancos -0,8% (mediana), DI F28 +3 bps; 8,2 p.p. da mediana); notícia a conferir (Seu Dinheiro): 'O Banco do Brasil (BBSA3) sai bem forte': o possível impacto da volta de Rossano Maranhão | notícia (conferir) |
+| **BBAS3** | +7,4% | descolou do setor (bancos -0,8% (mediana), DI F28 +3 bps; 8,2 p.p. da mediana); Comunicado ao Mercado na CVM: Outros Comunicados Não Considerados Fatos Relevantes; notícia a conferir (Seu Dinheiro): 'O Banco do Brasil (BBSA3) sai bem forte': o possível impacto da volta de Rossano Maranhão | notícia (conferir) |
 | **MRVE3** | -5,4% | andou com o setor: construtoras de baixa renda -4,9% (mediana), DI F30 +14 bps | setorial |
 | **CURY3** | -4,9% | andou com o setor: construtoras de baixa renda -4,9% (mediana), DI F30 +14 bps; Aviso aos Acionistas na CVM: Outros avisos | setorial |
 | **IGV** | +3,9% | investigar antes de comentar | sem causa no dado |
-| **PLTR** | +3,9% | notícia a conferir (TradingView (Reuters)): What's Going On With Palantir Stock Tuesday | notícia (conferir) |
+| **PLTR** | +3,9% | notícia a conferir (Yahoo Finance): This Is Why Palantir Stock Could Easily Retest $200 Before the Year Ends | notícia (conferir) |
 | **COHR** | -3,5% | notícia a conferir (Seeking Alpha): Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR) | notícia (conferir) |
 | **GFS** | +2,5% | descolou do setor (semicondutores (eua) -0,6% (mediana), SOX -0,6%; 3,1 p.p. da mediana); investigar antes de comentar | sem causa no dado |
 | **AMD** | -2,3% | descolou do setor (semicondutores (eua) -0,6% (mediana), SOX -0,6%; -1,6 p.p. da mediana); notícia a conferir (Yahoo Finance): Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock | notícia (conferir) |
@@ -176,7 +176,7 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | **ALUP4** Alupar PN | 10,72 | **-2,0** | -4,1 | +4,0 | -2,5 | +6,4 | +7,6 | +8,3 | +81 |
 | **ITUB4** Itau Unibanco PN | 39,14 | **-1,6** | -7,6 | -3,4 | -7,6 | +1,0 | +5,1 | +2,0 | +172 |
 | **BBDC4** Bradesco PN | 14,00 | **-0,4** | -9,1 | -1,3 | -22 | -16 | -16 | -18 | +12 |
-| **PETR4** Petrobras PN · ex-dividendo hoje (R$ 1,19) | 40,59 | **-0,9** | 0,0 | -7,8 | -13 | +4,7 | +45 | +44 | +324 |
+| **PETR4** Petrobras PN · data-com 22/12 | 40,59 | **-0,9** | 0,0 | -7,8 | -13 | +4,7 | +45 | +44 | +324 |
 | **VALE3** Vale ON | 58,60 | **+0,5** | +2,6 | -8,5 | -26 | -23 | -9,1 | -16 | +17 |
 | **MELI34** Mercado Livre BDR | 69,96 | **+0,8** | -2,4 | +1,0 | -14 | -1,4 | -25 | -24 | +30 |
 | **UGPA3** Ultrapar ON | 30,78 | **-0,4** | -2,1 | +6,8 | -16 | +29 | +58 | +57 | +157 |
@@ -198,12 +198,12 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **USDBRL** Dolar/Real | 5,7237 | **+0,5** | +2,5 | +3,9 | +13 | +10 | +5,3 | +4,5 | +2,0 |
 | **DXY** Indice Dolar DXY | 104,74 | **+0,1** | 0,0 | +2,4 | +6,0 | +4,8 | +5,7 | +6,6 | +9,0 |
-| **BRENT** Petroleo Brent | 90,72 | **+0,9** | -4,3 | -7,7 | -7,4 | -0,8 | +45 | +49 | +21 |
-| **BTC** Bitcoin _(parcial)_ | 47.473 | **+0,1** | -20 | -36 | -39 | -23 | -48 | -46 | -5,2 |
-| **ETH** Ethereum _(parcial)_ | 1.434 | **-0,6** | -14 | -32 | -42 | -12 | -54 | -52 | -65 |
-| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 07/12)_ | 91,08 | **-1,2** | +0,4 | -1,7 | -8,5 | -9,9 | -15 | -15 | -13 |
+| **BRENT** Petroleo Brent | 90,75 | **+1,0** | -4,3 | -7,7 | -7,3 | -0,8 | +45 | +49 | +21 |
+| **BTC** Bitcoin | 47.473 | **+0,1** | -20 | -36 | -39 | -23 | -48 | -46 | -5,2 |
+| **ETH** Ethereum | 1.434 | **-0,6** | -14 | -32 | -42 | -12 | -54 | -52 | -65 |
+| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 08/12)_ | 90,91 | **-0,2** | -0,4 | -1,9 | -9,1 | -10 | -15 | -15 | -13 |
 
-**Brent em reais:** R$ 519,25 por barril (08/12) · dia +1,5% · 1 mês -4,1% · no ano +56% (Brent do 1º vencimento × dólar).
+**Brent em reais:** R$ 519,43 por barril (08/12) · dia +1,5% · 1 mês -4,1% · no ano +56% (Brent do 1º vencimento × dólar).
 
 ---
 
@@ -211,10 +211,10 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 597 | -0,8 | -4,8 | -3,3 | 08/12 |
-| **Minerio de ferro Dalian** | 85 | -0,1 | -3,5 | -6,3 | 08/12 |
+| **Celulose fibra longa** | 596 | -0,7 | -4,7 | -3,2 | 09/12 |
+| **Minerio de ferro Dalian** | 85 | 0,0 | -3,4 | -6,2 | 09/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.504 a USD/CNY 6,67 = US$ 675/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.494 a USD/CNY 6,67 = US$ 673/t com IVA
 - **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 642 a USD/CNY 6,67 = US$ 96/t com IVA
 
 ---
@@ -256,8 +256,14 @@ Inflação implícita 2029 6,37% · 2032 6,48% · 2031/32 (descasado) 6,30% · F
 
 ---
 
-### Notícias e fatos · 12
+### Notícias e fatos · 15
 
+- **BTC** The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. (Yahoo Finance · 09/12) [abrir a fonte](https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTlQVzZGZWdWYjQtM0I3RWVNeU5fZjNDbFZLUGMtcFBlWHVPQ285NjVOU3NSbGZlamIzSTVPRXBHZWswYUM3dEt5MXdmcWF2VE8zMjRTQm9odkhqV0tCUUdPb3VudGR2Z1dvZDBCUDYtS1NjTmtTV09RN3hjbFhJaDVyNmNpNUlpZ0dpS2VGVnUzVEVVQTYzT3ZxakY?oc=5)
+  *Por que importa:* oferta de acoes ou divida altera a base acionaria ou a alavancagem
+- **JPM** Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at… (Yahoo Finance · 08/12) [abrir a fonte](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjJPWmNLVmhDVk9wWG5EY1M3bTlIT0ZrWTNXUUN2Z09kUXZuR1Z6UG9Ka3pEa3FvMU5zSUNOcnhIZnMtek5ZWHV0RzgweVdMMjdKM19LYlFJSnRvcXZsSVBwTDBqa05FdDBkV0s0NkFWMDRiRl9OYWJybTVBejRCaGVmOWxTUE15ekhRNFp4ZVNrd1BrT1E?oc=5)
+  *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
+- **NVDA** Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises Legal Risks (Barron's · 08/12) [abrir a fonte](https://news.google.com/rss/articles/CBMifkFVX3lxTE9ad2R3Smhlenp3TGNtZ3FEaFo4clZJSnFCcXg0dTQ1S09UYXlwcXF6eVlTUGxBWlBPTktWUHM2czVtQm9tbzFjeVlUS25VZC1XZmZ3RldCZnpoR0JuTU9sSTQ1YmNITkJOVE1FYnRNU2tudTB0NHZBVnBmLUhBZw?oc=5)
+  *Por que importa:* provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
 - **NVDA** ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD (Yahoo Finance · 08/12) [abrir a fonte](https://finance.yahoo.com/markets/stocks/articles/buy-says-jim-cramer-amd-190447685.html)
   *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
 - **BRENT** Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM) (Seeking Alpha · 08/12) [abrir a fonte](https://seekingalpha.com/article/4975940-outlook-2027-crude-oil-price-collapse)
@@ -300,16 +306,17 @@ Inflação implícita 2029 6,37% · 2032 6,48% · 2031/32 (descasado) 6,30% · F
 - **seg 14/12** — ex-dividendo META US$ 0,53 (último provento, Yahoo)
 - **qui 17/12** — resultado MU (Yahoo, estimado)
 - **ter 22/12** — ex-dividendo GFS US$ 0,12 (último provento, Yahoo)
+- **ter 22/12** — ex-dividendo PETR4 R$ 1,19 (último provento, Yahoo)
 
 ---
 
 ### Como ler
 
-**Relógios:** Yahoo 19h52 · DI ajuste D0 · Tesouro base 08/12 · UST CMT D0 · PTAX 08/12
+**Relógios:** Yahoo 02h32 · DI ajuste D0 · Tesouro base 08/12 · UST CMT D0 · PTAX 08/12
 **Lacunas:** nenhuma perna falhou.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
-Minério: proxy Dalian 642 CNY/t (2026-12-08).
-Celulose: proxy SHFE SP (fibra longa) 4.504 CNY/t; BHKP sem série diária.
+Minério: proxy Dalian 642 CNY/t (2026-12-09).
+Celulose: proxy SHFE SP (fibra longa) 4.494 CNY/t; BHKP sem série diária.
 **Fontes:** Yahoo Finance · B3 Boletim Diário · site do Tesouro Direto · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*

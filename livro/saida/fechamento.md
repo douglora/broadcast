@@ -1,15 +1,26 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · ter 08/12 · 19h52 BRT
-Relógios: Yahoo 19h52 · DI ajuste D0 · Tesouro base
+FECHAMENTO DO LIVRO · ter 08/12 · 02h32 de 09/12 BRT
+Relógios: Yahoo 02h32 · DI ajuste D0 · Tesouro base
   08/12 · UST CMT D0 · PTAX 08/12
 
-ALERTAS DO DIA (31 · 2 críticos)
+ALERTAS DO DIA (35 · 2 críticos)
 [CRÍTICO] T08 COHR entrou em queda de -45% do pico:
           -46% do pico de 52s (US$ 426,89 em 02/06)
           a US$ 230,50
 [CRÍTICO] F01 Real cai: USD/BRL 5,7237 (cruzou R$
           5,70) (parcial, intradia)
+[ATENÇÃO] E05 BTC · The Anthropic IPO Raised $81
+          Billion. That's More Money Than Spot
+          Bitcoin ETFs Have Accumulated in Nearly 3
+          Years.
+[ATENÇÃO] E05 JPM · Jamie Dimon Bet Half His Money
+          on One Bank Stock in 2000 After He Was
+          Fired at 42. The $57 Million Stake Is Now
+          Worth More Than $800 Million, and at…
+[ATENÇÃO] E05 NVDA · Nvidia’s Delayed 10-Q Threatens
+          Its $200 Billion Buyback Plan and Raises
+          Legal Risks
 [ATENÇÃO] C02 Inclinação da curva DI: F35-F28 +12
           bps no dia: bear steepening (longo abriu
           mais) · F30-F28 +12 bps no dia: bear
@@ -19,25 +30,25 @@ ALERTAS DO DIA (31 · 2 críticos)
 [ATENÇÃO] C03 Prefixado em nível: Pre 2029 cruzou
           14,00% (agora 14,07%) · Pre 2032 cruzou
           14,50% (agora 14,53%)
-[ATENÇÃO] C06 Inflação implícita: implícita 2029
-          +226 bps acima do Focus · implícita 2032
-          +35 bps na semana · implícita 2031/32
-          (descasado) +26 bps na semana
-[ATENÇÃO] T01 CSPX (iShares Core S&P 500 UCITS ETF
-          USD (Acc)) fechou abaixo da média de 200
-          dias pela 2ª sessão: US$ 779,31 vs MM200
-          US$ 794,97 (-2,0%)
-[ATENÇÃO] T04 CURY3 fechou na mínima de 52 semanas:
-          R$ 24,24, -8,5% em 1m e -24% em 12m
-(+23 em alertas.md)
+(+27 em alertas.md)
 
 ALTAS  BBAS3 +7,4% · IGV +3,9% · PLTR +3,9% · GFS
        +2,5% · EWY +1,7%
 BAIXAS MRVE3 -5,4% · CURY3 -4,9% · COHR -3,5% · AMD
        -2,3% · SBSP3 -2,3%
 
-NOTÍCIAS E FATOS (12 com materialidade ·
+NOTÍCIAS E FATOS (15 com materialidade ·
   noticias.md)
+· BTC The Anthropic IPO Raised $81 Billion. That's
+  More Money Than Spot Bitcoin ETFs Have Accumulated
+  in Nearly 3 Years. (Yahoo Finance)
+· JPM Jamie Dimon Bet Half His Money on One Bank
+  Stock in 2000 After He Was Fired at 42. The $57
+  Million Stake Is Now Worth More Than $800 Million,
+  and at… (Yahoo Finance)
+· NVDA Nvidia’s Delayed 10-Q Threatens Its $200
+  Billion Buyback Plan and Raises Legal Risks
+  (Barron's)
 · NVDA ‘It Is Such a Buy Here,’ Says Jim Cramer of
   AMD as He Tells Investors to Sell NVIDIA. Here’s
   What It Means for a 65-Year-Old With $100,000 in
@@ -47,14 +58,7 @@ NOTÍCIAS E FATOS (12 com materialidade ·
 · MU Micron Q1 Preview: Expecting Continuing
   Earnings Momentum As Outlook Remains Positive
   (Seeking Alpha)
-· BRENT Brent Breaks Below $90 as the 2027 Demand
-  Outlook Darkens (OilPrice.com)
-· BBDC4 XP corta preço-alvo do Bradesco (BBDC4) e
-  diz que caminho da recuperação ficou mais longo
-  (Money Times)
-· COHR Coherent: The Risk Behind Its 60% Plus Growth
-  Outlook (NYSE:COHR) (Seeking Alpha)
-  (+6)
+  (+9)
 
 CURVAS · taxa (Δ bps)
 DI (D0, Δ dia·sem bps) F28 13,79 (+3·+15) F29 13,96
@@ -92,6 +96,8 @@ seg 14/12 ex-dividendo META US$ 0,53 (último
     provento, Yahoo)
 qui 17/12 resultado MU (Yahoo, estimado)
 ter 22/12 ex-dividendo GFS US$ 0,12 (último
+    provento, Yahoo)
+ter 22/12 ex-dividendo PETR4 R$ 1,19 (último
     provento, Yahoo)
 
 LACUNAS: nenhuma perna falhou.
@@ -179,10 +185,10 @@ CURY3  Cury      24,24 -4,9  -14 -8,5  -16  -24  -19
 Macro
 USDBRL USD/BRL  5,7237 +0,5 +2,5 +3,9  +10 +5,3 +4,5
 DXY    DXY      104,74 +0,1  0,0 +2,4 +4,8 +5,7 +6,6
-BRENT  Brent     90,72 +0,9 -4,3 -7,7 -0,8  +45  +49
-BTC*   BTC      47.473 +0,1  -20  -36  -23  -48  -46
-ETH*   ETH       1.434 -0,6  -14  -32  -12  -54  -52
-MINER* Minerio   91,08 -1,2 +0,4 -1,7 -9,9  -15  -15
+BRENT  Brent     90,75 +1,0 -4,3 -7,7 -0,8  +45  +49
+BTC    BTC      47.473 +0,1  -20  -36  -23  -48  -46
+ETH    ETH       1.434 -0,6  -14  -32  -12  -54  -52
+MINER* Minerio   90,91 -0,2 -0,4 -1,9  -10  -15  -15
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P
@@ -198,6 +204,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 642 CNY/t (2026-12-08).
-Celulose: proxy SHFE SP (fibra longa) 4.504 CNY/t;
+Minério: proxy Dalian 642 CNY/t (2026-12-09).
+Celulose: proxy SHFE SP (fibra longa) 4.494 CNY/t;
 BHKP sem série diária.

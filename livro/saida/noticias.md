@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 08/12 20h59
+NOTÍCIAS E FATOS · 09/12 02h32
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 493 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 1 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 477 veículo fora da lista, 25 sem ativo, 13 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -49,7 +49,34 @@ Fonte: SEC EDGAR 2026-12-08
 id: E04-NOK-26135481-2026-12-08 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · BTC · The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.
+Yahoo Finance · 08/12 21h09 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTlQVzZGZWdWYjQtM0I3RWVNeU5fZjNDbFZLUGMtcFBlWHVPQ285NjVOU3NSbGZlamIzSTVPRXBHZWswYUM3dEt5MXdmcWF2VE8zMjRTQm9odkhqV0tCUUdPb3VudGR2Z1dvZDBCUDYtS1NjTmtTV09RN3hjbFhJaDVyNmNpNUlpZ0dpS2VGVnUzVEVVQTYzT3ZxakY?oc=5
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accum…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 08/12 21h09
+id: E05-BTC-23d3c61648-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · JPM · Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at…
+Yahoo Finance · 08/12 19h23 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjJPWmNLVmhDVk9wWG5EY1M3bTlIT0ZrWTNXUUN2Z09kUXZuR1Z6UG9Ka3pEa3FvMU5zSUNOcnhIZnMtek5ZWHV0RzgweVdMMjdKM19LYlFJSnRvcXZsSVBwTDBqa05FdDBkV0s0NkFWMDRiRl9OYWJybTVBejRCaGVmOWxTUE15ekhRNFp4ZVNrd1BrT1E?oc=5
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $5…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 08/12 19h23
+id: E05-JPM-af0a19c776-2026-12-08 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises Legal Risks
+Barron's · 08/12 17h35 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9ad2R3Smhlenp3TGNtZ3FEaFo4clZJSnFCcXg0dTQ1S09UYXlwcXF6eVlTUGxBWlBPTktWUHM2czVtQm9tbzFjeVlUS25VZC1XZmZ3RldCZnpoR0JuTU9sSTQ1YmNITkJOVE1FYnRNU2tudTB0NHZBVnBmLUhBZw?oc=5
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: NVDA
+Como falar: 'saiu no Barron's: Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises Legal Risks; confirmar o número no texto antes de repassar'
+Fonte: Barron's 08/12 17h35
+id: E05-NVDA-de89f0d4d8-2026-12-08 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD
 Yahoo Finance · 08/12 16h04 · fonte única · licença: resumo
@@ -193,8 +220,23 @@ Fonte: Yahoo Finance 07/12 12h43
 id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (167)
+## OUTRAS NOTÍCIAS (só manchete) (182)
 
+· MMM 3M: A Brighter Future, But A Costly Past (Seeking Alpha) https://news.google.com/rss/articles/CBMihgFBVV95cUxQRlhMM3dGcjlGVzRGMi1vTTZzc1RCd0xyMlRJN29iX3ozSFlJWG1UZUZOMFByVjRBMzRSRU5oY3BOZWFyVHZzTlRiYmF6U3N6ODdXMmdvRjQ4bWRIRllDSnlROUw3THE3OF9CMFk3V0FHUnQxZi1VM2loOUxiQ0VwVXVVVi1mQQ?oc=5
+· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook (Investing.com) https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTlN5WFg1bTZVeTM1RmJsZUR3WTM3RmZZQmZfT25oNE1felFpeFYtSjZFRExHV1pCT2lxTU5wbWo1cWx2ZnhvRUpaYWZjYVl1aGNmUTkyU3NmcWItLXJCZ0E4ZHFseEN2WW5DcUJVN01nSjAxQno4My1wMWtJNEVRMkdsbUJsdm1sSlEwN29VVTFoTlA5MGJEWGJ0UGFzQWVHcTNndUpaWWFpSW1mYWZiNTY1LTRwUjI1OXVNZHlvdV9kby1tejhpSzN5dWZ3Q2RlY2c?oc=5
+· AMD AMD: The Best May Still Be Ahead (Seeking Alpha) https://news.google.com/rss/articles/CBMifEFVX3lxTE5JVXFqU1k1UXVPWUpRWkN6NXBNcl9wRk9pTVZKSU1naExVN1lwSkZDUlByX3ExSE5NYzBmRnZOZm93UndNVGtWb2VXUUFkcHVCelFaTG5NYmZzYmlGeTh5Q00tX3hJYkp2SmloaUZ1UlRVNlF3bGRuZndtS1Q?oc=5
+· NVDA INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity (TradingView (Reuters)) https://news.google.com/rss/articles/CBMijgJBVV95cUxOMU5tQmxNajRHNFNjTjQxQk90YkM5QTU0Szg2ZjkwZGNOVmd4U2t2SW5nT1FUVzhTSmJBVXMxZHhjejdOMUdTRWpkSDlIcTcwNFdhWWk2X2tON3ZUWE5lLTN4a3pfWnJ1TFpMQXR3VjB0S000S1VmV2VoSF9pbTVWYzZGeWxsM1BPMGQwOUJEX1NBM29aYkludk0zcjdOYVFvdmYxbzJWSHFUMkJwYUVQZThMbnRyUlFKb0NzQk1JLWxLbVY2VUhTT2lJWC1yYXF0ai1xVnJ4MHROS0FaMzFBVkFmNjJncHAzUmI5NGh6U25MR1BVeTVVMl9tMEY3emVEdllwS1A4d2FxZjVwUmc?oc=5
+· BTC On the Chain: Bitcoin holds above US$47,000 as US regulators propose sweeping crypto reforms (Yahoo Finance) https://news.google.com/rss/articles/CBMigwFBVV95cUxObWtENXpvdXJvRHhHUFpTVEpwWTc0cjlvVzZpVzdiR0ZvdV8tNE9EZnJuNG9ZYjR1WlJnWWROUUxCeTRCU1Y0WjBOZ0l4c0hFcHhpTEd6SHdBVU9VVVZiWXE2aTJkakVGRDIycDRscW1WZlF6N3VFOXNIcXZ1OG5qR3Rqdw?oc=5
+· DI Mesmo com novo pacote fiscal, BC deve manter hoje Selic em 13,75% (O Globo) https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUVaUWZZNWFXZEhNb2pPcW9KZmYwZGtJZFVSTWg4LV9wYVk1YXROWlVyVXFiUjhsZUp1YWdiLXdUN19mbzU1T2tBQTlTS3daR0J1OVBQdW5nUFJTYndBcVk3cEU2Z1hMdl80cm9FZU1YOXU5Smh3YklNcGZJcGgwSmNWVTR3dFNvTU5mN1BHYXVYUjZ0d053MkxtUko3eTYtZnE5MDVQTDgxSk16N3B2M2xkRXkyM2NlWFlOdzdVVmFMV09FcWpKbnE4RVZTT0ZuUzdqMVFYMmJmbUhfYjZ1X2NB0gHiAUFVX3lxTE5tRVpRZlk1YVdkSE1vak9xb0pmZjBka0lkVVJNaDgtX3BhWTVhdE5aVXJVcWJSOGxlSnVhZ2Itd1Q3X2ZvNTVPa0FBOVNLd1pHQnU5UFB1bmdQUlNid0FxWTdwRTZnWEx2XzRyb0VlTVg5dTlKaHdiSU1wZklwaDBKY1ZVNHd0U29NTmY3UEdhdVhSNnR3TncyTG1SSjd5Ni1mcTkwNVBMODFKTXo3cHYzbGRFeTIzY2VYWU53N1VWYUxXT0VxakpucThFVlNPRm5TN2oxUVgyYmZtSF9iNnVfY0E?oc=5
+· USDBRL Superquarta: além do Brasil, EUA definem juros hoje. Entenda como deve impactar o dólar (O Globo) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGNlN1RtTnJzNG8tRnZTT0kxNTI5VlFqbm5YOUtYM0ZqTEkyNEhjb3VnN1FGbXl6dnhhTUdTbVNGNlVXWWlBWWp4QzRBUTI2TEw5d0prVW9pcFFoOXlDdHpRZWxOX1p0MUxMRTVwSjh5OExVXzV3UzYyU1VKeVByXzBXLU5NLTdpcW1lV0llbkFnRnUyZ200S0hXdjVkVDZ0eWNOZTZiQlhQRkZYT2t5aVFqZmhXMFBmZDJWSXp0REhNSDE4TkxLdGgxcGRyMzllb3lXOTJwM3NjOUREMlpQYUZFakJwbzTSAfYBQVVfeXFMUGhLcjgwaGFXb2YzckpTMUhtUG5oVmg1NjA5dVg4dGFfcExNbWZ5a0FPZFJPVWgyZzFQZ21CVEtZYlNtVExnazlueU05VDRERkwzc3FNOWpaeTAwR3Z2OEpuMUc5TjY2OHllTXMxRER2OTFJVVBKYW5CcUQzX2lNTDBQRlRfT1JLU2Z2UVljcW5FOWZmbm85d29TaGVhZU1EZjVRNTlmSktYeVJiOXdzblBidXA1dlljVzgyNlg3SDA5TlRvSXpkb2d3dkpONDFIc3JfNldLdUhodVBIbEVGQnNELTJ0R19Zc0h1VTZ4UGRJU1FrbU53?oc=5
+· BABA Alibaba Group Holding Limited Notice of January 19, 2027 (GlobeNewswire) https://news.google.com/rss/articles/CBMi6gJBVV95cUxPRGZhT3gxOWZpSW9aT3RKS3dJQTg3RlpxSVNxdnljWTYxRk5XLVdaUWdub21UOWtUeFFxLTNjWFp6a1N5aVFwbTFRS2xPMXdmTVJYcDhacDY3MTdrckNKSEJwY3NpMTFaazRjdkE0VUlwQWFhN09INHB4dHZ4Q2FmblRqdFlkYlZtRHEydWoteUJCWEZiZW51S1hZVlVFMlZMalhCVTlUV1BIOWJmcUM2bk5BQ0NZYkxCdnh3RkxhTXFBdEtaZm55cGxZeTB1TU5SaVQ1dGgxQ2hZOHl4elV2QXY2bUxKb21tOXRsTlZYRE1SY1VhNGFvSWZ5RExDNFhVV3l6WnAxM290cFdMbWJaa29SRWdldURwaUdqeEl4SWFxRnEzQmd4TkpJVHhEMkJLOTNIbkd3dkVzcDNwN0FlaEttZ2tCaXJKWFJLNjg0cmRMa2gyQVFNOThJNkhjel9VQmdpb3p5eVA4UQ?oc=5
+· BTC GameStop Is Out of Bitcoin as Ryan Cohen-Led Retailer Cashes Out at $85,200 (Yahoo Finance) https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWx3RF9pSXAzcVJBZkhFTjAzVEltUFVWbGI3Zmd2UGtqdjY3Szc5VmY1bV84eWNVZXhQTEM3MnNyRjdOZkFIWDlpUms0eUFxZjZ3ZzQ4MkFMMW1yMVFuRmhacnZqOTRXeW5sY0pXR1VmaGdMZFFPeHBmeGh5Zks1NzBLQ09XN1k?oc=5
+· NVDA U.S. stock futures dip with Fed rate hike, Nvidia filing in focus (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5
+· MINERIO COMMODITIES 2027: Simandou ramp-up to test iron ore balance, strengthen China buyer leverage (S&P Global) https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTXZlVHZjNHl3czlzQXFhVmRpa1BDN2FxZE5YOFlveWRZTER1cjhwdk9YaFV0QmRCVVMxdXdYRlQtZjhxd1lYVFhTemIwS0c3bkd3OTJwdDVhdFQxZHp4YzZDLXplM3FMRFp3aS1RNml6QnlLd25sMlEwMjNXSG0waV80TktiS2ZDWWhJVHhyWkhzYzc4SXVHZGVtbDg1ZXAxQjIzZ29aZko0elZnU0ZDMVJCNTRXM1lHSjFNRFpvb21CMVd1QzZpWm8yZkp2OVQxSUlHTURRZjVDTW1IeDFfOU1DOHo2RlZ4azF6S2dlR3ZSTFZJcDc0Zw?oc=5
+· BTC Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjgxMm5nUlNhNEVqTGRnMHdvUDJpR0hGX0psYjNiVHQ3RUwtcnFRZ2dBbmYwSHB4YXBTVFdzUkZRWVltOXlyRXZJU0Y5ZEoxZ25MS2lmeDFmalZYemJKUUM2VzcxNjJ5NDNCb0hJTUxOWHVRUUxFZTVLQ2dLbXhvUDVjb3labDRWVTE2RDRuLWRuVWxUeEhkYms4QQ?oc=5
+· KO Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks No… (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxOMy1KYVhvUk9XeGJqemhBUVFlYTY1RVA2czdEdmMyejN6eTlmLWZPYVllSVl1VG5JNEtVdHA0WjI3ZGdxcU5BQlY3VVd1YUhZWGxjZDNQWXpUOVZzVzNsdVdyS3RoRTRkeGNHdXRjOFNaUFl4dDBMMWpRMmhnRzM3MlB0MF9KbFFlVURJVmU5SHpYMEdVSWxCcFM3RQ?oc=5
+· MRVL Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago (CNBC) https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTJRZU56czZsQWpiX0Y0SGtXVkwyeVFHLVA3UVNDVjlYUHlobUE3endkb3ZpakNWZGhQdlFvNWZ6R3YwcVBaNHlPamJic2dNVWtMMVBYczFkLWNjMnZMYi1CRWFPWmR0Wkdfa3llSktFNzdRTkhJNTN6OVJEOENzNTEwcjZJblExV1Z4VjNkdHRwcEFzZ3RCaENyWUpiUlNrYl8xZWljbURMV05NSDQtYk54LTJHcUtyMFJpSXJJTjRQMmVBWGptQzh6TXV0Z2NpQWY3Y3I0Yw?oc=5
+· MRVL Marvell Technology CEO Matt Murphy goes one-on-one with Jim Cramer (CNBC) https://news.google.com/rss/articles/CBMirgFBVV95cUxQckRsd0ZKWmtYM2pPdGpBaDFmTjFfZlBfLXdCSHVBQ05uQmliZ2hVNVo1Um9NQ3o5SkZ5MUU0aEpUVGtTYzhSeEp5RnY2RnpCYS1FVTZpRWxFTzZfRmNRLXFORUNWaUVFRjE1VXR6bnNuNEp2dTFYRl9UbVJjSmt0bUp1cnNldG5Bcmt4TFprX0RFV0k1elhBMlZWcVhBZnZmRzlQcUNYMW0zcDZOQlE?oc=5
 · JPM JPMorgan Chase Declares Common Stock Dividend (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_TUA5RFXYB:0-jpmorgan-chase-declares-common-stock-dividend/
 · USDBRL Dólar sobe a R$ 5,72 com reação ao pacote fiscal (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal
 · USDBRL Ibovespa fecha em queda e dólar sobe em meio a críticas do mercado ao pacote fiscal (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47J10Y:0/
@@ -240,19 +282,4 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · USDBRL Dólar modera alta a R$ 5,74 e Bolsa cai com pacote fiscal e superquarta (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/08/dolar-abertura-8-de-dezembro-2026.ghtm
 · ITUB4 Aumento da CSLL poderia reduzir lucro do Itaú em até 4%, Santander em 2% e Bradesco em 1%, diz BTG (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/08/aumento-da-csll-poderia-reduzir-lucro-do-ita-em-at-4-pontos-percentuais-santander-em-2-e-bradesco-em-1-diz-btg.ghtml
 · GOOGL Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-jim-cramer-bought-alphabet-184249732.html
-· NVDA The question Nvidia was built not to ask (Fortune) https://fortune.com/2026/12/08/nvidia-chip-smuggling-china-export-controls-know-your-customer/
-· BTC Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses (Yahoo Finance) https://sg.finance.yahoo.com/news/bitcoins-price-is-trailing-rivals-as-the-crypto-industry-races-to-bolster-its-defenses-181932020.html
-· BABA Alibaba Stocks Rise 1.48% After Launching HappyWan 45-Second AI Video Model (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:33a2904da094b:0-alibaba-stocks-rise-1-48-after-launching-happywan-45-second-ai-video-model/
-· KO Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/warren-buffett-bought-coca-cola-181717758.html
-· GOOGL Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/google-cloud-doubled-stock-fell-181343218.html
-· BBAS3 Banco do Brasil diz que CEO participará de Investor Day do banco em NY de forma online (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_S0N47700N:0/
-· UST US TREASURY 10-YEAR NOTE AUCTION HIGH YIELD 4.977%; 2.64 BID-COVER RATIO IS UPPER RANGE (TradingView (Reuters)) https://www.tradingview.com/news/macenews:b710e72ca094b:0-us-treasury-10-year-note-auction-high-yield-4-977-2-64-bid-cover-ratio-is-upper-range/
-· AMD Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/meta-wants-10-amd-alone-174536060.html
-· AMD AMD's AI Ambitions And Operating Leverage Make The Case For Buying (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4975911-amd-ai-ambitions-and-operating-leverage-make-the-case-for-buying
-· NVDA Nvidia Is Supposed to Submit Its 10-Q Filing by Dec. 9. Here’s What Would Happen If It Misses the Deadline. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-supposed-submit-10-q-174154098.html
-· BTC Strategy Falls 4% as Bitcoin Slides Before Expected Fed Hike: Saylor Says “Buy What Fear Is Putting on Sale” (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-falls-4-bitcoin-slides-174026015.html
-· BTC Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHh6SHlOcVlSdE5SeGt0RVhwX1BFbmsxd1k1REtpVUF0Q2JfN3M0Q1pxSFFCRXRUdGdlVDhkOWlyTnE5T2JxMVFMRGluLVRKM3kxcTRQbEJVcFN3WE5EQU9Yck4zRHFZYnplZTFwR1BXZ1VUSVNNN1BKMVBYQWRrN09VaXVGektZQWZTUzZYRl93bVIwUVZQdktkZGxPMlA0?oc=5
-· BBAS3 Banco do Brasil (BBAS3) leva Tarciana ao Investor Day em meio a rumores de troca no comando (Suno Noticias) https://www.suno.com.br/noticias/banco-do-brasil-bbas3-investor-day/
-· TSLA 'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' (Fortune) https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/
-· JPM JPMorgan Chase (JPM) Explores Direct Card Payments For AI Agents (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-explores-direct-171213462.html
-· (+107 manchetes; lista completa em eventos/noticias.json)
+· (+122 manchetes; lista completa em eventos/noticias.json)
