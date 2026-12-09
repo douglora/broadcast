@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 08/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-09T11:53:58Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-09T11:57:47Z (UTC).
 
 [[LEITURA_DA_MESA]]
 

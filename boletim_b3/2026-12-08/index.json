@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-08",
- "coletado_em": "2026-12-09T11:52:36Z",
+ "coletado_em": "2026-12-09T11:57:15Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-09T08:42:46.58",
+   "atualizado_em": "2026-12-09T08:52:40.827",
    "sla": "8:00:00",
    "linhas": 443,
    "truncada": false
@@ -404,8 +404,8 @@
  },
  "rf_cadastro": {
   "papeis_no_dia": 1731,
-  "consultados": 15,
-  "achados": 15,
+  "consultados": 0,
+  "achados": 0,
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
