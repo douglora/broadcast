@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 15h05
+NOTÍCIAS E FATOS · 09/12 16h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 468 veículo fora da lista, 33 sem ativo, 9 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 438 veículo fora da lista, 34 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -137,8 +137,18 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (107)
+## OUTRAS NOTÍCIAS (só manchete) (117)
 
+· AVGO What investors are looking for from Broadcom's earnings today (Yahoo Finance) https://finance.yahoo.com/markets/article/what-investors-are-looking-for-from-broadcoms-earnings-today-183459049.html
+· MU Micron: The Market Is Pricing In An Earnings Collapse (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4976388-micron-the-market-is-pricing-in-an-earnings-collapse
+· NVDA AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:69337c6bf094b:0-avgo-stock-faces-high-earnings-bar-says-market-strategist-seeking-clarity-on-google-nvidia-impact/
+· NVDA Nvidia prioritized growth over governance. Now it's paying the price (CNBC) https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html
+· GOOGL Google's Quantum Computing Bet Just Took a Commercial Turn (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8a18cd32d094b:0-google-s-quantum-computing-bet-just-took-a-commercial-turn/
+· GOOGL Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 (CNBC) https://www.cnbc.com/2026/12/09/crypto-market-today.html
+· BABA Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:85eabad5d094b:0-alibaba-stock-sinks-40-7-year-to-date-is-holding-the-right-move-now/
+· AMD Some Banks Want Out of $18 Billion Oracle Data Center Loans. AMD Has a 50,000-GPU Problem (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/banks-want-18-billion-oracle-152109620.html
+· BTC Buoyant bitcoin tops $50,000 as analysts call Fed rate increase a big mistake (CoinDesk) https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000
+· USDBRL Juros futuros recuam com dólar e Treasuries à espera de Fed e Copom (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-9-dezembro-2026/
 · MRVL Marvell at Barclays tech conference: merger bets on ai optics By Investing.com (Investing.com) https://za.investing.com/news/stock-market-news/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-4620122
 · PETR4 Petrobras (PETR4): a oportunidade de US$ 6 bilhões que a estatal pode ter no refino (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr4-a-oportunidade-de-us-6-bilhoes-que-a-estatal-pode-ter-no-refino/
 · UST Fed Rate Decision: Inflation, Treasury Yields And The Road Ahead (US10Y) (Seeking Alpha) https://seekingalpha.com/article/4976379-fed-rate-decision-inflation-treasury-yields-and-road-ahead
@@ -189,14 +199,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · DI Copom define taxa de juros hoje em meio a debate sobre ajuste fiscal (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/09/copom-decide-hoje-taxa-de-juros-selic-dez-26.htm
 · BTC Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 (CNBC) https://www.cnbc.com/video/2026/12/09/standard-chartereds-geoff-kendrick-on-cutting-his-year-end-bitcoin-price-target-to-60000.html
 · BTC Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-recaptures-48k-ahead-fed-130854334.html
-· DI Efeito Trabuco leva gestores a retomarem ‘Kit Brasil’ antes do Copom, aponta XP (InfoMoney) https://www.infomoney.com.br/economia/retomada-kit-brasil-fundos-multimercados-copom-xp/
-· BTC BlackRock and Fidelity Buy $418 Million of Bitcoin After Prolonged Selling Streak (TradingView (Reuters)) https://www.tradingview.com/news/u_today:5540246f9094b:0-blackrock-and-fidelity-buy-418-million-of-bitcoin-after-prolonged-selling-streak/
-· USDBRL Dólar recua à espera de decisões de juros no Brasil e nos EUA; Bolsa avança (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-a-espera-de-decisoes-de-juros-no-brasil-e-nos-eua.shtml
-· ETH Current price of Ethereum for Dec. 9, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-09-2026/
-· BTC Current price of Bitcoin for Dec. 9, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-09-2026/
-· JPM JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:72ae20b51094b:0-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trump-s-ai-taskforce-roundtable-report/
-· AVGO Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade) (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975676-broadcom-stock-and-fight-for-inside-of-rack-rating-upgrade
-· UGPA3 Cosan vende fatia da Rumo por R$ 3,4 bi e ações caem; Vibra e Ultrapar sobem na Bolsa (InfoMoney) https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/
-· PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera do Fed e Copom; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-09-12-26-lils-davs/
-· GOOGL Own Alphabet? Its AI Dollars Beat Amazon's So Far (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/own-alphabet-ai-dollars-beat-131304778.html
-· (+47 manchetes; lista completa em eventos/noticias.json)
+· (+57 manchetes; lista completa em eventos/noticias.json)
