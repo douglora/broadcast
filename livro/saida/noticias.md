@@ -1,55 +1,33 @@
-NOTÍCIAS E FATOS · 09/12 08h20
+NOTÍCIAS E FATOS · 09/12 10h05
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 465 veículo fora da lista, 32 sem ativo, 24 teto) · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 415 veículo fora da lista, 25 sem ativo, 12 teto); 2 falhas · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+## NOTÍCIAS COM MATERIALIDADE (8)
 
-[INFO] E03 · BBAS3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 08/12/2026 20:52 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598375
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: BBAS3
-Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 08/12
-id: E03-BBAS3-1598375-2026-12-08 · status: linha
+[ATENÇÃO] E05 · VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 3T26
+Money Times · 09/12 10h00 · fonte única · licença: integral
+Do texto:
+  – De acordo com o Índice Global de Dividendos e Recompras da Janus Henderson, no terceiro trimestre deste ano o Brasil distribuiu US$ 7,2 bilhões de dividendos, o maior valor da América Latina.
+  – No 3T26, o maior crescimento na distribuição de dividendos foi do setor de metais básicos, que compreende empresas de mineração e siderurgia, com 26%.
+  – Já em volume de recursos, o setor financeiro ficou em primeiro lugar, com US$ 129,6 bilhões distribuídos no mundo.
+  – No período, o Brasil expandiu sua distribuição de proventos em 26,3%, com destaque para a Vale (VALE3).
+  – A mineradora elevou em 7,1% os proventos pagos por ação, de R$ 1,90 para R$ 2,03, beneficiada pelo desempenho favorável das commodities.
+  – De acordo com um levantamento da XP Investimentos, nos últimos 5 anos, entre as empresas do Ibovespa, a Vale é a segunda maior distribuidora de dividendos, em valores absolutos, com R$ 126,02 bilhões, atrás apenas da Pe…
+Link: https://www.moneytimes.com.br/vale-vale3-puxa-a-fila-e-empresas-da-b3-aumentam-pagamento-de-dividendos-em-mais-de-26-no-3t26-veja-como-multiplicar-os-seus-ganhos-lbrdjm061/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: VALE3
+Como falar: 'saiu no Money Times: Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 3T26; confirmar o número no texto antes de repassar'
+Fonte: Money Times 09/12 10h00
+id: E05-VALE3-801973bbeb-2026-12-09 · status: pendente · íntegra disponível
 
-[INFO] E03 · CURY3 · Aviso aos Acionistas: Outros avisos
-CVM · entregue 08/12/2026 18:10 · Outros avisos
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598173
-Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
-Ativos: CURY3
-Como falar: 'a Cury Construtora e Incorporadora publicou aviso aos acionistas sobre Outros avisos'
-Fonte: CVM 08/12
-id: E03-CURY3-1598173-2026-12-08 · status: linha
-
-[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 08/12/2026 18:04 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598164
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: AXIA3
-Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 08/12
-id: E03-AXIA3-1598164-2026-12-08 · status: linha
-
-
-## SEC (8-K, 6-K, 10-Q, 10-K) (1)
-
-[INFO] E04 · NOK · 6-K: 6-K
-SEC EDGAR · aceito 08/12 14h26 · FORM 6-K
-Do documento:
-  – 6-K  1  tm2631494d1_6k.htm  FORM 6-K  UNITED STATES  SECURITIES AND EXCHANGE COMMISSION  Washington, D.C.
-  – The transfer is based on the resolution of the Board of Directors to issue shares held by the company to settle its commitments to participants of the incentive plans as announced on 2 October 2025.
-  – The number of own shares held by Nokia Corporation following the transfer is 77 718 746.
-  – Date: December 8, 2026   Nokia Corporation   By:   /s/ Johanna Mandelin   Name:   Johanna Mandelin   Title:   Global Head of Corporate Legal
-Link: https://www.sec.gov/Archives/edgar/data/924613/000110465926135481/tm2631494d1_6k.htm
-Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
-Ativos: NOK
-Como falar: 'a NOK protocolou 6-K na SEC (6-K)'
-Fonte: SEC EDGAR 2026-12-08
-id: E04-NOK-26135481-2026-12-08 · status: linha · íntegra disponível
-
-
-## NOTÍCIAS COM MATERIALIDADE (17)
+[ATENÇÃO] E05 · MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business
+TradingView (Reuters) · 09/12 04h21 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/stocktwits:d85edf5dd094b:0-marvell-ceo-matt-murphy-makes-the-case-for-lumentum-deal-sees-over-5-in-earnings-per-share-from-the-combined-business/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Sh…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 09/12 04h21
+id: E05-MRVL-dd90946224-2026-12-09 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus
 TradingView (Reuters) · 09/12 05h00 · fonte única · licença: manchete
@@ -92,7 +70,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accum…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 08/12 21h09
-id: E05-BTC-23d3c61648-2026-12-09 · status: pendente
+id: E05-BTC-23d3c61648-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · JPM · Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at…
 Yahoo Finance · 08/12 19h23 · fonte única · licença: manchete
@@ -101,7 +79,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: JPM
 Como falar: 'saiu no Yahoo Finance: Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $5…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 08/12 19h23
-id: E05-JPM-af0a19c776-2026-12-08 · status: pendente
+id: E05-JPM-af0a19c776-2026-12-08 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises Legal Risks
 Barron's · 08/12 17h35 · fonte única · licença: manchete
@@ -110,152 +88,26 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: NVDA
 Como falar: 'saiu no Barron's: Nvidia’s Delayed 10-Q Threatens Its $200 Billion Buyback Plan and Raises Legal Risks; confirmar o número no texto antes de repassar'
 Fonte: Barron's 08/12 17h35
-id: E05-NVDA-de89f0d4d8-2026-12-08 · status: pendente
-
-[ATENÇÃO] E05 · NVDA · ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD
-Yahoo Finance · 08/12 16h04 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - Jim Cramer tells investors to dump NVIDIA amid filing delays and call AMD a buy, after AMD surged 96% this year while NVIDIA fell 30%.
-  – - AMD's Data Center revenue nearly doubled, and its CFO projects 2027 growth above 80%, while Oracle runs workloads on AMD systems and Broadcom lags.
-  – - AMD trades at 164 times earnings versus NVIDIA's 26, so a 65-year-old holder faces concentration risk and might trim gains rather than swap.
-  – Advanced Micro Devices (NASDAQ:AMD) stock is at $420.27 in afternoon trading, down 2%.
-  – Even after that dip, AMD has gained 96% year to date (YTD).
-  – Consider a 65-year-old who put $100,000 into AMD when it finished trading on December 31, 2025 at $214.16.
-Link: https://finance.yahoo.com/markets/stocks/articles/buy-says-jim-cramer-amd-190447685.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA · AMD
-Como falar: 'saiu no Yahoo Finance: ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Her…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 08/12 16h04
-id: E05-NVDA-e2dda4ba69-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · BRENT · Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM)
-Seeking Alpha · 08/12 15h45 · fonte única · licença: manchete
-Link: https://seekingalpha.com/article/4975940-outlook-2027-crude-oil-price-collapse
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BRENT
-Como falar: 'saiu no Seeking Alpha: Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 08/12 15h45
-id: E05-BRENT-bb7e7894f7-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · MU · Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive
-Seeking Alpha · 08/12 13h40 · fonte única · licença: manchete
-Link: https://seekingalpha.com/article/4975768-micron-q1-preview-expecting-continuing-earnings-momentum-as-outlook-remains-positive
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MU
-Como falar: 'saiu no Seeking Alpha: Micron Q1 Preview: Expecting Continuing Earnings Momentum As Outlook Remains Positive; confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 08/12 13h40
-id: E05-MU-92efa1acea-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · BRENT · Brent Breaks Below $90 as the 2027 Demand Outlook Darkens
-OilPrice.com · 08/12 13h30 · fonte única · licença: manchete
-Link: https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BRENT
-Como falar: 'saiu no OilPrice.com: Brent Breaks Below $90 as the 2027 Demand Outlook Darkens; confirmar o número no texto antes de repassar'
-Fonte: OilPrice.com 08/12 13h30
-id: E05-BRENT-c032bee4f7-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · BBDC4 · XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo
-Money Times · 08/12 13h26 · fonte única · licença: integral
-Do texto:
-  – XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo A XP Investimentos reduziu o preço-alvo das ações do Bradesco (BBDC4) de R$ 21 para R$ 16, com horizonte no fim de 2027, e mantev…
-  – O novo alvo implica potencial de alta de cerca de 15% em relação aos R$ 13,90 usados no relatório, divulgado nesta terça-feira (8).
-  – A XP manteve praticamente inalterada a estimativa de lucro para 2026, mas cortou em 9% a projeção para 2027, principalmente por causa de custos maiores com calotes e de uma receita menor com juros.
-  – Com isso, a corretora espera que o lucro cresça apenas cerca de 1% no ano que vem, e que o retorno sobre o patrimônio (ROE) caia de 15,4% em 2026 para 14,4% em 2027.
-  – Ainda assim, a corretora projeta que o custo do risco, que mede o quanto o banco reserva para cobrir calotes em proporção à carteira de crédito, vai seguir subindo até o segundo trimestre de 2027, antes de se estabiliza…
-  – A estimativa para o indicador passou de 3,6% da carteira em 2026 para 3,9% em 2027.
-Link: https://www.moneytimes.com.br/xp-corta-preco-alvo-do-bradesco-bbdc4-e-diz-que-caminho-da-recuperacao-ficou-mais-longo-mazv/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: BBDC4
-Como falar: 'saiu no Money Times: XP corta preço-alvo do Bradesco (BBDC4) e diz que caminho da recuperação ficou mais longo; confirmar o número no texto antes de repassar'
-Fonte: Money Times 08/12 13h26
-id: E05-BBDC4-17ad0f75fe-2026-12-08 · status: expirado · íntegra disponível
-
-[ATENÇÃO] E05 · COHR · Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR)
-Seeking Alpha · 08/12 12h27 · fonte única · licença: manchete
-Link: https://seekingalpha.com/article/4975830-coherent-the-risk-behind-its-60-percent-plus-growth-outlook
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: COHR
-Como falar: 'saiu no Seeking Alpha: Coherent: The Risk Behind Its 60% Plus Growth Outlook (NYSE:COHR); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 08/12 12h27
-id: E05-COHR-ec55481e0a-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · BAC · Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next 20 Years
-Yahoo Finance · 07/12 12h22 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Key Takeaways - Bank of America raised its quarterly dividend 14% to $0.32 a share in July, and First American Financial raised its dividend 11% to an annual rate of $2.44 a share in October.
-  – - First American yields 3.9%, against 2.8% for Bank of America.
-  – - Bank of America paid out 28% of its normalized EPS in 2025, against 36% at First American, whose normalized EPS fell by more than half from 2021 to 2023.
-  – - Bank of America expects net interest income to grow 8% or more in 2027, while First American expects its 2027 revenue to be essentially flat.
-  – Bank of America (BAC:NYSE) and First American Financial (FAF:NYSE) both gave shareholders double-digit dividend raises in 2026: 14% in July for the bank, and 11% in October for the title insurer.
-  – That leaves First American yielding 3.9%, well ahead of Bank of America's 2.8%.
-Link: https://finance.yahoo.com/markets/stocks/articles/bank-america-first-american-financial-152216046.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: BAC
-Como falar: 'saiu no Yahoo Finance: Bank of America or First American Financial: The One Dividend Stock I’d Hold for the Next…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 07/12 12h22
-id: E05-BAC-2a26e6fa24-2026-12-07 · status: expirado
-
-[ATENÇÃO] E05 · MU · Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.
-Yahoo Finance · 08/12 08h24 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Bernstein analyst Mark Li lowered his rating on Micron from Outperform to Market Perform, slashing his price target by approximately 42%, from $1,300 to $760.
-  – Micron shares fell almost 7% on Monday amid broader market losses.
-  – The downgrade comes amid growing concerns about whether memory manufacturers can sustain the extraordinary pricing power that has helped drive their valuations higher throughout 2026.
-  – Micron's greater exposure to conventional DRAM, previously viewed as a competitive advantage, could become a liability as pricing conditions change in 2027.
-  – "Bernstein is pricing a memory cycle.
-  – Our own AI bills show a memory shift," Nikolaichuk told IBT.
-Link: https://sg.finance.yahoo.com/news/micron-stock-plunged-bernstein-downgrade-112403409.html
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: MU
-Como falar: 'saiu no Yahoo Finance: Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Out…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 08/12 08h24
-id: E05-MU-41f5b6cef1-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · PETR4 · Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas
-Money Times · 08/12 08h14 · fonte única · licença: integral
-Do texto:
-  – Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, segundo 15 analistas A estratégia de buscar renda com dividendos segue firme na bolsa.
-  – Para dezembro, os analistas preferiram não inventar moda e recorreram a um velho conhecido dos investidores: a Petrobras (PETR4).
-  – A estatal liderou com folga o ranking das ações mais indicadas para o mês, aparecendo em 10 carteiras recomendadas.
-  – Em relatório, o BTG Pactual destaca a capacidade de produção da petroleira, que projeta um platô de 2,9 milhões de barris por dia entre 2027 e 2031, além de custos de extração cada vez menores.
-  – O aumento dos investimentos previstos para US$ 122 bilhões levantou dúvidas entre os analistas.
-  – “Isso limita o fluxo de caixa livre, eleva o breakeven do Brent para cerca de US$ 80 por barril a partir de 2027 e leva a companhia a projetar uma dívida líquida maior até 2028”, avalia o BTG.
-Link: https://www.moneytimes.com.br/dividendos-petrobras-petr4-eletrica-e-shopping-as-acoes-para-lucrar-em-dezembro-segundo-15-analistas/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no Money Times: Dividendos: Petrobras (PETR4), elétrica e shopping; as ações para lucrar em dezembro, seg…; confirmar o número no texto antes de repassar'
-Fonte: Money Times 08/12 08h14
-id: E05-PETR4-d6845874ec-2026-12-08 · status: expirado · íntegra disponível
-
-[ATENÇÃO] E05 · BAC · Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook
-TradingView (Reuters) · 08/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:4ab9f267cc817:0-key-facts-zoom-sets-0-25-dividend-bank-of-america-backs-fy27-outlook/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: BAC
-Como falar: 'saiu no TradingView (Reuters): Key facts: Zoom Sets $0.25 Dividend; Bank of America Backs FY27 Outlook; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 08/12 05h00
-id: E05-BAC-c2bdb66ada-2026-12-08 · status: expirado
-
-[ATENÇÃO] E05 · JPM · JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?
-Yahoo Finance · 07/12 12h43 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – JPMorgan Chase (NYSE:JPM) raised its dividend for the fourth quarter to $1.65 per share, a 10% increase over the previous quarter.
-  – It marks the 16th straight year that the U.S.'s largest bank has increased its dividend.
-  – The dividend pays a yield of 2.06%, which is twice as high as the S&P 500 average.
-  – It also has a low payout ratio of 27%, which suggests that JPMorgan Chase has plenty of excess earnings to maintain its dividend.
-  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
-  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
-Link: https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-raised-dividend-10-154302047.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: JPM
-Como falar: 'saiu no Yahoo Finance: JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below I…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 07/12 12h43
-id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
+id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (197)
+## OUTRAS NOTÍCIAS (só manchete) (45)
 
+· MU Fed, Nvidia, Micron? The Stock Market Is Primed for a Festive Twist. (Barron's) https://www.barrons.com/articles/stock-market-things-to-know-today-795e827a
+· USDBRL Dólar recua a R$ 5,71 no aguardo pela decisão de juros do Brasil e dos EUA (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/09/dolar-e-bolsa-abertura-9-de-dezembro-2026.ghtm
+· MRVL It's Time To Turn Bullish On Marvell (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4976209-its-time-to-turn-bullish-on-marvell-rating-upgrade
+· AVGO Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach (Investing.com) https://www.investing.com/news/stock-market-news/analyst-sees-semiconductor-juggling-act-as-broadcom-earnings-approach-5076231
+· NVDA Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html
+· AMD Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html
+· NVDA Options traders see historic earnings move for this Nvidia-linked giant (CNBC) https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html
+· USDBRL Dólar hoje recua antes de decisões de juros no Brasil e nos Estados Unidos (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/
+· DI Ibovespa Futuro oscila com foco em Copom, Fed e tramitação do pacote fiscal (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-foco-em-copom-fed-e-tramitacao-do-pacote-fiscal/
+· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/
+· USDBRL Dólar abre em queda, à espera de decisões de juros no Brasil e nos EUA (g1) https://g1.globo.com/economia/noticia/2026/12/09/dolar-ibovespa.ghtml
+· DI Selic alta favorece fundos de renda fixa grau de investimento (Valor Economico) https://valor.globo.com/publicacoes/especiais/guia-de-previdencia/noticia/2026/12/09/selic-alta-favorece-fundos-de-renda-fixa-grau-de-investimento.ghtml
+· TSLA Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Revenue. Asked When Friends Can Have One, He Said “Probably In… (Yahoo Finance) https://finance.yahoo.com/technology/articles/elon-musk-predicts-humanoid-robots-114736586.html
+· USDBRL Ibovespa cai e dólar fecha em R$ 5,72 diante de cautela do mercado com o pacote fiscal (Estadao) https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZGU3by1uWnlNMWZlb0s0dFpmRTVFWUJPRTJuOVpzUkI5TTc5LXBGUXhOYVlIaUY0MDFPRlQ5NVlibklPMjNWenVRbTRFMWU0WW5UUGQwVFFRcEE0WUdPQnRnd0hHV1FsRUxLVGctV1BhYmZjYmlYMFp5QVBZamE3cHhHS0ZCc1dkanJHeWpCaWZPN1pYUDFCUUN3N2t4N2pJZ0ZXLTdfdXAwb0Y0LTQxOHF6UWRNak55US1vN05oMXc4Z0U0WlhYdDl3cGd0SS12cWE5NEh1UE5UbFQtQktqS1kyRE9iVmJUOXc?oc=5
+· BTC Betting markets see little chance of bitcoin recovery this month (Yahoo Finance) https://news.google.com/rss/articles/CBMiigFBVV95cUxPMXJOQURNdTA2dGRqdWRvZk1FQzJmTl9UN2E5ZkNJOE1BSEJfVFBnYXVUX2lNNTA4Wmg0ZUs0cHpEMnZaT0ppSU5xVnMzeXlTdzVMdE1FcFZmRkVhWTFuT3lQOHp2a1VHenQybWxRVXkyQkx0SFJxc1Q3dEtZY2ZqZ0ZOMDRFa3lzSlE?oc=5
 · NVDA Broadcom Earnings Are Wednesday. How It Could Win From Nvidia’s Turmoil. (Barron's) https://www.barrons.com/articles/broadcom-earnings-stock-price-ef340dc5
 · TSLA Tesla CEO and Republican megadonor Elon Musk says monarchy is 'starting to look better all the time' (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/tesla-ceo-republican-megadonor-elon-111500815.html
 · BTC XBCI: Bitcoin Income Fell To BTCI's Level, With A Third Less Capital Left (Seeking Alpha) https://seekingalpha.com/article/4976179-xbci-bitcoin-income-fell-to-btcis-level-with-a-third-less-capital-left?source=feed_tag_etf_analysis
@@ -286,34 +138,3 @@ id: E05-JPM-a012a2cf20-2026-12-07 · status: expirado
 · KO Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks No… (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxOMy1KYVhvUk9XeGJqemhBUVFlYTY1RVA2czdEdmMyejN6eTlmLWZPYVllSVl1VG5JNEtVdHA0WjI3ZGdxcU5BQlY3VVd1YUhZWGxjZDNQWXpUOVZzVzNsdVdyS3RoRTRkeGNHdXRjOFNaUFl4dDBMMWpRMmhnRzM3MlB0MF9KbFFlVURJVmU5SHpYMEdVSWxCcFM3RQ?oc=5
 · MRVL Marvell CEO on Lumentum merger: Combined company effectively grew 2x from where we were a year ago (CNBC) https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSTJRZU56czZsQWpiX0Y0SGtXVkwyeVFHLVA3UVNDVjlYUHlobUE3endkb3ZpakNWZGhQdlFvNWZ6R3YwcVBaNHlPamJic2dNVWtMMVBYczFkLWNjMnZMYi1CRWFPWmR0Wkdfa3llSktFNzdRTkhJNTN6OVJEOENzNTEwcjZJblExV1Z4VjNkdHRwcEFzZ3RCaENyWUpiUlNrYl8xZWljbURMV05NSDQtYk54LTJHcUtyMFJpSXJJTjRQMmVBWGptQzh6TXV0Z2NpQWY3Y3I0Yw?oc=5
 · MRVL Marvell Technology CEO Matt Murphy goes one-on-one with Jim Cramer (CNBC) https://news.google.com/rss/articles/CBMirgFBVV95cUxQckRsd0ZKWmtYM2pPdGpBaDFmTjFfZlBfLXdCSHVBQ05uQmliZ2hVNVo1Um9NQ3o5SkZ5MUU0aEpUVGtTYzhSeEp5RnY2RnpCYS1FVTZpRWxFTzZfRmNRLXFORUNWaUVFRjE1VXR6bnNuNEp2dTFYRl9UbVJjSmt0bUp1cnNldG5Bcmt4TFprX0RFV0k1elhBMlZWcVhBZnZmRzlQcUNYMW0zcDZOQlE?oc=5
-· JPM JPMorgan Chase Declares Common Stock Dividend (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_TUA5RFXYB:0-jpmorgan-chase-declares-common-stock-dividend/
-· USDBRL Dólar sobe a R$ 5,72 com reação ao pacote fiscal (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal
-· USDBRL Ibovespa fecha em queda e dólar sobe em meio a críticas do mercado ao pacote fiscal (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47J10Y:0/
-· NOK Nokia Oyj (HLSE:NOKIA) Completes First AI RAN 5G Call (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nokia-oyj-hlse-nokia-completes-232458884.html
-· USDBRL Alta do dólar fecha rotas de aviação no Brasil, diz associação (Poder360) https://www.poder360.com.br/poder-economia/alta-do-dolar-fecha-rotas-de-aviacao-no-brasil-diz-associacao/
-· DI Indefinição da política fiscal do governo Lula 4 põe o Copom na retranca sobre a taxa de juro (Estadao) https://www.estadao.com.br/economia/fabio-alves/indefinicao-da-politica-fiscal-do-governo-lula-4-poe-o-copom-na-retranca-sobre-a-taxa-de-juro/
-· MU Micron (MU) Stock Declines While Market Improves: Some Information for Investors (Yahoo Finance) https://au.finance.yahoo.com/news/micron-mu-stock-declines-while-214502840.html
-· AVGO Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:eb5acaf83094b:0-can-adobe-or-broadcom-stock-rebound-as-q4-earnings-approach/
-· ETH BMNR Stock Hits Lowest Level Since Ethereum Treasury Pivot: Retail Traders Turn On Chairman Tom Lee (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bmnr-stock-hits-lowest-level-185118087.html
-· USDBRL Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros (ADVFN) https://br.advfn.com/jornal/2026/12/copom-inicia-ultima-reuniao-de-2026-com-selic-em-13-75-no-radar-inflacao-e-dolar-dificultam-cortes-de-juros
-· PLTR This Is Why Palantir Stock Could Easily Retest $200 Before the Year Ends (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-palantir-stock-could-easily-164207623.html
-· AMZN How Hyperlink InfoSystem Helps Enterprises Reduce AWS and Azure Cloud Costs in 2027 (Yahoo Finance) https://finance.yahoo.com/technology/articles/hyperlink-infosystem-helps-enterprises-reduce-133000730.html
-· UST Treasury yields edge higher ahead of Fed’s December meeting (CNBC) https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html
-· AVGO Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html
-· USDBRL Dólar sobe para R$5,7245 em meio a críticas do mercado ao pacote fiscal Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-053-a-r57245-na-venda-2148675
-· PLTR What's Going On With Palantir Stock Tuesday (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:b3e498e32094b:0-what-s-going-on-with-palantir-stock-tuesday/
-· NVDA Chinese CEO charged with conspiracy to divert Nvidia tech to China (CNBC) https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html
-· USDBRL Ibovespa tem 6ª queda seguida com risco fiscal; dólar sobe e BB dispara (Investing.com) https://br.investing.com/news/stock-market-news/ibovespa-tem-6a-queda-seguida-com-risco-fiscal-dolar-sobe-e-bb-dispara-2148819
-· BTC Crypto Faces Off With AI, Bitcoin’s Dramatic Drop (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-crypto-12-7-2026-video?srnd=phx-technology
-· TSLA Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders. (Yahoo Finance) https://finance.yahoo.com/technology/articles/tesla-selling-29-990-robotaxi-215001156.html
-· NVDA Nvidia's credit rating could be next casualty of Jensen Huang scandal (CNBC) https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html
-· INTC Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply (Yahoo Finance) https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html
-· BABA Jefferies reiterates Alibaba stock Buy rating on AliCloud and T-Head outlook By Investing.com (Investing.com) https://za.investing.com/news/stock-market-news/jefferies-reiterates-alibaba-stock-buy-rating-on-alicloud-and-thead-outlook-93CH-4617430
-· USDBRL Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-alta-de-058-a-r-57246-com-novo-pacote-fiscal-davs/
-· USDBRL Mercado reage mal a pacote de Lula: Bolsa cai e dólar vai a R$ 5,72 (Poder360) https://www.poder360.com.br/poder-economia/mercado-reage-mal-a-pacote-de-lula-bolsa-cai-e-dolar-vai-a-r-572/
-· NVDA US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China (Reuters) https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/
-· JPM JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries. (Barron's) https://www.barrons.com/articles/jpmorgan-stock-data-leak-claims-jamie-dimon-4fb0c1ed
-· COHR How Investors Are Reacting To Coherent (COHR) AI Optics Growth Outlook (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-reacting-coherent-cohr-ai-200952824.html
-· JPM Rocket Companies Stock Climbs as JPMorgan Upgrades It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:460fc1a46094b:0-rocket-companies-stock-climbs-as-jpmorgan-upgrades-it/
-· NVDA Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/smuggling-nvidia-chips-megaspeed-puts-195852510.html
-· (+137 manchetes; lista completa em eventos/noticias.json)
