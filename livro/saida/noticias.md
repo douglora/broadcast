@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 10h05
+NOTÍCIAS E FATOS · 09/12 11h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 415 veículo fora da lista, 25 sem ativo, 12 teto); 2 falhas · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 7 novas (18 consultas; descartadas: 265 veículo fora da lista, 19 sem ativo, 0 teto); 8 falhas · cvm ok 0 novos de 8 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -36,7 +36,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: NVDA
 Como falar: 'saiu no TradingView (Reuters): Key facts: NVIDIA 10-Q Delayed; Revenue Up 103%; Outlook in Focus; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 09/12 05h00
-id: E05-NVDA-aa72857a0c-2026-12-09 · status: pendente
+id: E05-NVDA-aa72857a0c-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business
 Yahoo Finance · 09/12 04h21 · fonte única · licença: resumo
@@ -52,7 +52,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MRVL · LITE
 Como falar: 'saiu no Yahoo Finance: Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Sh…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 09/12 04h21
-id: E05-MRVL-54b1bf28a8-2026-12-09 · status: pendente
+id: E05-MRVL-54b1bf28a8-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · Marvell CEO Defends Lumentum Deal, Citing $40 EPS Potential Amid Stock Sell-Off
 TradingView (Reuters) · 08/12 21h34 · fonte única · licença: manchete
@@ -61,7 +61,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: MRVL · LITE
 Como falar: 'saiu no TradingView (Reuters): Marvell CEO Defends Lumentum Deal, Citing $40 EPS Potential Amid Stock Sell-Off; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 08/12 21h34
-id: E05-MRVL-0a000db59b-2026-12-09 · status: pendente
+id: E05-MRVL-0a000db59b-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · BTC · The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.
 Yahoo Finance · 08/12 21h09 · fonte única · licença: manchete
@@ -91,8 +91,15 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (45)
+## OUTRAS NOTÍCIAS (só manchete) (52)
 
+· JPM JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:72ae20b51094b:0-jpmorgan-goldman-ceos-among-leaders-invited-to-attend-trump-s-ai-taskforce-roundtable-report/
+· AVGO Broadcom And The Fight For The Inside Of The Rack (Rating Upgrade) (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4975676-broadcom-stock-and-fight-for-inside-of-rack-rating-upgrade
+· UGPA3 Cosan vende fatia da Rumo por R$ 3,4 bi e ações caem; Vibra e Ultrapar sobem na Bolsa (InfoMoney) https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/
+· PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera do Fed e Copom; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-09-12-26-lils-davs/
+· GOOGL Own Alphabet? Its AI Dollars Beat Amazon's So Far (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/own-alphabet-ai-dollars-beat-131304778.html
+· NVDA Morning Call Sheet: Broadcom earnings, Nvidia scrutiny and Fed outlook (CNBC) https://www.cnbc.com/video/2026/12/09/morning-call-sheet-broadcom-earnings-nvidia-scrutiny-and-fed-outlook.html
+· MCHI HANG SENG INDEX (^HSI) charts, data and news (Yahoo Finance) https://sg.finance.yahoo.com/quote/%5EHSI/
 · MU Fed, Nvidia, Micron? The Stock Market Is Primed for a Festive Twist. (Barron's) https://www.barrons.com/articles/stock-market-things-to-know-today-795e827a
 · USDBRL Dólar recua a R$ 5,71 no aguardo pela decisão de juros do Brasil e dos EUA (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/09/dolar-e-bolsa-abertura-9-de-dezembro-2026.ghtm
 · MRVL It's Time To Turn Bullish On Marvell (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4976209-its-time-to-turn-bullish-on-marvell-rating-upgrade
