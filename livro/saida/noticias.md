@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 09/12 17h05
+NOTÍCIAS E FATOS · 09/12 18h05
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 462 veículo fora da lista, 35 sem ativo, 6 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 458 veículo fora da lista, 31 sem ativo, 2 teto); 1 falhas · cvm ok 1 novos de 10 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[ATENÇÃO] E03 · KLBN4 · Fato Relevante: A KLABIN S.A. ("Klabin" ou "Companhia"), em atendimento às disposições da Resolução CVM n.º 80/22, da Resolução CVM n.º 44/21, da Lei n.º 6.404/76 e…
+CVM · entregue 09/12/2026 18:02
+Do documento:
+  – Investimentos (Capex): R$ 3,1 bilhões para 2026, ante a projeção original de R$ 3,3 bilhões.
+  – Custo caixa total por tonelada, incluindo paradas de manutenção programadas: entre R$ 3,2 mil/ton e R$ 3,3 mil/ton em 2026, conforme divulgado em 9 de dezembro de 2025.
+  – Nas estimativas atuais, o custo caixa é R$ 3,3 mil/ton, desconsiderando os impactos de fatores exógenos não previstos nas premissas originais, o fenômeno El Niño e os conflitos geopolíticos, que levam a projeção de cust…
+  – As projeções acima demonstradas não consideram os efeitos decorrentes da ocorrência na  unidade de Otacílio Costa, objeto do Fato Relevante divulgado em 18 de novembro de 2026.
+  – Ainda, em complemento ao Comunicado ao Mercado divulgado em 25 de novembro de 2026,  a Klabin informa que as tratativas com as seguradoras seguem seu trâmite regular para eventos  dessa natureza.
+  – Investiments (Capex): R$ 3.1 billion for 2026, compared to the original guidance of R$ 3.3 billion.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598759
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: KLBN4
+Como falar: 'a Klabin publicou fato relevante sobre A KLABIN S.A. ("Klabin" ou "Companhia"), em atendimento às disposiçõe…'
+Fonte: CVM 09/12
+id: E03-KLBN4-1598759-2026-12-09 · status: pendente · íntegra disponível
 
 [INFO] E03 · BBAS3 · Comunicado ao Mercado: Apresentações a analistas/agentes do mercado
 CVM · entregue 09/12/2026 11:11 · Apresentações a analistas/agentes do mercado
@@ -14,7 +30,64 @@ Fonte: CVM 09/12
 id: E03-BBAS3-1598556-2026-12-09 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (14)
+## NOTÍCIAS COM MATERIALIDADE (18)
+
+[ATENÇÃO] E05 · DI · Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic
+InfoMoney · 09/12 17h45 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Sob o comando de Warsh, nomeado por Trump neste ano para presidir a instituição, o colegiado adotou um comunicado curto em que reconhece o ritmo de expansão da atividade, aponta a inflação acima da meta de 2% e cita os…
+  – “Com uma economia que cresce acima do potencial e uma inflação persistente, e com um presidente do Fed disposto a combatê-la, a alta de juros é o caminho natural”, afirma Flores.
+  – Projeções apontam novas altas de juros em 2027 O principal ponto de inflexão apontado pelos analistas está no dot plot, gráfico de pontos com estimativas individuais dos membros do comitê para a trajetória dos juros.
+  – O Fomc elevou a projeção de crescimento do Produto Interno Bruto (PIB) americano em 2026 de 2,3% para 2,9%, e de 2,4% para 2,5% em 2027, ao mesmo tempo em que aumentou a estimativa de inflação para 2027 de 2,3% para 2,4…
+  – Continua depois da publicidade Valério chama atenção também para a alta da projeção de juros de longo prazo, de 3,2% para 3,4%, sinalizando que o comitê passou a enxergar uma taxa neutra mais elevada.
+  – Danilo Igliori, economista-chefe da Nomad, acrescenta que, pelas estimativas do colegiado, a inflação nos Estados Unidos só deve convergir para a meta de 2% em 2029.
+Link: https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI
+Como falar: 'saiu no InfoMoney: Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 09/12 17h45
+id: E05-DI-f5d30267ef-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · UST · Fed unanimously raises rates; stocks, Treasury yields pull back
+Yahoo Finance · 09/12 17h42 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The hike, which pushed the central bank's overnight interest rate to the 4.00%-4.25% range, was approved unanimously by a central bank united in the need for higher rates and now poised to keep borrowing costs elevated…
+  – New projections show the Fed hiking rates by at least another half of a percentage point in 2027, and 8 of 18 officials see a third quarter-percentage-point increase over the year.
+  – MARKET REACTION: STOCKS: ‌US indexes were lower, with the Nasdaq and the S&P 500 down 0.7% heading into the close.
+  – BONDS: Treasury yields were lower, with the 2-year yield off 5 basis points at 4.78% and the 10-year yield off 7 basis points at 4.94%.
+  – The 2-10 yield curve, a gauge of expected economic activity, was the flattest in two years.
+  – FOREX: The dollar index was flat after earlier being up as much as 0.5%.
+Link: https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Yahoo Finance: Fed unanimously raises rates; stocks, Treasury yields pull back; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 09/12 17h42
+id: E05-UST-8544f01b19-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · UST · Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027
+Investing.com · 09/12 17h16 · fonte única · licença: manchete
+Link: https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Investing.com: Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 09/12 17h16
+id: E05-UST-de3850014c-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · USDBRL · Dólar cai a R$ 5,68 com Fed e à espera de decisão do BC; Bolsa sobe
+CNN Brasil · 09/12 17h10 · + Folha de S.Paulo · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O Ibovespa voltou a operar em alta nesta quarta-feira (9), após o Fed (Federal Reserve) elevar os juros nos Estados Unidos para a faixa entre 4% e 4,25% ao ano, no segundo aumento da taxa em 2026.
+  – Por volta das 17h, a Bolsa brasileira apresentava avanço de 0,25%, aos 168.147,94 pontos.
+  – Até o momento, o Ibovespa não fechou em alta em nenhum pregão de dezembro, acumulando até a véspera um declínio de 5,96% no mês.
+  – No fim do pregão, o dólar deixou a oscilação e concretizou queda ante ao real, reagindo à decisão do Fed, após registrar alta superior a 0,50% antes do anúncio.
+  – A moeda norte-americana encerrou o dia com queda de 0,70%, cotada a R$ 5,684.
+  – Na terça-feira o dólar à vista encerrou a sessão com alta de 0,53%, cotado a R$ 5,7245.
+Link: https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-9-dezembro-2026/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: USDBRL · DI
+Como falar: 'saiu no CNN Brasil: Dólar cai a R$ 5,68 com Fed e à espera de decisão do BC; Bolsa sobe; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 09/12 17h10
+id: E05-USDBRL-c84e8f75e4-2026-12-09 · status: linha
 
 [ATENÇÃO] E05 · MU · Micron Stock Soars as Major Buyback Restriction Expires Ahead of Earnings
 TradingView (Reuters) · 09/12 16h21 · fonte única · licença: manchete
@@ -171,8 +244,22 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (132)
+## OUTRAS NOTÍCIAS (só manchete) (146)
 
+· BBAS3 ‘Não estamos satisfeitos com os resultados’: Banco do Brasil traça plano de recuperação para 2027 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/nao-estamos-satisfeitos-com-os-resultados-banco-do-brasil-traca-plano-de-recuperacao-para-2027/
+· USDBRL Dólar hoje cai 0,66% a R$ 5,6867 após alta dos juros do Fed e antes do Copom (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-hoje-fechamento-9-dezembro-2026-fed-copom
+· MU Micron’s stock is bouncing back from a bruising selloff (MarketWatch) https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089
+· NVDA Options Action: Fed, Nvidia 10-Q, Broadcom earnings (CNBC) https://www.cnbc.com/video/2026/12/09/options-action-fed-nvidia-10-q-broadcom-earnings.html
+· NVDA Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html
+· NVDA Watch Nvidia SEC Deadline, Broadcom Earnings Test (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-open-interest-12-9-2026-video
+· USDBRL Dólar fecha em queda após decisão do Fed; Bolsa tenta interromper perdas (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/09/dolarbolsaibovespafechamento9dezembro2026.ghtm
+· KO Board of Directors of The Coca-Cola Company Elects New Officer (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/board-directors-coca-cola-company-201500400.html
+· USDBRL Dólar à vista fecha em baixa de 0,70%, a R$5,6843 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-070-a-r56843-na-venda-2149949
+· GOOGL Prediction: This Will Be Alphabet's Stock Price by the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-alphabets-stock-price-end-195602704.html
+· KO Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxObFdQSWFFVnlCR05kYXZxcEI2NjJNYmhqVUpGWnZWUXBRWW43U1dIdHU1em1OblJpdGw0dWpyX3lCSHdwWWw1S0RHcUJ0WHFFNXFyOHdxWXRaY3Noenp1Y1lEWVV6cERoYjlZTmZndGFYeVVRSThJalRLNlZ4SWExaDc1a0ktNmFuLTFxVzlMZ1RKWms?oc=5
+· GOOGL Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVVtYU1MS091U2pWLTZBdDVUa3lmMlV5WDFGZXY2WXQ5dExvWDNCaU4wS2dicXJPcllFUUlWZ3p4QXM0cHdSY0dXUnhzX1R4a00wRjN0eTExN2pLdTJFM01zTDhOZ1JTUXVadVZPcjRUOGNPZWtBRnFLZ05aWGZNNi1kbjB2WU9EX25seER6RU1xN3NYWDluUTg0bzVndERkR1E?oc=5
+· BTC Michael Burry’s Tax-Loss Warning Puts BlackRock’s $3.4 Billion Bitcoin ETF Outflows in Focus (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalRPWUw2OWd1c1dVSjNzRnZIZ3BmOFozRjBhdVFianhyX1VSQVlERXlpRHBERFFSWl9tUTZXbnRLbzk5NU9mdUtwTTYwVVZZbTVTeXB3M1gtQXhmU0dnYUdtSjFaa20xaGRtOXl1Y04xR3NjdzFybkFPNlJBVjllYUJ2MmZ4NTRhaXZtTW42SWx4dmJhWXlXd3pvcEZ5NzMzcElqZHNLTjdtdjZYV1IzTnBMejV2dTBSb09XakRpc3lhenJQLW02NklXTkRsR0Z3a29pb2RCaDE4cFZGbTV6MTVEbjY?oc=5
+· BTC Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1NvcFR4TE5GMC16VXVHWnE0ZVVnUjZpTFQxamg4NzdMelpjbmxjWUVMeE1qRWFlSXdOZC04eW5NRFkyTTdsYldZUl9tLTBUT2dFYXB3cldlazFFZHBDdDZ4M252RDdhSjBfbERaMzNBcHpEWDVfNEVTTndSdXI5ZDVIc2Vxc3gzZ0E3UktUdHkxNWVja2REaWlKT215dnl2eUJSdTBNN01Kb09xNEdYUnlLeWtKWFRHM25wNmc4TzQ4dw?oc=5
 · USDBRL Dólar cai a R$ 5,68 na última 'Super Quarta' do ano com novas altas nos juros nos EUA no radar (Money Times) https://www.moneytimes.com.br/dolar-9-12-26-lils/
 · BTC CryptoQuant says Bitcoin's price outlook depends on quantum-resistant cryptography progress (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:f01d2980a094b:0-cryptoquant-says-bitcoin-s-price-outlook-depends-on-quantum-resistant-cryptography-progress/
 · MRVL Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) (Seeking Alpha) https://seekingalpha.com/article/4976407-your-guide-to-navigating-the-lumentum-marvell-merger-arbitrage
@@ -219,18 +306,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · NVDA US House to consider bill with new China tech curbs amid Nvidia scandal (Reuters) https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/
 · BTC K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/k33-says-bitcoin-may-hit-160300341.html
 · NVDA Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-may-not-grow-154634901.html
-· BTC Bitcoin’s Quantum Computing Risk Raises New Questions for BlackRock, Fidelity ETF Investors (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:78fa6330c094b:0-bitcoin-s-quantum-computing-risk-raises-new-questions-for-blackrock-fidelity-etf-investors/
-· LITE Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-may-bargain-141227474.html
-· AXIA3 AXIA3: companhia informa resultado da conversão e resgate de ações PNC (Suno Noticias) https://www.suno.com.br/noticias/axia3-conversao-resgate-acoes-pnc/
-· BTC Bitcoin options market shows signs of easing downside fears (CoinDesk) https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170
-· BRENT Brent Climbs Back Above $90 as Middle East Tensions Rise (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html
-· DI Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções (Money Times) https://www.moneytimes.com.br/mercado-bate-o-martelo-sobre-ultimo-copom-de-2026-mas-diverge-sobre-juros-em-2027-veja-projecoes-jcav/
-· BBAS3 Banco do Brasil vê chance de melhora em resultado em 2027; desafio é controle do custo do crédito (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_S0N47700W:0/
-· BBAS3 Ações do Banco do Brasil caem 2% em meio aos esforços de reaproximação com o agronegócio (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/acoes-do-banco-do-brasil-caem-2-em-meio-aos-esforcos-de-reaproximacao-com-o-agronegocio/
-· MU Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch (Yahoo Finance) https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html
-· MINERIO Labrador Iron Ore Royalty: Perhaps A Contrarian Buy (TSX:LIF:CA) (Seeking Alpha) https://seekingalpha.com/article/4975927-labrador-iron-ore-royalty-perhaps-contrarian-buy
-· BTC Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-152037149.html
-· AVGO Broadcom At $312: Can Its 66% Margin Hold? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-312-66-margin-hold-150616587.html
-· GOOGL Supermetrics Connects with Google Cloud's Gemini agent (Yahoo Finance) https://uk.finance.yahoo.com/news/supermetrics-connects-google-clouds-gemini-150000956.html
-· BTC Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market (Yahoo Finance) https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html
-· (+72 manchetes; lista completa em eventos/noticias.json)
+· (+86 manchetes; lista completa em eventos/noticias.json)
