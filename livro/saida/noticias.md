@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 14h05
+NOTÍCIAS E FATOS · 09/12 15h05
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 473 veículo fora da lista, 33 sem ativo, 0 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 468 veículo fora da lista, 33 sem ativo, 9 teto) · cvm ok 0 novos de 9 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,25 @@ Fonte: CVM 09/12
 id: E03-BBAS3-1598556-2026-12-09 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · JPM · Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors
+Fortune · 09/12 14h56 · fonte única · licença: manchete
+Link: https://fortune.com/2026/12/09/jamie-dimon-jpmorgan-outage-mistake-ai-rush-10-errors/
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: JPM
+Como falar: 'saiu no Fortune: Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times m…; confirmar o número no texto antes de repassar'
+Fonte: Fortune 09/12 14h56
+id: E05-JPM-05d94d5910-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · BTC · YieldMax Bitcoin Option Income Strategy ETF declares $0.0908 dividend
+TradingView (Reuters) · 09/12 14h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/seekingalpha:277287062094b:0-yieldmax-bitcoin-option-income-strategy-etf-declares-0-0908-dividend/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): YieldMax Bitcoin Option Income Strategy ETF declares $0.0908 dividend; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 09/12 14h00
+id: E05-BTC-f3d7cc01e6-2026-12-09 · status: pendente
 
 [ATENÇÃO] E05 · MU · Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts MU Stock Price Target By 33%
 Yahoo Finance · 09/12 11h38 · fonte única · licença: resumo
@@ -30,7 +48,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: MU
 Como falar: 'saiu no Yahoo Finance: Micron Faces ‘Limited’ Memory Oversupply Risk Amid Strong AI Demand, Says RBC — Firm Cuts…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 09/12 11h38
-id: E05-MU-9810781abb-2026-12-09 · status: pendente
+id: E05-MU-9810781abb-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · VALE3 · Vale (VALE3) puxa a fila, e empresas da B3 elevam dividendos em +26% no 3T26
 Money Times · 09/12 10h00 · fonte única · licença: integral
@@ -119,8 +137,22 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (93)
+## OUTRAS NOTÍCIAS (só manchete) (107)
 
+· MRVL Marvell at Barclays tech conference: merger bets on ai optics By Investing.com (Investing.com) https://za.investing.com/news/stock-market-news/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-4620122
+· PETR4 Petrobras (PETR4): a oportunidade de US$ 6 bilhões que a estatal pode ter no refino (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr4-a-oportunidade-de-us-6-bilhoes-que-a-estatal-pode-ter-no-refino/
+· UST Fed Rate Decision: Inflation, Treasury Yields And The Road Ahead (US10Y) (Seeking Alpha) https://seekingalpha.com/article/4976379-fed-rate-decision-inflation-treasury-yields-and-road-ahead
+· MELI34 Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo (Exame) https://exame.com/invest/mercados/taxacao-de-big-techs-fara-mercado-livre-elevar-tarifas-e-rever-investimentos-diz-executivo/
+· AVGO Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout (CNBC) https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
+· MU Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-2ef8674b
+· NVDA Nvidia faces 10-Q filing deadline as Broadcom readies earnings (CNBC) https://www.cnbc.com/video/2026/12/09/nvidia-faces-10-q-filing-deadline-as-broadcom-readies-earnings.html
+· BAC Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns (Barron's) https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508
+· GOOGL Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist (Yahoo Finance) https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html
+· MU AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-forecasts-decline-across-every-164304922.html
+· PETR4 Petrobras avança na compra de bloco da Qatar e Exxon na Bacia de Campos (UOL Economia) https://megawhat.uol.com.br/economia-e-politica/petrobras-avanca-na-compra-de-bloco-da-qatar-e-exxon-na-bacia-de-campos/
+· BTC Bitcoin Reclaims $50,000 Ahead of Fed Decision (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html
+· BBAS3 O calcanhar de aquiles do Banco do Brasil (BBSA3): CFO revela plano em três frentes para conter rombo do crédito (Money Times) https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUE04NVdKbUlmeTMyVnNYNkRSRHgxWGE1SHp1eVo5WGJfbW1LdExoTzVZMTBZOXFXMVA5YnVDR1lURFVkUm1xeV9aR0NTY05ETzE3cHpqcTZsZW5SWkQwaExQbFhnSFVzZWdhMEgtME5STnpmUWNEX3BtMi05QTAzYTFvaVJhamhnbXFNbzNqZWFVaDJtcFRlekxjb1E1ZVhQU2ltZWlhVHVpMkllQ29nWFIxYVFsbERtUFB3TzlGR2ZEbzNIUzJhOWVQQllqby1WY0JiNXRjcw?oc=5
+· JPM JPMorgan Sees 2027 Expenses as High as $117 Billion, CFO Says (Bloomberg) https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmZxMTJUOTdhaTJsLWViNG0tYUpYeUZQRHFPYUotVFF4SHlPR192dDdhYzFZM0g0MTl0YklOSlgwMjc5N0NfVzZXcGIzeVVla05Zc0hsQ1B4M0JtY2thOElkb0RNUnIwVVFycU5IYlFlUXpNWDFLNm1wbmd5OG9mTUVUdzV2amEzeldrY2ROMG9VcmotS3BfRVJ5cmNsMnVuSDRVWmctR18tLWpOSGFN?oc=5
 · BBAS3 Banco do Brasil (BBSA3): eleições pioraram calotes no agro; 'criou-se a expectativa de melhores condições' (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbsa3-eleicoes-pioraram-calotes-no-agro-criou-se-a-expectativa-de-melhores-condicoes/
 · BBAS3 O plano do Banco do Brasil (BBSA3) para virar o jogo em 2027: CFO aposta em três frentes (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/o-plano-do-banco-do-brasil-bbsa3-para-virar-o-jogo-em-2027-cfo-aposta-em-tres-frentes/
 · USDBRL Ibovespa sobe após seis sessões e dólar cai antes de decisões do Fed e do BC (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47K0PO:0/
@@ -167,18 +199,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · UGPA3 Cosan vende fatia da Rumo por R$ 3,4 bi e ações caem; Vibra e Ultrapar sobem na Bolsa (InfoMoney) https://www.infomoney.com.br/mercados/cosan-csan3-vende-fatia-da-rumo-rail3-por-r-34-bi-e-acoes-caem-vibra-e-ultrapar-sobem-na-bolsa-o-que-explica/
 · PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e à espera do Fed e Copom; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-09-12-26-lils-davs/
 · GOOGL Own Alphabet? Its AI Dollars Beat Amazon's So Far (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/own-alphabet-ai-dollars-beat-131304778.html
-· NVDA Morning Call Sheet: Broadcom earnings, Nvidia scrutiny and Fed outlook (CNBC) https://www.cnbc.com/video/2026/12/09/morning-call-sheet-broadcom-earnings-nvidia-scrutiny-and-fed-outlook.html
-· MCHI HANG SENG INDEX (^HSI) charts, data and news (Yahoo Finance) https://sg.finance.yahoo.com/quote/%5EHSI/
-· MU Fed, Nvidia, Micron? The Stock Market Is Primed for a Festive Twist. (Barron's) https://www.barrons.com/articles/stock-market-things-to-know-today-795e827a
-· USDBRL Dólar recua a R$ 5,71 no aguardo pela decisão de juros do Brasil e dos EUA (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/09/dolar-e-bolsa-abertura-9-de-dezembro-2026.ghtm
-· MRVL It's Time To Turn Bullish On Marvell (Rating Upgrade) (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4976209-its-time-to-turn-bullish-on-marvell-rating-upgrade
-· AVGO Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach (Investing.com) https://www.investing.com/news/stock-market-news/analyst-sees-semiconductor-juggling-act-as-broadcom-earnings-approach-5076231
-· NVDA Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html
-· AMD Advanced Micro Devices (AMD): A Data Center Pivot With Weak Gaming and Client Sales (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-data-122239379.html
-· NVDA Options traders see historic earnings move for this Nvidia-linked giant (CNBC) https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html
-· USDBRL Dólar hoje recua antes de decisões de juros no Brasil e nos Estados Unidos (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/
-· DI Ibovespa Futuro oscila com foco em Copom, Fed e tramitação do pacote fiscal (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-foco-em-copom-fed-e-tramitacao-do-pacote-fiscal/
-· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/
-· USDBRL Dólar abre em queda, à espera de decisões de juros no Brasil e nos EUA (g1) https://g1.globo.com/economia/noticia/2026/12/09/dolar-ibovespa.ghtml
-· DI Selic alta favorece fundos de renda fixa grau de investimento (Valor Economico) https://valor.globo.com/publicacoes/especiais/guia-de-previdencia/noticia/2026/12/09/selic-alta-favorece-fundos-de-renda-fixa-grau-de-investimento.ghtml
-· (+33 manchetes; lista completa em eventos/noticias.json)
+· (+47 manchetes; lista completa em eventos/noticias.json)
