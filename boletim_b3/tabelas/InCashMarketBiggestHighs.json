@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-08",
+ "pregao": "2026-12-09",
  "nome": "InCashMarketBiggestHighs",
  "titulo": "Mercado à vista - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores valorizações de ativos no mercado à vista, destacando as melhores performances."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-08T19:00:27.667",
+ "atualizado_em": "2026-12-09T18:51:57.957",
  "truncada": false,
  "linhas": [
-  ["F1SL34", "DRN", 11.77, 10.82],
-  ["CARE11", "CI", 7, 11.11],
-  ["L1MN34", "DRN", 24.51, 11.35],
-  ["F1TN34", "DRN", 87.79, 11.46],
-  ["A1PP34", "DRN", 77.97, 12.28],
-  ["CHCM34", "DRN", 16.9, 12.51],
-  ["PCAR3", "ON      NM", 4.05, 15.05],
-  ["YUMR34", "DRN", 480.52, 16.92],
-  ["KNRE11", "CI", 0.22, 29.41],
-  ["C2HD34", "DRN ED", 27.21, 31.73]
+  ["BITB39", "DRE", 87.59, 16.69],
+  ["Z1TS34", "DRN", 31.21, 17.41],
+  ["MOTB39", "DRE", 81.58, 17.72],
+  ["B2YN34", "DRN", 50, 21.71],
+  ["VCTH11", "CI", 93.99, 24.98],
+  ["FDES11", "CI", 0.35, 25],
+  ["AZEV3", "ON", 11.91, 30.02],
+  ["BFXH39", "DRE", 50.91, 40.78],
+  ["F2VR34", "DRN", 3.29, 50.91],
+  ["FNOR11", "CI *", 0.74, 57.44]
  ]
 }

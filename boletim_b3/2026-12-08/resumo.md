@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 08/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-09T11:57:47Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-10T00:52:33Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -10,9 +10,9 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 **Novos hoje**
 
 - **Volume fora do padrão.** DIRR3 girou 2,0x a média de 20 pregões (R$ 207 mi contra R$ 103 mi), com o preço em -2,17% no dia. _(B3, TradeInformationConsolidated, 08/12)_
-- **Crédito: taxa abriu.** 25E4068927 (Opea Securitizadora, CRI): taxa média dos negócios da B3 abriu 113 pb contra 30/11, para CDI+ 4,00%, em R$ 33,0 mi. _(B3, Trade + InstrumentRegistration (preliminar), 08/12)_
-- **Crédito: prêmio alto.** CRA0220073P (Minerva (IPCA, série a confirmar), CRA): negociada a IPCA+ 14,54%, 731 pb acima do juro real de mercado de prazo equivalente, em R$ 13,0 mi. _(B3, Trade + InstrumentRegistration (preliminar), 08/12)_
-- **Crédito: prêmio alto.** VERO44 (Vero, debênture incentivada): negociada a IPCA+ 14,10%, 661 pb acima do juro real de mercado de prazo equivalente, em R$ 5,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 08/12)_
+- **Crédito: taxa abriu.** 25E4068927 (Opea Securitizadora, CRI): taxa média dos negócios da B3 abriu 113 pb contra 30/11, para CDI+ 4,00%, em R$ 33,0 mi. _(B3, Trade + InstrumentRegistration, 08/12)_
+- **Crédito: prêmio alto.** CRA0220073P (Minerva (IPCA, série a confirmar), CRA): negociada a IPCA+ 14,54%, 731 pb acima do juro real de mercado de prazo equivalente, em R$ 13,0 mi. _(B3, Trade + InstrumentRegistration, 08/12)_
+- **Crédito: prêmio alto.** VERO44 (Vero, debênture incentivada): negociada a IPCA+ 14,10%, 661 pb acima do juro real de mercado de prazo equivalente, em R$ 5,2 mi. _(B3, Trade + InstrumentRegistration, 08/12)_
 - **Crédito: prêmio alto.** HGLB23 (Highline do Brasil Ii Infraestrutura…, debênture incentivada): taxa indicativa da ANBIMA de 08/12 a IPCA+ 13,80%, 631 pb acima do juro real de mercado na duration de 4,0 anos; na B3, negócios de 08/12 a IPCA+ 13,78% em R$ 18,7 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 08/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 1.817 mi líquidos em 04/12; no mês, até 04/12, saldo de -R$ 4.423 mi. _(B3, SharesInvesVolum, 04/12)_
 - **Juros.** A curva de juros abriu: DI1F29 +12 pb, para 13,96%, DI1F30 +14 pb, para 14,18%, DI1F32 +12 pb, para 14,40%, DI1F35 +14 pb, para 14,54%. _(B3, TradeInformationConsolidated, 08/12)_
@@ -188,15 +188,13 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 
 ## Renda fixa: debêntures incentivadas, CRI e CRA
 
-**Preliminar:** a B3 ajusta os negócios de balcão no dia seguinte; volumes e taxas dos negócios deste pregão ainda podem mudar.
-
 **De onde vem cada taxa:** debêntures pela taxa indicativa da ANBIMA de 08/12 (1.259 papéis), com os negócios da B3 de 08/12 ao lado; CRI e CRA só pelos negócios da B3.
 
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
-| Debêntures incentivadas | R$ 2,7 bi | IPCA+ 8,20% | +74 pb |
-| CRI | R$ 831,4 mi | IPCA+ 8,86% e CDI+ 1,38% | +143 pb |
-| CRA | R$ 280,4 mi | IPCA+ 9,53% e CDI+ 2,36% | +216 pb |
+| Debêntures incentivadas | R$ 2,4 bi | IPCA+ 8,20% | +74 pb |
+| CRI | R$ 816,3 mi | IPCA+ 8,86% e CDI+ 1,38% | +143 pb |
+| CRA | R$ 278,7 mi | IPCA+ 9,53% e CDI+ 2,36% | +216 pb |
 
 Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 08/12) foi IPCA+ 8,19%.
 
@@ -206,17 +204,17 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 08/12) foi I
 |---|---:|---:|---:|
 | CGOS16 | IPCA+ 8,70% (ANBIMA indicativa de 08/12) | IPCA+ 8,71%, R$ 30,4 mi | +114 pb na duration |
 | CGOS28 | IPCA+ 8,72% (ANBIMA indicativa de 08/12) | IPCA+ 8,71%, R$ 75,6 mi | +117 pb na duration |
-| 22B0006022 (MRV (CRI em IPCA, única série)) | IPCA+ 21,52% (B3 negócios de 08/12) | R$ 719,7 mil | +1.438 pb no vencimento |
+| 22B0006022 (MRV (CRI em IPCA, única série)) | IPCA+ 20,72% (B3 negócios de 08/12) | R$ 588,2 mil | +1.359 pb no vencimento |
 | CRA025003UZ (Cooxupé (% do CDI, única série)) | 116,5% do CDI (B3 negócios de 08/12) | R$ 3,2 mi | - |
 | CRA024007K9 (Cooxupé (CDI+, única série)) | CDI+ 3,15% (B3 negócios de 08/12) | R$ 62,0 mil | - |
 | CRA025007KK (Eldorado Celulose (prefixado, única série)) | 16,17% pré (B3 negócios de 08/12) | R$ 1,3 mi | - |
 | CERT11 | IPCA+ 8,83% (ANBIMA indicativa de 08/12) | IPCA+ 8,87%, R$ 2,3 mi | +168 pb na duration |
-| CRA020002H1 (BRF (IPCA, série a confirmar)) | IPCA+ 14,45% (B3 negócios de 08/12) | R$ 1,4 mi | +701 pb no vencimento |
+| CRA020002H1 (BRF (IPCA, série a confirmar)) | IPCA+ 14,46% (B3 negócios de 08/12) | R$ 1,3 mi | +701 pb no vencimento |
 | CRA0240005O (Cereal (IPCA, série a confirmar)) | IPCA+ 11,33% (B3 negócios de 08/12) | R$ 174,8 mil | +421 pb no vencimento |
 | CRA0220073P (Minerva (IPCA, série a confirmar)) | IPCA+ 14,54% (B3 negócios de 08/12) | R$ 13,0 mi | +731 pb no vencimento |
 | CRA025002S3 (Minerva (prefixado, série a confirmar)) | 22,79% pré (B3 negócios de 08/12) | R$ 190,2 mil | - |
 | CRA02300G7D (Marfrig (prefixado, série a confirmar)) | 18,81% pré (B3 negócios de 08/12) | R$ 1,2 mi | - |
-| ERDVB4 (Ecorodovias Concessões (IPCA, série a confirmar)) | IPCA+ 9,76% (ANBIMA indicativa de 08/12) | IPCA+ 9,76%, R$ 2,7 mi | +220 pb na duration |
+| ERDVB4 (Ecorodovias Concessões (IPCA, série a confirmar)) | IPCA+ 9,76% (ANBIMA indicativa de 08/12) | IPCA+ 9,62%, R$ 230,4 mil | +220 pb na duration |
 
 - CGOS16, ANBIMA de 08/12: compra 8,91% e venda 8,47%; PU R$ 986,28 (88,1% do par); duration de 6,1 anos; indicativa +3,7 pb contra 07/12.
 - CGOS28, ANBIMA de 08/12: compra 8,92% e venda 8,51%; PU R$ 993,66 (88,6% do par); duration de 6,2 anos; indicativa +0,9 pb contra 07/12.
@@ -229,20 +227,20 @@ Sem negócio neste pregão e sem taxa indicativa: CRA0240099F.
 
 | Papel | Taxa de referência | B3 negócios de 08/12 | Sobre o juro real |
 |---|---:|---:|---:|
-| BTCL12 (Brazil Tower Cessao De Infra) | IPCA+ 10,21% (ANBIMA indicativa de 08/12) | IPCA+ 10,17%, R$ 229,1 mi | +263 pb na duration |
 | MRSAA3 (Mrs Logistica S/A) | IPCA+ 7,85% (ANBIMA indicativa de 08/12) | IPCA+ 7,83%, R$ 181,2 mi | +32 pb na duration |
-| CLCD27 (Celesc Distribuicao S.A.) | IPCA+ 7,87% (ANBIMA indicativa de 08/12) | IPCA+ 8,13%, R$ 144,9 mi | +32 pb na duration |
+| BTCL12 (Brazil Tower Cessao De Infra) | IPCA+ 10,21% (ANBIMA indicativa de 08/12) | IPCA+ 10,17%, R$ 125,5 mi | +263 pb na duration |
 | CGOS28 (Equatorial Goias Distribuido) | IPCA+ 8,72% (ANBIMA indicativa de 08/12) | IPCA+ 8,71%, R$ 75,6 mi | +117 pb na duration |
 | ENGIB9 (Energisa Sa) | IPCA+ 8,33% (ANBIMA indicativa de 08/12) | IPCA+ 8,35%, R$ 73,1 mi | +79 pb na duration |
-| CNRD12 (Concessionaria Da Rodovia Ms) | IPCA+ 9,63% (ANBIMA indicativa de 08/12) | IPCA+ 9,67%, R$ 69,7 mi | +210 pb na duration |
-| AURP13 (Auren Operacoes S.A.) | IPCA+ 8,84% (ANBIMA indicativa de 08/12) | IPCA+ 8,83%, R$ 58,8 mi | +131 pb na duration |
+| CLCD27 (Celesc Distribuicao S.A.) | IPCA+ 7,87% (ANBIMA indicativa de 08/12) | IPCA+ 8,14%, R$ 72,7 mi | +32 pb na duration |
+| CNRD12 (Concessionaria Da Rodovia Ms) | IPCA+ 9,63% (ANBIMA indicativa de 08/12) | IPCA+ 9,67%, R$ 67,8 mi | +210 pb na duration |
 | BCPSA5 (Claro S/A) | IPCA+ 7,19% (ANBIMA indicativa de 08/12) | IPCA+ 7,22%, R$ 58,3 mi | +8 pb na duration |
+| AURP13 (Auren Operacoes S.A.) | IPCA+ 8,84% (ANBIMA indicativa de 08/12) | IPCA+ 8,83%, R$ 57,9 mi | +131 pb na duration |
 
-**Abriram taxa pela indicativa da ANBIMA:** CASN34 +20,7 pb contra 07/12, para IPCA+ 9,80% (R$ 4,7 mi); CLCD27 +16,8 pb contra 07/12, para IPCA+ 7,87% (R$ 144,9 mi); ENJG21 +13,4 pb contra 07/12, para IPCA+ 5,80% (R$ 13,5 mi); EGIEA5 +11,4 pb contra 07/12, para 14,77% pré (R$ 3,0 mi); EKTRA5 +11,1 pb contra 07/12, para 14,95% pré (R$ 3,2 mi).
-**Fecharam taxa pela indicativa da ANBIMA:** SBSPB6 -16,6 pb contra 07/12, para IPCA+ 5,97% (R$ 8,5 mi); TIMS12 -12,6 pb contra 07/12, para IPCA+ 5,02% (R$ 48,9 mi); TIET39 -7,7 pb contra 07/12, para IPCA+ 7,90% (R$ 11,0 mi); TIET29 -7,4 pb contra 07/12, para IPCA+ 7,86% (R$ 20,5 mi); CSRNA1 -6,9 pb contra 07/12, para IPCA+ 7,54% (R$ 38,6 mi).
+**Abriram taxa pela indicativa da ANBIMA:** CASN34 +20,7 pb contra 07/12, para IPCA+ 9,80% (R$ 3,6 mi); CLCD27 +16,8 pb contra 07/12, para IPCA+ 7,87% (R$ 72,7 mi); ENJG21 +13,4 pb contra 07/12, para IPCA+ 5,80% (R$ 13,5 mi); EGIEA5 +11,4 pb contra 07/12, para 14,77% pré (R$ 3,0 mi); EKTRA5 +11,1 pb contra 07/12, para 14,95% pré (R$ 3,2 mi).
+**Fecharam taxa pela indicativa da ANBIMA:** SBSPB6 -16,6 pb contra 07/12, para IPCA+ 5,97% (R$ 8,5 mi); TIMS12 -12,6 pb contra 07/12, para IPCA+ 5,02% (R$ 45,8 mi); TIET39 -7,7 pb contra 07/12, para IPCA+ 7,90% (R$ 11,0 mi); TIET29 -7,4 pb contra 07/12, para IPCA+ 7,86% (R$ 20,5 mi); CSRNA1 -6,9 pb contra 07/12, para IPCA+ 7,54% (R$ 38,6 mi).
 **Abriram taxa pelos negócios da B3:** 25E4068927 +113 pb contra 30/11, para CDI+ 4,00% (R$ 33,0 mi); 23F2455004 +82 pb contra 07/12, para 18,13% pré (R$ 3,7 mi); CRA022008NF +67 pb contra 07/12, para CDI+ 1,41% (R$ 3,1 mi); VERO44 +28 pb contra 30/11, para IPCA+ 14,10% (R$ 5,2 mi); BTGL52 +21 pb contra 07/12, para 13,58% pré (R$ 3,2 mi).
-**Fecharam taxa pelos negócios da B3:** 23I1270600 -199 pb contra 30/11, para CDI+ 3,50% (R$ 24,3 mi); CRA0220073P -81 pb contra 07/12, para IPCA+ 14,54% (R$ 13,0 mi); 25L2867995 -45 pb contra 07/12, para CDI+ 1,10% (R$ 14,1 mi); LINS12 -32 pb contra 17/11, para IPCA+ 7,44% (R$ 11,5 mi); PEAG12 -32 pb contra 10/11, para IPCA+ 7,31% (R$ 11,0 mi).
-**Prêmio alto:** VERO25 a IPCA+ 15,78% (B3 negócios de 08/12), +818 pb no vencimento, R$ 4,2 mi; CCLS11 a IPCA+ 15,48% (ANBIMA indicativa de 08/12), +807 pb na duration, R$ 3,3 mi; CRA0220073P a IPCA+ 14,54% (B3 negócios de 08/12), +731 pb no vencimento, R$ 13,0 mi; VERO44 a IPCA+ 14,10% (B3 negócios de 08/12), +661 pb no vencimento, R$ 5,2 mi; CONX12 a IPCA+ 13,34% (ANBIMA indicativa de 08/12), +643 pb na duration, R$ 4,6 mi.
+**Fecharam taxa pelos negócios da B3:** 23I1270600 -199 pb contra 30/11, para CDI+ 3,50% (R$ 24,3 mi); CRA0220073P -81 pb contra 07/12, para IPCA+ 14,54% (R$ 13,0 mi); LINS12 -32 pb contra 17/11, para IPCA+ 7,44% (R$ 11,5 mi); PEAG12 -32 pb contra 10/11, para IPCA+ 7,31% (R$ 11,0 mi); CRA019003JY -19 pb contra 07/12, para IPCA+ 7,34% (R$ 5,2 mi).
+**Prêmio alto:** VERO25 a IPCA+ 15,78% (B3 negócios de 08/12), +818 pb no vencimento, R$ 4,2 mi; CRA0220073P a IPCA+ 14,54% (B3 negócios de 08/12), +731 pb no vencimento, R$ 13,0 mi; VERO44 a IPCA+ 14,10% (B3 negócios de 08/12), +661 pb no vencimento, R$ 5,2 mi; CONX12 a IPCA+ 13,34% (ANBIMA indicativa de 08/12), +643 pb na duration, R$ 3,5 mi; HGLB23 a IPCA+ 13,80% (ANBIMA indicativa de 08/12), +631 pb na duration, R$ 18,7 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
 
