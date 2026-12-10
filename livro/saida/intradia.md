@@ -1,53 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos
-Exame · 10/12 10h05 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Klabin: previsão de investimentos cai para R$ 3,1 bilhões.
-  – (Klabin/Divulgação) A Klabin atualizou suas projeções financeiras para 2026, prevendo um custo caixa acima do anteriormente divulgado devido a efeitos do El Niño e conflitos geopolíticos.
-  – A empresa também reduziu a previsão de investimentos em R$ 200 milhões e adiou o Klabin Day após uma explosão em sua unidade de Otacílio Costa, em Santa Catarina.
-  – A Klabin deve encerrar 2026 com um custo caixa de R$ 3,5 mil por tonelada, cerca de 6,1% acima do teto da projeção divulgada há um ano.
-  – A estimativa considera os efeitos do El Niño e dos conflitos geopolíticos, mas ainda não incorpora os impactos da explosão em uma caldeira da unidade de Otacílio Costa, em Santa Catarina, no último dia 18.
-  – O custo caixa efetivamente registrado em 2026 poderá superar R$ 3,5 mil por tonelada caso o acidente gere despesas adicionais ou perdas operacionais que pressionem o indicador.
-Link: https://exame.com/invest/mercados/klabin-corta-r-200-milhoes-em-investimentos-e-ve-pressao-crescente-nos-custos/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: KLBN4
-Como falar: 'saiu no Exame: Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos; confirmar o número no texto antes de repassar'
-Fonte: Exame 10/12 10h05
-ids: E05-KLBN4-34276a2244-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend
-Yahoo Finance · 10/12 09h47 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - Chevron (CVX) plans up to $19.5 billion of 2027 capex, yet free cash flow covered its dividend at just 37% through 2026's first three quarters.
-  – - ExxonMobil (XOM) generated $19 billion of third-quarter free cash flow versus Chevron's $12 billion, while ConocoPhillips (COP) raised its dividend 11%.
-  – - Buybacks would be the first cut if Brent stays below the $70 to $75 mid-cycle range, protecting the dividend.
-  – On CNBC on December 8, chairman and CEO Mike Wirth outlined $18.5 billion to $19.5 billion in 2027 capital spending.
-  – Of that, $10.1 billion to $10.5 billion goes outside the United States.
-  – Income investors want to know whether that budget squeezes the $1.78 quarterly dividend.
-Link: https://finance.yahoo.com/energy/articles/chevron-plans-spend-19-5-124706765.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CVX
-Como falar: 'saiu no Yahoo Finance: Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 09h47
-ids: E05-CVX-638342b155-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance
-Yahoo Finance · 10/12 07h48 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Adjusted earnings per share reached $3.91, compared with analyst expectations of $3.83, while quarterly revenue increased 97% year on year to $35.4 billion, exceeding the consensus estimate of $34.9 billion.
-  – Semiconductor solutions revenue increased 140% to $26.5 billion, while infrastructure software revenue rose 28% to $8.9 billion.
-  – "Consolidated revenue grew 97% year-over-year to $35.4 billion, and non-GAAP EPS grew 100% year-over-year to $3.91," CFO Amie Thuener said.
-  – AI Semiconductor Revenue Expected to Reach $26 Billion in First Quarter Broadcom expects first-quarter FY2027 revenue of approximately $38.7 billion, representing annual growth of 100% and exceeding analyst expectations…
-  – The company forecasts non-GAAP operating income equivalent to approximately 66% of projected quarterly revenue.
-  – AI semiconductor revenue increased 245% year on year to $22.3 billion during the fourth quarter.
-Link: https://finance.yahoo.com/technology/ai/articles/broadcom-shares-rise-quarterly-revenue-104840799.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 07h48
-ids: E05-AVGO-17c63dc8a6-2026-12-10
-
 (pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -73,17 +25,16 @@ Como falar: 'saiu no ADVFN: Klabin reduz investimentos em 2026, mas eleva proje�
 Fonte: ADVFN 10/12 10h06
 ids: E05-KLBN4-44c64e6440-2026-12-10
 
-[ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
 Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
 Link: https://seekingalpha.com/news/4681256-broadcom-rallies-8-amid-fiscal-q4-results-and-higher-ai-outlook
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: AVGO
 Como falar: 'saiu no Seeking Alpha: Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ); confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 10/12 12h02
-Push: intradia: 3 alertas de atenção — E05 AVGO, E05 MU, E05 BABA · detalhe na sessão
 ids: E05-AVGO-7f2cec21ff-2026-12-10
 
-[ATENÇÃO] E05 · MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU)
+(pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU)
 Seeking Alpha · 10/12 11h45 · fonte única · licença: manchete
 Link: https://seekingalpha.com/article/4976732-micron-stock-was-downgraded-on-2028-memory-outlook-boom-or-bust
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -92,7 +43,7 @@ Como falar: 'saiu no Seeking Alpha: Micron Stock Was Downgraded On 2028 Memory O
 Fonte: Seeking Alpha 10/12 11h45
 ids: E05-MU-59ba45696e-2026-12-10
 
-[ATENÇÃO] E05 · BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2…
+(pendente de slot anterior) [ATENÇÃO] E05 · BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2…
 PR Newswire · 10/12 11h23 · fonte única · licença: integral
 Do texto:
   – The firm has recovered hundreds of millions of dollars for investors since its founding in 1995.
@@ -108,31 +59,48 @@ Como falar: 'saiu no PR Newswire: BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, 
 Fonte: PR Newswire 10/12 11h23
 ids: E05-BABA-2d90a6f384-2026-12-10
 
+[ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
+Yahoo Finance · 10/12 11h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom Inc. AVGO raised its fiscal 2027 artificial intelligence (AI) revenue outlook to $125 billion from $115 billion.
+  – Analysts pressed Tan on how those commitments and the pace of data center construction affect the outlook beyond fiscal 2027.
+  – AVGO Expects Sales to Double in the First Quarter Broadcom forecasts first-quarter fiscal 2027 revenues of approximately $38.7 billion, up 100% year over year.
+  – It expects AI semiconductor revenues to rise 209% to $26 billion and non-AI semiconductor revenues to be flat at $4.1 billion.
+  – It projects infrastructure software revenues of roughly $8.6 billion.
+  – Chief financial officer Amie Thuener projected a non-GAAP gross margin of approximately 71%, down from 73% in the fourth quarter as custom chips account for more sales and carry more memory.
+Link: https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-140000436.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 11h00
+Push: [ATENÇÃO] AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales  · detalhe na sessão
+ids: E05-AVGO-77d112e617-2026-12-10
+
 Info (só linha no Fechamento):
-· F02 DXY sobe a 105,35 (cruzou 105) (parcial, intradia)
+· E05 INTC · Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is “Still on the Supply Side”
+· E05 BTC · Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027
+· E05 TSM · TSMC's November sales slip from October, but Wedbush sees fourth-quarter growth on track
+· E05 BTC · Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)?
+· E05 GOOGL · Hugging Face Says Training Next Olmo With Google Cloud TPUs
+· E05 COHR · Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued
+· E05 UST · 10-year yield to 6%? Stubborn inflation keeps rate risk elevated
+· E05 AXIA3 · AXIA3: Axia Energia conclui conversão e resgate de ações PNC
+· E05 TSM · TSMC Revenue Cools in November, Still Up 64% on Year
 · E05 NVDA · Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
-· E05 NVDA · Nvidia, AMD, and now Broadcom show how much demand there is just to run AI
-· E05 AVGO · Broadcom and Adobe earnings reveal a striking divide in the AI trade
-· E05 NVDA · Nscale pauses West Virginia data center, awaiting Nvidia credit backstop
-· E05 ETH · Ethereum Flashes ‘Bottom Signal’ As Price Declines
-· E05 GOOGL · Quantum eMotion's eShield-Q VPN Gateway Now Available on AWS Marketplace and Google Cloud Marketplace
-· E05 BBDC4 · Bradesco, BB e Santander podem “ganhar capital” mesmo com imposto maior; entenda
-· E05 UST · U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike
-· E05 MRVL · Marvell’s CEO Sees “a Line Out the Door” of New Customers for the Technology. Demand Isn’t the Problem
-· E05 PLTR · Palantir now offers Thinking Machines' open-weights models on its AIP
-· E05 USDBRL · Dólar sobe a R$ 5,71 e Bolsa cai a 166 mil pontos após Copom e Fed
-· E05 BTC · OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC
-· E05 BTC · PowerCompute Mines 9.6 Bitcoin in November, Up 39.1% Year Over Year
-· E05 NVDA · Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning
-· E05 ETH · Current price of Ethereum for Dec. 10, 2026
+· E05 PLTR · Palantir Stock Rises on AI Platform Upgrade
+· E05 AMZN · Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand
+· E05 AVGO · Broadcom Q4 Earnings Beat on AI Chip and Software Strength
+· E05 GOOGL · Quantum eMotion Corp. (QNC) Lists eShield-Q Gateway on AWS and Google Cloud
+· E05 UST · Short-dated Treasury yields rise as CPI powers January Fed rate hike bets
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 AVGO — AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
 · pendente  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
 · pendente  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
 · pendente  E05 BABA — BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: 
-· pendente  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
-· pendente  E05 KLBN4 — KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produ
+· expirado  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+· expirado  E05 KLBN4 — KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produ
 · expirado  E05 KLBN4 — KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos 
 · expirado  E05 CVX — CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for 
 · expirado  E05 AVGO — AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Deman
@@ -145,10 +113,10 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F02 DXY — DXY sobe a 105,35 (cruzou 105) (parcial, intradia)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7454 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 47.519 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.452 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 105,52 (+0,8% no dia · cruzou 105) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7453 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 47.322 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.461 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+102 notícias só manchete, em noticias.md)
+· (+117 notícias só manchete, em noticias.md)
 

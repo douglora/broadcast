@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 12h05
+NOTÍCIAS E FATOS · 10/12 13h05
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 460 veículo fora da lista, 31 sem ativo, 7 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 470 veículo fora da lista, 32 sem ativo, 7 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,23 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (20)
+## NOTÍCIAS COM MATERIALIDADE (21)
+
+[ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
+Yahoo Finance · 10/12 11h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom Inc. AVGO raised its fiscal 2027 artificial intelligence (AI) revenue outlook to $125 billion from $115 billion.
+  – Analysts pressed Tan on how those commitments and the pace of data center construction affect the outlook beyond fiscal 2027.
+  – AVGO Expects Sales to Double in the First Quarter Broadcom forecasts first-quarter fiscal 2027 revenues of approximately $38.7 billion, up 100% year over year.
+  – It expects AI semiconductor revenues to rise 209% to $26 billion and non-AI semiconductor revenues to be flat at $4.1 billion.
+  – It projects infrastructure software revenues of roughly $8.6 billion.
+  – Chief financial officer Amie Thuener projected a non-GAAP gross margin of approximately 71%, down from 73% in the fourth quarter as custom chips account for more sales and carry more memory.
+Link: https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-140000436.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 11h00
+id: E05-AVGO-77d112e617-2026-12-10 · status: pendente
 
 [ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
 Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
@@ -83,7 +99,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 10h26
-id: E05-AVGO-87ef856d1f-2026-12-10 · status: pendente
+id: E05-AVGO-87ef856d1f-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção
 ADVFN · 10/12 10h06 · fonte única · licença: manchete
@@ -92,7 +108,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KLBN4
 Como falar: 'saiu no ADVFN: Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 10/12 10h06
-id: E05-KLBN4-44c64e6440-2026-12-10 · status: pendente
+id: E05-KLBN4-44c64e6440-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos
 Exame · 10/12 10h05 · fonte única · licença: resumo
@@ -280,8 +296,23 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (95)
+## OUTRAS NOTÍCIAS (só manchete) (110)
 
+· INTC Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is “Still on the Supply Side” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-sinks-5-ai-financing-153153839.html
+· BTC Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/coinbase-bitcoin-holdings-quantum-resistant-152900549.html
+· TSM TSMC's November sales slip from October, but Wedbush sees fourth-quarter growth on track (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmcs-november-sales-slip-october-152000705.html
+· BTC Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-sales-policy-change-bull-151435057.html
+· GOOGL Hugging Face Says Training Next Olmo With Google Cloud TPUs (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L1JH:0-hugging-face-says-training-next-olmo-with-google-cloud-tpus/
+· COHR Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued (Yahoo Finance) https://ca.finance.yahoo.com/news/coherent-cohr-record-datacenter-revenue-151135105.html
+· UST 10-year yield to 6%? Stubborn inflation keeps rate risk elevated (CNBC) https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html
+· AXIA3 AXIA3: Axia Energia conclui conversão e resgate de ações PNC (Suno Noticias) https://www.suno.com.br/noticias/axia3-axia-energia-conversao-resgate-pncs/
+· TSM TSMC Revenue Cools in November, Still Up 64% on Year (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0a2fcf97f094b:0-tsmc-revenue-cools-in-november-still-up-64-on-year/
+· NVDA Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html
+· PLTR Palantir Stock Rises on AI Platform Upgrade (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f750ebe99094b:0-palantir-stock-rises-on-ai-platform-upgrade/
+· AMZN Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand (Investing.com) https://ng.investing.com/news/stock-market-news/amazon-stock-price-target-reiterated-at-325-by-susquehanna-on-cloud-ai-demand-93CH-2854035
+· AVGO Broadcom Q4 Earnings Beat on AI Chip and Software Strength (Yahoo Finance) https://news.google.com/rss/articles/CBMigwFBVV95cUxQMm00RVB6YkdfNXlrSFM5WWlydmVROFhqb01xbGNKYVZxcDc3OEstbklXZmVrbElpLXd2ZE1hZzVDVHpHN3dLajhKUFB5dVd6YWNaOXR2NmhnSHoyd25BZXgyZVZrX0kxYVlRek81Nmkzd3VtT3lDd0FTcGp5dVdiR3dTOA?oc=5
+· GOOGL Quantum eMotion Corp. (QNC) Lists eShield-Q Gateway on AWS and Google Cloud (TradingView (Reuters)) https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnVleDZ5QzlTa3F3eTRjZWREeHc4S3NBRHpJUlU4enhHODNJRmRFZzJBa0RtS0xVdHctTWdxQkd3ZW5pTUNDck5Pc240VDlZa2FMT0ZFS3ZHQ0QxeVBjOS12QXhUam9sYXJmNWs5MEdFS0dZTTlrT2FwdG8zLWlMLV8xNkdYcm1qeWlIc05pQWFyaFpycWZ1ZnZkeU5hZlo0UG9kNW4zWl9ZLXFIQU9RTTM5UW82RWdGNXJVRzQ4ZzRNNHB2VUtvaGZ3LVlfd0U?oc=5
+· UST Short-dated Treasury yields rise as CPI powers January Fed rate hike bets (Investing.com) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkZkRWU0dnEzS2wtZjRvalBZcmV5cndVd2k2RVJqaU1zWlkyODM4UXZVUUpjMXFzN2R3UXNGbnJ3eldOZll5TThDd2k0cUlWOHNjWV95emdNaDJOOXNlMG5YVW5HdzctNXBkU2wyWFhXb3g0anJJc00yU2NHcy1kNTZNR0o3NkNydlBoakpDNkg0MTdvS1RhSVFjT280QjZReHdvdTJIZkdBdW9SZkx4LWhvVUE0WTJjNGFB?oc=5
 · NVDA Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (TechCrunch) https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
 · NVDA Nvidia, AMD, and now Broadcom show how much demand there is just to run AI (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html
 · AVGO Broadcom and Adobe earnings reveal a striking divide in the AI trade (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-earnings-reveal-striking-143408673.html
@@ -327,19 +358,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · AVGO Broadcom Doubles Revenue and Expects to Do It Again (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxORUlDbWUxaGFkMWtkYi1PNEVrUld5RElSMG4yUnZha0g1bHExU0dYV1ZjWG1uVFBmZEFjMExQWHliaUotZGhZeFJZaGxldFVmOFRyT3h4VTZHdlQ4N0lRTmRMSjVsRzhfSklRX3J2VmFxZFJiRkMwdl90UzBCN0VNQ3Zhc0xOaldhY2ZvbkF1VWlYdmZKMDg3VmtZMWZvTk1BNWdBeQ?oc=5
 · TSM TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html
 · BTC BTC news: Prices drop to $48K ahead of U.S. inflation report (CoinDesk) https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report
-· NVDA Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance and AI Financing Risks (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html
-· BTC Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats (The Block) https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197
-· USDBRL Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10) (Money Times) https://www.moneytimes.com.br/apos-super-quarta-inflacao-americana-e-pacote-fiscal-dominam-as-atencoes-ibovespa-em-dolar-cai-nesta-quinta-feira-10/
-· BBDC4 Relator mantém mudança em créditos tributários de bancos que beneficia Bradesco e BB (InfoMoney) https://www.infomoney.com.br/politica/relator-mantem-mudanca-em-creditos-tributarios-de-bancos-que-beneficia-bradesco-e-bb/
-· DI Tempo real: Ibovespa reage à decisão do Copom (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-interrompe-sequencia-de-quedas-e-fecha-no-azul-a-espera-de-copom-lils-davs/
-· BBAS3 Gestão Tarcísio escolhe consórcio do Banco do Brasil para tomar empréstimo de R$ 3,4 bi e construir o novo Centro Administrativo (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/gestao-tarcisio-escolhe-consorcio-do-banco-do-brasil-para-tomar-emprestimo-de-r-34-bi-e-construir-o-novo-centro-administrativo-em-sp.ghtml
-· NVDA Nasdaq Futures Drop 1.1% as Nvidia Discloses Export-Control Risks and Markets Await US Inflation Figures: Dow Jones, S&P, Wall Street (Yahoo Finance) https://uk.finance.yahoo.com/news/nasdaq-futures-drop-1-1-095722154.html
-· AVGO Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client (MarketWatch) https://news.google.com/rss/articles/CBMirAFBVV95cUxOUS1XVU5Pc2RvU3VHMlFtdXB6VzRtbUxORzZPbm1yYXU2d2JTczNiQjhCRHFCMjBxYXVvUGRsZDV5ZFhrVklibm1NQTd1MlhkR3lZWFpuNmtYc2t5UnU0dzJiUlNocE1CbFpvTGpxNTJYNUtfZW9BNVN5Y2pTQm1IajB4U2J4UWhTS0RodDVJRXltOW9FczA2a19KUzhqN0lEZWlrd0xjN3d4SjFD?oc=5
-· UST Treasury yields are little changed after Fed hike as traders await inflation data (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5
-· UST Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift (The Wall Street Journal) https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5
-· UST Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5
-· TSLA Key facts: Tesla Ends SpaceX Talks; Seeks EU FSD Nod; Plans $20B Capex (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixwFBVV95cUxOSF9zNl9tdG1ITVBETmpTeVppM2Y2cV9xTi1wT0QyZW0tVFgzZGlSVEFKOEZncXctRnJ4MWdyZ3JDcVhBX0tFNDdLZVc4a1hZRDh2MjhGOWdsNldVWDN6aFl5T1Y2NW9nSnRrT2JEV3NVVExFUnBsYkhsZlljTXhoaG9rNjRyUWE3Y2twaUdzSDZEWmIzRFFSZ05DamRtenZvbEdtQ0dleWdra2xCQUh2VzN2TkQ4UGdlVjEyNmkwWkRlbmZIMGc0?oc=5
-· DI Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo (InfoMoney) https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/
-· BTC Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:5d93ef99c094b:0-bitcoin-faces-fresh-selling-pressure-after-37-500-btc-hit-exchanges/
-· USDBRL Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões? (InfoMoney) https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/
-· (+35 manchetes; lista completa em eventos/noticias.json)
+· (+50 manchetes; lista completa em eventos/noticias.json)
