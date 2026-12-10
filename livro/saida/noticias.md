@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 09/12 18h05
+NOTÍCIAS E FATOS · 09/12 22h30
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 458 veículo fora da lista, 31 sem ativo, 2 teto); 1 falhas · cvm ok 1 novos de 10 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 23 novas (18 consultas; descartadas: 350 veículo fora da lista, 32 sem ativo, 19 teto); 4 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 2 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -30,7 +30,124 @@ Fonte: CVM 09/12
 id: E03-BBAS3-1598556-2026-12-09 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (18)
+## SEC (8-K, 6-K, 10-Q, 10-K) (2)
+
+[ATENÇÃO] E04 · NVDA · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
+SEC EDGAR · aceito 09/12 18h39 · 8-K
+Do documento:
+  – (e)   On December 7, 2026, the Compensation Committee, or the Committee, of the Board of Directors of NVIDIA Corporation, or the Company, approved certain compensation changes for the Company’s executive officers, as de…
+  – Chief Executive Officer Compensation   Jen-Hsun Huang, the Company’s President and Chief Executive Officer, resigned on November 11, 2026 due to his violations of the Company’s Code of Conduct and Conflict of Interest P…
+  – Huang forfeited all equity awards that were unvested, valued at approximately $189 million based on the Company’s closing stock price on November 11, 2026, assuming maximum achievement of associated corporate performanc…
+  – Kress   Executive Vice President and Chief Financial Officer   $15,000,000   Nicholas Parker   Chief Commercial Officer   $15,000,000   Debora Shoquist   Executive Vice President, Operations   $15,000,000   Timothy S.
+  – Teter   Executive Vice President, General Counsel and Secretary   $15,000,000   Interim Chief Executive Officer Compensation   In recognition of the significant additional responsibilities assumed by Ms.
+  – Kress during her tenure as the Company’s Interim Chief Executive Officer in November 2026, the Committee determined that Ms.
+Link: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm
+Por que importa: troca de diretor ou conselheiro reabre a discussao de estrategia
+Ativos: NVDA
+Como falar: 'a NVDA protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou conselheiro)'
+Fonte: SEC EDGAR 2026-12-09
+id: E04-NVDA-26000100-2026-12-09 · status: pendente · íntegra disponível
+
+[INFO] E04 · NVDA · 10-Q: 10-Q
+SEC EDGAR · aceito 09/12 18h41 · 10-Q
+Link: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+Por que importa: 10-Q e o balanco trimestral completo
+Ativos: NVDA
+Como falar: 'a NVDA protocolou 10-Q na SEC (10-Q)'
+Fonte: SEC EDGAR 2026-12-09
+id: E04-NVDA-26000101-2026-12-09 · status: linha
+
+
+## NOTÍCIAS COM MATERIALIDADE (26)
+
+[ATENÇÃO] E05 · AVGO · Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook
+Investing.com · 09/12 20h33 · fonte única · licença: manchete
+Link: https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Investing.com: Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 09/12 20h33
+id: E05-AVGO-731200d6c6-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · DI · Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças
+Valor Economico · 09/12 19h30 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Para o horizonte relevante da política monetária, no segundo trimestre de 2028, o comitê elevou a projeção para o IPCA de 3,5% para 3,6%.
+  – A inflação de preços livres foi mantida em 3,4%, enquanto o IPCA de preços administrados passou de 3,9% para 4,0%.
+Link: https://valor.globo.com/financas/noticia/2026/12/09/copom-eleva-projeo-para-o-ipca-no-horizonte-relevante-de-35-pontos-percentuais-para-36.ghtml
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: DI
+Como falar: 'saiu no Valor Economico: Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças; confirmar o número no texto antes de repassar'
+Fonte: Valor Economico 09/12 19h30
+id: E05-DI-05eeb3c94f-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · DI · Copom eleva de 4,7% para 5,1% projeção de inflação para 2027
+Poder360 · 09/12 19h22 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A estimativa consta no comunicado divulgado nesta 4ª feira (9.dez.2026), depois de o colegiado manter a taxa Selic em 13,75% ao ano pela 2ª reunião consecutiva.
+  – O comitê também aumentou de 3,5% para 3,6% a projeção para a inflação acumulada em 12 meses até o 2º trimestre de 2028, atual horizonte relevante da política monetária.
+  – A estimativa para 2027 supera o teto da meta de inflação, de 4,5%.
+  – O CMN (Conselho Monetário Nacional) estabelece uma meta de 3%, com intervalo de tolerância de 1,5 ponto percentual para cima ou para baixo.
+  – Eis como ficaram as projeções do Copom em relação à reunião de novembro: - 2026 – de 5,6% para 5,5%; - 2027 – de 4,7% para 5,1%; - 2º trimestre de 2028 (em 12 meses) – de 3,5% para 3,6%.
+  – O cenário de referência do BC considera a trajetória da taxa básica de juros projetada pelo mercado financeiro no Boletim Focus e parte de uma cotação do dólar de R$ 5,70.
+Link: https://www.poder360.com.br/poder-economia/copom-eleva-de-47-para-51-projecao-de-inflacao-para-2027/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: DI
+Como falar: 'saiu no Poder360: Copom eleva de 4,7% para 5,1% projeção de inflação para 2027; confirmar o número no texto antes de repassar'
+Fonte: Poder360 09/12 19h22
+id: E05-DI-b07bc591ad-2026-12-09 · status: pendente
+
+[ATENÇÃO] E05 · DI · Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida
+Agencia Brasil · 09/12 18h57 · + g1, Poder360 · licença: integral
+Do texto:
+  – Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio.
+  – Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela segunda vez seguida.
+  – De junho de 2025 a março desde ano, a Selic ficou em 15% ao ano, o maior nível em quase 20 anos.
+  – O Copom esteve desfalcado porque o mandato dos diretores de Organização do Sistema Financeiro, Renato Gomes, e de Política Econômica, Diego Guillen, expirou no fim de 2025.
+  – As perspectivas em relação ao câmbio pioraram com a alta dos juros básicos nos Estados Unidos pelo Federal Reserve (Fed, Banco Central do país), que elevou as taxas em 0,25 ponto percentual nesta quarta.
+  – Em novembro, o IPCA-15, prévia do índice oficial recuou pelo segundo mês seguido e ficou em 0,22%, beneficiado por preços de transportes.
+Link: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI
+Como falar: 'saiu no Agencia Brasil: Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida; confirmar o número no texto antes de repassar'
+Fonte: Agencia Brasil 09/12 18h57
+id: E05-DI-d760eebf06-2026-12-09 · status: linha · íntegra disponível
+
+[ATENÇÃO] E05 · DI · Banco Central mantém Selic em 13,75% e vê projeção de inflação mais alta em 2027 e 2028
+O Globo · 09/12 18h55 · fonte única · licença: manchete
+Link: https://oglobo.globo.com/economia/financas/noticia/2026/12/09/banco-central-mantem-selic-em-1375.ghtml
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI
+Como falar: 'saiu no O Globo: Banco Central mantém Selic em 13,75% e vê projeção de inflação mais alta em 2027 e 2028; confirmar o número no texto antes de repassar'
+Fonte: O Globo 09/12 18h55
+id: E05-DI-5eecff3b72-2026-12-09 · status: linha
+
+[ATENÇÃO] E05 · AVGO · Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue
+The Wall Street Journal · 09/12 18h45 · fonte única · licença: manchete
+Link: https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no The Wall Street Journal: Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue; confirmar o número no texto antes de repassar'
+Fonte: The Wall Street Journal 09/12 18h45
+id: E05-AVGO-b964555823-2026-12-09 · status: linha
+
+[ATENÇÃO] E05 · AVGO · Broadcom perks up as semiconductor strength aids Q4 results, guidance (AVGO:NASDAQ)
+Seeking Alpha · 09/12 18h20 · fonte única · licença: manchete
+Link: https://seekingalpha.com/news/4680836-broadcom-perks-up-as-semiconductor-strength-aids-q4-results-guidance
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Seeking Alpha: Broadcom perks up as semiconductor strength aids Q4 results, guidance (AVGO:NASDAQ); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 09/12 18h20
+id: E05-AVGO-032ed5cd02-2026-12-09 · status: linha
+
+[ATENÇÃO] E05 · MRVL · Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal
+TradingView (Reuters) · 09/12 17h41 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/gurufocus:34675fe45094b:0-marvell-ceo-bets-on-40-eps-payday-with-115-billion-lumentum-mega-deal/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no TradingView (Reuters): Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 09/12 17h41
+id: E05-MRVL-1a3d008004-2026-12-09 · status: linha
 
 [ATENÇÃO] E05 · DI · Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic
 InfoMoney · 09/12 17h45 · fonte única · licença: resumo
@@ -96,7 +213,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MU
 Como falar: 'saiu no TradingView (Reuters): Micron Stock Soars as Major Buyback Restriction Expires Ahead of Earnings; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 09/12 16h21
-id: E05-MU-66b170dcf2-2026-12-09 · status: pendente
+id: E05-MU-66b170dcf2-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · JPM · JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow
 Yahoo Finance · 09/12 15h12 · fonte única · licença: resumo
@@ -112,7 +229,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: JPM
 Como falar: 'saiu no Yahoo Finance: JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 09/12 15h12
-id: E05-JPM-3cf38e11da-2026-12-09 · status: pendente
+id: E05-JPM-3cf38e11da-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · JPM · JPMorgan Investment Funds - Europe Strategic Dividend Fund (BBL9.MU) Seasonal Returns Chart - Yahoo Finance
 Yahoo Finance · 09/12 07h05 · fonte única · licença: resumo
@@ -121,7 +238,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: JPM
 Como falar: 'saiu no Yahoo Finance: JPMorgan Investment Funds - Europe Strategic Dividend Fund (BBL9.MU) Seasonal Returns Cha…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 09/12 07h05
-id: E05-JPM-fcb2ac9aa7-2026-12-09 · status: pendente
+id: E05-JPM-fcb2ac9aa7-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · JPM · Jamie Dimon says JPMorgan's outage was its mistake—and warns the AI will bring 10 times more errors
 Fortune · 09/12 14h56 · fonte única · licença: manchete
@@ -244,8 +361,23 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (146)
+## OUTRAS NOTÍCIAS (só manchete) (161)
 
+· AVGO Broadcom’s stock rises as the chip maker expects revenue to double (MarketWatch) https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb
+· UST December FOMC: Another Hike, With More Tightening In View (SPX) (Seeking Alpha) https://seekingalpha.com/article/4976528-december-fomc-another-hike-with-more-tightening-in-view
+· NVDA Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes (Reuters) https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/
+· KLBN4 Klabin reduz previsão de investimentos para 2026 (CNN Brasil) https://www.cnnbrasil.com.br/agro/klabin-reduz-previsao-de-investimentos-para-2026/
+· DI Decisão do Copom era esperada, mas inflação de serviços preocupa, diz Inter (CNN Brasil) https://www.cnnbrasil.com.br/economia/decisao-do-copom-era-esperada-mas-inflacao-preocupa-diz-rafaela-vitoria/
+· DI Especialistas dizem que decisão do Copom “já era esperada” (Poder360) https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjhSLS0xVmlSdWl2LTdKbXlTeXE4NDZseVJnQ0dfRWV4dmprOFVCcHhTUGczc2tGVTNQYUNPbGsySm1ZRWNkY0dldVRTX3llWHo1WVp3RTNsTnJzLXc5UU9jWjRpUVY3a0pzNWlpM3lpZFVldkNScGZYR3Y4a1Y1cU1xVUs1QVJoZlBiRm00Q05GMHlETlM3ZzdFWW9MX2tQUGc?oc=5
+· DI Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic (Agencia Brasil) https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEZZUjVXUXp2NjRoZkhackY4eXd4VzJ0aHkyLWEtTEdGUHF1Z1BKR1hxeEY4NFBOSm9aUHlSX1E0UmJ2eWNwMldEcWQzT2VpVjROYVdJRENWank4M0FxSGxvZ1ZuMlZNS090TTR0Q015dmI4Z2VVM2FtWFhGZ0UyeC00TjZPUlMydVRWY3JGbHE5bDJzcXh5UG1GTFJVNVcyRUU5Zkt2RDZCVGx0MEVyOUp0Yk00T2N2T2RHTnBiY3FieVpBNlU4?oc=5
+· AVGO AVGO Stock Gains After-Hours: Broadcom Tops Q4 Estimates As AI Silicon Surge Fuels Record Quarter (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHFVbE9uTlJUMlBMcFJ3d2otaHNxR1YtVXgxdmJuZk9zVXJjeEE4OVdOeFpJcTk5M2lNRTVRMkl4aW1nZnJlcHhlTEtLemk0WV82WlpQTGlILXB1MmRFc2ZRSG9SVm5ieVlNRlN2NTc1bFl3WXpkY3JSVVlIejJ2VDJYQkFGc2V4ZXFGZGlPMlZ4cGpycFBwSE8xYmVEYV84al8tc1p6a3lSSmEza2JkelN5NjA0UFBXd3dLVWxmVUdjN3RHZWxDM0F3R0R4ZGI4TF9zOWhubjBpbUFFZUVzZHVhazlMcWIxTDhmX2tR?oc=5
+· AVGO Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand (Reuters) https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5
+· USDBRL Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera (Valor Economico) https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5
+· AVGO Broadcom Inc. Q4 2026 Earnings Call: Live Updates of $AVGO Earnings, Stock Forecast (Yahoo Finance) https://news.google.com/rss/articles/CBMihAFBVV95cUxNaHdRTElSbE9sdm14ZmZtTWpWcGlSOHpLaUpwcmN2RG9CNVhpb01RVUdZYlBTVjNPczBxX1BSMXRGU0w1RGdMLWJ3bW1ZUERUSUp0UGRxaTZ5TVR3NTNBa0xHb0huVTNSQW5yZURjUXM2NnpWcXlCMzF2Z0NQd1pVNERGM0c?oc=5
+· DI Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027 (InfoMoney) https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmYxYnpIdnNHWGJPaFQ1eWhQNjFja2tGUFNuWklSVGx3cE1HR2dQMmxjUGVrSnotNGpmbG1WNENTcGVqN2I5MVc0SFY3SlI5djdvV2ljNHhxRmF3bG5TUkFLRUxESHhhTEF2Uk9oUHVma3N3Rjh4SGtpTjFJUlhFR2lmU25hRlR4aVhvX3RGU2g3Z9IBlwFBVV95cUxOb3E2MGJMdVpKZVNPREt1STdnb3dQZUZKc1oxRlp3QlJucFFON0djU09GaDRKZmVXZzZtMDYxWU50LVcxdlJhbkJVMFI5clc0N0lYcHpRbFE2a2ZtUW1mT3pKQk1WWEFUMGttd1NDRVVFZTFvSVdTdGxjNzAwUng3RUoyM2x6cWJVSVdRVWpNaThZbGp2Y1dj?oc=5
+· NVDA Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance (AP News) https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5
+· USDBRL Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom (Agencia Brasil) https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDlzV0IwcXE0UnQ1MlZFeUNTazRpaXdvc3RscFFxZm9sR1FJUVBDdWZPa3Rrb3U4Uy1oaU5zSm9fRDJINjFfek1OeHByTnljaGhjVGlUU1RScEFjUF9rVXV3a0xiRkR5cS1jcUlYd2trWl80M2dBNmdid3QzWi1oSmdNUEpMSEFpODFIVURfQXkxZnVLYWRtT3N2MFRlc3NzYlpiWTRtU1hVY1hzSFJjWA?oc=5
+· AVGO Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn. (Barron's) https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5
 · BBAS3 ‘Não estamos satisfeitos com os resultados’: Banco do Brasil traça plano de recuperação para 2027 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/nao-estamos-satisfeitos-com-os-resultados-banco-do-brasil-traca-plano-de-recuperacao-para-2027/
 · USDBRL Dólar hoje cai 0,66% a R$ 5,6867 após alta dos juros do Fed e antes do Copom (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-hoje-fechamento-9-dezembro-2026-fed-copom
 · MU Micron’s stock is bouncing back from a bruising selloff (MarketWatch) https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089
@@ -291,19 +423,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · MELI34 Taxação de big techs fará Mercado Livre elevar tarifas e rever investimentos, diz executivo (Exame) https://exame.com/invest/mercados/taxacao-de-big-techs-fara-mercado-livre-elevar-tarifas-e-rever-investimentos-diz-executivo/
 · AVGO Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout (CNBC) https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html
 · MU Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-2ef8674b
-· NVDA Nvidia faces 10-Q filing deadline as Broadcom readies earnings (CNBC) https://www.cnbc.com/video/2026/12/09/nvidia-faces-10-q-filing-deadline-as-broadcom-readies-earnings.html
-· BAC Bank of America CEO Brian Moynihan Faces Investor Pressure Over Lagging Stock Returns (Barron's) https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508
-· GOOGL Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist (Yahoo Finance) https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html
-· MU AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-forecasts-decline-across-every-164304922.html
-· PETR4 Petrobras avança na compra de bloco da Qatar e Exxon na Bacia de Campos (UOL Economia) https://megawhat.uol.com.br/economia-e-politica/petrobras-avanca-na-compra-de-bloco-da-qatar-e-exxon-na-bacia-de-campos/
-· BTC Bitcoin Reclaims $50,000 Ahead of Fed Decision (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html
-· BBAS3 O calcanhar de aquiles do Banco do Brasil (BBSA3): CFO revela plano em três frentes para conter rombo do crédito (Money Times) https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUE04NVdKbUlmeTMyVnNYNkRSRHgxWGE1SHp1eVo5WGJfbW1LdExoTzVZMTBZOXFXMVA5YnVDR1lURFVkUm1xeV9aR0NTY05ETzE3cHpqcTZsZW5SWkQwaExQbFhnSFVzZWdhMEgtME5STnpmUWNEX3BtMi05QTAzYTFvaVJhamhnbXFNbzNqZWFVaDJtcFRlekxjb1E1ZVhQU2ltZWlhVHVpMkllQ29nWFIxYVFsbERtUFB3TzlGR2ZEbzNIUzJhOWVQQllqby1WY0JiNXRjcw?oc=5
-· JPM JPMorgan Sees 2027 Expenses as High as $117 Billion, CFO Says (Bloomberg) https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmZxMTJUOTdhaTJsLWViNG0tYUpYeUZQRHFPYUotVFF4SHlPR192dDdhYzFZM0g0MTl0YklOSlgwMjc5N0NfVzZXcGIzeVVla05Zc0hsQ1B4M0JtY2thOElkb0RNUnIwVVFycU5IYlFlUXpNWDFLNm1wbmd5OG9mTUVUdzV2amEzeldrY2ROMG9VcmotS3BfRVJ5cmNsMnVuSDRVWmctR18tLWpOSGFN?oc=5
-· BBAS3 Banco do Brasil (BBSA3): eleições pioraram calotes no agro; 'criou-se a expectativa de melhores condições' (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbsa3-eleicoes-pioraram-calotes-no-agro-criou-se-a-expectativa-de-melhores-condicoes/
-· BBAS3 O plano do Banco do Brasil (BBSA3) para virar o jogo em 2027: CFO aposta em três frentes (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/o-plano-do-banco-do-brasil-bbsa3-para-virar-o-jogo-em-2027-cfo-aposta-em-tres-frentes/
-· USDBRL Ibovespa sobe após seis sessões e dólar cai antes de decisões do Fed e do BC (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47K0PO:0/
-· AMZN How Can ETFs Cushion Amazon Risk After New EU Cloud Rules? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/etfs-cushion-amazon-risk-eu-161114076.html
-· NVDA US House to consider bill with new China tech curbs amid Nvidia scandal (Reuters) https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/
-· BTC K33 Says Bitcoin May Have Hit Market Bottom After Plunging to $41,000 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/k33-says-bitcoin-may-hit-160300341.html
-· NVDA Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-may-not-grow-154634901.html
-· (+86 manchetes; lista completa em eventos/noticias.json)
+· (+101 manchetes; lista completa em eventos/noticias.json)
