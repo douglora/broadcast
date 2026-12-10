@@ -1,46 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
-Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
-  – Net income rose 85% to $15.7 billion, or $3.22 a share, from $8.5 billion, or $1.74 a share, a year earlier.
-  – Revenue from artificial intelligence (AI) semiconductors soared 245% year on year to $22.3 billion, beating the $21.3 billion average estimate.
-  – For the fiscal first quarter, Broadcom expects revenue of about $38.7 billion, up 100% on the year and above the $37.2 billion analysts had forecast.
-  – Chief executive Hock Tan said AI semiconductor revenue should reach $26 billion in the period and raised the company's fiscal 2027 AI revenue forecast to $125 billion from $115 billion.
-  – Broadcom raised its quarterly dividend 11% to $0.72 a share, and its board authorised share buybacks of up to $20 billion through the end of 2027.
-Link: https://ca.finance.yahoo.com/news/broadcom-beats-forecasts-lifts-ai-132600963.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 10h26
-ids: E05-AVGO-70c91f949d-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
-Yahoo Finance · 10/12 06h43 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – The AI chip giant said after Wednesday's closing bell that it earned $35.44 billion in revenue in its fiscal fourth quarter, nearly double the $18.02 billion it reported in the same quarter a year ago and above the $34.…
-  – Adjusted earnings per share came in at $3.91, also topping the consensus and up from $1.95 a year ago.
-  – For the current quarter, Broadcom forecast revenue of around $38.7 billion, well ahead of the $36.98 billion analysts had projected.
-  – The company also announced that its board has approved a new $20 billion stock buyback plan, expected to be completed by the end of next year.
-  – The stock was up 1% in premarket trading after finishing yesterday's session up 1.4% at $316.37.
-  – Thanks to the recent volatility surrounding the AI trade, the stock is still down more than 8% for the year through Wednesday's close.
-Link: https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom stock climbs on strong outlook, revenue and earnings beats; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 06h43
-ids: E05-AVGO-291606a7c1-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
-Investing.com · 10/12 05h25 · fonte única · licença: manchete
-Link: https://br.investing.com/news/transcripts/banco-do-brasil-tem-lucro-abaixo-do-esperado-no-3o-tri-e-acoes-caem-93CH-2125258
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: BBAS3
-Como falar: 'saiu no Investing.com: Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 10/12 05h25
-ids: E05-BBAS3-cdd1a0d5cd-2026-12-10
-
 (pendente de slot anterior) [ATENÇÃO] E05 · UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
 Bloomberg · 10/12 13h53 · fonte única · licença: manchete
 Link: https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes
@@ -50,27 +9,42 @@ Como falar: 'saiu no Bloomberg: Treasuries Slip as CPI Data Backs the Case for M
 Fonte: Bloomberg 10/12 13h53
 ids: E05-UST-284476905f-2026-12-10
 
+[ATENÇÃO] E05 · KO · Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?
+Yahoo Finance · 10/12 08h50 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Nike pays $1.64 a year, or about 4.5% at recent prices, while Coca-Cola's $2.12 annual payout yields closer to 2.2%.
+  – Nike's yield is high mainly because the stock price has fallen more than 40% this year, not because the payout grew.
+  – CEO Invests $2.6 Billion In One Stock.
+  – Nike's 24-year streak of raises stopped in November, when the board kept its quarterly payment at $0.41, its level a year earlier.
+  – Nike guided for adjusted earnings of $1.15 to $1.35 a share this fiscal year, which puts its payout ratio (the share of profit paid out as dividends) above 100%.
+  – Denton also expects leverage, which is debt relative to earnings, to peak above 3x in fiscal 2028.
+Link: https://finance.yahoo.com/markets/stocks/articles/nike-vs-coca-cola-dividend-115002355.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 08h50
+Push: [ATENÇÃO] KO · Nike vs. Coca-Cola · detalhe na sessão
+ids: E05-KO-e3c09b0c5a-2026-12-10
+
 Info (só linha no Fechamento):
+· E05 AXIA3 · MME cobra medidas da Aneel após queda de torre da Axia deixar seis mortos
+· E05 BRENT · Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs
+· E05 EQTL3 · Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como
 · E05 NVDA · Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee
-· E05 AVGO · Broadcom: 3 Key Takeaways for Long-Term Investors
-· E05 ETH · Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says
-· E05 BBAS3 · O recorte no crédito tributário do agro que pode aliviar o Banco do Brasil
-· E05 BTC · Coinbase Sets Crucial January Deadline for Bitcoin Security
-· E05 BTC · Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?
-· E05 MELI34 · Mercado Livre (MELI34) pode ter conta de R$ 1,5 bi com novo tributo e repassar custos aos consumidores
-· E05 AMZN · Amazon seeing 'healthy' demand for cloud, AI; agent adoption still early: Susquehanna (AMZN:NASDAQ)
-· E05 NVDA · Nvidia filing calms investor fears over restatement, but worries linger
-· E05 NVDA · Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties ‘reasona…
-· E05 COHR · Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued
-· E05 USDBRL · Dólar vai a R$ 5,76 e Bolsa recua mais de 1% após avanço de PEC no Senado
+· E05 NVDA · Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low
+· E05 BTC · Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says
+· E05 BTC · Bitcoin holders see first paper losses in nearly 4 years
+· E05 JPM · See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper
+· E05 USDBRL · Dólar vai a R$ 5,77 e Bolsa recua mais de 1% após avanço de PEC no Senado
+· E05 UST · 10-year Treasury yield ticks lower as investors move into safe havens amid equity sell-off
 · T13 VIX cruzou 25: 25,7 (+24% no dia)
 
 Suprimidos pelo teto (viram linha do Fechamento): T13-VIX-vix25-2026-12-10 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· pendente  E05 KO — KO · Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 
 · linha     T13 VIX — VIX cruzou 25: 25,7 (+24% no dia)
-· pendente  E05 UST — UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 UST — UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
 · expirado  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 · expirado  E05 AVGO — AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
 · expirado  E05 BBAS3 — BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
@@ -92,10 +66,10 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F02 DXY — DXY sobe a 105,52 (+0,8% no dia · cruzou 105) (parcial, intradia)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7690 (+1,5% no dia) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 47.399 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.464 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 105,70 (+1,0% no dia · cruzou 105) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7797 (+1,7% no dia) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 47.571 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.475 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+156 notícias só manchete, em noticias.md)
+· (+166 notícias só manchete, em noticias.md)
 

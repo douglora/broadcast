@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 16h05
+NOTÍCIAS E FATOS · 10/12 17h05
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 441 veículo fora da lista, 29 sem ativo, 3 teto); 1 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 436 veículo fora da lista, 33 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,23 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (25)
+## NOTÍCIAS COM MATERIALIDADE (26)
+
+[ATENÇÃO] E05 · KO · Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?
+Yahoo Finance · 10/12 08h50 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Nike pays $1.64 a year, or about 4.5% at recent prices, while Coca-Cola's $2.12 annual payout yields closer to 2.2%.
+  – Nike's yield is high mainly because the stock price has fallen more than 40% this year, not because the payout grew.
+  – CEO Invests $2.6 Billion In One Stock.
+  – Nike's 24-year streak of raises stopped in November, when the board kept its quarterly payment at $0.41, its level a year earlier.
+  – Nike guided for adjusted earnings of $1.15 to $1.35 a share this fiscal year, which puts its payout ratio (the share of profit paid out as dividends) above 100%.
+  – Denton also expects leverage, which is debt relative to earnings, to peak above 3x in fiscal 2028.
+Link: https://finance.yahoo.com/markets/stocks/articles/nike-vs-coca-cola-dividend-115002355.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 08h50
+id: E05-KO-e3c09b0c5a-2026-12-10 · status: pendente
 
 [ATENÇÃO] E05 · UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
 Bloomberg · 10/12 13h53 · fonte única · licença: manchete
@@ -42,7 +58,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: UST
 Como falar: 'saiu no Bloomberg: Treasuries Slip as CPI Data Backs the Case for More Fed Hikes; confirmar o número no texto antes de repassar'
 Fonte: Bloomberg 10/12 13h53
-id: E05-UST-284476905f-2026-12-10 · status: pendente
+id: E05-UST-284476905f-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
@@ -346,8 +362,18 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (149)
+## OUTRAS NOTÍCIAS (só manchete) (159)
 
+· AXIA3 MME cobra medidas da Aneel após queda de torre da Axia deixar seis mortos (CNN Brasil) https://www.cnnbrasil.com.br/infra/mme-cobra-medidas-da-aneel-apos-queda-de-torre-da-axia-deixar-seis-mortos/
+· BRENT Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs (InfoMoney) https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/
+· EQTL3 Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como (g1) https://g1.globo.com/go/goias/noticia/2026/12/10/clientes-que-nao-receberam-eletrodomestico-de-programa-da-equatorial-podem-pedir-reembolso-ou-novo-prazo-veja-como.ghtml
+· NVDA Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html
+· NVDA Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low (Yahoo Finance) https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html
+· BTC Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/over-600-000-bitcoin-moved-170123256.html
+· BTC Bitcoin holders see first paper losses in nearly 4 years (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-holders-see-first-paper-170000778.html
+· JPM See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper (The Wall Street Journal) https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9
+· USDBRL Dólar vai a R$ 5,77 e Bolsa recua mais de 1% após avanço de PEC no Senado (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWE1ZFZvMGl4Tkt2dGdQZlZHWl9UM2JaczNJTDNFWHJobmtUay1vaWh5R0tzVEtfTTVucy16YUZsZzBhVHppWUVMNFk5WDJGNENwckdaT1FxblRCdFJGcE51MVpSSW42VDZRUndUYnpyTkhCLXE5ckxZN2Nha1J0SHFfTW9XUF9iQ21nb0s5eE9lMmtCUHdTX1JCbWZlaFlZc25ucEhXeGUyemJsalFSWHdHMA?oc=5
+· UST 10-year Treasury yield ticks lower as investors move into safe havens amid equity sell-off (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5
 · NVDA Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html
 · AVGO Broadcom: 3 Key Takeaways for Long-Term Investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-3-key-takeaways-long-185149075.html
 · ETH Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says (The Block) https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252
@@ -398,14 +424,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · TSM TSMC Revenue Cools in November, Still Up 64% on Year (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0a2fcf97f094b:0-tsmc-revenue-cools-in-november-still-up-64-on-year/
 · NVDA Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html
 · PLTR Palantir Stock Rises on AI Platform Upgrade (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f750ebe99094b:0-palantir-stock-rises-on-ai-platform-upgrade/
-· AMZN Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand (Investing.com) https://ng.investing.com/news/stock-market-news/amazon-stock-price-target-reiterated-at-325-by-susquehanna-on-cloud-ai-demand-93CH-2854035
-· AVGO Broadcom Q4 Earnings Beat on AI Chip and Software Strength (Yahoo Finance) https://news.google.com/rss/articles/CBMigwFBVV95cUxQMm00RVB6YkdfNXlrSFM5WWlydmVROFhqb01xbGNKYVZxcDc3OEstbklXZmVrbElpLXd2ZE1hZzVDVHpHN3dLajhKUFB5dVd6YWNaOXR2NmhnSHoyd25BZXgyZVZrX0kxYVlRek81Nmkzd3VtT3lDd0FTcGp5dVdiR3dTOA?oc=5
-· GOOGL Quantum eMotion Corp. (QNC) Lists eShield-Q Gateway on AWS and Google Cloud (TradingView (Reuters)) https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnVleDZ5QzlTa3F3eTRjZWREeHc4S3NBRHpJUlU4enhHODNJRmRFZzJBa0RtS0xVdHctTWdxQkd3ZW5pTUNDck5Pc240VDlZa2FMT0ZFS3ZHQ0QxeVBjOS12QXhUam9sYXJmNWs5MEdFS0dZTTlrT2FwdG8zLWlMLV8xNkdYcm1qeWlIc05pQWFyaFpycWZ1ZnZkeU5hZlo0UG9kNW4zWl9ZLXFIQU9RTTM5UW82RWdGNXJVRzQ4ZzRNNHB2VUtvaGZ3LVlfd0U?oc=5
-· UST Short-dated Treasury yields rise as CPI powers January Fed rate hike bets (Investing.com) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkZkRWU0dnEzS2wtZjRvalBZcmV5cndVd2k2RVJqaU1zWlkyODM4UXZVUUpjMXFzN2R3UXNGbnJ3eldOZll5TThDd2k0cUlWOHNjWV95emdNaDJOOXNlMG5YVW5HdzctNXBkU2wyWFhXb3g0anJJc00yU2NHcy1kNTZNR0o3NkNydlBoakpDNkg0MTdvS1RhSVFjT280QjZReHdvdTJIZkdBdW9SZkx4LWhvVUE0WTJjNGFB?oc=5
-· NVDA Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (TechCrunch) https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
-· NVDA Nvidia, AMD, and now Broadcom show how much demand there is just to run AI (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html
-· AVGO Broadcom and Adobe earnings reveal a striking divide in the AI trade (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-earnings-reveal-striking-143408673.html
-· NVDA Nscale pauses West Virginia data center, awaiting Nvidia credit backstop (Yahoo Finance) https://uk.finance.yahoo.com/video/nscale-pauses-west-virginia-data-center-awaiting-nvidia-credit-backstop-142945933.html
-· ETH Ethereum Flashes ‘Bottom Signal’ As Price Declines (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-flashes-bottom-signal-price-142200001.html
-· GOOGL Quantum eMotion's eShield-Q VPN Gateway Now Available on AWS Marketplace and Google Cloud Marketplace (TradingView (Reuters)) https://www.tradingview.com/news/tmx_newsfile:ae9c49c08094b:0-quantum-emotion-s-eshield-q-vpn-gateway-now-available-on-aws-marketplace-and-google-cloud-marketplace/
-· (+89 manchetes; lista completa em eventos/noticias.json)
+· (+99 manchetes; lista completa em eventos/noticias.json)
