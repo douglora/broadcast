@@ -1,4 +1,4 @@
-## Fechamento do livro · qua 09/12 · 18h05 BRT
+## Fechamento do livro · qua 09/12 · 06h24 de 10/12 BRT
 
 ---
 
@@ -21,14 +21,14 @@
 - **C03 · TESOURO** Prefixado em nível: Pre 2029 cruzou 14,00% (agora 13,84%) · Pre 2032 cruzou 14,50% (agora 14,33%)
 - **C06 · TESOURO** Inflação implícita: implícita 2029 +37 bps na semana · implícita 2032 +232 bps acima do Focus · implícita 2031/32 (descasado) +37 bps na semana
 
-*Mais 13 sinais de baixa prioridade em `alertas.md`.*
+*Mais 14 sinais de baixa prioridade em `alertas.md`.*
 
 ---
 
 ### Destaques do dia
 
-**Altas** MU +11% (vol 1,3x · fechou na máxima) · MRVL +4,8% (vol 0,6x · fechou na máxima) · LITE +4,6% (fechou na máxima) · AMD +4,5% (vol 0,6x · fechou na máxima) · COHR +4,5% (vol 0,5x)
-**Baixas** TSLA -4,3% (fechou na mínima) · BBAS3 -2,8% · KLBN4 -2,6% (vol 1,7x · fechou na mínima · mínima de 52 semanas) · MELI34 -1,5% · META -1,4%
+**Altas** MU +11% (vol 1,4x · fechou na máxima) · BTC +6,6% · ETH +5,7% · MRVL +4,8% (fechou na máxima) · MRVE3 +4,7% (fechou na máxima)
+**Baixas** TSLA -4,3% (fechou na mínima) · KLBN4 -2,6% (vol 1,7x · fechou na mínima · mínima de 52 semanas) · BBAS3 -2,0% · META -1,4% · IGV -1,4%
 
 ---
 
@@ -37,12 +37,12 @@
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
 | **MU** | +11% | descolou do setor (semicondutores (eua) +3,8% (mediana), SOX +3,3%; 7,3 p.p. da mediana); notícia a conferir (TradingView (Reuters)): Micron Stock Soars as Major Buyback Restriction Expires Ahead of Earnings | notícia (conferir) |
-| **MRVL** | +4,8% | descolou do setor (semicondutores (eua) +3,8% (mediana), SOX +3,3%; 1,0 p.p. da mediana); notícia a conferir (TradingView (Reuters)): Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Sha | notícia (conferir) |
+| **MRVL** | +4,8% | descolou do setor (semicondutores (eua) +3,8% (mediana), SOX +3,3%; 1,0 p.p. da mediana); notícia a conferir (TradingView (Reuters)): Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal | notícia (conferir) |
+| **MRVE3** | +4,7% | descolou do setor (construtoras de baixa renda +1,4% (mediana), DI F30 -12 bps; 3,3 p.p. da mediana); investigar antes de comentar | sem causa no dado |
 | **LITE** | +4,6% | notícia a conferir (Yahoo Finance): Lumentum (LITE) Stock May Be A Bargain As All Stock Deal Nears | notícia (conferir) |
 | **AMD** | +4,5% | andou com o setor: semicondutores (eua) +3,8% (mediana), SOX +3,3%; notícia a conferir (TradingView (Reuters)): AMD Stocks Rise 1.55% After Papermaster Promotion Reshapes AI and Data Center Leadership | setorial |
 | **COHR** | +4,5% | investigar antes de comentar | sem causa no dado |
 | **TSLA** | -4,3% | notícia a conferir (Yahoo Finance): Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Reve | notícia (conferir) |
-| **MRVE3** | +4,1% | descolou do setor (construtoras de baixa renda +1,4% (mediana), DI F30 -12 bps; 2,7 p.p. da mediana); investigar antes de comentar | sem causa no dado |
 | **INTC** | +4,0% | andou com o setor: semicondutores (eua) +3,8% (mediana), SOX +3,3%; notícia a conferir (CNBC): House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks | setorial |
 
 *Grau: setorial = andou com a cesta; driver = acompanhou a commodity do par; documento = fato relevante ou 8-K do dia; sem causa no dado = investigar antes de comentar.*
@@ -53,9 +53,9 @@
 
 | Setor | mediana | subiram/caíram | quem destoou |
 |---|---:|---:|---|
-| Construtoras de baixa renda · DI F30 -12 bps | +1,4% | 4/1 | PLPL3 -2,1% |
-| Bancos · DI F28 -4 bps | -0,7% | 1/3 | BBAS3 -2,8% |
-| Energia e saneamento · DI F35 -11 bps | -0,3% | 2/3 | AXIA3 -1,3% |
+| Construtoras de baixa renda · DI F30 -12 bps | +1,4% | 4/1 | PLPL3 -2,6% |
+| Bancos · DI F28 -4 bps | -0,5% | 1/3 | BBDC4 +0,9% |
+| Energia e saneamento · DI F35 -11 bps | -0,4% | 2/3 | ninguém (todos a menos de 1 p.p.) |
 | Semicondutores (EUA) · SOX +3,3% | +3,8% | 8/0 | MU +11% |
 
 ---
@@ -81,13 +81,13 @@ Nomes completos: **VWRA** Vanguard FTSE All-World UCITS ETF USD Accumulating · 
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **SPY** SPDR S&P 500 ETF Trust | 724,69 | **0,0** | -1,9 | -3,7 | -4,7 | +0,4 | +7,2 | +7,1 | +65 |
+| **SPY** SPDR S&P 500 ETF Trust | 724,75 | **+0,1** | -1,9 | -3,7 | -4,7 | +0,4 | +7,3 | +7,1 | +65 |
 | **QQQ** Invesco QQQ Trust | 653,69 | **+0,6** | -1,9 | -3,8 | -8,6 | -5,6 | +5,1 | +6,8 | +69 |
 | **SMH** VanEck Semiconductor ETF | 435,76 | **+3,0** | -4,3 | -11 | -24 | -24 | +18 | +21 | +192 |
 | **SOXX** iShares Semiconductor ETF | 135,55 | **+3,5** | -4,0 | -7,6 | -24 | -25 | +31 | +35 | +135 |
-| **XLK** Technology Select Sector SPDR Fund | 160,84 | **+0,8** | -2,0 | -5,9 | -14 | -8,7 | +9,2 | +12 | +91 |
-| **VGT** Vanguard Information Technology ETF | 105,04 | **+0,6** | -2,2 | -6,2 | -13 | -6,3 | +8,7 | +12 | +89 |
-| **IGV** iShares Expanded Tech-Software Sector ETF | 101,24 | **-1,4** | +0,8 | -0,2 | -0,6 | +11 | -7,9 | -4,2 | +25 |
+| **XLK** Technology Select Sector SPDR Fund | 160,87 | **+0,8** | -2,0 | -5,9 | -14 | -8,7 | +9,2 | +12 | +91 |
+| **VGT** Vanguard Information Technology ETF | 105,07 | **+0,6** | -2,2 | -6,2 | -13 | -6,3 | +8,7 | +12 | +89 |
+| **IGV** iShares Expanded Tech-Software Sector ETF | 101,23 | **-1,4** | +0,8 | -0,2 | -0,6 | +11 | -7,9 | -4,2 | +25 |
 | **BOTZ** Global X Robotics & Artificial Intelligence ETF | 30,33 | **+0,5** | -2,7 | -4,9 | -14 | -16 | -17 | -16 | -15 |
 
 ---
@@ -101,7 +101,7 @@ Nomes completos: **VWRA** Vanguard FTSE All-World UCITS ETF USD Accumulating · 
 | **WQTM** WisdomTree Quantum Computing | 30,87 | **+2,9** | +4,5 | +0,4 | -17 | -24 | -2,8 | +3,1 | - |
 | **WQTMUS** WisdomTree Quantum Computing Fund | 26,34 | **+2,5** | +3,1 | -1,2 | -18 | -25 | -4,8 | +1,8 | - |
 | **QTUM** Defiance Quantum ETF | 127,78 | **+1,5** | +0,3 | -2,2 | -13 | -15 | +13 | +17 | +143 |
-| **REMX** VanEck Rare Earth & Strategic Metals ETF | 45,94 | **+2,5** | -5,7 | -14 | -40 | -46 | -37 | -38 | -57 |
+| **REMX** VanEck Rare Earth & Strategic Metals ETF | 45,95 | **+2,5** | -5,7 | -14 | -40 | -46 | -37 | -38 | -57 |
 
 Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT** iShares Quantum Computing UCITS ETF USD (Acc) · **WQTM** WisdomTree Quantum Computing UCITS ETF USD (Acc).
 
@@ -113,15 +113,15 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **NVDA** NVIDIA | 132,82 | **+2,3** | -12 | -26 | -40 | -34 | -28 | -29 | +342 |
 | **AMD** Advanced Micro Devices | 437,85 | **+4,5** | -4,3 | -14 | -16 | -3,2 | +98 | +104 | +216 |
-| **AVGO** Broadcom · resultado 09/12 (estimado) | 316,37 | **+1,4** | -7,0 | -1,0 | -13 | -15 | -22 | -8,1 | +447 |
+| **AVGO** Broadcom | 316,37 | **+1,4** | -7,0 | -1,0 | -13 | -15 | -22 | -8,1 | +447 |
 | **MRVL** Marvell Technology | 153,88 | **+4,8** | 0,0 | -0,5 | -35 | -39 | +73 | +81 | +76 |
 | **INTC** Intel | 57,55 | **+4,0** | -4,9 | -3,1 | -46 | -46 | +42 | +56 | +23 |
 | **MU** Micron Technology · resultado 17/12 (estimado) | 739,08 | **+11** | +2,7 | +0,8 | -28 | -17 | +193 | +159 | +785 |
-| **TSM** Taiwan Semiconductor Manufacturing · data-com 10/12 | 341,20 | **+1,1** | -7,9 | -12 | -21 | -16 | +14 | +13 | +210 |
+| **TSM** Taiwan Semiconductor Manufacturing · data-com 10/12 | 341,43 | **+1,1** | -7,9 | -12 | -21 | -16 | +14 | +13 | +210 |
 | **GFS** GlobalFoundries · data-com 22/12 | 38,64 | **+3,6** | -3,0 | -4,6 | -16 | -48 | -2,9 | +11 | -39 |
 | **LITE** Lumentum Holdings | 582,62 | **+4,6** | -0,8 | -2,3 | -41 | -32 | +62 | +58 | +479 |
-| **COHR** Coherent Corp | 240,81 | **+4,5** | -7,6 | +6,9 | -21 | -32 | +25 | +30 | +261 |
-| **NOK** Nokia | 7,99 | **+2,0** | +0,2 | -2,3 | -26 | -40 | +29 | +24 | +48 |
+| **COHR** Coherent Corp | 240,76 | **+4,5** | -7,6 | +6,9 | -21 | -32 | +25 | +30 | +261 |
+| **NOK** Nokia | 7,99 | **+1,9** | +0,1 | -2,3 | -26 | -40 | +29 | +23 | +48 |
 
 ---
 
@@ -134,7 +134,7 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | **AMZN** Amazon | 257,55 | **-0,7** | -1,9 | -3,5 | +2,0 | +8,2 | +13 | +12 | +50 |
 | **PLTR** Palantir Technologies | 188,41 | **+2,2** | +2,5 | +11 | +11 | +45 | +3,6 | +6,0 | +895 |
 | **TSLA** Tesla | 349,02 | **-4,3** | -18 | -7,7 | -5,1 | -8,5 | -22 | -22 | +3,0 |
-| **BABA** Alibaba Group | 87,56 | **+0,7** | -0,8 | -17 | -20 | -23 | -43 | -40 | -26 |
+| **BABA** Alibaba Group | 87,55 | **+0,7** | -0,8 | -17 | -20 | -23 | -43 | -40 | -26 |
 
 ---
 
@@ -142,8 +142,8 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **JPM** JPMorgan Chase | 312,68 | **+0,4** | -3,8 | -8,6 | -11 | +2,1 | +6,1 | -1,1 | +121 |
-| **BAC** Bank of America · mínima de 52 semanas | 46,43 | **-0,2** | -3,6 | -7,5 | -25 | -14 | -11 | -14 | +18 |
+| **JPM** JPMorgan Chase | 312,69 | **+0,4** | -3,8 | -8,6 | -11 | +2,1 | +6,1 | -1,1 | +121 |
+| **BAC** Bank of America · mínima de 52 semanas | 46,44 | **-0,2** | -3,6 | -7,5 | -25 | -14 | -11 | -14 | +18 |
 
 ---
 
@@ -152,8 +152,8 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **KO** Coca-Cola | 96,08 | **-1,0** | +1,6 | +0,6 | +11 | +17 | +41 | +41 | +97 |
-| **CVX** Chevron | 212,37 | **0,0** | -1,5 | +1,6 | +0,1 | +14 | +48 | +44 | +119 |
-| **MMM** 3M | 192,74 | **+0,7** | +0,4 | +2,6 | +18 | +24 | +19 | +23 | +54 |
+| **CVX** Chevron | 212,37 | **0,0** | -1,5 | +1,6 | +0,2 | +14 | +48 | +44 | +119 |
+| **MMM** 3M | 192,73 | **+0,6** | +0,4 | +2,6 | +18 | +24 | +19 | +23 | +54 |
 
 ---
 
@@ -161,7 +161,7 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **EWY** iShares MSCI South Korea ETF | 150,92 | **+3,0** | +1,8 | +6,2 | -21 | -15 | +61 | +55 | +108 |
+| **EWY** iShares MSCI South Korea ETF | 150,86 | **+3,0** | +1,7 | +6,2 | -21 | -15 | +61 | +55 | +107 |
 | **MCHI** iShares MSCI China ETF | 47,19 | **-0,1** | -1,0 | -8,4 | -12 | -12 | -22 | -21 | -20 |
 
 ---
@@ -170,25 +170,25 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **EQTL3** Equatorial Energia ON | 35,30 | **-0,8** | -5,7 | +2,0 | -8,5 | -7,5 | -7,5 | -7,7 | +67 |
-| **SAPR4** Sanepar PN | 6,53 | **-0,3** | -4,9 | +0,8 | -5,2 | -9,3 | -8,0 | -15 | +125 |
+| **EQTL3** Equatorial Energia ON | 35,41 | **-0,4** | -5,4 | +2,3 | -8,2 | -7,2 | -7,3 | -7,5 | +68 |
+| **SAPR4** Sanepar PN | 6,50 | **-0,8** | -5,4 | +0,3 | -5,7 | -9,7 | -8,4 | -16 | +124 |
 | **KLBN4** Klabin PN · mínima de 52 semanas | 2,98 | **-2,6** | -6,9 | -16 | -23 | -12 | -16 | -21 | -8,5 |
 | **ALUP4** Alupar PN | 10,74 | **+0,2** | -4,5 | +1,2 | -0,4 | +7,8 | +9,5 | +8,5 | +82 |
-| **ITUB4** Itau Unibanco PN | 38,83 | **-0,8** | -6,1 | -6,9 | -6,5 | -0,2 | +4,5 | +1,2 | +170 |
-| **BBDC4** Bradesco PN | 14,06 | **+0,4** | -5,8 | -4,1 | -19 | -15 | -15 | -18 | +12 |
-| **PETR4** Petrobras PN · data-com 22/12 | 41,28 | **+1,7** | +1,6 | -6,0 | -12 | +5,2 | +46 | +47 | +331 |
-| **VALE3** Vale ON | 58,19 | **-0,7** | +1,6 | -12 | -26 | -23 | -9,8 | -17 | +16 |
-| **MELI34** Mercado Livre BDR | 68,88 | **-1,5** | -3,0 | -2,3 | -14 | +0,6 | -27 | -25 | +28 |
-| **UGPA3** Ultrapar ON | 31,75 | **+3,2** | +2,3 | +8,4 | -15 | +35 | +64 | +62 | +165 |
-| **AXIA3** Axia Energia ON | 46,71 | **-1,3** | -5,5 | -4,8 | -15 | -7,6 | -28 | -7,7 | +54 |
-| **ITSA4** Itausa PN | 12,87 | **-0,6** | -5,6 | -3,8 | -7,3 | +3,7 | +17 | +13 | +156 |
-| **BBAS3** Banco do Brasil ON | 15,71 | **-2,8** | -3,7 | -7,7 | -29 | -17 | -25 | -27 | +38 |
-| **SBSP3** Sabesp ON | 28,10 | **+0,2** | -4,0 | +4,3 | +8,2 | +5,0 | +12 | +9,1 | +337 |
+| **ITUB4** Itau Unibanco PN | 38,87 | **-0,7** | -6,0 | -6,8 | -6,4 | -0,1 | +4,6 | +1,3 | +170 |
+| **BBDC4** Bradesco PN | 14,13 | **+0,9** | -5,3 | -3,6 | -19 | -15 | -15 | -17 | +13 |
+| **PETR4** Petrobras PN · data-com 22/12 | 41,18 | **+1,5** | +1,4 | -6,2 | -12 | +5,0 | +46 | +46 | +330 |
+| **VALE3** Vale ON | 58,23 | **-0,6** | +1,7 | -12 | -26 | -23 | -9,7 | -17 | +16 |
+| **MELI34** Mercado Livre BDR | 69,15 | **-1,2** | -2,6 | -1,9 | -13 | +1,0 | -26 | -25 | +28 |
+| **UGPA3** Ultrapar ON | 31,77 | **+3,2** | +2,4 | +8,5 | -15 | +35 | +64 | +62 | +165 |
+| **AXIA3** Axia Energia ON | 46,85 | **-1,0** | -5,3 | -4,5 | -15 | -7,3 | -28 | -7,4 | +54 |
+| **ITSA4** Itausa PN | 12,90 | **-0,4** | -5,4 | -3,6 | -7,1 | +3,9 | +17 | +13 | +157 |
+| **BBAS3** Banco do Brasil ON | 15,84 | **-2,0** | -2,9 | -6,9 | -29 | -16 | -25 | -26 | +39 |
+| **SBSP3** Sabesp ON | 28,16 | **+0,4** | -3,8 | +4,5 | +8,4 | +5,2 | +12 | +9,3 | +338 |
 | **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice | 100,67 | **+0,1** | -4,8 | +0,9 | -8,6 | -5,9 | -10 | -10 | -14 |
-| **RARA11** Investo Terras Raras e Metais Estrategicos | 11,56 | **+1,2** | -4,8 | -12 | -34 | - | - | - | - |
+| **RARA11** Investo Terras Raras e Metais Estrategicos _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
 | **DIRR3** Direcional Engenharia ON | 8,68 | **+1,4** | -9,6 | -3,8 | -21 | -32 | -44 | -39 | +195 |
-| **MRVE3** MRV ON | 5,31 | **+4,1** | -2,9 | +17 | -5,9 | +2,3 | -36 | -32 | -55 |
-| **CURY3** Cury Construtora e Incorporadora ON | 24,60 | **+1,5** | -10 | -8,9 | -22 | -15 | -21 | -18 | +442 |
+| **MRVE3** MRV ON | 5,34 | **+4,7** | -2,4 | +17 | -5,3 | +2,9 | -36 | -31 | -55 |
+| **CURY3** Cury Construtora e Incorporadora ON | 24,65 | **+1,7** | -10 | -8,8 | -22 | -15 | -21 | -18 | +443 |
 
 ---
 
@@ -197,13 +197,13 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **USDBRL** Dolar/Real | 5,6836 | **-0,7** | +1,7 | +3,2 | +11 | +9,5 | +4,7 | +3,8 | +1,3 |
-| **DXY** Indice Dolar DXY | 104,61 | **-0,1** | -0,2 | +2,9 | +5,9 | +4,7 | +5,4 | +6,4 | +8,9 |
-| **BRENT** Petroleo Brent | 89,78 | **-1,1** | -5,8 | -3,0 | -11 | -3,6 | +45 | +48 | +19 |
-| **BTC** Bitcoin _(parcial)_ | 50.182 | **+6,1** | -15 | -33 | -36 | -18 | -46 | -43 | +0,2 |
-| **ETH** Ethereum _(parcial)_ | 1.509 | **+5,6** | -8,3 | -29 | -39 | -6,9 | -55 | -49 | -64 |
-| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 08/12)_ | 90,91 | **-0,2** | -0,4 | -1,9 | -9,1 | -10 | -15 | -15 | -13 |
+| **DXY** Indice Dolar DXY | 104,65 | **-0,1** | -0,2 | +3,0 | +6,0 | +4,7 | +5,5 | +6,5 | +9,0 |
+| **BRENT** Petroleo Brent | 89,70 | **-1,2** | -5,9 | -3,1 | -11 | -3,7 | +45 | +47 | +19 |
+| **BTC** Bitcoin | 50.420 | **+6,6** | -14 | -33 | -36 | -18 | -46 | -42 | +0,6 |
+| **ETH** Ethereum | 1.510 | **+5,7** | -8,2 | -29 | -39 | -6,8 | -55 | -49 | -63 |
+| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 09/12)_ | 91,46 | **+0,6** | -0,5 | -1,3 | -8,0 | -10 | -14 | -15 | -13 |
 
-**Brent em reais:** R$ 510,27 por barril (09/12) · dia -1,8% · 1 mês +0,1% · no ano +53% (Brent do 1º vencimento × dólar).
+**Brent em reais:** R$ 509,82 por barril (09/12) · dia -1,8% · 1 mês 0,0% · no ano +53% (Brent do 1º vencimento × dólar).
 
 ---
 
@@ -211,11 +211,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 592 | -0,9 | -6,5 | -4,1 | 09/12 |
-| **Minerio de ferro Dalian** | 86 | +0,8 | -1,0 | -5,4 | 09/12 |
+| **Celulose fibra longa** | 608 | -0,9 | -6,5 | -4,1 | 10/12 |
+| **Minerio de ferro Dalian** | 85 | +0,8 | -1,0 | -5,4 | 10/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.468 a USD/CNY 6,67 = US$ 670/t com IVA
-- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 648 a USD/CNY 6,67 = US$ 97/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.580 a USD/CNY 6,66 = US$ 688/t com IVA
+- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 642 a USD/CNY 6,66 = US$ 96/t com IVA
 
 ---
 
@@ -252,12 +252,30 @@ Inflação implícita 2029 6,05% · 2032 6,32% · 2031/32 (descasado) 6,48% · F
 
 2s10s +14 bps (-4 no dia)
 
-**Regime** VIX 21,3 (-2,3%) · score de risco 1 de 6 · **regime de vol LIGADO**
+**Regime** VIX 20,7 (-5,0%) · score de risco 1 de 6 · **regime de vol LIGADO**
 
 ---
 
-### Notícias e fatos · 19
+### Notícias e fatos · 28
 
+- **VALE3** RBC Capital eleva recomendação da Vale com base no real e no minério de ferro (Investing.com · 10/12) [abrir a fonte](https://br.investing.com/news/analyst-ratings/rbc-capital-eleva-recomendacao-da-vale-com-base-no-real-e-no-minerio-de-ferro-93CH-2150414)
+  *Por que importa:* mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+- **DI** Super Quarta: Copom mantém Selic em 13,75% e EUA anunciam alta de juros (g1 · 10/12) [abrir a fonte](https://g1.globo.com/google/amp/jornal-da-globo/video/super-quarta-copom-mantem-selic-em-1375-e-eua-anunciam-alta-de-juros-15322651.ghtml)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
+- **NVDA** US stocks end flat, yields fall after Fed hikes; Nvidia up after hours (Reuters · 09/12) [abrir a fonte](https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
+- **UST** VIEW Fed unanimously raises rates; Treasury yields pull back (Reuters · 09/12) [abrir a fonte](https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
+- **BTC** Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027 (TradingView (Reuters) · 09/12) [abrir a fonte](https://www.tradingview.com/news/newsbtc:0ff04af93094b:0-bitcoin-price-faces-the-risk-of-two-more-fed-rate-hikes-in-2027/)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
+- **NVDA** 8-K: 5.02 entrada ou saida de diretor ou conselheiro (SEC · 09/12) [abrir a fonte](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
+  *Por que importa:* troca de diretor ou conselheiro reabre a discussao de estrategia
+- **AVGO** Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook (Investing.com · 09/12) [abrir a fonte](https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811)
+  *Por que importa:* resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+- **DI** Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% \| Finanças (Valor Economico · 09/12) [abrir a fonte](https://valor.globo.com/financas/noticia/2026/12/09/copom-eleva-projeo-para-o-ipca-no-horizonte-relevante-de-35-pontos-percentuais-para-36.ghtml)
+  *Por que importa:* mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+- **DI** Copom eleva de 4,7% para 5,1% projeção de inflação para 2027 (Poder360 · 09/12) [abrir a fonte](https://www.poder360.com.br/poder-economia/copom-eleva-de-47-para-51-projecao-de-inflacao-para-2027/)
+  *Por que importa:* mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
 - **KLBN4** Fato Relevante: A KLABIN S.A. ("Klabin" ou "Companhia"), em atendimento às disposições da Resolução CVM n.º 80/22, da Resolução CVM n.º 44/21, da Lei n.º 6.404/76 e… (CVM · 09/12) [abrir a fonte](https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1598759)
   *Por que importa:* fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
 - **DI** Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic (InfoMoney · 09/12) [abrir a fonte](https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/)
@@ -319,11 +337,11 @@ Inflação implícita 2029 6,05% · 2032 6,32% · 2031/32 (descasado) 6,48% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 18h05 · DI ajuste D0 · Tesouro base 09/12 · UST CMT D0 · PTAX 09/12
-**Lacunas:** nenhuma perna falhou.
+**Relógios:** Yahoo 06h24 · DI ajuste D0 · Tesouro base 09/12 · UST CMT D0 · PTAX 09/12
+**Lacunas:** RARA11: barra de 09/12 não bate com a cotação do Yahoo às 18:15 (11,5600 contra 11,6300, +0.61%); variação do dia a confirmar.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
-Minério: proxy Dalian 648 CNY/t (2026-12-09).
-Celulose: proxy SHFE SP (fibra longa) 4.468 CNY/t; BHKP sem série diária.
+Minério: proxy Dalian 642 CNY/t (2026-12-10).
+Celulose: proxy SHFE SP (fibra longa) 4.580 CNY/t; BHKP sem série diária.
 **Fontes:** Yahoo Finance · B3 Boletim Diário · site do Tesouro Direto · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*
