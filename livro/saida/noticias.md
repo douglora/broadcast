@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 06h24
+NOTÍCIAS E FATOS · 10/12 08h27
 
-Pernas: noticias ok 21 novas (18 consultas; descartadas: 471 veículo fora da lista, 35 sem ativo, 13 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 477 veículo fora da lista, 32 sem ativo, 7 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 1 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -39,7 +39,7 @@ Fonte: CVM 09/12
 id: E03-BBAS3-1598556-2026-12-09 · status: linha
 
 
-## SEC (8-K, 6-K, 10-Q, 10-K) (2)
+## SEC (8-K, 6-K, 10-Q, 10-K) (3)
 
 [ATENÇÃO] E04 · NVDA · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
 SEC EDGAR · aceito 09/12 18h39 · 8-K
@@ -57,6 +57,22 @@ Como falar: 'a NVDA protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou c
 Fonte: SEC EDGAR 2026-12-09
 id: E04-NVDA-26000100-2026-12-09 · status: expirado · íntegra disponível
 
+[INFO] E04 · TSM · 6-K: 6-K
+SEC EDGAR · aceito 10/12 08h25 · 6-K
+Do documento:
+  – Taiwan Semiconductor Manufacturing Company Limited   Date: December 10, 2026 By /s/ Wendell Huang   Wendell Huang   Senior Vice President and Chief Financial Officer   TSMC November 2026 Revenue Report   HSINCHU, Taiwan…
+  – Revenue for January through November 2026 totaled NT$5,047.52 billion, an increase of 45.3 percent compared to the same period in 2025.
+  – Note: “Outstanding” herein means the outstanding balance at the end of Current Month; and “Cumulative” herein represents the accumulated amounts from the beginning of this year till the end of Current Month.
+  – Revenue (in NT$ thousands)   Period Items 2026 2025   Nov.
+  – Net Revenue   561,906,541 343,613,802   Jan.~Nov.
+  – Net Revenue   5,047,523,834 3,474,050,704   2.
+Link: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm
+Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
+Ativos: TSM
+Como falar: 'a TSM protocolou 6-K na SEC (6-K)'
+Fonte: SEC EDGAR 2026-12-10
+id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
+
 [INFO] E04 · NVDA · 10-Q: 10-Q
 SEC EDGAR · aceito 09/12 18h41 · 10-Q
 Link: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
@@ -67,7 +83,54 @@ Fonte: SEC EDGAR 2026-12-09
 id: E04-NVDA-26000101-2026-12-09 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (34)
+## NOTÍCIAS COM MATERIALIDADE (37)
+
+[ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa
+InfoMoney · 10/12 07h43 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade A Klabin (KLBN11) reduziu sua projeção de investimentos (capex) para 2026 de R$ 3,3 bilhões para R$ 3,1 bilhões.
+  – A projeção original para 2026 era de R$ 3,2 mil a R$ 3,3 mil por tonelada, incluindo paradas programadas de manutenção.
+  – Agora, a estimativa é de R$ 3,3 mil por tonelada, sem considerar fatores externos não previstos inicialmente, como o fenômeno El Niño e os conflitos geopolíticos.
+  – Com esses efeitos, a projeção sobe para R$ 3,5 mil por tonelada.
+  – A empresa ressaltou que as estimativas não consideram os impactos da ocorrência na unidade de Otacílio Costa, em Santa Catarina, objeto de fato relevante divulgado em 18 de novembro de 2026.
+Link: https://www.infomoney.com.br/mercados/klabin-klbn11-reduz-capex-em-2026-e-eleva-projecao-de-custo-caixa/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: KLBN4
+Como falar: 'saiu no InfoMoney: Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 10/12 07h43
+id: E05-KLBN4-c972f9761e-2026-12-10 · status: pendente
+
+[ATENÇÃO] E05 · KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?
+Yahoo Finance · 10/12 07h05 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Its forward-looking dividend yield of 2.2% is respectable even if not thrilling, and the company has now raised its annual dividend payout for 64 consecutive years.
+  – But is Coca-Cola the safest dividend stock to buy for 2027?
+  – CEO Invests $2.6 Billion In One Stock.
+  – If your definition of "safe" means a stock is positioned to hold its present value, however, there's something to consider here.
+  – That's the fact that -- up 38% year to date and now valued at 29 times this year's expected earnings of $3.35 per share -- this ticker's ripe for some profit-taking.
+  – While most still understandably rate Coca-Cola a buy because of the company's strong fiscal performance, their consensus price target of $100.67 is less than 5% above the stock's current price.
+Link: https://finance.yahoo.com/markets/stocks/articles/coca-cola-now-yields-just-100501391.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 07h05
+id: E05-KO-47ae468fee-2026-12-10 · status: pendente
+
+[ATENÇÃO] E05 · BTC · Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes
+Yahoo Finance · 10/12 03h39 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The dip followed a 5.5% jump in the previous session that had briefly pushed Bitcoin above $50,000, with concerns over the threat posed by advances in artificial intelligence and quantum computing appearing to ease.
+  – The Fed unanimously raised its benchmark interest rate by a quarter percentage point Wednesday, and officials penciled in additional increases of 50 basis points next year, according to the median forecast from 18 polic…
+  – "The quarter-point hike was already priced in.
+  – What's new is the signal that rates may need to rise further in 2027, and markets will have to price that," said Lewis Huang, chief market analyst at crypto exchange Bitget.
+  – Spot Bitcoin ETFs attracted $809 million in net inflows from Monday to Wednesday, their first consecutive days of inflows since a record $6.3 billion hack of crypto exchange Binance in late October.
+  – The funds had suffered a record $6.2 billion in withdrawals during November, their worst month since launching in January 2024.
+Link: https://uk.finance.yahoo.com/news/bitcoin-rebound-50-000-falters-063947905.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 03h39
+id: E05-BTC-7e46e3a71a-2026-12-10 · status: pendente
 
 [ATENÇÃO] E05 · VALE3 · RBC Capital eleva recomendação da Vale com base no real e no minério de ferro
 Investing.com · 10/12 05h56 · fonte única · licença: manchete
@@ -132,7 +195,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: UST
 Como falar: 'saiu no Reuters: VIEW Fed unanimously raises rates; Treasury yields pull back; confirmar o número no texto antes de repassar'
 Fonte: Reuters 09/12 19h21
-id: E05-UST-04d118b490-2026-12-09 · status: pendente
+id: E05-UST-04d118b490-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
 TradingView (Reuters) · 09/12 09h53 · fonte única · licença: manchete
@@ -141,7 +204,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 09/12 09h53
-id: E05-BTC-3d3ad269e6-2026-12-09 · status: pendente
+id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook
 Investing.com · 09/12 20h33 · fonte única · licença: manchete
@@ -444,8 +507,22 @@ Fonte: Barron's 08/12 17h35
 id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (191)
+## OUTRAS NOTÍCIAS (só manchete) (205)
 
+· TSM TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html
+· BTC BTC news: Prices drop to $48K ahead of U.S. inflation report (CoinDesk) https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report
+· NVDA Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance and AI Financing Risks (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html
+· BTC Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats (The Block) https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197
+· USDBRL Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10) (Money Times) https://www.moneytimes.com.br/apos-super-quarta-inflacao-americana-e-pacote-fiscal-dominam-as-atencoes-ibovespa-em-dolar-cai-nesta-quinta-feira-10/
+· BBDC4 Relator mantém mudança em créditos tributários de bancos que beneficia Bradesco e BB (InfoMoney) https://www.infomoney.com.br/politica/relator-mantem-mudanca-em-creditos-tributarios-de-bancos-que-beneficia-bradesco-e-bb/
+· DI Tempo real: Ibovespa reage à decisão do Copom (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-interrompe-sequencia-de-quedas-e-fecha-no-azul-a-espera-de-copom-lils-davs/
+· BBAS3 Gestão Tarcísio escolhe consórcio do Banco do Brasil para tomar empréstimo de R$ 3,4 bi e construir o novo Centro Administrativo (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/gestao-tarcisio-escolhe-consorcio-do-banco-do-brasil-para-tomar-emprestimo-de-r-34-bi-e-construir-o-novo-centro-administrativo-em-sp.ghtml
+· NVDA Nasdaq Futures Drop 1.1% as Nvidia Discloses Export-Control Risks and Markets Await US Inflation Figures: Dow Jones, S&P, Wall Street (Yahoo Finance) https://uk.finance.yahoo.com/news/nasdaq-futures-drop-1-1-095722154.html
+· AVGO Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client (MarketWatch) https://news.google.com/rss/articles/CBMirAFBVV95cUxOUS1XVU5Pc2RvU3VHMlFtdXB6VzRtbUxORzZPbm1yYXU2d2JTczNiQjhCRHFCMjBxYXVvUGRsZDV5ZFhrVklibm1NQTd1MlhkR3lZWFpuNmtYc2t5UnU0dzJiUlNocE1CbFpvTGpxNTJYNUtfZW9BNVN5Y2pTQm1IajB4U2J4UWhTS0RodDVJRXltOW9FczA2a19KUzhqN0lEZWlrd0xjN3d4SjFD?oc=5
+· UST Treasury yields are little changed after Fed hike as traders await inflation data (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5
+· UST Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift (The Wall Street Journal) https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0w2Zmg5RlE0Q2lzZlZVaFJ0XzNmVFFZWnM2aFA3dE5nU1pSanpLS1hURGExMGNtbEVRT1oweGlzN3NZVWN3bUlYMFBvZFVpSzZncDRnWW5JZk1SU2RSc3laVTZ6QTZTVHREMnJ5Rl9zU3NiYjhNdXRnaE9aQ0tQYzVMOTVlLVBCZ3U1a19TS1V1Y3pJa2tvelJOVERVMGhpdC1FVkgwZkpLM0FNQlhTWXE4c1VZUVVtYmp3UFYwVmQ?oc=5
+· UST Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWFhdGRsTzZydHhLU2k5WmRaSHFEOXRfSVF2dVRObW9NMHhycG1rQ3lQSDVKUUZhSVlXdWpVRG55SEhrVHVPZlZUeFdMY1lkYnpDdW5RWTNMQnA5Q3NUTzJWa2pzZ1hNRjl2SWRqRkk0aU5uel9NRzhBWGNUaEdfQ3JPa0FPdDYtNmVWZEJadjZZRWpOY0FOUDF3ZTk1a1JCZXpjY3RXMDlNc3B3bWotZGpMYw?oc=5
+· TSLA Key facts: Tesla Ends SpaceX Talks; Seeks EU FSD Nod; Plans $20B Capex (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixwFBVV95cUxOSF9zNl9tdG1ITVBETmpTeVppM2Y2cV9xTi1wT0QyZW0tVFgzZGlSVEFKOEZncXctRnJ4MWdyZ3JDcVhBX0tFNDdLZVc4a1hZRDh2MjhGOWdsNldVWDN6aFl5T1Y2NW9nSnRrT2JEV3NVVExFUnBsYkhsZlljTXhoaG9rNjRyUWE3Y2twaUdzSDZEWmIzRFFSZ05DamRtenZvbEdtQ0dleWdra2xCQUh2VzN2TkQ4UGdlVjEyNmkwWkRlbmZIMGc0?oc=5
 · DI Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo (InfoMoney) https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/
 · BTC Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:5d93ef99c094b:0-bitcoin-faces-fresh-selling-pressure-after-37-500-btc-hit-exchanges/
 · USDBRL Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões? (InfoMoney) https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/
@@ -492,18 +569,4 @@ id: E05-NVDA-de89f0d4d8-2026-12-08 · status: expirado
 · USDBRL Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom (Agencia Brasil) https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDlzV0IwcXE0UnQ1MlZFeUNTazRpaXdvc3RscFFxZm9sR1FJUVBDdWZPa3Rrb3U4Uy1oaU5zSm9fRDJINjFfek1OeHByTnljaGhjVGlUU1RScEFjUF9rVXV3a0xiRkR5cS1jcUlYd2trWl80M2dBNmdid3QzWi1oSmdNUEpMSEFpODFIVURfQXkxZnVLYWRtT3N2MFRlc3NzYlpiWTRtU1hVY1hzSFJjWA?oc=5
 · AVGO Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn. (Barron's) https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5
 · BBAS3 ‘Não estamos satisfeitos com os resultados’: Banco do Brasil traça plano de recuperação para 2027 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/nao-estamos-satisfeitos-com-os-resultados-banco-do-brasil-traca-plano-de-recuperacao-para-2027/
-· USDBRL Dólar hoje cai 0,66% a R$ 5,6867 após alta dos juros do Fed e antes do Copom (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-hoje-fechamento-9-dezembro-2026-fed-copom
-· MU Micron’s stock is bouncing back from a bruising selloff (MarketWatch) https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089
-· NVDA Options Action: Fed, Nvidia 10-Q, Broadcom earnings (CNBC) https://www.cnbc.com/video/2026/12/09/options-action-fed-nvidia-10-q-broadcom-earnings.html
-· NVDA Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html
-· NVDA Watch Nvidia SEC Deadline, Broadcom Earnings Test (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-open-interest-12-9-2026-video
-· USDBRL Dólar fecha em queda após decisão do Fed; Bolsa tenta interromper perdas (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/09/dolarbolsaibovespafechamento9dezembro2026.ghtm
-· KO Board of Directors of The Coca-Cola Company Elects New Officer (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/board-directors-coca-cola-company-201500400.html
-· USDBRL Dólar à vista fecha em baixa de 0,70%, a R$5,6843 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-070-a-r56843-na-venda-2149949
-· GOOGL Prediction: This Will Be Alphabet's Stock Price by the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-alphabets-stock-price-end-195602704.html
-· KO Here's How Much Income $10,000 in Coca-Cola Stock Pays Each Year (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxObFdQSWFFVnlCR05kYXZxcEI2NjJNYmhqVUpGWnZWUXBRWW43U1dIdHU1em1OblJpdGw0dWpyX3lCSHdwWWw1S0RHcUJ0WHFFNXFyOHdxWXRaY3Noenp1Y1lEWVV6cERoYjlZTmZndGFYeVVRSThJalRLNlZ4SWExaDc1a0ktNmFuLTFxVzlMZ1RKWms?oc=5
-· GOOGL Microsoft, Alphabet or Amazon: The One Cloud Stock I’d Own Through 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxPMVVtYU1MS091U2pWLTZBdDVUa3lmMlV5WDFGZXY2WXQ5dExvWDNCaU4wS2dicXJPcllFUUlWZ3p4QXM0cHdSY0dXUnhzX1R4a00wRjN0eTExN2pLdTJFM01zTDhOZ1JTUXVadVZPcjRUOGNPZWtBRnFLZ05aWGZNNi1kbjB2WU9EX25seER6RU1xN3NYWDluUTg0bzVndERkR1E?oc=5
-· BTC Michael Burry’s Tax-Loss Warning Puts BlackRock’s $3.4 Billion Bitcoin ETF Outflows in Focus (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5AFBVV95cUxNalRPWUw2OWd1c1dVSjNzRnZIZ3BmOFozRjBhdVFianhyX1VSQVlERXlpRHBERFFSWl9tUTZXbnRLbzk5NU9mdUtwTTYwVVZZbTVTeXB3M1gtQXhmU0dnYUdtSjFaa20xaGRtOXl1Y04xR3NjdzFybkFPNlJBVjllYUJ2MmZ4NTRhaXZtTW42SWx4dmJhWXlXd3pvcEZ5NzMzcElqZHNLTjdtdjZYV1IzTnBMejV2dTBSb09XakRpc3lhenJQLW02NklXTkRsR0Z3a29pb2RCaDE4cFZGbTV6MTVEbjY?oc=5
-· BTC Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1NvcFR4TE5GMC16VXVHWnE0ZVVnUjZpTFQxamg4NzdMelpjbmxjWUVMeE1qRWFlSXdOZC04eW5NRFkyTTdsYldZUl9tLTBUT2dFYXB3cldlazFFZHBDdDZ4M252RDdhSjBfbERaMzNBcHpEWDVfNEVTTndSdXI5ZDVIc2Vxc3gzZ0E3UktUdHkxNWVja2REaWlKT215dnl2eUJSdTBNN01Kb09xNEdYUnlLeWtKWFRHM25wNmc4TzQ4dw?oc=5
-· USDBRL Dólar cai a R$ 5,68 na última 'Super Quarta' do ano com novas altas nos juros nos EUA no radar (Money Times) https://www.moneytimes.com.br/dolar-9-12-26-lils/
-· (+131 manchetes; lista completa em eventos/noticias.json)
+· (+145 manchetes; lista completa em eventos/noticias.json)
