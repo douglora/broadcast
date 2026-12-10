@@ -1,8 +1,21 @@
-NOTÍCIAS E FATOS · 10/12 17h05
+NOTÍCIAS E FATOS · 10/12 18h05
 
-Pernas: noticias ok 11 novas (18 consultas; descartadas: 436 veículo fora da lista, 33 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 472 veículo fora da lista, 34 sem ativo, 6 teto) · cvm ok 1 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[ATENÇÃO] E03 · PETR4 · Fato Relevante: A distribuição da remuneração aos acionistas, aprovada naquela data pelo Conselho de Administração, no valor de R$ 15,30 bilhões, equivalente a R$ 1,…
+CVM · entregue 10/12/2026 18:00
+Do documento:
+  – (ii) a segunda parcela, no valor de R$ 0,59366387 por ação ordinária e preferencial em circulação,  será paga em 22 de março de 2027, sendo R$ 0,23172427 sob a forma de JCP e R$ 0,36193960  sob a forma de dividendos.
+  – As demais informações permanecem inalteradas, conforme Fato Relevante de 10 de novembro de 2026.
+  – Por fim, cabe mencionar que os valores a serem pagos serão descontados da remuneração aos acionistas  a ser aprovada na Assembleia Geral Ordinária de 2027 relativa ao exercício de 2026.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1599431
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: PETR4
+Como falar: 'a Petrobras publicou fato relevante sobre A distribuição da remuneração aos acionistas, aprovada naquela data p…'
+Fonte: CVM 10/12
+id: E03-PETR4-1599431-2026-12-10 · status: pendente · íntegra disponível
 
 [INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 09/12/2026 18:17 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -33,7 +46,23 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (26)
+## NOTÍCIAS COM MATERIALIDADE (27)
+
+[ATENÇÃO] E05 · JPM · JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold
+Yahoo Finance · 10/12 17h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – JPMorgan's 2027 outlook backs artificial intelligence (AI) stocks and gold, targeting 8,200 for the S&P 500 and $4,500 for gold.
+  – Seven weeks earlier, JPMorgan's asset management arm projected Bitcoin would return 10% a year over 10 to 15 years, ahead of gold.
+  – Bitcoin now trades near $47,539, down over 6% in 24 hours.
+  – How JPMorgan Ties Its 2027 Outlook to AI and Gold JPMorgan Global Research published the outlook this week, linking the S&P 500 target to above-trend earnings growth from the AI buildout.
+  – "Within the AI theme, bottlenecks migrated from the physical world to financing and regulation in 2026, which should extend the AI buildout rather than curtail spending." The bank also expects Federal Reserve (Fed) hike…
+  – On gold, JPMorgan sees $4,500 by the fourth quarter of 2027, about 20% above the XAU/USD price of $3,738 as of this writing.
+Link: https://finance.yahoo.com/markets/crypto/articles/jpmorgan-leaves-bitcoin-2027-outlook-200000176.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: JPM · BTC
+Como falar: 'saiu no Yahoo Finance: JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 17h00
+id: E05-JPM-27737a5a51-2026-12-10 · status: pendente
 
 [ATENÇÃO] E05 · KO · Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?
 Yahoo Finance · 10/12 08h50 · fonte única · licença: resumo
@@ -362,8 +391,21 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (159)
+## OUTRAS NOTÍCIAS (só manchete) (172)
 
+· BTC Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero (The Block) https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288
+· USDBRL Dólar sobe 1,69% e fecha aos R$ 5,782 com PEC fiscal e pós-Copom (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-169-e-fecha-aos-r-5782-com-pec-fiscal-e-pos-copom/
+· AVGO Broadcom earnings analysis: questions answered and next catalysts (Investing.com) https://www.investing.com/news/stock-market-news/broadcom-earnings-analysis-questions-answered-and-next-catalysts-93CH-5080248
+· BAC Bank of America Makes Surprising U-Turn on SoFi Stock (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:b18fc3163094b:0-bank-of-america-makes-surprising-u-turn-on-sofi-stock/
+· USDBRL Dólar sobe 1,67% e Bolsa cai com dúvidas sobre ajuste fiscal e juros (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/10/dolar-bolsa-ibovespa-fechamento-10-dezembro-2026.ghtm
+· USDBRL Dólar sobe mais de 1% e encosta em R$ 5,80 com perspectiva de Fed mais agressivo (Money Times) https://www.moneytimes.com.br/dolar-10-12-26-lils/
+· BTC Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/coinbase-aims-stored-bitcoin-quantum-194603756.html
+· TSLA Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a4a7913a1094b:0-tesla-stocks-climb-3-15-as-stonex-reiterates-buy-after-spacex-merger-collapse/
+· NVDA Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:d59def1f5094b:0-applied-materials-stocks-fall-4-35-as-nvidia-filing-revives-export-control-fears/
+· PLTR Palantir Doubles Down on Its Fastest-Growing Business (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ba05e4810094b:0-palantir-doubles-down-on-its-fastest-growing-business/
+· BTC Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next. (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-did-something-hasnt-161824260.html
+· DI Taxa Selic: Copom, Fed e a difícil conta dos juros no Brasil (Suno Noticias) https://www.suno.com.br/noticias/colunas/danielle-lopes/selic-nao-cai-copom-fed-pacote-fiscal-dl/amp/
+· NVDA Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5
 · AXIA3 MME cobra medidas da Aneel após queda de torre da Axia deixar seis mortos (CNN Brasil) https://www.cnnbrasil.com.br/infra/mme-cobra-medidas-da-aneel-apos-queda-de-torre-da-axia-deixar-seis-mortos/
 · BRENT Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs (InfoMoney) https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/
 · EQTL3 Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como (g1) https://g1.globo.com/go/goias/noticia/2026/12/10/clientes-que-nao-receberam-eletrodomestico-de-programa-da-equatorial-podem-pedir-reembolso-ou-novo-prazo-veja-como.ghtml
@@ -411,17 +453,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · BABA Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in “the Second Half of 2028” (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2l0d19YWEljek1xX2JfcVFGQ2txZzQxN2lCRUZLOVpiTllGSXdlU2NqY3UxWG1RNEpyMExpanB2ZUhaM09IXzhYN3ZraVgxenNUdlVLMHpXNFRoZ0V1WWdhOHpNTHI4R0xkVVNTSXZWVFhsbVA1cmFFOUl5ampZV0tuSkVJSHF6YlRzZURObUM?oc=5
 · USDBRL Dólar vai a R$ 5,75 e Bolsa recua mais de 1% após avanço de PEC no Senado (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWE1ZFZvMGl4Tkt2dGdQZlZHWl9UM2JaczNJTDNFWHJobmtUay1vaWh5R0tzVEtfTTVucy16YUZsZzBhVHppWUVMNFk5WDJGNENwckdaT1FxblRCdFJGcE51MVpSSW42VDZRUndUYnpyTkhCLXE5ckxZN2Nha1J0SHFfTW9XUF9iQ21nb0s5eE9lMmtCUHdTX1JCbWZlaFlZc25ucEhXeGUyemJsalFSWHdHMA?oc=5
 · SBSP3 São José: Sabesp envia equipe para verificar água com cor alterada no Morumbi (g1) https://news.google.com/rss/articles/CBMijAJBVV95cUxQbDFFNUFQNzFRYjVXa1JWcHI5RkFsX1JwX1VWeDZMaGM5WTFOR19TZjdHZmJ5MmpQZjJUYWdTaXI2RERGRFJqc3dfblRRV3J5Yl9aZTk3S0FXQXdkOVNlSk9kR2ZLXzAybGZZbzZIQTNpak5TSGpXcERYNFdRTlJuck1MTE5vU0k1c2xSanJ1Z3RXVnNJOVFCUERhNjlSeWRnQ2hWZlp2cEsyZDVrMG9Ba0RORXdDQWR6YlVHZmZCZmIyeUZoTzI0TDBsSTQxdnZkX1l0dnp4WFJ1dTdrdVhPN3RtenZQdzZVQjl0aUFVb3dEcWtmcnRMNkhORGRRUWI3N1BzR1RaYW51RFhI0gGMAkFVX3lxTFBsMUU1QVA3MVFiNVdrUlZwcjlGQWxfUnBfVVZ4NkxoYzlZMU5HX1NmN0dmYnkyalBmMlRhZ1NpcjZEREZEUmpzd19uVFFXcnliX1plOTdLQVdBd2Q5U2VKT2RHZktfMDJsZllvNkhBM2lqTlNIaldwRFg0V1FOUm5yTUxMTm9TSTVzbFJqcnVndFdWc0k5UUJQRGE2OVJ5ZGdDaFZmWnZwSzJkNWswb0FrRE5Fd0NBZHpiVUdmZkJmYjJ5RmhPMjRMMGxJNDF2dmRfWXR2enhYUnV1N2t1WE83dG16dlB3NlVCOXRpQVVvd0Rxa2ZydEw2SE5EZFFRYjc3UHNHVFphbnVEWEg?oc=5
-· USDBRL Ibovespa cai 1% após decisão de juros e pacote fiscal na Câmara; dólar sobe (CNN Brasil) https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0pMU1J4OHhrbmxoVnJOdFBTVS0yYVdmUnQzN2dOUUJRX0s2WEZQQUI2NWhpV1RScE4zTmZSbENfcnhVeTlzNVhfSWpiWjBsSHd6RkdScXF2WFR5cFpMa3haWDNXX0FwOGc4UHNSdVBsZlA2akd1cG5GSVlMWHZ6Y1dSUlVkZ0hKcUpwUjByVmxmV2VaeEVmQkpZdmRyaHg2WkM4bm9EYkUxR3hPeUE?oc=5
-· BTC Dormant bitcoin address moves $28 million after 15 years (CoinDesk) https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0tIbE1lU0F2SWVMTjU3Tk9fSGdhTEN3cDRvVlA3V3JPTmEtZ05sNXpHcXlLbTh1TlpuLTFxU1Q0c1F6TEpVN0I5VVpEWlBWS3NRVGU1M20tZjk0SVRreTlaNTd6UVNDQ0pfcHpTeVA5TWs3bWF1LW9aaWtMRk1BX0dOa2ZOT1JIa0pmbV9iMXZETzBZdmgtMHFiWkNyR0ZKM29QNg?oc=5
-· INTC Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is “Still on the Supply Side” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-sinks-5-ai-financing-153153839.html
-· BTC Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/coinbase-bitcoin-holdings-quantum-resistant-152900549.html
-· TSM TSMC's November sales slip from October, but Wedbush sees fourth-quarter growth on track (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmcs-november-sales-slip-october-152000705.html
-· BTC Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-sales-policy-change-bull-151435057.html
-· GOOGL Hugging Face Says Training Next Olmo With Google Cloud TPUs (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L1JH:0-hugging-face-says-training-next-olmo-with-google-cloud-tpus/
-· COHR Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued (Yahoo Finance) https://ca.finance.yahoo.com/news/coherent-cohr-record-datacenter-revenue-151135105.html
-· UST 10-year yield to 6%? Stubborn inflation keeps rate risk elevated (CNBC) https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html
-· AXIA3 AXIA3: Axia Energia conclui conversão e resgate de ações PNC (Suno Noticias) https://www.suno.com.br/noticias/axia3-axia-energia-conversao-resgate-pncs/
-· TSM TSMC Revenue Cools in November, Still Up 64% on Year (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0a2fcf97f094b:0-tsmc-revenue-cools-in-november-still-up-64-on-year/
-· NVDA Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html
-· PLTR Palantir Stock Rises on AI Platform Upgrade (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f750ebe99094b:0-palantir-stock-rises-on-ai-platform-upgrade/
-· (+99 manchetes; lista completa em eventos/noticias.json)
+· (+112 manchetes; lista completa em eventos/noticias.json)
