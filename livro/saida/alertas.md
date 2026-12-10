@@ -1,34 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · RBC Capital eleva recomendação da Vale com base no real e no minério de ferro
-Investing.com · 10/12 05h56 · fonte única · licença: manchete
-Link: https://br.investing.com/news/analyst-ratings/rbc-capital-eleva-recomendacao-da-vale-com-base-no-real-e-no-minerio-de-ferro-93CH-2150414
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: VALE3 · MINERIO
-Como falar: 'saiu no Investing.com: RBC Capital eleva recomendação da Vale com base no real e no minério de ferro; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 10/12 05h56
-ids: E05-VALE3-df8b9895c2-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · DI · Super Quarta: Copom mantém Selic em 13,75% e EUA anunciam alta de juros
-g1 · 10/12 00h52 · + Valor Economico · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Super Quarta: Copom mantém Selic em 13,75% e EUA anunciam alta de juros     Banco central americano elevou a taxa em 0,25 ponto percentual; entenda como a decisão atrai investidores e pode manter os juros altos no Brasi…
-Link: https://g1.globo.com/google/amp/jornal-da-globo/video/super-quarta-copom-mantem-selic-em-1375-e-eua-anunciam-alta-de-juros-15322651.ghtml
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: DI
-Como falar: 'saiu no g1: Super Quarta: Copom mantém Selic em 13,75% e EUA anunciam alta de juros; confirmar o número no texto antes de repassar'
-Fonte: g1 10/12 00h52
-ids: E05-DI-d0530b49f3-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
-Reuters · 09/12 19h43 · fonte única · licença: manchete
-Link: https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: NVDA
-Como falar: 'saiu no Reuters: US stocks end flat, yields fall after Fed hikes; Nvidia up after hours; confirmar o número no texto antes de repassar'
-Fonte: Reuters 09/12 19h43
-ids: E05-NVDA-168168ec46-2026-12-09
-
 (pendente de slot anterior) [ATENÇÃO] M01 · Agenda: CPI de novembro (BLS) hoje às 10:30 (10/12)
 O que está no preço: F28 13,74% · F35 14,43% · implícita 2029 6,33% · Focus IPCA 2027 5,32%
 Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
@@ -84,7 +55,7 @@ Como falar: 'saiu no Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fe
 Fonte: Yahoo Finance 10/12 03h39
 ids: E05-BTC-7e46e3a71a-2026-12-10
 
-[ATENÇÃO] E05 · KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos
+(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos
 Exame · 10/12 10h05 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Klabin: previsão de investimentos cai para R$ 3,1 bilhões.
@@ -98,10 +69,9 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: KLBN4
 Como falar: 'saiu no Exame: Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos; confirmar o número no texto antes de repassar'
 Fonte: Exame 10/12 10h05
-Push: intradia: 3 alertas de atenção — E05 KLBN4, E05 CVX, E05 AVGO · detalhe na sessão
 ids: E05-KLBN4-34276a2244-2026-12-10
 
-[ATENÇÃO] E05 · CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend
+(pendente de slot anterior) [ATENÇÃO] E05 · CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend
 Yahoo Finance · 10/12 09h47 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Quick Read - Chevron (CVX) plans up to $19.5 billion of 2027 capex, yet free cash flow covered its dividend at just 37% through 2026's first three quarters.
@@ -117,7 +87,7 @@ Como falar: 'saiu no Yahoo Finance: Chevron Plans to Spend Up to $19.5 Billion i
 Fonte: Yahoo Finance 10/12 09h47
 ids: E05-CVX-638342b155-2026-12-10
 
-[ATENÇÃO] E05 · AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance
 Yahoo Finance · 10/12 07h48 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Adjusted earnings per share reached $3.91, compared with analyst expectations of $3.83, while quarterly revenue increased 97% year on year to $35.4 billion, exceeding the consensus estimate of $34.9 billion.
@@ -133,42 +103,66 @@ Como falar: 'saiu no Yahoo Finance: Broadcom Shares Rise as Quarterly Revenue In
 Fonte: Yahoo Finance 10/12 07h48
 ids: E05-AVGO-17c63dc8a6-2026-12-10
 
-Info (só linha no Fechamento):
-· F06 BTC cai a US$ 48.322 (cruzou US$ 50.000) (parcial, intradia)
-· F06 ETH cai a US$ 1.479 (cruzou US$ 1.500) (parcial, intradia)
-· E05 USDBRL · Dólar tem alta firme em meio à desconfiança do mercado com o pacote fiscal
-· E05 USDBRL · Dólar sobe após decisão de juros e aprovação de pacote fiscal na Câmara
-· E05 AVGO · VanEck's Nicholas Frasse on Broadcom earnings and the AI chip supercycle
-· E05 BTC · Bitcoin traders are yet to take off their seat belts
-· E05 GOOGL · Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick
-· E05 USDBRL · Dólar sobe a R$ 5,71 acompanhando movimento global pós-decisão do Fed
-· E05 BTC · What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge
-· E05 PLTR · Palantir: Great Results, But Valuation Remains A Problem
-· E05 USDBRL · Dólar abre em alta, de olho em inflação dos EUA e pacote fiscal no Congresso
-· E05 NVDA · Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain
-· E05 TSLA · INVENTIS Appoints Former Tesla Korea Sales Executive as Co-CEO, Expands into AI-Powered Automotive Commerce Across North America
-· E05 ETH · Key facts: Ethereum ETF Outflows; BN-254 Risks; Quantum Key Warning
-· E05 KLBN4 · Momento B3: PetroReconcavo, Klabin, Hypera, Unipar e os principais destaques desta quinta-feira (10)
-· E05 AMZN · Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand
-· E05 AVGO · Broadcom Doubles Revenue and Expects to Do It Again
-· E05 AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
+[ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
+  – Net income rose 85% to $15.7 billion, or $3.22 a share, from $8.5 billion, or $1.74 a share, a year earlier.
+  – Revenue from artificial intelligence (AI) semiconductors soared 245% year on year to $22.3 billion, beating the $21.3 billion average estimate.
+  – For the fiscal first quarter, Broadcom expects revenue of about $38.7 billion, up 100% on the year and above the $37.2 billion analysts had forecast.
+  – Chief executive Hock Tan said AI semiconductor revenue should reach $26 billion in the period and raised the company's fiscal 2027 AI revenue forecast to $125 billion from $115 billion.
+  – Broadcom raised its quarterly dividend 11% to $0.72 a share, and its board authorised share buybacks of up to $20 billion through the end of 2027.
+Link: https://finance.yahoo.com/technology/ai/articles/broadcom-beats-forecasts-lifts-ai-132600963.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 10h26
+Push: intradia: 2 alertas de atenção — E05 AVGO, E05 KLBN4 · detalhe na sessão
+ids: E05-AVGO-87ef856d1f-2026-12-10
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-AVGO-a1fed2e649-2026-12-10 (teto de noticias)
+[ATENÇÃO] E05 · KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção
+ADVFN · 10/12 10h06 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/klabin-reduz-investimentos-em-2026-mas-eleva-projecao-de-custo-de-producao
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: KLBN4
+Como falar: 'saiu no ADVFN: Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 10/12 10h06
+ids: E05-KLBN4-44c64e6440-2026-12-10
+
+Info (só linha no Fechamento):
+· F01 Real cai: USD/BRL 5,7333 (cruzou R$ 5,70) (parcial, intradia)
+· E05 AMD · Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning?
+· E05 DI · Prefixado em alta e IPCA+ indefinido: como o Tesouro Direto reage à decisão do BC de Selic a 13,75%
+· E05 DI · Prefixados do Tesouro sobem após Copom e Fed, enquanto IPCA+ recuam
+· E05 BTC · Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump
+· E05 USDBRL · Dólar sobe com cautela externa e desidratação da PEC fiscal
+· E05 CVX · Chevron Keeps Permian Output Steady as Overseas Investment Rises
+· E05 BTC · Bitcoin price today: ETFs add $809M in three days as BTC slides after Fed hike
+· E05 USDBRL · Dólar supera R$ 5,70 com pacote fiscal, decisões de juros e inflação dos EUA no radar
+· E05 GOOGL · Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick
+· E05 AVGO · Broadcom stock jumps as AI chip boom doubles sales and lifts guidance
+· E05 NVDA · Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
+· E05 DI · BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas
+· E05 TSLA · Opinion: Tesla Could “Revisit the Low 300s and Then Have a Deal Come Together,” per Colin Rusch. Really?
+
 
 Alertas do dia (todos, com status):
+· pendente  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+· pendente  E05 KLBN4 — KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produ
 · pendente  E05 KLBN4 — KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos 
 · pendente  E05 CVX — CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for 
 · pendente  E05 AVGO — AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Deman
-· pendente  M01 MACRO — Agenda: CPI de novembro (BLS) hoje às 10:30 (10/12)
-· pendente  E05 KLBN4 — KLBN4 · Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa
-· pendente  E05 KO — KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 
-· pendente  E05 BTC — BTC · Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes
+· expirado  M01 MACRO — Agenda: CPI de novembro (BLS) hoje às 10:30 (10/12)
+· expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa
+· expirado  E05 KO — KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 
+· expirado  E05 BTC — BTC · Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes
 · expirado  E05 VALE3 — VALE3 · RBC Capital eleva recomendação da Vale com base no real e no minério de 
 · expirado  E05 DI — DI · Super Quarta: Copom mantém Selic em 13,75% e EUA anunciam alta de juros
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F06 BTC — BTC cai a US$ 48.322 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.479 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7333 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 48.215 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.470 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+74 notícias só manchete, em noticias.md)
+· (+87 notícias só manchete, em noticias.md)

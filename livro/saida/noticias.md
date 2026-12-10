@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 10h06
+NOTÍCIAS E FATOS · 10/12 11h05
 
-Pernas: noticias ok 19 novas (18 consultas; descartadas: 445 veículo fora da lista, 23 sem ativo, 10 teto); 1 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 465 veículo fora da lista, 30 sem ativo, 3 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,32 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (15)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
+  – Net income rose 85% to $15.7 billion, or $3.22 a share, from $8.5 billion, or $1.74 a share, a year earlier.
+  – Revenue from artificial intelligence (AI) semiconductors soared 245% year on year to $22.3 billion, beating the $21.3 billion average estimate.
+  – For the fiscal first quarter, Broadcom expects revenue of about $38.7 billion, up 100% on the year and above the $37.2 billion analysts had forecast.
+  – Chief executive Hock Tan said AI semiconductor revenue should reach $26 billion in the period and raised the company's fiscal 2027 AI revenue forecast to $125 billion from $115 billion.
+  – Broadcom raised its quarterly dividend 11% to $0.72 a share, and its board authorised share buybacks of up to $20 billion through the end of 2027.
+Link: https://finance.yahoo.com/technology/ai/articles/broadcom-beats-forecasts-lifts-ai-132600963.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 10h26
+id: E05-AVGO-87ef856d1f-2026-12-10 · status: pendente
+
+[ATENÇÃO] E05 · KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção
+ADVFN · 10/12 10h06 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/klabin-reduz-investimentos-em-2026-mas-eleva-projecao-de-custo-de-producao
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: KLBN4
+Como falar: 'saiu no ADVFN: Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 10/12 10h06
+id: E05-KLBN4-44c64e6440-2026-12-10 · status: pendente
 
 [ATENÇÃO] E05 · KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos
 Exame · 10/12 10h05 · fonte única · licença: resumo
@@ -112,7 +137,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KLBN4
 Como falar: 'saiu no InfoMoney: Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 10/12 07h43
-id: E05-KLBN4-c972f9761e-2026-12-10 · status: pendente
+id: E05-KLBN4-c972f9761e-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?
 Yahoo Finance · 10/12 07h05 · fonte única · licença: resumo
@@ -128,7 +153,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 07h05
-id: E05-KO-47ae468fee-2026-12-10 · status: pendente
+id: E05-KO-47ae468fee-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes
 Yahoo Finance · 10/12 03h39 · fonte única · licença: resumo
@@ -144,7 +169,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 03h39
-id: E05-BTC-7e46e3a71a-2026-12-10 · status: pendente
+id: E05-BTC-7e46e3a71a-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · VALE3 · RBC Capital eleva recomendação da Vale com base no real e no minério de ferro
 Investing.com · 10/12 05h56 · fonte única · licença: manchete
@@ -221,8 +246,21 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (67)
+## OUTRAS NOTÍCIAS (só manchete) (80)
 
+· AMD Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning? (Yahoo Finance) https://finance.yahoo.com/technology/articles/intel-foundry-bleeds-while-amd-134551526.html
+· DI Prefixado em alta e IPCA+ indefinido: como o Tesouro Direto reage à decisão do BC de Selic a 13,75% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/prefixado-em-alta-e-ipca-indefinido-como-o-tesouro-direto-reage-a-decisao-do-bc-de-selic-a-1375/
+· DI Prefixados do Tesouro sobem após Copom e Fed, enquanto IPCA+ recuam (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-10122026/
+· BTC Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-futures-net-longs-near-130716817.html
+· USDBRL Dólar sobe com cautela externa e desidratação da PEC fiscal (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/10/dolar-sobe-com-cautela-externa-e-desidratacao-da-pec-fiscal.htm
+· CVX Chevron Keeps Permian Output Steady as Overseas Investment Rises (Yahoo Finance) https://finance.yahoo.com/energy/articles/chevron-keeps-permian-output-steady-125100453.html
+· BTC Bitcoin price today: ETFs add $809M in three days as BTC slides after Fed hike (TradingView (Reuters)) https://www.tradingview.com/news/invezz:23bcb8d3b094b:0-bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed-hike/
+· USDBRL Dólar supera R$ 5,70 com pacote fiscal, decisões de juros e inflação dos EUA no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/
+· GOOGL Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-could-benefit-google-asking-121629354.html
+· AVGO Broadcom stock jumps as AI chip boom doubles sales and lifts guidance (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXo4ZXR3dF9ldjN3a2Z5NURCVnVLcWZQd1B0ZTVHVWdUV3pBWk1wLVBpRmctSGVHcDJoalJfd0lsekE5SmhxSFR6RzhxdS1OeDZiTS1ZSUc5U0x3VnV1UGRGbjBsU3E4WWtVd2I2NGc2V2hHOFhaQjIzMXl1VWR3SFV3a2R1RmRTQ1huYjBDLTluNW1XaktZ?oc=5
+· NVDA Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDFtNGhiWnZ1TUtJU2FBS3NmbkJjVmNkaVNyMXYtV3h1M3QtaEtqM252d0ZuYUhueXNWWFFNVXBrM2p4eXNyTTJ4c1k1ZjlXSnRoblcxSUE4LWdHMVdwX0UyQzNUSGFQb1dhTzd6cmozVncySWdiSHdOckxKd1UwR215UVpJMEJ1dHJEempEeXpkMXNxQ1BxN2RB?oc=5
+· DI BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas (Bloomberg Linea) https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2d4b1JldlhVcVNrTjJMT0pacGNhRXhJYUpOcm8tMDhrSkRwSlhCYUpvdm8wbTJ6QV9IcFVtVHdYQ2Ztdmo3UlYtVWRocmx5V1E2akFKd1Vzb0Q3V3ZhZUpjTjVTRnlDRWtQcXhhc3V3QUhOWFpFUElCcFVUYWZaY3laVHpFa3UzWXNrVzB6WjVTdmRHVjZoNE82SU1NZjM1dXhCOTlKMEkxbHM0RGZXZnV6OUkzRWlPU0FUckJ2UUtBTWRDNWxR0gHbAUFVX3lxTE9iVnY3RHRrZVhNRVlZRExQOHlfYTJiSXlSdDc0WjNyNkNJS05fZngzdGF6aHlkQ3EySjd4RDlIXzcwODRRc01ranZSb1QtczlSMl9HLVBUSjFaZWlxUHVlNFRTOXhtTG5DVEUtOFVLRkZ1b3lMNlRFcE5xZzdCaHBOYmh3T2xIcmpJdHoyWVFRdW4tSjgtS1o0bnY4QzVNbDVTYUFxSjJLcFpCYXNPbkxfaUN2bnJVdThHU0FLWVBLY291VzFfU05Yblh3Z2xVcEVJZTVzVTNvOGZfOA?oc=5
+· TSLA Opinion: Tesla Could “Revisit the Low 300s and Then Have a Deal Come Together,” per Colin Rusch. Really? (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXpRM1hNTnhvcWRNWVhmbE9rZ2h6R2FCSHdZckwxdTQ3Q3FjT1JZTlVYMjhiQmdZRWhES1ptZXB2NU01MWNSX0YxQnpJTGxzZmY2OGUzVEFlTzZYcHZrU2VIN3YyZHprc2ZvWXBmRGdhaTZPdElJLWRiYVVISlluSklMczc3SEpLSng0Xy1SWHBxR2NFQzI2R2pIcHc?oc=5
 · USDBRL Dólar tem alta firme em meio à desconfiança do mercado com o pacote fiscal (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/10/dolar-tem-alta-firme-em-meio-a-desconfianca-do-mercado-com-o-pacote-fiscal.ghtml
 · USDBRL Dólar sobe após decisão de juros e aprovação de pacote fiscal na Câmara (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/mercado-financeiro-ibovespa-dolar-10-dezembro-2026/
 · AVGO VanEck's Nicholas Frasse on Broadcom earnings and the AI chip supercycle (CNBC) https://www.cnbc.com/video/2026/12/10/vanecks-nicholas-frasse-on-broadcom-earnings-and-the-ai-chip-supercycle.html
@@ -270,17 +308,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · KO Coca-Cola: The Next Big Catalyst Is Not Earnings (NYSE:KO) (Seeking Alpha) https://seekingalpha.com/article/4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold
 · NVDA Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline
 · NVDA Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls (The Wall Street Journal) https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404
-· DI Selic a 13,75% divide economistas sobre quando juros devem cair (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/09/juros-selic-banco-central-analise.ghtm
-· AVGO ‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html
-· UST Commodity Corner: Oil holds losses on supply outlook; gold gains as Treasury yields retreat (TradingView (Reuters)) https://www.tradingview.com/news/moneycontrol:3a7cb2b0b094b:0-commodity-corner-oil-holds-losses-on-supply-outlook-gold-drops-nearly-2-on-fed-rate-outlook/
-· BTC As Bitcoin Cracks $50,000 Long Positions Approach Record Highs (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-cracks-50-000-long-022800817.html
-· NVDA Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges (The Wall Street Journal) https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899
-· MRVL Investors are bailing on Marvell, but its CEO isn't (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-bailing-marvell-ceo-isnt-020300913.html
-· JPM Exclusive | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus (The Wall Street Journal) https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a
-· NVDA Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal (BBC) https://www.bbc.com/news/articles/cw62pd2vdv0go
-· GOOGL BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/btc-coin-mstr-asst-hood-012652840.html
-· AVGO Broadcom Q4 Earnings Call Highlights (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ20xckV0ajFGNTlwV2FSb2s4Sk40YzF6VDhkOVZwVWhkRUZUbV9CMnJENk56cHdvd2xsNlE5RVJKdjJXZUtfUlVmZGlweWNuZlRNTWhpblhVSVQxcmlMUzI4enZTRHJidkFRSEdGNW1HZlRVRC0ydmdpYWVjS2dsSFlhZVpHMV9XYlB3ZHpKVUg4WXpPWTZ6MmMtcXlZblYxREE?oc=5
-· ETH Why iShares Ethereum Trust ETF Was a Winner on Wednesday (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk4zWjFBdHRFVW44OHF3ZjNUOG5BVEN3V2FIWUN0SDlMTTlfUmVnMmp2eU15VEc0YXh5VFFiWnA1Xzd4di0wc1YtY0FxS2RoWWZCdHl0WGFfX3VUXzNFWXJkWWlHREtxd0Jlck5zTm5nNkNzdW1hQm5ESml5VmxJOHBtWjB3OHpsSk9pM1NwUDhvTlVYaEZfaUFLbw?oc=5
-· NVDA Nvidia just issued a slew of new warnings about problems with its business (TechCrunch) https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjJtN2dQalFYYkNNaEdwdURvcWxkcmVyaXM3eWZtTDNMalBrVk5ldXpaWG1pZTdKa3F2cl9wQVRqTjFjYTM2c3oweW9fcDBfZU52YkxYUWYzU1N6bEJWVm9kUnI1eWZPVlNZZDZIdlRyT1VUeVZvaWVhUWNzYlJEdnFncV9RQkhHaWVlODlLclJoUVNTcmxGMFh2OGZwZWRiTVJmX2xEX2pYRUttNnc?oc=5
-· AVGO Broadcom’s stock rises as the chip maker expects revenue to double (MarketWatch) https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb
-· (+7 manchetes; lista completa em eventos/noticias.json)
+· (+20 manchetes; lista completa em eventos/noticias.json)
