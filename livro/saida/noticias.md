@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 11h05
+NOTÍCIAS E FATOS · 10/12 12h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 465 veículo fora da lista, 30 sem ativo, 3 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 460 veículo fora da lista, 31 sem ativo, 7 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,41 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## NOTÍCIAS COM MATERIALIDADE (20)
+
+[ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
+Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
+Link: https://seekingalpha.com/news/4681256-broadcom-rallies-8-amid-fiscal-q4-results-and-higher-ai-outlook
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Seeking Alpha: Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 10/12 12h02
+id: E05-AVGO-7f2cec21ff-2026-12-10 · status: pendente
+
+[ATENÇÃO] E05 · MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU)
+Seeking Alpha · 10/12 11h45 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4976732-micron-stock-was-downgraded-on-2028-memory-outlook-boom-or-bust
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: MU
+Como falar: 'saiu no Seeking Alpha: Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 10/12 11h45
+id: E05-MU-59ba45696e-2026-12-10 · status: pendente
+
+[ATENÇÃO] E05 · BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2…
+PR Newswire · 10/12 11h23 · fonte única · licença: integral
+Do texto:
+  – The firm has recovered hundreds of millions of dollars for investors since its founding in 1995.
+  – On November 9, 2026, the Financial Times published an article entitled "Alleged Chinese spy linked to Nvidia chief pitched AI chip deals to investors." On this news, Alibaba ADSs fell $4.07 per ADS, or 3.71%, to close a…
+  – On November 10, 2026, The New York Times published an article entitled "The Woman in the Middle of Nvidia's Spy Scandal." On this news, Alibaba ADSs fell $1.20 per ADS, or 1.16%, to close at $101.52 on November 11, 2026.
+  – To learn more about the Alibaba class action, go to www.faruqilaw.com/BABA or call Faruqi & Faruqi partner Josh Wilson directly at 877-247-4292 or 212-983-9330 (Ext.
+  – The lawsuit alleges that Alibaba Group Holding Limited ("Alibaba") made materially false and/or misleading public statements about its business, operations, and prospects during the Class Period.
+  – As a result, investors allegedly suffered damages when the truth about these risks and relationships was revealed through a series of media disclosures in November 2026.
+Link: https://www.prnewswire.com/news-releases/baba-equity-action-reminder-faruqi--faruqi-llp-reminds-alibaba-nyse-baba-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302961638.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 10/12 11h23
+id: E05-BABA-2d90a6f384-2026-12-10 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
@@ -74,7 +108,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: KLBN4
 Como falar: 'saiu no Exame: Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos; confirmar o número no texto antes de repassar'
 Fonte: Exame 10/12 10h05
-id: E05-KLBN4-34276a2244-2026-12-10 · status: pendente
+id: E05-KLBN4-34276a2244-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend
 Yahoo Finance · 10/12 09h47 · fonte única · licença: resumo
@@ -90,7 +124,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CVX
 Como falar: 'saiu no Yahoo Finance: Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 09h47
-id: E05-CVX-638342b155-2026-12-10 · status: pendente
+id: E05-CVX-638342b155-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance
 Yahoo Finance · 10/12 07h48 · fonte única · licença: resumo
@@ -106,7 +140,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 07h48
-id: E05-AVGO-17c63dc8a6-2026-12-10 · status: pendente
+id: E05-AVGO-17c63dc8a6-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
 Yahoo Finance · 10/12 06h43 · fonte única · licença: resumo
@@ -246,8 +280,23 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (80)
+## OUTRAS NOTÍCIAS (só manchete) (95)
 
+· NVDA Nscale’s Anthropic data center on hold as Nvidia’s austerity bites (TechCrunch) https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+· NVDA Nvidia, AMD, and now Broadcom show how much demand there is just to run AI (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html
+· AVGO Broadcom and Adobe earnings reveal a striking divide in the AI trade (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-earnings-reveal-striking-143408673.html
+· NVDA Nscale pauses West Virginia data center, awaiting Nvidia credit backstop (Yahoo Finance) https://uk.finance.yahoo.com/video/nscale-pauses-west-virginia-data-center-awaiting-nvidia-credit-backstop-142945933.html
+· ETH Ethereum Flashes ‘Bottom Signal’ As Price Declines (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-flashes-bottom-signal-price-142200001.html
+· GOOGL Quantum eMotion's eShield-Q VPN Gateway Now Available on AWS Marketplace and Google Cloud Marketplace (TradingView (Reuters)) https://www.tradingview.com/news/tmx_newsfile:ae9c49c08094b:0-quantum-emotion-s-eshield-q-vpn-gateway-now-available-on-aws-marketplace-and-google-cloud-marketplace/
+· BBDC4 Bradesco, BB e Santander podem “ganhar capital” mesmo com imposto maior; entenda (InfoMoney) https://www.infomoney.com.br/mercados/bradesco-bb-e-santander-podem-ganhar-capital-mesmo-com-imposto-maior-entenda/
+· UST U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike (Investing.com) https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455
+· MRVL Marvell’s CEO Sees “a Line Out the Door” of New Customers for the Technology. Demand Isn’t the Problem (Yahoo Finance) https://finance.yahoo.com/technology/articles/marvell-ceo-sees-line-door-135157039.html
+· PLTR Palantir now offers Thinking Machines' open-weights models on its AIP (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:60fc9cdfe094b:0-palantir-now-offers-thinking-machines-open-weights-models-on-its-aip/
+· USDBRL Dólar sobe a R$ 5,71 e Bolsa cai a 166 mil pontos após Copom e Fed (UOL Economia) https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjhBVjloNW9vcTRnTzhLQmRyRmFWc0dvWVM3WnBUa2toUlZlVjg4U0ZIZXZnYmtaQjVsZzNUQng2OFZUNE9ZTlQ3NElxLXhPenNYaS1uQ3hSRDhtblI2bHBEaFhZY2lka0hhdE1tRXVmU01JYTc5MElId0paOG5VZzQ2QXVSZzFUVm9jd0hIck1yMGFSMlBieWRRUEVNVDJhMDkzdnF3djZldng5NmdDdTFn?oc=5
+· BTC OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjlWWUNtbWlTQ0RaNWw1Zm9jaWVTY1o1UnpTZ1BadmJkd3VtaUttNndpX0l0RWdfOXA0T2Z5NjY3dWRTaElKUjNhdENYNE9hZjJsQ0swd001Sl84TU9lb2xlNkVnNGhJckRnVnBCc2FLUjE3VkVRYmo2ZG5zZTltZkZXeHJFdVdfZW5Od1pjYVRUM3Jn?oc=5
+· BTC PowerCompute Mines 9.6 Bitcoin in November, Up 39.1% Year Over Year (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixgFBVV95cUxOa0JjdGwyWmItTGxtX1g1VTBhU1k3NmFVSWxIVUlTTFAzT1RwR3lJQUllNDlKLTVjWlh4X2FfTkhJaXNtYUgwQzBpcXp4MGhhNUdBMTdUMmFTcktBTTA0SVFzZEVUdURWa0J1UnlsbTZZclFmdFFraWNubTlFUGEwY1ZPMGZHWF8zMEVNTE1ldXFOYlFHWnk3R3dmT1RaY2plRVVNVE1iaFhzbVVaZ3NRcTNyc1RPY1hLM0pWMzF6VEhYTW1IaXc?oc=5
+· NVDA Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPMEdTR2EyYWpIaUhndExfT0MwYVVOd21MQXVLWmZaYi1XdVNZUWZIeUpTVk1zUGpSWFVjbmIwcDBaNndidjc2MTEyaXJVWFU1MVZGeVNNRkZDOTZKbElSU08yNE5ZTW9kckdWczNWRUo1LUQ0dmpmSmRLX0FfNjQ0SzQ4NWxsQ1hjb3c5TXpQNkx2eGtNeG9zRWdkalppQQ?oc=5
+· ETH Current price of Ethereum for Dec. 10, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VRUVieWRER3VOdDM3bmYyN3lmX0ZaOG9sb1NhNnhFMGdxSmV3ZVhBNnVndUk1ZmtRYm9UUUdtYjB0b1B6Q2xnVHpJcFpRc3VKNHpjbjg2MG84RndmUUFtUzBTbzh1ZURh?oc=5
 · AMD Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning? (Yahoo Finance) https://finance.yahoo.com/technology/articles/intel-foundry-bleeds-while-amd-134551526.html
 · DI Prefixado em alta e IPCA+ indefinido: como o Tesouro Direto reage à decisão do BC de Selic a 13,75% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/prefixado-em-alta-e-ipca-indefinido-como-o-tesouro-direto-reage-a-decisao-do-bc-de-selic-a-1375/
 · DI Prefixados do Tesouro sobem após Copom e Fed, enquanto IPCA+ recuam (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-10122026/
@@ -293,19 +342,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · DI Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo (InfoMoney) https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/
 · BTC Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:5d93ef99c094b:0-bitcoin-faces-fresh-selling-pressure-after-37-500-btc-hit-exchanges/
 · USDBRL Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões? (InfoMoney) https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/
-· TSLA Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9885985b4094b:0-morgan-stanley-says-spacex-may-need-1t-lead-for-tesla-merger-talks-gary-black-sees-no-chance-musk-gives-up-shares/
-· TSM TSMC November Sales Jumps 64%, But Stock Keeps Sliding (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmc-november-sales-jumps-64-071745655.html
-· UST U.S. Treasury Yields Turn Higher as Investors Absorb Fed’s Hawkish Shift (The Wall Street Journal) https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7
-· AVGO Broadcom CEO Hock Tan Just Delivered Great News for AI Investors (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-just-065102920.html
-· NVDA Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips (CNBC) https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html
-· BRENT Oil price forecast: could Brent fall into the $70s despite the Iran conflict? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiywFBVV95cUxQVU1adk1iY3NWVGZXV2JmVHJVOHRmZ19TNWFMQ3lvVmhRdUVjNDdtMUJCTGpWZ3VSaFlMU2szSDJJMmw5ZkJJTzYzdG9SUlJWckVUeHBOdTZ1V3NVc2RmemVHYTRZZVlFbXg0LWdZRUZsYWlicExhMUxCVTNTQXUwUzhaaEEtX1NDMXZtVjhEZ0dSTDBmWEx2Wm9MX0poQUpjNWMxc2E1UEpyNWtYZHhCMmxyemZxNlZCUFZPTzBBWFRMaVJ1YnJKNEFZZw?oc=5
-· TSM TSMC’s November sales jump as AI chip demand stays strong (CNBC) https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5
-· BTC New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork (CoinDesk) https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2NVd3o2N0d4cGc0bENtRGFPX2hEWEFZeUtaa2dyQUR3VmttdzNMY245ZmNtdjdxZ1FOZXNmWGItUEM4TXRjSk5XT0RhaEFvOHpidmtDZDFZZWxKTWw2ZzNvQlFERnNISGdjYUt4enpuTW5NakExUENXWnZiOUhYVjZkZFZLcEdMQ1pkYkYyeXFSc2VER3RsVl9fbU5kWmFCSExrOEh0VGVhTy0zZVo3UHU3dzRvbndZTXg0ekZJRUM?oc=5
-· AVGO Broadcom CEO Hock Tan Says XPUs Are Taking GPU Share at Five Frontier AI Firms (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNkJqb1F3Z09fTEw3ZFlDbEtLTHBZMFk0cWI2Q2dJdnVvUEVmbmhLWHN1dG13VVVRREEtNnJTNEpZd0YycF94VmJxYldpX1RwbGtwelJmMVVLN2xGR01FVmhuNy1lbDJHcEl2SHljQkE5NmV3cGptUW5xUVNRT3hzeTJwT0IzRjBkWk5EVlZZTUFZbldGc19zb1dQS0dfQzZveE93TW9POHRpODh6dHhDcHR2Z1BteENqQlB0YzloWWtrZ2JrMm5DWG5tMmhweGJNWlJsYVZ4NjU?oc=5
-· TSM TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum (Bloomberg) https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5
-· TSM Tsmc November Revenue T$561.91 Billion (Versus T$343.61 Billion In November 2025) (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMnRlcG0xTDZacHhSU1hTdEh4RUg5VmNQV3ZtNXpDaUM0aFNQeEtEQmFRYU92djZKMFhuWU4yREwzRnNjb3VpN2JIUXZVZUlOaUppU3BaV20tLWdORW54bzRfVm9HazJuSnF3WVlEYUlyaldqSklqSG1WUEQ0VDFtd0gtb0EyeUdabklCcGxBOWJXdF9VVmlEdzdnME9fNUQwbnBFYjBla3hzMGtpcHU4Zm4xSFBNYndOazBzS3o2emhudk41SllrX2FHaFJXZ3hCT0c0YUY1RUNRSVNkZmU4NWExaw?oc=5
-· MU Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlNNZXFXV3Nodlc3QTREdHp3OGYzMFQtd0tqUGtDZ2F6Z0NDODBUUmoxT0oycmtYaGcycTlxS2Z0ZzVvc3c5SlRNdUlBaWpYYUx4OVZwS0hBS29MZTF0dklDV0JrS3pQeU9ydmZUMnF2cjFtQ1hFN2Q2bkJFbGRjNkVLa29RYjFPeTBHZ3JLWDZ6dw?oc=5
-· KO Coca-Cola: The Next Big Catalyst Is Not Earnings (NYSE:KO) (Seeking Alpha) https://seekingalpha.com/article/4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold
-· NVDA Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline
-· NVDA Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls (The Wall Street Journal) https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404
-· (+20 manchetes; lista completa em eventos/noticias.json)
+· (+35 manchetes; lista completa em eventos/noticias.json)

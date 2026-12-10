@@ -1,60 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] M01 · Agenda: CPI de novembro (BLS) hoje às 10:30 (10/12)
-O que está no preço: F28 13,74% · F35 14,43% · implícita 2029 6,33% · Focus IPCA 2027 5,32%
-Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
-Ativos: UST · DXY · UCITS
-Como falar: 'CPI de novembro sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
-Fonte: config/calendario.yaml
-ids: M01-MACRO-D0_1012-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa
-InfoMoney · 10/12 07h43 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Publicidade A Klabin (KLBN11) reduziu sua projeção de investimentos (capex) para 2026 de R$ 3,3 bilhões para R$ 3,1 bilhões.
-  – A projeção original para 2026 era de R$ 3,2 mil a R$ 3,3 mil por tonelada, incluindo paradas programadas de manutenção.
-  – Agora, a estimativa é de R$ 3,3 mil por tonelada, sem considerar fatores externos não previstos inicialmente, como o fenômeno El Niño e os conflitos geopolíticos.
-  – Com esses efeitos, a projeção sobe para R$ 3,5 mil por tonelada.
-  – A empresa ressaltou que as estimativas não consideram os impactos da ocorrência na unidade de Otacílio Costa, em Santa Catarina, objeto de fato relevante divulgado em 18 de novembro de 2026.
-Link: https://www.infomoney.com.br/mercados/klabin-klbn11-reduz-capex-em-2026-e-eleva-projecao-de-custo-caixa/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: KLBN4
-Como falar: 'saiu no InfoMoney: Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 10/12 07h43
-ids: E05-KLBN4-c972f9761e-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?
-Yahoo Finance · 10/12 07h05 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Its forward-looking dividend yield of 2.2% is respectable even if not thrilling, and the company has now raised its annual dividend payout for 64 consecutive years.
-  – But is Coca-Cola the safest dividend stock to buy for 2027?
-  – CEO Invests $2.6 Billion In One Stock.
-  – If your definition of "safe" means a stock is positioned to hold its present value, however, there's something to consider here.
-  – That's the fact that -- up 38% year to date and now valued at 29 times this year's expected earnings of $3.35 per share -- this ticker's ripe for some profit-taking.
-  – While most still understandably rate Coca-Cola a buy because of the company's strong fiscal performance, their consensus price target of $100.67 is less than 5% above the stock's current price.
-Link: https://finance.yahoo.com/markets/stocks/articles/coca-cola-now-yields-just-100501391.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: KO
-Como falar: 'saiu no Yahoo Finance: Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 2027?; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 07h05
-ids: E05-KO-47ae468fee-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes
-Yahoo Finance · 10/12 03h39 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – The dip followed a 5.5% jump in the previous session that had briefly pushed Bitcoin above $50,000, with concerns over the threat posed by advances in artificial intelligence and quantum computing appearing to ease.
-  – The Fed unanimously raised its benchmark interest rate by a quarter percentage point Wednesday, and officials penciled in additional increases of 50 basis points next year, according to the median forecast from 18 polic…
-  – "The quarter-point hike was already priced in.
-  – What's new is the signal that rates may need to rise further in 2027, and markets will have to price that," said Lewis Huang, chief market analyst at crypto exchange Bitget.
-  – Spot Bitcoin ETFs attracted $809 million in net inflows from Monday to Wednesday, their first consecutive days of inflows since a record $6.3 billion hack of crypto exchange Binance in late October.
-  – The funds had suffered a record $6.2 billion in withdrawals during November, their worst month since launching in January 2024.
-Link: https://uk.finance.yahoo.com/news/bitcoin-rebound-50-000-falters-063947905.html
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: BTC
-Como falar: 'saiu no Yahoo Finance: Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 03h39
-ids: E05-BTC-7e46e3a71a-2026-12-10
-
 (pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos custos
 Exame · 10/12 10h05 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -103,7 +48,7 @@ Como falar: 'saiu no Yahoo Finance: Broadcom Shares Rise as Quarterly Revenue In
 Fonte: Yahoo Finance 10/12 07h48
 ids: E05-AVGO-17c63dc8a6-2026-12-10
 
-[ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
@@ -117,10 +62,9 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 10h26
-Push: intradia: 2 alertas de atenção — E05 AVGO, E05 KLBN4 · detalhe na sessão
 ids: E05-AVGO-87ef856d1f-2026-12-10
 
-[ATENÇÃO] E05 · KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção
+(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção
 ADVFN · 10/12 10h06 · fonte única · licença: manchete
 Link: https://br.advfn.com/jornal/2026/12/klabin-reduz-investimentos-em-2026-mas-eleva-projecao-de-custo-de-producao
 Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
@@ -129,29 +73,69 @@ Como falar: 'saiu no ADVFN: Klabin reduz investimentos em 2026, mas eleva proje�
 Fonte: ADVFN 10/12 10h06
 ids: E05-KLBN4-44c64e6440-2026-12-10
 
+[ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
+Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
+Link: https://seekingalpha.com/news/4681256-broadcom-rallies-8-amid-fiscal-q4-results-and-higher-ai-outlook
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Seeking Alpha: Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 10/12 12h02
+Push: intradia: 3 alertas de atenção — E05 AVGO, E05 MU, E05 BABA · detalhe na sessão
+ids: E05-AVGO-7f2cec21ff-2026-12-10
+
+[ATENÇÃO] E05 · MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU)
+Seeking Alpha · 10/12 11h45 · fonte única · licença: manchete
+Link: https://seekingalpha.com/article/4976732-micron-stock-was-downgraded-on-2028-memory-outlook-boom-or-bust
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: MU
+Como falar: 'saiu no Seeking Alpha: Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 10/12 11h45
+ids: E05-MU-59ba45696e-2026-12-10
+
+[ATENÇÃO] E05 · BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2…
+PR Newswire · 10/12 11h23 · fonte única · licença: integral
+Do texto:
+  – The firm has recovered hundreds of millions of dollars for investors since its founding in 1995.
+  – On November 9, 2026, the Financial Times published an article entitled "Alleged Chinese spy linked to Nvidia chief pitched AI chip deals to investors." On this news, Alibaba ADSs fell $4.07 per ADS, or 3.71%, to close a…
+  – On November 10, 2026, The New York Times published an article entitled "The Woman in the Middle of Nvidia's Spy Scandal." On this news, Alibaba ADSs fell $1.20 per ADS, or 1.16%, to close at $101.52 on November 11, 2026.
+  – To learn more about the Alibaba class action, go to www.faruqilaw.com/BABA or call Faruqi & Faruqi partner Josh Wilson directly at 877-247-4292 or 212-983-9330 (Ext.
+  – The lawsuit alleges that Alibaba Group Holding Limited ("Alibaba") made materially false and/or misleading public statements about its business, operations, and prospects during the Class Period.
+  – As a result, investors allegedly suffered damages when the truth about these risks and relationships was revealed through a series of media disclosures in November 2026.
+Link: https://www.prnewswire.com/news-releases/baba-equity-action-reminder-faruqi--faruqi-llp-reminds-alibaba-nyse-baba-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302961638.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 10/12 11h23
+ids: E05-BABA-2d90a6f384-2026-12-10
+
 Info (só linha no Fechamento):
-· F01 Real cai: USD/BRL 5,7333 (cruzou R$ 5,70) (parcial, intradia)
-· E05 AMD · Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning?
-· E05 DI · Prefixado em alta e IPCA+ indefinido: como o Tesouro Direto reage à decisão do BC de Selic a 13,75%
-· E05 DI · Prefixados do Tesouro sobem após Copom e Fed, enquanto IPCA+ recuam
-· E05 BTC · Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump
-· E05 USDBRL · Dólar sobe com cautela externa e desidratação da PEC fiscal
-· E05 CVX · Chevron Keeps Permian Output Steady as Overseas Investment Rises
-· E05 BTC · Bitcoin price today: ETFs add $809M in three days as BTC slides after Fed hike
-· E05 USDBRL · Dólar supera R$ 5,70 com pacote fiscal, decisões de juros e inflação dos EUA no radar
-· E05 GOOGL · Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick
-· E05 AVGO · Broadcom stock jumps as AI chip boom doubles sales and lifts guidance
-· E05 NVDA · Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg
-· E05 DI · BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas
-· E05 TSLA · Opinion: Tesla Could “Revisit the Low 300s and Then Have a Deal Come Together,” per Colin Rusch. Really?
+· F02 DXY sobe a 105,35 (cruzou 105) (parcial, intradia)
+· E05 NVDA · Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
+· E05 NVDA · Nvidia, AMD, and now Broadcom show how much demand there is just to run AI
+· E05 AVGO · Broadcom and Adobe earnings reveal a striking divide in the AI trade
+· E05 NVDA · Nscale pauses West Virginia data center, awaiting Nvidia credit backstop
+· E05 ETH · Ethereum Flashes ‘Bottom Signal’ As Price Declines
+· E05 GOOGL · Quantum eMotion's eShield-Q VPN Gateway Now Available on AWS Marketplace and Google Cloud Marketplace
+· E05 BBDC4 · Bradesco, BB e Santander podem “ganhar capital” mesmo com imposto maior; entenda
+· E05 UST · U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike
+· E05 MRVL · Marvell’s CEO Sees “a Line Out the Door” of New Customers for the Technology. Demand Isn’t the Problem
+· E05 PLTR · Palantir now offers Thinking Machines' open-weights models on its AIP
+· E05 USDBRL · Dólar sobe a R$ 5,71 e Bolsa cai a 166 mil pontos após Copom e Fed
+· E05 BTC · OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC
+· E05 BTC · PowerCompute Mines 9.6 Bitcoin in November, Up 39.1% Year Over Year
+· E05 NVDA · Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning
+· E05 ETH · Current price of Ethereum for Dec. 10, 2026
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
+· pendente  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
+· pendente  E05 BABA — BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: 
 · pendente  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 · pendente  E05 KLBN4 — KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produ
-· pendente  E05 KLBN4 — KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos 
-· pendente  E05 CVX — CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for 
-· pendente  E05 AVGO — AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Deman
+· expirado  E05 KLBN4 — KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos 
+· expirado  E05 CVX — CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for 
+· expirado  E05 AVGO — AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Deman
 · expirado  M01 MACRO — Agenda: CPI de novembro (BLS) hoje às 10:30 (10/12)
 · expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa
 · expirado  E05 KO — KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 
@@ -161,8 +145,9 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7333 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 48.215 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.470 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 105,35 (cruzou 105) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7454 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 47.519 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.452 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+87 notícias só manchete, em noticias.md)
+· (+102 notícias só manchete, em noticias.md)
