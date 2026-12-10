@@ -1,30 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
-Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
-  – Net income rose 85% to $15.7 billion, or $3.22 a share, from $8.5 billion, or $1.74 a share, a year earlier.
-  – Revenue from artificial intelligence (AI) semiconductors soared 245% year on year to $22.3 billion, beating the $21.3 billion average estimate.
-  – For the fiscal first quarter, Broadcom expects revenue of about $38.7 billion, up 100% on the year and above the $37.2 billion analysts had forecast.
-  – Chief executive Hock Tan said AI semiconductor revenue should reach $26 billion in the period and raised the company's fiscal 2027 AI revenue forecast to $125 billion from $115 billion.
-  – Broadcom raised its quarterly dividend 11% to $0.72 a share, and its board authorised share buybacks of up to $20 billion through the end of 2027.
-Link: https://finance.yahoo.com/technology/ai/articles/broadcom-beats-forecasts-lifts-ai-132600963.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 10h26
-ids: E05-AVGO-87ef856d1f-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção
-ADVFN · 10/12 10h06 · fonte única · licença: manchete
-Link: https://br.advfn.com/jornal/2026/12/klabin-reduz-investimentos-em-2026-mas-eleva-projecao-de-custo-de-producao
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: KLBN4
-Como falar: 'saiu no ADVFN: Klabin reduz investimentos em 2026, mas eleva projeção de custo de produção; confirmar o número no texto antes de repassar'
-Fonte: ADVFN 10/12 10h06
-ids: E05-KLBN4-44c64e6440-2026-12-10
-
 (pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
 Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
 Link: https://seekingalpha.com/news/4681256-broadcom-rallies-8-amid-fiscal-q4-results-and-higher-ai-outlook
@@ -59,7 +34,7 @@ Como falar: 'saiu no PR Newswire: BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, 
 Fonte: PR Newswire 10/12 11h23
 ids: E05-BABA-2d90a6f384-2026-12-10
 
-[ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
 Yahoo Finance · 10/12 11h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Broadcom Inc. AVGO raised its fiscal 2027 artificial intelligence (AI) revenue outlook to $125 billion from $115 billion.
@@ -73,32 +48,76 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 11h00
-Push: [ATENÇÃO] AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales  · detalhe na sessão
 ids: E05-AVGO-77d112e617-2026-12-10
 
+[ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
+  – Net income rose 85% to $15.7 billion, or $3.22 a share, from $8.5 billion, or $1.74 a share, a year earlier.
+  – Revenue from artificial intelligence (AI) semiconductors soared 245% year on year to $22.3 billion, beating the $21.3 billion average estimate.
+  – For the fiscal first quarter, Broadcom expects revenue of about $38.7 billion, up 100% on the year and above the $37.2 billion analysts had forecast.
+  – Chief executive Hock Tan said AI semiconductor revenue should reach $26 billion in the period and raised the company's fiscal 2027 AI revenue forecast to $125 billion from $115 billion.
+  – Broadcom raised its quarterly dividend 11% to $0.72 a share, and its board authorised share buybacks of up to $20 billion through the end of 2027.
+Link: https://ca.finance.yahoo.com/news/broadcom-beats-forecasts-lifts-ai-132600963.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 10h26
+Push: intradia: 3 alertas de atenção — E05 AVGO, E05 AVGO, E05 BBAS3 · detalhe na sessão
+ids: E05-AVGO-70c91f949d-2026-12-10
+
+[ATENÇÃO] E05 · AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
+Yahoo Finance · 10/12 06h43 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The AI chip giant said after Wednesday's closing bell that it earned $35.44 billion in revenue in its fiscal fourth quarter, nearly double the $18.02 billion it reported in the same quarter a year ago and above the $34.…
+  – Adjusted earnings per share came in at $3.91, also topping the consensus and up from $1.95 a year ago.
+  – For the current quarter, Broadcom forecast revenue of around $38.7 billion, well ahead of the $36.98 billion analysts had projected.
+  – The company also announced that its board has approved a new $20 billion stock buyback plan, expected to be completed by the end of next year.
+  – The stock was up 1% in premarket trading after finishing yesterday's session up 1.4% at $316.37.
+  – Thanks to the recent volatility surrounding the AI trade, the stock is still down more than 8% for the year through Wednesday's close.
+Link: https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom stock climbs on strong outlook, revenue and earnings beats; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 10/12 06h43
+ids: E05-AVGO-291606a7c1-2026-12-10
+
+[ATENÇÃO] E05 · BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
+Investing.com · 10/12 05h25 · fonte única · licença: manchete
+Link: https://br.investing.com/news/transcripts/banco-do-brasil-tem-lucro-abaixo-do-esperado-no-3o-tri-e-acoes-caem-93CH-2125258
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: BBAS3
+Como falar: 'saiu no Investing.com: Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 10/12 05h25
+ids: E05-BBAS3-cdd1a0d5cd-2026-12-10
+
 Info (só linha no Fechamento):
-· E05 INTC · Intel Sinks 5% on AI Financing Fears as CFO Says Challenge Is “Still on the Supply Side”
-· E05 BTC · Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027
-· E05 TSM · TSMC's November sales slip from October, but Wedbush sees fourth-quarter growth on track
-· E05 BTC · Bitcoin Sales Policy Change The Bull Case For Metaplanet Stock (TSE:3350)?
-· E05 GOOGL · Hugging Face Says Training Next Olmo With Google Cloud TPUs
-· E05 COHR · Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued
-· E05 UST · 10-year yield to 6%? Stubborn inflation keeps rate risk elevated
-· E05 AXIA3 · AXIA3: Axia Energia conclui conversão e resgate de ações PNC
-· E05 TSM · TSMC Revenue Cools in November, Still Up 64% on Year
-· E05 NVDA · Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
-· E05 PLTR · Palantir Stock Rises on AI Platform Upgrade
-· E05 AMZN · Amazon stock price target reiterated at $325 by Susquehanna on cloud, AI demand
-· E05 AVGO · Broadcom Q4 Earnings Beat on AI Chip and Software Strength
-· E05 GOOGL · Quantum eMotion Corp. (QNC) Lists eShield-Q Gateway on AWS and Google Cloud
-· E05 UST · Short-dated Treasury yields rise as CPI powers January Fed rate hike bets
+· E05 AXIA3 · Axia paralisa obras de transmissão após acidente com seis mortos em Minas Gerais
+· E05 AMZN · Amazon seeing 'healthy' demand for cloud, AI; agent adoption still early: Susquehanna
+· E05 DI · Selic pode ficar em 13,75% durante todo 2027, projetam bancos
+· E05 BTC · Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets
+· E05 NVDA · KeyBanc’s John Vinh on whether Nscale’s data center pause in West Virginia could impact Nvidia
+· E05 MU · Micron Earnings Preview: Street Expects $61.8 Billion Revenue, up 355%
+· E05 NVDA · Musk Says Digital Intelligence Will Be “Quadrillions More Than Human.” Nvidia and SpaceX Sell the Compute
+· E05 NVDA · Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That
+· E05 NVDA · Why Nvidia Stock’s 10-Q Relief Rally Is Already Fading
+· E05 KO · Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?
+· E05 BABA · Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in “the Second Half of 2028”
+· E05 USDBRL · Dólar vai a R$ 5,75 e Bolsa recua mais de 1% após avanço de PEC no Senado
+· E05 SBSP3 · São José: Sabesp envia equipe para verificar água com cor alterada no Morumbi
+· E05 USDBRL · Ibovespa cai 1% após decisão de juros e pacote fiscal na Câmara; dólar sobe
+· E05 BTC · Dormant bitcoin address moves $28 million after 15 years
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+· pendente  E05 AVGO — AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
+· pendente  E05 BBAS3 — BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
 · pendente  E05 AVGO — AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
-· pendente  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
-· pendente  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
-· pendente  E05 BABA — BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: 
+· expirado  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
+· expirado  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
+· expirado  E05 BABA — BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: 
 · expirado  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 · expirado  E05 KLBN4 — KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produ
 · expirado  E05 KLBN4 — KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos 
@@ -113,10 +132,10 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F02 DXY — DXY sobe a 105,52 (+0,8% no dia · cruzou 105) (parcial, intradia)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7453 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 47.322 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.461 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 105,37 (cruzou 105) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7425 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 47.621 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.473 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+117 notícias só manchete, em noticias.md)
+· (+132 notícias só manchete, em noticias.md)
 
