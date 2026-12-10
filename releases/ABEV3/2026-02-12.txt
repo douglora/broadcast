@@ -14,12 +14,12 @@ Volume Total (orgânico)
 No 4T25, os volumes totais caíram 3,6%, 
 impactados principalmente por fatores cíclicos 
 que afetaram as ocasiões de consumo. Os 
-volumes caíram no Brasil ( -3,7%, sendo -2,6% em 
+volumes caíram no Brasil (-3,7%, sendo -2,6% em 
 Cerveja e -6,6% em NAB), América Latina Sul (“LAS”) 
-(-4,9%) e Canadá ( -0,7%), enquanto América 
+(-4,9%) e Canadá (-0,7%), enquanto América 
 Central e Caribe (“CAC”) cresceu 0,4%. 
-Em 2025, o s volumes totais caíram 3,3%, com 
-retração em todas as operações : Brasil ( -4,1%, 
+Em 2025, os volumes totais caíram 3,3%, com 
+retração em todas as operações: Brasil (-4,1%, 
 sendo -4,5% em Cerveja e -3,1% em NAB), CAC (-
 1,8%), LAS (-0,9%) e Canadá (-1,3%). 
  
@@ -32,19 +32,19 @@ Em 2025, a receita líquida cresceu 4,0%, com
 aumento de 7,5% da ROL/hl, impulsionada por mix 
 favorável, premiumização e iniciativas de gestão 
 de receita. A receita líquida aumentou na maior 
-parte das operações, incluindo LAS 2 (+15,6%), NAB 
+parte das operações, incluindo LAS2 (+15,6%), NAB 
 Brasil (+4,9%) e Canadá (+0,8%), enquanto 
 permaneceu estável em Cerveja Brasil (0,0%) e na 
 CAC caiu 0,1%.
 EBITDA Ajustado (orgânico) 
 4T25: +1,3% vs AA 2025: +5,6% vs AA 
 No 4T25, o EBITDA Ajustado cresceu 1,3%. A margem 
-bruta e a margem EBITDA Ajustad a recuaram 230 
+bruta e a margem EBITDA Ajustada recuaram 230 
 pb e 110 pb, respectivamente, principalmente em 
 função do timing das operações de hedge 
 relacionado à exposição cambial. 
 Em 2025, o EBITDA Ajustado cresceu 5,6% e a 
-margem EBITDA Ajustad a expandiu 50 pb para 
+margem EBITDA Ajustada expandiu 50 pb para 
 33,4%, marcando o terceiro ano consecutivo de 
 expansão de margem. 
 Lucro Ajustado 
@@ -74,7 +74,7 @@ Brasil, emitidas pelo Comitê de Pronunciamentos Contábeis (“CPC”) e aprova
 devem ser lidas em conjunto com nossas demonstrações contábeis referentes ao período de doze meses findo em 31 de dezembro de 2025, arquivadas na 
 CVM e submetidas à U.S. Securities and Exchange Commission (“SEC”). 
 2 Os impactos resultantes da aplicação da contabilidade em economias hiperinflacionárias para nossas subsidiárias na Argentina, de acordo a IAS 29, estão 
-detalhados na seção Norma de Contabilidade e evidenciação em Economia Altamente Inflacionária – Argentina (página 1 5). Para o ano de 2025, a definição 
+detalhados na seção Norma de Contabilidade e evidenciação em Economia Altamente Inflacionária – Argentina (página 15). Para o ano de 2025, a definição 
 de crescimento orgânico da receita líquida foi alterada para limitar o crescimento de preços na Argentina a um máximo de 2% ao mês (26,8% ano a ano). 
 Foram feitos ajustes correspondentes no cálculo das variações orgânicas de todos os itens relacionados da demonstração de res ultados, por meio de 
 mudanças de escopo. Mais detalhes sobre a metodologia estão disponíveis na página 16. 
@@ -88,8 +88,8 @@ distribuição de dividendos e de juros sobre capital
 próprio (JCP), aprovados pelo Conselho de 
 Administração. Em 11 de fevereiro de 2026, o 
 Conselho de Administração aprovou a data de 
-pagamento (6 de abril de 2026) d a primeira 
-parcela (R$ 1,2 bilhão ) referente ao JCP declarado 
+pagamento (6 de abril de 2026) da primeira 
+parcela (R$ 1,2 bilhão) referente ao JCP declarado 
 em 2025.
 
 [p. 2]
@@ -104,10 +104,10 @@ bem para capturar oportunidades de crescimento em 2026
  
 2025 marcou mais um ano de avanço consistente na execução da nossa estratégia de crescimento, o que se 
 mostrou particularmente relevante diante de um ambiente operacional dinâmico em nossos principais 
-mercados. Condições climáticas adversas e um ambiente d e consumo mais desafiador reduziram as 
+mercados. Condições climáticas adversas e um ambiente de consumo mais desafiador reduziram as 
 ocasiões de consumo, especialmente nos canais ligados à socialização, pressionando os volumes da 
-indústria. Diante desse cenário, mantivemos o foco na execução da nossa estratégia . Permanecemos 
-disciplinados e próximos dos nossos consumidores e clientes , ajustamos nossos planos, navegamos pelos 
+indústria. Diante desse cenário, mantivemos o foco na execução da nossa estratégia. Permanecemos 
+disciplinados e próximos dos nossos consumidores e clientes, ajustamos nossos planos, navegamos pelos 
 desafios de curto prazo e seguimos fortalecendo o nosso negócio. 
  
 Essa consistência reforçou nossas bases e nos permitiu construir momentum para 2026, ao mesmo tempo 
@@ -147,7 +147,7 @@ No canal B2B, o BEES seguiu sendo um impulsionador da
 qualidade da execução comercial. Nossa abordagem 
 centrada no cliente nos levou a alavancar dados para 
 melhorar o sell-out, por meio do benchmarking de pontos 
-de venda de referência (“ best-in-class”) em todo o nosso 
+de venda de referência (“best-in-class”) em todo o nosso 
 ecossistema e da replicação dessas práticas para outros 
 clientes. No BEES Marketplace, seguimos ampliando tanto o 
 alcance quanto a disponibilidade de produtos para nossos 
@@ -158,7 +158,7 @@ pelas parcerias com terceiros (“3P”).
 Na frente de venda direta ao consumidor (“DTC”), o Zé 
 Delivery encerrou mais um ano de crescimento, com o GMV aumentando 13% em relação a 2024, alcançando 
 R$ 4,7 bilhões. O número de pedidos anuais atingiu aproximadamente 67 milhões, enquanto os Usuários Ativos 
-Anuais (“YAU”) cresceram 11%, alcançando o recor de de 27 milhões de pessoas em todo o Brasil. Essa
+Anuais (“YAU”) cresceram 11%, alcançando o recorde de 27 milhões de pessoas em todo o Brasil. Essa
 
 [p. 3]
 Página | 3 
@@ -169,12 +169,12 @@ ambev.com.br Release de resultados – 12 de fevereiro de 2026
 plataforma nos mantém próximos dos consumidores adultos jovens, aprofundando nosso entendimento 
 sobre comportamentos e tendências de consumo. 
  
-Em conjunto, o BEES e o Zé Delivery fortalecem nosso ecossistema , criando um modelo de negócios mais 
+Em conjunto, o BEES e o Zé Delivery fortalecem nosso ecossistema, criando um modelo de negócios mais 
 resiliente e adaptável ao longo do tempo. 
  
 • Pilar três: otimizar nosso negócio 
 A disciplina permaneceu um dos pilares centrais da nossa performance em 2025. Em um contexto de volumes 
-mais baixos, desalavancagem operacional e ventos contrários de câmbio e commodities, esse pilar tornou -
+mais baixos, desalavancagem operacional e ventos contrários de câmbio e commodities, esse pilar tornou-
 se ainda mais relevante. 
  
 Por meio de iniciativas de produtividade e da gestão disciplinada de custos e despesas, mantivemos sob 
@@ -195,22 +195,22 @@ que representou aproximadamente 90% do fluxo de caixa operacional do ano.
  
 Em 2025, o Conselho de Administração aprovou a distribuição de R$ 13,2 bilhões em dividendos, R$ 4,2 bilhões 
 em juros sobre capital próprio (JCP) e um novo programa de recompra de ações de R$ 2,5 bilhões. Em 
-conjunto, essas iniciativas representaram um ret orno declarado aos acionistas de aproximadamente R$ 20 
+conjunto, essas iniciativas representaram um retorno declarado aos acionistas de aproximadamente R$ 20 
 bilhões. 
  
 Ao longo do ano, preservamos a continuidade da execução em nossas unidades de negócios, reforçamos 
 nossa cultura de dono e adaptabilidade e mantivemos proximidade com consumidores e clientes. Como 
-resultado, encerramos 2025 estruturalmente mais fortes do q ue iniciamos, com maior rentabilidade e um 
+resultado, encerramos 2025 estruturalmente mais fortes do que iniciamos, com maior rentabilidade e um 
 modelo operacional mais resiliente. 
  
 Sustentabilidade 
  
 Nossas metas de sustentabilidade para 2025, divulgadas em 2018, foram desenhadas para gerar impacto ao 
 longo de toda a nossa cadeia de valor. Em Gestão Hídrica, atingimos o objetivo estabelecido para as 11 
-unidades localizadas em áreas de alto estresse híd rico, todas apresentando melhorias mensuráveis na 
+unidades localizadas em áreas de alto estresse hídrico, todas apresentando melhorias mensuráveis na 
 disponibilidade e na qualidade da água. Em Agricultura Sustentável, concluímos o ciclo com 100% dos nossos 
-agricultores diretos treinados, conectados e financeiramente empoderados. Em Ação Climática, reduzi mos 
-as emissões de gases de efeito estufa (GEE) por hectolitro nos Escopos 1, 2 e 3 em 25, 8%, cumprindo nossa 
+agricultores diretos treinados, conectados e financeiramente empoderados. Em Ação Climática, reduzimos 
+as emissões de gases de efeito estufa (GEE) por hectolitro nos Escopos 1, 2 e 3 em 25,8%, cumprindo nossa 
 meta de redução de 25% na intensidade de emissões; seguimos avançando na transição energética, 
 alcançando 97,5% de eletricidade renovável em todas as operações – a diferença em relação à meta de 100% 
 decorre de desafios estruturais e regulatórios em um dos países onde operamos. Em Embalagens Circulares, 
@@ -251,13 +251,13 @@ LPA ajustado (R$/ação) 0,31 0,28 -8,3% 0,92 0,94 2,0%
 PERSPECTIVAS PARA 2026 
 Olhando para frente, seguimos confiantes em relação à categoria de cerveja. A força contínua do nosso 
 portfólio e o sucesso das nossas inovações reforçam nossa visão positiva de que existem oportunidades 
-relevantes para expandir a categoria, tanto por meio da ampliação da base de consumidores , quanto do 
+relevantes para expandir a categoria, tanto por meio da ampliação da base de consumidores, quanto do 
 aumento do número de ocasiões de consumo de cerveja. Iniciamos 2026 com nosso negócio fortalecido e 
 estamos entusiasmados com a oportunidade de nos conectar ainda mais com os consumidores durante este 
 ano de Copa do Mundo da FIFA. 
  
 Embora o ambiente operacional possa seguir dinâmico, e assumindo os preços atuais de câmbio e 
-commodities, esperamos que o nosso CPV por hectolitro (“CPV/hl”), excluindo depreciação e amortização , 
+commodities, esperamos que o nosso CPV por hectolitro (“CPV/hl”), excluindo depreciação e amortização, 
 em Cerveja Brasil (excluindo produtos de marketplace não Ambev) cresça entre 4,5% e 7,5%, com nossa taxa 
 média de hedge BRL/USD para 2026 de 5,50 (+2,4% vs. AA).
 
@@ -272,19 +272,19 @@ Cerveja Brasil: portfólio mais forte impulsionou crescimento de um dígito baix
 Ajustado, com expansão da margem, apesar de indústria mais fraca e pressões de custos 
 • Desempenho operacional: 
 o 4T25: os volumes caíram 2,6%, impactados principalmente pelo clima adverso, sobretudo em outubro, e pelo 
-ambiente macroeconômico. A ROL/hl, excluindo marketplace, cresceu 4,4%, impulsionada p ela gestão de receita 
+ambiente macroeconômico. A ROL/hl, excluindo marketplace, cresceu 4,4%, impulsionada pela gestão de receita 
 disciplinada e por um mix de marcas e canais positivo. O CPV/hl, excluindo depreciação e amortização e excluindo 
-o marketplace, aumentou 13,6%, refletindo principalmente pressões de câmbio e commodities, enquanto o SG&A , 
+o marketplace, aumentou 13,6%, refletindo principalmente pressões de câmbio e commodities, enquanto o SG&A, 
 excluindo depreciação e amortização, caiu 6,7%, em virtude de menores despesas de distribuição e administrativas. 
 O EBITDA Ajustado cresceu 0,2%, com retração de 330 pb da margem bruta e de 60 pb da margem EBITDA Ajustada. 
-o 2025: a receita líquida ficou estável (volumes -4,5% e ROL/hl, excluindo marketplace, +4,7%). O CPV/hl , excluindo 
-depreciação e amortização e excluindo o marketplace, aumentou 6,1%, situando -se no menor quartil do nosso 
+o 2025: a receita líquida ficou estável (volumes -4,5% e ROL/hl, excluindo marketplace, +4,7%). O CPV/hl, excluindo 
+depreciação e amortização e excluindo o marketplace, aumentou 6,1%, situando-se no menor quartil do nosso 
 guidance divulgado para o ano. O EBITDA Ajustado cresceu 3,2%, com retração de 30 pb na margem bruta e expansão 
 de 110 pb na margem EBITDA Ajustada. 
 • Destaques comerciais: nossas marcas continuaram a fortalecer seus indicadores de saúde de marca e a superar o 
 desempenho da indústria nos segmentos que mais crescem, resultando em ganho de participação de mercado de um dígito 
 baixo (low -single-digit) no 4T25, de acordo com nossas estimativas. Em 2025, os volumes das marcas premium cresceram 17%, 
-consolidando nossa liderança no segmento ao longo do ano . Os volumes de cervejas sem álcool aumentaram em torno de 
+consolidando nossa liderança no segmento ao longo do ano. Os volumes de cervejas sem álcool aumentaram em torno de 
 30%, reforçando nossa liderança nesse segmento também. Os volumes do segmento core caíram um dígito alto (high-single-
 digit), principalmente impactados por condições climáticas adversas; no entanto, a execução contínua nos pontos de venda, 
 os investimentos em marketing e as inovações sustentaram melhora sequencial, com ganhos de participação de mercado no 
@@ -302,7 +302,7 @@ Reportado
 % 
 Orgânico 
 Volume ('000 hl) 25.299,3 - (662,6) 24.636,7 -2,6% -2,6% 
-Receita líquida 11.334,9 - - 228,2 11.563, 1 2,0% 2,0% 
+Receita líquida 11.334,9 - - 228,2 11.563,1 2,0% 2,0% 
 Receita líquida/hl (R$) 448,0 - - 21,3 469,3 4,8% 4,8% 
 CPV (5.029,6) - - (480,4) (5.510,0) 9,6% 9,6% 
 CPV/hl (R$) (198,8) - - (24,8) (223,7) 12,5% 12,5% 
@@ -313,8 +313,8 @@ Lucro bruto 6.305,3 - - (252,2) 6.053,0 -4,0% -4,0%
 SG&A excl. deprec. & amort. (3.080,4) - - 206,4 (2.874,1) -6,7% -6,7% 
 SG&A deprec. & amort. (490,9) - - (7,1) (498,0) 1,4% 1,4% 
 SG&A total (3.571,3) - - 199,3 (3.372,0) -5,6% -5,6% 
-Outras receitas/(despesas) operacionais 519,2 (131, 3) - 115,5 503,4 -3,0% 33,1% 
-Outras receitas/(despesas) operacionais excl. impa ir 568,0 (131, 3) - 66,7 503,4 -11,4% 16,8% 
+Outras receitas/(despesas) operacionais 519,2 (131,3) - 115,5 503,4 -3,0% 33,1% 
+Outras receitas/(despesas) operacionais excl. impair 568,0 (131,3) - 66,7 503,4 -11,4% 16,8% 
 Lucro operacional ajustado 3.253,2 (131,3) - 62,6 3.184,4 -2,1% 2,0% 
 % Margem de Lucro operacional ajustado 28,7% 27,5% -120 pb 0 pb 
 EBITDA ajustado 4.273,4 (131,3) - 9,3 4.151,4 -2,9% 0,2% 
@@ -329,8 +329,8 @@ Orgânico 12M25
 Reportado 
 % 
 Orgânico 
-Volume ('000 hl) 93.634,6 - (4.240, 1) 89.394,5 -4,5% -4,5% 
-Receita líquida 40.220, 2 - - 10,5 40.230,6 0,0% 0,0% 
+Volume ('000 hl) 93.634,6 - (4.240,1) 89.394,5 -4,5% -4,5% 
+Receita líquida 40.220,2 - - 10,5 40.230,6 0,0% 0,0% 
 Receita líquida/hl (R$) 429,5 - - 20,5 450,0 4,8% 4,8% 
 CPV (19.282,3) - - (98,2) (19.380,5) 0,5% 0,5% 
 CPV/hl (R$) (205,9) - - (10,9) (216,8) 5,3% 5,3% 
@@ -340,18 +340,18 @@ Lucro bruto 20.937,8 - - (87,7) 20.850,2 -0,4% -0,4%
 % Margem bruta 52,1% 51,8% -30 pb -30 pb 
 SG&A excl. deprec. & amort. (10.999,5) - - 454,8 (10.544,7) -4,1% -4,1% 
 SG&A deprec. & amort. (1.850,0) - - (32,6) (1.882,7) 1,8% 1,8% 
-SG&A total (12.849,6) - - 422, 2 (12.427,4) -3,3% -3,3% 
+SG&A total (12.849,6) - - 422,2 (12.427,4) -3,3% -3,3% 
 Outras receitas/(despesas) operacionais 1.878,3 (183,0) - 195,8 1.891,1 0,7% 12,3% 
-Outras receitas/(despesas) operacionais excl. impa ir 1.927,1 (183,0) - 147,0 1.891,1 -1,9% 9,0% 
+Outras receitas/(despesas) operacionais excl. impair 1.927,1 (183,0) - 147,0 1.891,1 -1,9% 9,0% 
 Lucro operacional ajustado 9.966,6 (183,0) - 530,4 10.313,9 3,5% 5,5% 
 % Margem de Lucro operacional ajustado 24,8% 25,6% 80 pb 130 pb 
 EBITDA ajustado 13.794,2 (183,0) - 435,1 14.046,3 1,8% 3,2% 
 % Margem EBITDA ajustada 34,3% 34,9% 60 pb 110 pb 
  
  
-3 No 4T25, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de pr odutos de marketplace não Ambev, foi de R$ 4 54,5 
+3 No 4T25, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de pr odutos de marketplace não Ambev, foi de R$ 454,5 
 (crescimento orgânico de 4,4%) e R$ (192,6) (crescimento orgânico de 13,6%), respectivamente. Em 2025, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação 
-e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 435,8 (crescimento orgânico de 4,7%) e R$ (184,4) (crescimento orgânico de 6,1%), respectivamente. 
+e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 4 35,8 (crescimento orgânico de 4,7%) e R$ (184,4) (crescimento orgânico de 6,1%), respectivamente. 
 A mudança de escopo em Cerveja Brasil refere-se a créditos tributários e efeitos relacionados.
 
 [p. 6]
@@ -365,20 +365,20 @@ NAB Brasil: crescimento da receita líquida e do EBITDA Ajustado, com expansão 
 o 4T25: os volumes caíram 6,6%, impactados por condições climáticas adversas, sobretudo em outubro, 
 pelo ambiente macroeconômico e por nossa estratégia de gestão de receita. A receita líquida cresceu 
 2,0%, com a ROL/hl aumentando 9,2%, refletindo nossas iniciativas de gestão de receita e um mix de 
-marcas favorável. Do lado de custo s, o CPV/hl , excluindo depreciação e amortização, aumentou 9,6%, 
-em função principalmente de maior pressão de câmbio e do mix de marcas, enquanto o SG&A , 
+marcas favorável. Do lado de custos, o CPV/hl, excluindo depreciação e amortização, aumentou 9,6%, 
+em função principalmente de maior pressão de câmbio e do mix de marcas, enquanto o SG&A, 
 excluindo depreciação e amortização, caiu 14,8%, principalmente em razão de ganhos de eficiência 
 logística e da calendarização dos investimentos em marketing ao longo do ano. O EBITDA Ajustado 
 cresceu 16,1%, com retração de 50 pb na margem bruta e expansão de 410 pb na margem EBITDA 
 Ajustada. 
 o 2025: a receita líquida cresceu 4,9% (volumes -3,1% e ROL/hl +8,3%), e o EBITDA Ajustado aumentou 8,5%, 
-com retração de 140 pb na margem bruta e expansão de 90 pb na margem EBITDA Ajustada. 
+com retração de 140 pb na margem bruta e expansão de 90 pb na margem EBITDA Ajustad a. 
 • Destaques comerciais: no 1S25, o momentum de volumes e a execução comercial sustentaram ganhos de 
 participação de mercado, de acordo com nossas estimativas; enquanto, no 2S25, o desempenho foi impactado 
-por uma indústria de refrigerantes (CSD) mais fraca, em meio aos mesmos fatores cíclicos que a fetaram a 
+por uma indústria de refrigerantes (CSD) mais fraca, em meio aos mesmos fatores cíclicos que afetaram a 
 categoria de cerveja, além da nossa estratégia de gestão de receita, resultando em perda de participação de 
 mercado no período, segundo nossas estimativas. Nossas marcas continuaram a se fortalecer, com Guaraná 
-Antarctica atingindo níveis recorde s de saúde de marca . As bebidas sem açúcar mantiveram uma trajetória 
+Antarctica atingindo níveis recordes de saúde de marca. As bebidas sem açúcar mantiveram uma trajetória 
 robusta, com Guaraná Antarctica Zero e Pepsi Black crescendo volumes na casa dos 30% (thirties), reforçando a 
 força do nosso portfólio no segmento sem açúcar. 
 NAB Brasil4 
@@ -446,7 +446,7 @@ Página | 7
  
  
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
-BRA SIL 
+BRASIL 
 Brasil5 
 R$ milhões 4T24 Escopo 
 Conversão 
@@ -509,7 +509,7 @@ EBITDA ajustado 16.279,8 (295,0) - 635,6 16.620,3 2,1% 4,0%
 5 No 4T25, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de pr odutos de marketplace não 
 Ambev, foi de R$ 405,7 (crescimento orgânico de 5,7%) e R$ (177,6) (crescimento orgânico de 13,0%), respectivamente. Em 2025, a receita líquida por hectolitro 
 e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 388,2 (crescimento 
-orgânico de 5, 2%) e R$ (17 2,5) (crescimento orgânico de 7,2%), respectivamente. A mudança de escopo no Brasil refere -se a créditos tributários e efeitos 
+orgânico de 5,2%) e R$ (172,5) (crescimento orgânico de 7,2%), respectivamente. A mudança de escopo no Brasil refere-se a créditos tributários e efeitos 
 relacionados.
 
 [p. 8]
@@ -523,16 +523,16 @@ expansão de margem, apesar de indústrias mais fracas
 • Desempenho operacional: 
 o 4T25: os volumes cresceram 0,4%, com melhora sequencial ao longo do trimestre, apesar de 
 disrupção relacionada a condições climáticas. A ROL/hl caiu 1,1%, principalmente em função 
-do mix por país e por segmento, enquanto o CPV /hl excluindo depreciação e amortização 
+do mix por país e por segmento, enquanto o CPV/hl excluindo depreciação e amortização 
 aumentou 0,3%, refletindo principalmente efeitos cambiais, e o SG&A excluindo depreciação 
 e amortização cresceu 3,2%. O EBITDA Ajustado recuou 3,8%, com retração de 180 pb na 
 margem bruta e de 130 pb na margem EBITDA Ajustada. 
 o 2025: a receita líquida se manteve estável em -0,1%, com volumes caindo 1,8% e ROL/hl 
 crescendo 1,7%. O EBITDA Ajustado cresceu 2,7%, com expansão de 10 pb na margem bruta e 
 de 110 pb na margem EBITDA Ajustada. 
-• Destaques comerciais : na República Dominicana, o ambiente de consumo apresentou melhora 
+• Destaques comerciais: na República Dominicana, o ambiente de consumo apresentou melhora 
 sequencial ao longo do ano, e a cerveja ganhou participação na categoria de bebidas alcoólicas. Em 
-cerveja, nossa participação de mercado permaneceu estável, sustentada por um portfólio forte . E a 
+cerveja, nossa participação de mercado permaneceu estável, sustentada por um portfólio forte. E a 
 saúde de marca da família Presidente atingiu o maior nível histórico. No Panamá, a indústria de cerveja 
 contraiu em 2025, refletindo um ambiente econômico dinâmico. O investimento contínuo em nossas 
 marcas fortaleceu a saúde de marca da família Balboa, que também alcançou níveis recordes. 
@@ -605,7 +605,7 @@ Página | 9
  
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
 América Latina Sul (LAS): crescimento da receita líquida na casa dos 15% (mid-teens) e do EBITDA Ajustado na 
-casa dos 10% (low-teens). Excluindo a Argentina, volumes cresceram u m dígito médio (mid-single-digit), 
+casa dos 10% (low-teens). Excluindo a Argentina, volumes cresceram um dígito médio (mid-single-digit), 
 com expansão de margem 
 • Desempenho operacional: 
 o 4T25: os volumes caíram 4,9%. A receita líquida cresceu, impulsionada pela execução da nossa 
@@ -685,9 +685,9 @@ EBITDA ajustado 5.442,7 (147,0) (525,5) (186,0) 704,5 5.288,6 -2,8% 12,9%
  
  
 7 No 4T25, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de pr odutos de marketplace não 
-Ambev, foi de R$ 585,2 (crescimento orgânico de 1 9,9%) e R$ ( 253,0) (crescimento orgânico de 27,6%), respectivamente. Em 2025, a receita líquida por 
-hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produtos de marketplace não Ambev , foi de R$ 5 51,7 
-(crescimento orgânico de 1 6,7%) e R$ (25 7,1) (crescimento orgânico de 1 7,7%), respectivamente. Os números reportados são apresentados aplicando -se a 
+Ambev, foi de R$ 585,2 (crescimento orgânico de 19,9%) e R$ (253,0) (crescimento orgânico de 27,6%), respectivamente. Em 2025, a receita líquida por 
+hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 551,7 
+(crescimento orgânico de 16,7%) e R$ (257,1) (crescimento orgânico de 17,7%), respectivamente. Os números reportados são apresentados aplicando-se a 
 Contabilidade de Hiperinflação para nossas operações na Argentina e a definição de crescimento orgânico da receita líquida foi alterada para limitar o 
 crescimento de preços na Argentina a um máximo de 2% ao mês (26,8% ano a ano), conforme detalhado nas páginas 15 e 16.
 
@@ -697,7 +697,7 @@ Página | 10
  
  
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
-Canadá: crescimento da receita líquida e d o EBITDA ajustado , com expansão de margem, superando as 
+Canadá: crescimento da receita líquida e do EBITDA ajustado, com expansão de margem, superando as 
 indústrias de cerveja e de beyond beer 
 • Desempenho operacional: 
 o 4T25: os volumes caíram 0,7%, superando a indústria tanto de cerveja quanto de beyond beer, 
@@ -714,7 +714,7 @@ estiveram entre as cinco famílias de marcas que mais cresceram no ano, liderada
 ficou em primeiro lugar. Nossas megabrands também apresentaram melhora na saúde de marca ao 
 longo do ano. O segmento de cervejas sem álcool seguiu em crescimento, suportado pelo 
 lançamento da Michelob Ultra Zero e pela Corona Cero. Em beyond beer, os ganhos de participação 
-de mercado foram impulsionados pr incipalmente por Mike’s Hard Lemonade e Cutwater, que 
+de mercado foram impulsionados principalmente por Mike’s Hard Lemonade e Cutwater, que 
 estiveram entre as cinco marcas de crescimento mais rápido da categoria. 
 Canadá8 
 4T24 Escopo 
@@ -775,8 +775,8 @@ EBITDA ajustado 2.700,2 (4,4) 52,8 127,9 2.876,5 6,5% 4,7%
  
 8 No 4T25, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produt os de marketplace não 
 Ambev, foi de R$ 1.123,1 (crescimento orgânico de 2,3%) e R$ (437,0) (crescimento orgânico de 2,8%), respectivamente. Em 2025, a receita líquida por hectolitro 
-e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 1. 187,4 (crescimento 
-orgânico de 2,2%) e R$ (4 66,4) (crescimento orgânico de 1,2%), respectivamente. A mudança de escopo no Canadá refere -se à descontinuação de direitos 
+e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 1.187,4 (crescimento 
+orgânico de 2,2%) e R$ (466,4) (crescimento orgânico de 1,2%), respectivamente. A mudança de escopo no Canadá refere-se à descontinuação de direitos 
 de distribuição.
 
 [p. 11]
@@ -811,19 +811,19 @@ Lucro bruto 14.511,9 (167,2) (1.356,4) 27,0 39,9 13.055,4 -10,0% 0,3%
 SG&A excl. deprec. & amort. (6.794,9) 225,3 802,4 (48,5) (41,6) (5.857,3) -13,8% 0,6% 
 SG&A deprec. & amort. (890,7) (73,4) 106,5 (8,1) 32,7 (833,0) -6,5% -3,7% 
 SG&A total (7.685,6) 151,9 908,9 (56,6) (8,9) (6.690,3) -13,0% 0,1% 
-Outras receitas/(despesas) operacionais 749,3 (226, 2) (14,3) 2,6 156,3 667,7 -10,9% 33,1% 
-Outras receitas/(despesas) operacionais excl. Impair. 798,2 (226, 2) (14,3) 2,6 107,5 667,7 -16,3% 20,6% 
+Outras receitas/(despesas) operacionais 749,3 (226,2) (14,3) 2,6 156,3 667,7 -10,9% 33,1% 
+Outras receitas/(despesas) operacionais excl. Impair. 798,2 (226,2) (14,3) 2,6 107,5 667,7 -16,3% 20,6% 
 Lucro operacional ajustado 7.575,7 (241,4) (461,7) (27,0) 187,3 7.032,8 -7,2% 2,6% 
 % Margem de Lucro operacional ajustado 28,0% 28,3% 30 pb -60 pb 
 Itens não usuais antes do EBITDA (52,6) 3,9 (10,4) (8,1) (62,4) (129,6) 146,4% 119,1% 
 Resultado financeiro (614,6) - - - - (1.085,4) 76,6% 0,0% 
 Participação nos resultados de empreendimentos 
 controlados em conjunto 2,1 - - - - 113,9 nm 0,0% 
-Imposto de renda (1.886,0) - - - - (1.402, 2) -25,7% - 
+Imposto de renda (1.886,0) - - - - (1.402,2) -25,7% - 
 Lucro líquido 5.024,6 - - - - 4.529,5 -9,9% 0 
 Atribuído à Ambev 4.880,4 - - - - 4.346,6 -10,9% 0 
 Atribuído a não controladores 144,2 - - - - 182,9 26,8% 0 
- - - - - - - 0, 0% 0 
+ - - - - - - 0,0% 0 
 Lucro líquido ajustado 5.018,6 - - - - 4.619,1 -8,0% 0 
 Atribuído à Ambev 4.874,4 - - - - 4.434,4 -9,0% 0 
  - - - - - - - - 
@@ -844,29 +844,29 @@ Reportado
 Orgânico R$ milhões 
 Volume ('000 hl) 181.920,5 (154,0) - (5.937,3) 175.829,2 -3,3% -3,3% 
 Receita líquida 89.452,7 (427,7) (3.893,8) (485,2) 3.596,5 88.242,5 -1,4% 4,0% 
-Receita líquida/hl (R$) 491,7 (1,9) (22, 1) (2,8) 37,0 501,9 2,1% 7,5% 
-CPV (43.615, 1) 81,9 2.489,0 231,4 (2.051,3) (42.864, 1) -1,7% 4,7% 
+Receita líquida/hl (R$) 491,7 (1,9) (22,1) (2,8) 37,0 501,9 2,1% 7,5% 
+CPV (43.615,1) 81,9 2.489,0 231,4 (2.051,3) (42.864,1) -1,7% 4,7% 
 CPV/hl (R$) (239,7) 0,2 14,2 1,3 (19,7) (243,8) 1,7% 8,3% 
 CPV excl. deprec. & amort. (39.677,3) 88,5 2.262,6 201,1 (2.064,4) (39.189,5) -1,2% 5,2% 
-CPV/hl excl. deprec. & amort. (R$) (218, 1) 0,3 12,9 1,1 (19,1) (222,9) 2,2% 8,8% 
+CPV/hl excl. deprec. & amort. (R$) (218,1) 0,3 12,9 1,1 (19,1) (222,9) 2,2% 8,8% 
 Lucro bruto 45.837,6 (345,8) (1.404,8) (253,8) 1.545,2 45.378,3 -1,0% 3,4% 
 % Margem bruta 51,2% 0,0% 51,4% 20 pb -40 pb 
 SG&A excl. deprec. & amort. (23.252,6) 119,5 1.219,9 91,3 (160,6) (21.982,4) -5,5% 0,7% 
 SG&A deprec. & amort. (3.139,8) (112,1) 157,7 6,5 (69,8) (3.157,5) 0,6% 2,2% 
 SG&A total (26.392,4) 7,5 1.377,6 97,8 (230,3) (25.139,9) -4,7% 0,9% 
 Outras receitas/(despesas) operacionais 2.457,3 (271,6) (22,8) 6,9 266,1 2.435,9 -0,9% 13,0% 
-Outras receitas/(despesas) operacionais excl. impa ir. 2.506,1 (271,6) (22,8) 6,9 217,3 2.435,9 -2,8% 10,4% 
+Outras receitas/(despesas) operacionais excl. impair. 2.506,1 (271,6) (22,8) 6,9 217,3 2.435,9 -2,8% 10,4% 
 Lucro operacional ajustado 21.902,5 (610,0) (50,0) (149,1) 1.581,0 22.674,3 3,5% 7,4% 
 % Margem de Lucro operacional ajustado 24,5% 0,0% 25,7% 120 pb 80 pb 
 Itens não usuais antes do EBITDA (100,8) 4,1 52,4 (7,6) 695,2 643,3 nm nm 
-Resultado financeiro (2.318, 2) - - - - (4.001,7) 72,6% 0,0% 
+Resultado financeiro (2.318,2) - - - - (4.001,7) 72,6% 0,0% 
 Participação nos resultados de empreendimentos 
 controlados em conjunto 3,9 - - - - 105,8 nm 0,0% 
 Imposto de renda (4.640,4) - - - - (3.433,2) -26,0% - 
 Lucro líquido 14.847,0 - - - - 15.988,4 7,7% 0 
 Atribuído à Ambev 14.437,2 - - - - 15.503,4 7,4% 0 
 Atribuído a não controladores 409,7 - - - - 485,0 18,4% 0 
- - - - - - - 0, 0% 0 
+ - - - - - - 0,0% 0 
 Lucro líquido ajustado 14.874,5 - - - - 15.115,1 1,6% 0 
 Atribuído à Ambev 14.464,6 - - - - 14.646,6 1,3% 0 
  - - - - - - - - 
@@ -877,7 +877,7 @@ EBITDA ajustado 29.028,9 (491,3) (434,0) (186,0) 1.588,9 29.506,4 1,6% 5,6%
 9 No 4T25, a receita líquida por hectolitro e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de pr odutos de marketplace não 
 Ambev, foi de R$ 499,6 (crescimento orgânico de 8,7%) e R$ (212,5) (crescimento orgânico de 15,4%), respectivamente. Em 2025, a receita líquida por hectolitro 
 e o CPV por hectolitro excluindo depreciação e amortização, excluindo a venda de produtos de marketplace não Ambev, foi de R$ 490,4 (crescimento 
-orgânico de 7,6%) e R$ (213,3) (crescimento orgânico de 9,1%), respectivamente. As mudanças de escopo referem -se a: (i) créditos tributários e efeitos 
+orgânico de 7,6%) e R$ (213,3) (crescimento orgânico de 9,1%), respectivamente. As mudanças de escopo referem-se a: (i) créditos tributários e efeitos 
 relacionados no Brasil; (ii) ajustes relacionados à aplicação da metodologia de teto para cálculo de crescimento orgânico na Argentina, conforme detalhado 
 nas páginas 15 e 16; (iii) descontinuação de direitos de distribuição no Canadá; e (iv) efeito orgânico da venda de subsidiária na CAC.
 
@@ -901,7 +901,7 @@ Total 749,3 667,7 2.457,3 2.435,9
 ITENS NÃO USUAIS 
 Os itens não usuais correspondem principalmente a despesas relacionadas a melhorias organizacionais, 
 redimensionamento e esforços de digitalização do Grupo, bem como aos resultados da venda de subsidiária 
-na CAC , conforme descrito na Nota 1 - Informações Gerais das demonstrações contábeis consolidadas 
+na CAC, conforme descrito na Nota 1 - Informações Gerais das demonstrações contábeis consolidadas 
 referentes ao período de doze meses findo em 31 de dezembro de 2025. 
  
 Itens não usuais 
@@ -927,17 +927,17 @@ juros de R$ 313,8 milhões sobre aplicações de caixa no Brasil e na Argentina,
 referência de 15% no Brasil e 35% na Argentina; e (ii) atualização de créditos tributários no Brasil no 
 valor de R$ 195,1 milhões. 
 • As despesas financeiras totalizaram R$ (572,1) milhões, impactadas principalmente por: (i) ajustes 
-a valor justo de contas a pagar conforme IFRS 13 /CPC 46 no valor de R$ (304,8) milhões; (ii) 
+a valor justo de contas a pagar conforme IFRS 13/CPC 46 no valor de R$ (304,8) milhões; (ii) 
 apropriação de juros sobre passivos de arrendamento de R$ (82,8) milhões, conforme IFRS 16/CPC 
 06; (iii) juros sobre incentivos fiscais de R$ (39,2) milhões; e (iv) apropriação de juros sobre a opção 
 de venda da CND de R$ (28,1) milhões. 
 • Perdas com instrumentos derivativos de R$ (346,5) milhões, explicadas principalmente por custos 
 de carrego de hedge relacionados à exposição cambial de US$ 1,8 bilhão no Brasil, com custo de 
 carrego aproximado de 8,7%. Não incorremos em custos de hedge relacionados à exposição 
-cambial na Argentina neste trimestre ; no entanto, ainda mantemos uma exposição cambial de 
+cambial na Argentina neste trimestre; no entanto, ainda mantemos uma exposição cambial de 
 aproximadamente US$ 274,7 milhões no país. 
 • Perdas com instrumentos não derivativos de R$ (393,1) milhões, refletindo principalmente perdas 
-cambiais relacionadas à compra de dólares na Bolívia, e impacto (não caixa ) decorrente da 
+cambiais relacionadas à compra de dólares na Bolívia, e impacto (não caixa) decorrente da 
 variação do Real, que afetou a conversão de saldos de certas moedas. 
 • Impostos sobre transações financeiras totalizaram R$ (49,3) milhões. 
 • Outras despesas financeiras de R$ (428,6) milhões, explicadas principalmente por provisões para 
@@ -945,7 +945,7 @@ contingências judiciais, despesas com cartas de crédito, planos de previdênci
 bancárias. 
 • A receita financeira não caixa foi de R$ (61,0) milhões, decorrentes da adoção da contabilidade 
 hiperinflacionária na Argentina. 
-Resultado financeiro líquido10 
+Resultado financeiro líquido 10 
 4T24 4T25 12M24 12M25 R$ milhões 
  
 Receitas de juros 820,3 765,3 2.423,7 2.216,6 
@@ -1047,7 +1047,7 @@ Os resultados dos ajustes de Contabilidade e Evidenciação em Economia Altament
 no 12M25 são uma combinação do efeito (i) da indexação para refletir mudanças no poder de compra nos 
 resultados do 12M25, com contrapartida em uma linha dedicada no resultado financeiro, e (ii) da diferença 
 entre a conversão dos resultados do 12M25 para Reais pela taxa de câmbio de fechamento de 31 de dezembro 
-de 2025 e a conversão pela taxa média do acumulado do ano no período reportado, conforme aplicá vel às 
+de 2025 e a conversão pela taxa média do acumulado do ano no período reportado, conforme aplicável às 
 economias não inflacionárias. 
 Os impactos no 4T24, 12M24, 4T25 e 12M25 sobre a receita líquida e o EBITDA Ajustado foram os seguintes: 
 Impacto da Norma de Contabilidade e Evidenciação em Economia Altamente Inflacionária (IAS 29/CPC 42) 
@@ -1070,12 +1070,12 @@ comparação com a taxa de câmbio média de cada período.
 Além disso, a IAS 29 exige que ativos e passivos não monetários no balanço patrimonial das nossas operações 
 localizadas em economias altamente inflacionárias sejam atualizados pela inflação acumulada. O efeito 
 resultante do ajuste até 31 de dezembro de 2017 foi relatado no patrimônio líquido e, o efeito da atualização a 
-partir desta data, em uma conta dedicada no resultado financeiro, reconhecendo -se os impostos diferidos 
+partir desta data, em uma conta dedicada no resultado financeiro, reconhecendo-se os impostos diferidos 
 sobre tais ajustes, quando aplicável. 
 No 4T25, a transição para a norma de Contabilidade e Evidenciação em Economia Altamente Inflacionária, de 
 acordo com as regras do IFRS, resultou em (i) um ajuste negativo de R$ 61,0 milhões reportado no resultado 
 financeiro, (ii) um impacto negativo no Lucro Líquido de R$ 284,6 milhões, (iii) um impacto negativo no Lucro 
-Líquido Ajustado de R$ 285,8 milhões, e (iv) um impacto negativo de R$ 0,0 2 no LPA assim como no LPA 
+Líquido Ajustado de R$ 285,8 milhões, e (iv) um impacto negativo de R$ 0,02 no LPA assim como no LPA 
 ajustado. 
 No 12M25, as consequências da transição foram (i) um ajuste negativo de R$ 106,2 milhões reportado no 
 resultado financeiro, (ii) um impacto negativo no Lucro Líquido de R$ 748,7 milhões, (iii) um impacto negativo 
@@ -1159,7 +1159,7 @@ EBITDA ajustado 459,9 (186,0) (390,9) - (117,0) 0,0%
  
 Para o ano de 2025, a definição de crescimento orgânico da receita líquida foi alterada para limitar o 
 crescimento de preços na Argentina a um máximo de 2% ao mês (26,8% ano a ano e acumulado de três anos 
-de 100%). Para o CPV e as despesas de distribuição , foi aplicado o mesmo teto da taxa de crescimento do 
+de 100%). Para o CPV e as despesas de distribuição, foi aplicado o mesmo teto da taxa de crescimento do 
 preço, calculado em uma base "por hectolitro" quando aplicável. Para as demais linhas da demonstração de 
 resultados divulgadas, o crescimento orgânico foi calculado proporcionalmente ao crescimento da receita 
 líquida limitada. Esse método de cálculo se aplicou a valores em moeda local que foram convertidos de ARS 
@@ -1175,17 +1175,17 @@ ambev.com.br Release de resultados – 12 de fevereiro de 2026
 RECONCILIAÇÃO ENTRE EBITDA AJUSTADO E LUCRO 
 O EBITDA, Lucro Operacional e Lucro Líquido Ajustados são medidas utilizadas por nossa Administração para 
 medir seu desempenho. 
-O EBITDA Ajustado é calculado excluindo -se do Lucro Líquido os seguintes efeitos: (i) participação de não 
+O EBITDA Ajustado é calculado excluindo-se do Lucro Líquido os seguintes efeitos: (i) participação de não 
 controladores, (ii) despesa com imposto de renda, (iii) participação nos resultados de coligadas, (iv) resultado 
 financeiro líquido, (v) itens não usuais, e (vi) depreciação e amortização. 
-O EBITDA é calculado excluindo -se do EBITDA Ajustado os seguintes efeitos: (i) itens não usuais, e (ii) 
+O EBITDA é calculado excluindo-se do EBITDA Ajustado os seguintes efeitos: (i) itens não usuais, e (ii) 
 participação nos resultados de coligadas. 
 O EBITDA, o Lucro Operacional e o Lucro Líquido Ajustados não são medidas contábeis utilizadas nas práticas 
 contábeis adotadas no Brasil, pelo IFRS ou nos Estados Unidos da América (US GAAP), e não devem ser 
-considerados como uma alternativa ao Lucro Líquido na qualidade de indicador do desempenho operacional 
+considerados como uma alternativa ao Lucro Líquido na qualidade de indicador do desempenho oper acional 
 ou como uma alternativa ao fluxo de caixa na condição de indicador de liquidez. O EBITDA, o Lucro Operacional 
 e o Lucro Líquido Ajustados não possuem um método de cálculo padrão e nossas definições de EBITDA, Lucro 
-Operacional e Lucro Líquido Ajustados podem não ser comparáveis ao EBITDA , Lucro Operacional e Lucro 
+Operacional e Lucro Líquido Ajustados podem não ser comparáveis ao EBITDA, Lucro Operacional e Lucro 
 Líquido Ajustados conforme definidos por outras empresas. 
 Reconciliação - Lucro líquido ao EBITDA 
 4T24 4T25 12M24 12M25 R$ milhões 
@@ -1222,7 +1222,7 @@ Página | 18
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
 RECONCILIAÇÃO DO RESULTADO FINANCEIRO LÍQUIDO ENTRE 
 DEMONSTRAÇÕES CONTÁBEIS E RELEASE DE RESULTADOS 
-O resultado financeiro líquido apresentado na página 1 4 é uma visão resumida utilizada por nossa 
+O resultado financeiro líquido apresentado na página 14 é uma visão resumida utilizada por nossa 
 Administração para medir e analisar o desempenho financeiro da Companhia. 
  
 A reconciliação entre esta visão resumida e a demonstração financeira padronizada (DFP) é apresentada 
@@ -1296,10 +1296,10 @@ ambev.com.br Release de resultados – 12 de fevereiro de 2026
 NOTAS 
 Segregamos neste relatório o impacto do resultado orgânico das mudanças de escopo ou diferenças de 
 câmbio. As mudanças de escopo representam o impacto de aquisições e vendas de ativos, o início ou 
-término de atividades ou a transferência de atividades ent re segmentos, perdas e ganhos de redução 
+término de atividades ou a transferência de atividades entre segmentos, perdas e ganhos de redução 
 (curtailment) e mudanças de estimativas contábeis ano após ano, e outras premissas que os administradores 
 não consideram parte do desempenho subjacente dos negócios. Crescimentos orgânicos e valores 
-ajustados são apresentados aplicando-se taxas de câmbio constantes a no após ano para excluir o efeito da 
+ajustados são apresentados aplicando-se taxas de câmbio constantes ano após ano para excluir o efeito da 
 variação cambial. 
 Sempre que utilizados neste documento, termos que se refiram a variações percentuais foram adotados para 
 simplificar o entendimento e correspondem aos respectivos intervalos, independentemente da variação ser 
@@ -1311,7 +1311,7 @@ casa dos 20% médios ou na casa dos 25% (23,4 – 26,6%); na casa dos 20% altos 
 que excedam os intervalos previamente definidos, a mesma lógica de classificação deverá ser aplicada. 
 Exceto quando especificado em contrário, variações percentuais neste relatório são orgânicas e ajustadas 
 por natureza. Sempre que utilizado neste documento, o termo “ajustado” se refere às medidas de 
-desempenho EBITDA e Lucro Operacional antes de itens nã o usuais e participação nos resultados de joint 
+desempenho EBITDA e Lucro Operacional antes de itens não usuais e participação nos resultados de joint 
 ventures e às medidas de desempenho Lucro Líquido e LPA antes de ajustes de itens não usuais. Itens não 
 usuais são receitas ou despesas que não ocorrem no curso normal das atividades da Companhia. Estas são 
 apresentadas de forma separada dada a importância delas para o entendimento do desempenho sustentável 
@@ -1322,14 +1322,14 @@ contrário, referem-se ao quarto trimestre de 2024 (4T24) ou ao ano completo de 
 neste relatório podem não conferir devido a arredondamentos. 
 Declarações contidas neste relatório podem conter informações futuras e refletem a percepção atual e 
 estimativas da administração sobre a evolução do ambiente macroeconômico, condições da indústria, 
-desempenho da Companhia e resultados financeiros. Quaisq uer declarações, expectativas, capacidades, 
+desempenho da Companhia e resultados financeiros. Quaisquer declarações, expectativas, capacidades, 
 planos e premissas contidos neste relatório, que não descrevam fatos históricos, tais como informações a 
 respeito da declaração de pagamento de dividendos, a direção futura das operações, a implementação de 
 estratégias operacionais e financeiras relevantes e planos de investimentos em bens de capital, os fatores ou 
 tendências que afetem a condição financeira, liquidez ou resultados das operações, são considerações 
 futuras de significado previsto no “U.S. Private Securities Litigation Reform Act” de 1995 e contemplam diversos 
 riscos e incertezas. Não há garantias de que tais resultados venham a ocorrer. As declarações são baseadas 
-em diversos fatores e premissas, incluindo condições econômicas e mercadológicas ger ais, condições da 
+em diversos fatores e premissas, incluindo condições econômicas e mercadológicas gerais, condições da 
 indústria e fatores operacionais. Quaisquer mudanças em tais premissas e fatores podem implicar que o 
 resultado real seja materialmente diferente das expectativas correntes.
 
@@ -1370,7 +1370,7 @@ Itens não usuais -16,2 -36,1 5,8% - - 0,0% -16,2 -36,1 122,5% -9,8 824,7 ns -51
 Participação nos resultados de coligadas e empreendimentos 
 controlados em conjunto 4,8 -5,8 ns - - 0,0% 4,8 -5,8 ns -0,5 - -100,0% - - 0,0% -0,4 111,6 ns 3,9 105,8 ns 
 % do total 123,7% -5,5% 0,0% 0,0% 123,7% -5,5% -12,3% 0,0% 0,0% 0,0% -11,3% 105,5% 100,0% 100,0% 
-EBITDA ajustado 13.794,2 14.046,3 3,2% 2.485,6 2.574,0 8,5% 16.279,8 16.620,3 4,0% 4.606,1 4.720,9 2,7% 5.442 ,7 5.288,6 12,9% 2.700,2 2.876,5 4,7% 29.028,9 29.506,4 5,6% 
+EBITDA ajustado 13.794,2 14.046,3 3,2% 2.485,6 2.574,0 8,5% 16.279,8 16.620,3 4,0% 4.606,1 4.720,9 2,7% 5.442,7 5.288,6 12,9% 2.700,2 2.876,5 4,7% 29.028,9 29.506,4 5,6% 
 % do total 47,5% 47,6% 8,6% 8,7% 56,1% 56,3% 15,9% 16,0% 18,7% 17,9% 9,3% 9,7% 100,0% 100,0%
 
 [p. 22]
@@ -1388,9 +1388,9 @@ Resultado orgânico Cerveja NAB Total Consolidado
  4T24 4T25 % 4T24 4T25 % 4T24 4T25 % 4T24 4T25 % 4T24 4T25 % 4T24 4T25 % 4T24 4T25 % 
 Volume ('000 hl) 25.299,3 24.636,7 -2,6% 9.591,3 8.957,3 -6,6% 34.890,7 33.594,0 -3,7% 3.349,6 3.263,1 0,4% 10.059,8 9.565,8 -4,9% 2.115,7 2.100,1 -0,7% 50.415,7 48.522,9 -3,6% 
 R$ milhões 
-Receita líquida 11.334,9 11.563, 1 2,0% 2.383,7 2.431, 2 2,0% 13.718,6 13.994,3 2,0% 3.270,5 2.783,5 -0,8% 7.437,3 5.665,0 13,4% 2.609,0 2.364,8 1,6% 27.035,4 24.807,6 4,8% 
+Receita líquida 11.334,9 11.563,1 2,0% 2.383,7 2.431,2 2,0% 13.718,6 13.994,3 2,0% 3.270,5 2.783,5 -0,8% 7.437,3 5.665,0 13,4% 2.609,0 2.364,8 1,6% 27.035,4 24.807,6 4,8% 
 % do total 41,9% 46,6% 8,8% 9,8% 50,7% 56,4% 12,1% 11,2% 27,5% 22,8% 9,7% 9,5% 100,0% 100,0% 
-CPV (5.029,6) (5.510,0) 9,6% (1.220,7) (1.256, 1) 2,9% (6.250,3) (6.766,1) 8,3% (1.483,1) (1.311,1) 3,2% (3.684,6) (2.677,5) 18,4% (1.105,6) (997,6) 1,1% (12.523,5) (11.752,3) 10,1% 
+CPV (5.029,6) (5.510,0) 9,6% (1.220,7) (1.256,1) 2,9% (6.250,3) (6.766,1) 8,3% (1.483,1) (1.311,1) 3,2% (3.684,6) (2.677,5) 18,4% (1.105,6) (997,6) 1,1% (12.523,5) (11.752,3) 10,1% 
 % do total 40,2% 46,9% 9,7% 10,7% 49,9% 57,6% 11,8% 11,2% 29,4% 22,8% 8,8% 8,5% 100,0% 100,0% 
 Lucro bruto 6.305,3 6.053,0 -4,0% 1.163,0 1.175,2 1,0% 7.468,3 7.228,2 -3,2% 1.787,5 1.472,4 -4,0% 3.752,7 2.987,6 8,5% 1.503,4 1.367,2 1,9% 14.511,9 13.055,4 0,3% 
 % do total 43,4% 46,4% 8,0% 9,0% 51,5% 55,4% 12,3% 11,3% 25,9% 22,9% 10,4% 10,5% 100,0% 100,0% 
@@ -1398,9 +1398,9 @@ SG&A (3.571,3) (3.372,0) -5,6% (667,2) (577,7) -13,4% (4.238,6) (3.949,7) -6,8% 
 % do total 46,5% 50,4% 8,7% 8,6% 55,1% 59,0% 8,1% 7,7% 23,7% 19,8% 13,1% 13,5% 100,0% 100,0% 
 Outras receitas/(despesas) operacionais 519,2 503,4 33,1% 225,4 125,9 2,9% 744,7 629,3 25,6% (21,8) (25,1) 23,0% 27,0 62,2 149,9% (0,5) 1,2 ns 749,3 667,7 33,1% 
 % do total 69,3% 75,4% 30,1% 18,9% 99,4% 94,3% -2,9% -3,8% 3,6% 9,3% -0,1% 0,2% 100,0% 100,0% 
-Lucro operacional ajustado 3.253,2 3.184,4 2,0% 721,2 723,4 17,2% 3.974,4 3.907,8 4,5% 1.141, 2 932,7 -5,6% 1.961,4 1.725,8 2,4% 498,7 466,5 7,2% 7.575,7 7.032,8 2,6% 
+Lucro operacional ajustado 3.253,2 3.184,4 2,0% 721,2 723,4 17,2% 3.974,4 3.907,8 4,5% 1.141,2 932,7 -5,6% 1.961,4 1.725,8 2,4% 498,7 466,5 7,2% 7.575,7 7.032,8 2,6% 
 % do total 42,9% 45,3% 9,5% 10,3% 52,5% 55,6% 15,1% 13,3% 25,9% 24,5% 6,6% 6,6% 100,0% 100,0% 
-EBITDA ajustado 4.273,4 4.151,4 0,2% 810,5 820,4 16,1% 5.083,9 4.971,8 2,5% 1.441,7 1.202, 2 -3,8% 2.431,3 2.071,9 1,1% 662,8 604,0 3,8% 9.619,7 8.849,9 1,3% 
+EBITDA ajustado 4.273,4 4.151,4 0,2% 810,5 820,4 16,1% 5.083,9 4.971,8 2,5% 1.441,7 1.202,2 -3,8% 2.431,3 2.071,9 1,1% 662,8 604,0 3,8% 9.619,7 8.849,9 1,3% 
 % do total 44,4% 46,9% 8,4% 9,3% 52,8% 56,2% 15,0% 13,6% 25,3% 23,4% 6,9% 6,8% 100,0% 100,0% 
  
 % da receita líquida 
@@ -1413,9 +1413,9 @@ Lucro operacional ajustado 28,7% 27,5% 30,3% 29,8% 29,0% 27,9% 34,9% 33,5% 26,4%
 EBITDA ajustado 37,7% 35,9% 34,0% 33,7% 37,1% 35,5% 44,1% 43,2% 32,7% 36,6% 25,4% 25,5% 35,6% 35,7% 
  
 Por hectolitro - (R$/hl) 
-Receita líquida 448,0 469,3 4,8% 248,5 271,4 9,2% 393,2 416,6 5,9% 976,4 853,0 -1,1% 739,3 592,2 19,3% 1.233, 2 1.126, 1 2,3% 536,3 511,3 8,7% 
+Receita líquida 448,0 469,3 4,8% 248,5 271,4 9,2% 393,2 416,6 5,9% 976,4 853,0 -1,1% 739,3 592,2 19,3% 1.233,2 1.126,1 2,3% 536,3 511,3 8,7% 
 CPV (198,8) (223,7) 12,5% (127,3) (140,2) 10,2% (179,1) (201,4) 12,4% (442,8) (401,8) 2,9% (366,3) (279,9) 24,5% (522,6) (475,0) 1,8% (248,4) (242,2) 14,1% 
-Lucro bruto 249,2 245,7 -1,4% 121, 3 131, 2 8,2% 214,0 215, 2 0,5% 533,6 451,2 -4,3% 373,0 312,3 14,1% 710,6 651,0 2,7% 287,8 269,1 4,0% 
+Lucro bruto 249,2 245,7 -1,4% 121,3 131,2 8,2% 214,0 215,2 0,5% 533,6 451,2 -4,3% 373,0 312,3 14,1% 710,6 651,0 2,7% 287,8 269,1 4,0% 
 SG&A (141,2) (136,9) -3,0% (69,6) (64,5) -7,3% (121,5) (117,6) -3,2% (186,4) (157,7) -2,1% (180,8) (138,4) 23,3% (474,7) (429,5) 0,2% (152,4) (137,9) 3,8% 
 Outras receitas/(despesas) operacionais 20,5 20,4 36,7% 23,5 14,1 10,2% 21,3 18,7 30,4% (6,5) (7,7) 22,5% 2,7 6,5 162,8% (0,2) 0,6 ns 14,9 13,8 38,1% 
 Lucro operacional ajustado 128,6 129,3 4,8% 75,2 80,8 25,5% 113,9 116,3 8,6% 340,7 285,8 -6,0% 195,0 180,4 7,7% 235,7 222,1 8,0% 150,3 144,9 6,4% 
@@ -1436,17 +1436,17 @@ Resultado orgânico Cerveja NAB Total Consolidado
 Volume ('000 hl) 93.634,6 89.394,5 -4,5% 34.685,6 33.614,4 -3,1% 128.320,2 123.008,9 -4,1% 12.408,6 12.035,8 -1,8% 32.447,6 32.162,3 -0,9% 8.744,1 8.622,2 -1,3% 181.920,5 175.829,2 -3,3% 
  
 R$ milhões 
-Receita líquida 40.220, 2 40.230,6 0,0% 8.385,2 8.800,1 4,9% 48.605,3 49.030,8 0,9% 11.023,7 10.963,9 -0,1% 19.829,7 17.988,3 15,6% 9.993,9 10.259,5 0,8% 89.452,7 88.242,5 4,0% 
+Receita líquida 40.220,2 40.230,6 0,0% 8.385,2 8.800,1 4,9% 48.605,3 49.030,8 0,9% 11.023,7 10.963,9 -0,1% 19.829,7 17.988,3 15,6% 9.993,9 10.259,5 0,8% 89.452,7 88.242,5 4,0% 
 % do total 45,0% 45,6% 9,4% 10,0% 54,3% 55,6% 12,3% 12,4% 22,2% 20,4% 11,2% 11,6% 100,0% 100,0% 
-CPV (19.282,3) (19.380,5) 0,5% (4.526,9) (4.874,4) 7,7% (23.809,3) (24.254,9) 1,9% (5.076,2) (5.022, 2) -0,4% (10.460,4) (9.263,8) 15,8% (4.269,2) (4.323,3) -0,6% (43.615, 1) (42.864, 1) 4,7% 
+CPV (19.282,3) (19.380,5) 0,5% (4.526,9) (4.874,4) 7,7% (23.809,3) (24.254,9) 1,9% (5.076,2) (5.022,2) -0,4% (10.460,4) (9.263,8) 15,8% (4.269,2) (4.323,3) -0,6% (43.615,1) (42.864,1) 4,7% 
 % do total 44,2% 45,2% 10,4% 11,4% 54,6% 56,6% 11,6% 11,7% 24,0% 21,6% 9,8% 10,1% 100,0% 100,0% 
 Lucro bruto 20.937,8 20.850,2 -0,4% 3.858,2 3.925,7 1,8% 24.796,0 24.775,9 -0,1% 5.947,5 5.941,7 0,0% 9.369,3 8.724,5 15,5% 5.724,7 5.936,3 1,9% 45.837,6 45.378,3 3,4% 
 % do total 45,7% 45,9% 8,4% 8,7% 54,1% 54,6% 13,0% 13,1% 20,4% 19,2% 12,5% 13,1% 100,0% 100,0% 
-SG&A (12.849,6) (12.427,4) -3,3% (2.310,8) (2.234,4) -3,3% (15.160, 4) (14.661,7) -3,3% (2.209,9) (2.070,2) -5,7% (5.416,0) (4.772,9) 16,4% (3.606,2) (3.635,1) -1,0% (26.392,4) (25.139,9) 0,9% 
+SG&A (12.849,6) (12.427,4) -3,3% (2.310,8) (2.234,4) -3,3% (15.160,4) (14.661,7) -3,3% (2.209,9) (2.070,2) -5,7% (5.416,0) (4.772,9) 16,4% (3.606,2) (3.635,1) -1,0% (26.392,4) (25.139,9) 0,9% 
 % do total 48,7% 49,4% 8,8% 8,9% 57,4% 58,3% 8,4% 8,2% 20,5% 19,0% 13,7% 14,5% 100,0% 100,0% 
-Outras receitas/(despesas) operacionais 1.878,3 1.891,1 12,3% 537,5 479,6 13,3% 2.415,8 2.370,8 12,5% (13,5) (22, 2) 76,7% 45,8 94,4 89,7% 9,2 (7,1) -175,9% 2.457,3 2.435,9 13,0% 
+Outras receitas/(despesas) operacionais 1.878,3 1.891,1 12,3% 537,5 479,6 13,3% 2.415,8 2.370,8 12,5% (13,5) (22,2) 76,7% 45,8 94,4 89,7% 9,2 (7,1) -175,9% 2.457,3 2.435,9 13,0% 
 % do total 76,4% 77,6% 21,9% 19,7% 98,3% 97,3% -0,6% -0,9% 1,9% 3,9% 0,4% -0,3% 100,0% 100,0% 
-Lucro operacional ajustado 9.966,6 10.313,9 5,5% 2.084,9 2.171,0 10,1% 12.051,5 12.484,9 6,3% 3.724,1 3.849,3 3,2% 3.999,2 4.046,1 15,2% 2.127,7 2.294, 1 6,1% 21.902,5 22.674,3 7,4% 
+Lucro operacional ajustado 9.966,6 10.313,9 5,5% 2.084,9 2.171,0 10,1% 12.051,5 12.484,9 6,3% 3.724,1 3.849,3 3,2% 3.999,2 4.046,1 15,2% 2.127,7 2.294,1 6,1% 21.902,5 22.674,3 7,4% 
 % do total 45,5% 45,5% 9,5% 9,6% 55,0% 55,1% 17,0% 17,0% 18,3% 17,8% 9,7% 10,1% 100,0% 100,0% 
 EBITDA ajustado 13.794,2 14.046,3 3,2% 2.485,6 2.574,0 8,5% 16.279,8 16.620,3 4,0% 4.606,1 4.720,9 2,7% 5.442,7 5.288,6 12,9% 2.700,2 2.876,5 4,7% 29.028,9 29.506,4 5,6% 
 % do total 47,5% 47,6% 8,6% 8,7% 56,1% 56,3% 15,9% 16,0% 18,7% 17,9% 9,3% 9,7% 100,0% 100,0% 
@@ -1463,8 +1463,8 @@ EBITDA ajustado 34,3% 34,9% 29,6% 29,2% 33,5% 33,9% 41,8% 43,1% 27,4% 29,4% 27,0
 Por hectolitro - (R$/hl) 
 Receita líquida 429,5 450,0 4,8% 241,7 261,8 8,3% 378,8 398,6 5,2% 888,4 910,9 1,7% 611,1 559,3 16,7% 1.142,9 1.189,9 2,2% 491,7 501,9 7,5% 
 CPV (205,9) (216,8) 5,3% (130,5) (145,0) 11,1% (185,5) (197,2) 6,3% (409,1) (417,3) 1,5% (322,4) (288,0) 16,8% (488,2) (501,4) 0,8% (239,7) (243,8) 8,3% 
-Lucro bruto 223,6 233,2 4,3% 111, 2 116,8 5,0% 193,2 201,4 4,2% 479,3 493,7 1,9% 288,8 271,3 16,5% 654,7 688,5 3,3% 252,0 258,1 6,9% 
-SG&A (137,2) (139,0) 1,3% (66,6) (66,5) -0,2% (118, 1) (119, 2) 0,9% (178,1) (172,0) -4,0% (166,9) (148,4) 17,4% (412,4) (421,6) 0,3% (145, 1) (143,0) 4,3% 
+Lucro bruto 223,6 233,2 4,3% 111,2 116,8 5,0% 193,2 201,4 4,2% 479,3 493,7 1,9% 288,8 271,3 16,5% 654,7 688,5 3,3% 252,0 258,1 6,9% 
+SG&A (137,2) (139,0) 1,3% (66,6) (66,5) -0,2% (118,1) (119,2) 0,9% (178,1) (172,0) -4,0% (166,9) (148,4) 17,4% (412,4) (421,6) 0,3% (145,1) (143,0) 4,3% 
 Outras receitas/(despesas) operacionais 20,1 21,2 17,6% 15,5 14,3 16,9% 18,8 19,3 17,4% (1,1) (1,8) 80,0% 1,4 2,9 91,4% 1,0 (0,8) -177,0% 13,5 13,9 16,9% 
 Lucro operacional ajustado 106,4 115,4 10,5% 60,1 64,6 13,6% 93,9 101,5 10,9% 300,1 319,8 5,1% 123,3 125,8 16,2% 243,3 266,1 7,5% 120,4 129,0 11,0% 
 EBITDA ajustado 147,3 157,1 8,1% 71,7 76,6 12,0% 126,9 135,1 8,5% 371,2 392,2 4,6% 167,7 164,4 13,9% 308,8 333,6 6,2% 159,6 167,8 9,1%
@@ -1475,7 +1475,6 @@ Página | 24
  
  
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
- 
 BALANÇO PATRIMONIAL CONSOLIDADO 
 R$ milhões 31 de dezembro de 2024 31 de dezembro de 2025 
  
@@ -1555,7 +1554,6 @@ Página | 25
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
  
  
- 
 DEMONSTRAÇÃO DE RESULTADOS CONSOLIDADOS 
 4T24 4T25 12M24 12M25 R$ milhões 
  
@@ -1602,7 +1600,6 @@ Página | 26
  
  
 ambev.com.br Release de resultados – 12 de fevereiro de 2026 
- 
 DEMONSTRAÇÃO DE FLUXO DE CAIXA CONSOLIDADO 
 4T24 4T25 12M24 12M25 R$ milhões 
  
