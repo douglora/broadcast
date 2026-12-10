@@ -1,21 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
-Yahoo Finance · 10/12 11h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Broadcom Inc. AVGO raised its fiscal 2027 artificial intelligence (AI) revenue outlook to $125 billion from $115 billion.
-  – Analysts pressed Tan on how those commitments and the pace of data center construction affect the outlook beyond fiscal 2027.
-  – AVGO Expects Sales to Double in the First Quarter Broadcom forecasts first-quarter fiscal 2027 revenues of approximately $38.7 billion, up 100% year over year.
-  – It expects AI semiconductor revenues to rise 209% to $26 billion and non-AI semiconductor revenues to be flat at $4.1 billion.
-  – It projects infrastructure software revenues of roughly $8.6 billion.
-  – Chief financial officer Amie Thuener projected a non-GAAP gross margin of approximately 71%, down from 73% in the fourth quarter as custom chips account for more sales and carry more memory.
-Link: https://finance.yahoo.com/technology/ai/articles/broadcom-q4-earnings-call-highlights-140000436.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 11h00
-ids: E05-AVGO-77d112e617-2026-12-10
-
 (pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -57,39 +41,39 @@ Como falar: 'saiu no Investing.com: Banco do Brasil tem lucro abaixo do esperado
 Fonte: Investing.com 10/12 05h25
 ids: E05-BBAS3-cdd1a0d5cd-2026-12-10
 
-[ATENÇÃO] E05 · UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
+(pendente de slot anterior) [ATENÇÃO] E05 · UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
 Bloomberg · 10/12 13h53 · fonte única · licença: manchete
 Link: https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes
 Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
 Ativos: UST
 Como falar: 'saiu no Bloomberg: Treasuries Slip as CPI Data Backs the Case for More Fed Hikes; confirmar o número no texto antes de repassar'
 Fonte: Bloomberg 10/12 13h53
-Push: [ATENÇÃO] UST · Treasuries Slip as CPI Data Backs the Case for More Fe · detalhe na sessão
 ids: E05-UST-284476905f-2026-12-10
 
 Info (só linha no Fechamento):
-· E05 BBAS3 · Banco do Brasil: alívio de capital anima, mas melhora só deve ganhar força em 2028
-· E05 USDBRL · Ações caem e dólar sobe, com perspectivas de alta das taxas de juros em destaque
-· E05 TSM · Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production
-· E05 JPM · REG - JPMorgan Japanese IT - Dividend Declaration
-· E05 BTC · Bitcoin holders see first paper losses in nearly 4 years
-· E05 AVGO · Marvell Grew Data Center Sales 75%. Broadcom’s AI Chips Just Grew 245%
-· E05 BTC · Bitcoin's Loss Could be Gold's Gain
-· E05 BBAS3 · Ibovespa e dólar hoje: IPCA, pacote fiscal e balanço do Banco do Brasil
-· E05 PLTR · Palantir teams up with Thinking Machines Lab: why it matters for the stock
-· E05 BTC · PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle
-· E05 PLTR · Palantir now offers Thinking Machines' open-weights models on its AIP
-· E05 NVDA · TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM)
-· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+· E05 NVDA · Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee
+· E05 AVGO · Broadcom: 3 Key Takeaways for Long-Term Investors
+· E05 ETH · Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says
+· E05 BBAS3 · O recorte no crédito tributário do agro que pode aliviar o Banco do Brasil
+· E05 BTC · Coinbase Sets Crucial January Deadline for Bitcoin Security
+· E05 BTC · Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?
+· E05 MELI34 · Mercado Livre (MELI34) pode ter conta de R$ 1,5 bi com novo tributo e repassar custos aos consumidores
+· E05 AMZN · Amazon seeing 'healthy' demand for cloud, AI; agent adoption still early: Susquehanna (AMZN:NASDAQ)
+· E05 NVDA · Nvidia filing calms investor fears over restatement, but worries linger
+· E05 NVDA · Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties ‘reasona…
+· E05 COHR · Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued
+· E05 USDBRL · Dólar vai a R$ 5,76 e Bolsa recua mais de 1% após avanço de PEC no Senado
+· T13 VIX cruzou 25: 25,7 (+24% no dia)
 
-Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-10 (teto de atenção)
+Suprimidos pelo teto (viram linha do Fechamento): T13-VIX-vix25-2026-12-10 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· linha     T13 VIX — VIX cruzou 25: 25,7 (+24% no dia)
 · pendente  E05 UST — UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
 · linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· pendente  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
-· pendente  E05 AVGO — AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
-· pendente  E05 BBAS3 — BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
+· expirado  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+· expirado  E05 AVGO — AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
+· expirado  E05 BBAS3 — BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
 · expirado  E05 AVGO — AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
 · expirado  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
 · expirado  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
@@ -108,10 +92,10 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F02 DXY — DXY sobe a 105,47 (cruzou 105) (parcial, intradia)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7577 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 47.449 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.465 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 105,52 (+0,8% no dia · cruzou 105) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7690 (+1,5% no dia) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 47.399 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.464 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+144 notícias só manchete, em noticias.md)
+· (+156 notícias só manchete, em noticias.md)
 

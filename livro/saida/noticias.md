@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 15h05
+NOTÍCIAS E FATOS · 10/12 16h05
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 400 veículo fora da lista, 36 sem ativo, 1 teto); 3 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 441 veículo fora da lista, 29 sem ativo, 3 teto); 1 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -58,7 +58,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 10h26
-id: E05-AVGO-70c91f949d-2026-12-10 · status: pendente
+id: E05-AVGO-70c91f949d-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
 Yahoo Finance · 10/12 06h43 · fonte única · licença: resumo
@@ -74,7 +74,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom stock climbs on strong outlook, revenue and earnings beats; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 06h43
-id: E05-AVGO-291606a7c1-2026-12-10 · status: pendente
+id: E05-AVGO-291606a7c1-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
 Investing.com · 10/12 05h25 · fonte única · licença: manchete
@@ -83,7 +83,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: BBAS3
 Como falar: 'saiu no Investing.com: Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 10/12 05h25
-id: E05-BBAS3-cdd1a0d5cd-2026-12-10 · status: pendente
+id: E05-BBAS3-cdd1a0d5cd-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
 Yahoo Finance · 10/12 11h00 · fonte única · licença: resumo
@@ -346,8 +346,20 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (137)
+## OUTRAS NOTÍCIAS (só manchete) (149)
 
+· NVDA Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html
+· AVGO Broadcom: 3 Key Takeaways for Long-Term Investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-3-key-takeaways-long-185149075.html
+· ETH Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says (The Block) https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252
+· BBAS3 O recorte no crédito tributário do agro que pode aliviar o Banco do Brasil (Exame) https://exame.com/insight/o-recorte-no-credito-tributario-do-agro-que-pode-aliviar-o-banco-do-brasil/p/
+· BTC Coinbase Sets Crucial January Deadline for Bitcoin Security (Yahoo Finance) https://finance.yahoo.com/news/coinbase-sets-crucial-january-deadline-182309105.html
+· BTC Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-bullish-bitcoin-why-181314606.html
+· MELI34 Mercado Livre (MELI34) pode ter conta de R$ 1,5 bi com novo tributo e repassar custos aos consumidores (Suno Noticias) https://www.suno.com.br/noticias/mercado-livre-meli34-tributo-bilionario-compras/
+· AMZN Amazon seeing 'healthy' demand for cloud, AI; agent adoption still early: Susquehanna (AMZN:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4681292-amazon-seeing-healthy-demand-for-cloud-ai-agent-adoption-still-early-susquehanna
+· NVDA Nvidia filing calms investor fears over restatement, but worries linger (Reuters) https://www.reuters.com/business/nvidia-filing-calms-investor-fears-over-restatement-worries-linger-2026-12-10/
+· NVDA Nvidia warns it may face export control fines over shipments to Taiwan customer — company vows to self-report any violations, says penalties ‘reasona… (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-warns-may-face-export-161917906.html
+· COHR Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-record-datacenter-revenue-151135105.html
+· USDBRL Dólar vai a R$ 5,76 e Bolsa recua mais de 1% após avanço de PEC no Senado (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWE1ZFZvMGl4Tkt2dGdQZlZHWl9UM2JaczNJTDNFWHJobmtUay1vaWh5R0tzVEtfTTVucy16YUZsZzBhVHppWUVMNFk5WDJGNENwckdaT1FxblRCdFJGcE51MVpSSW42VDZRUndUYnpyTkhCLXE5ckxZN2Nha1J0SHFfTW9XUF9iQ21nb0s5eE9lMmtCUHdTX1JCbWZlaFlZc25ucEhXeGUyemJsalFSWHdHMA?oc=5
 · BBAS3 Banco do Brasil: alívio de capital anima, mas melhora só deve ganhar força em 2028 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-alivio-de-capital-anima-mas-melhora-so-deve-ganhar-forca-em-2028/
 · USDBRL Ações caem e dólar sobe, com perspectivas de alta das taxas de juros em destaque (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47L0T4:0/
 · TSM Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production (Yahoo Finance) https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-nyse-tsm-171215292.html
@@ -396,16 +408,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · NVDA Nscale pauses West Virginia data center, awaiting Nvidia credit backstop (Yahoo Finance) https://uk.finance.yahoo.com/video/nscale-pauses-west-virginia-data-center-awaiting-nvidia-credit-backstop-142945933.html
 · ETH Ethereum Flashes ‘Bottom Signal’ As Price Declines (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-flashes-bottom-signal-price-142200001.html
 · GOOGL Quantum eMotion's eShield-Q VPN Gateway Now Available on AWS Marketplace and Google Cloud Marketplace (TradingView (Reuters)) https://www.tradingview.com/news/tmx_newsfile:ae9c49c08094b:0-quantum-emotion-s-eshield-q-vpn-gateway-now-available-on-aws-marketplace-and-google-cloud-marketplace/
-· BBDC4 Bradesco, BB e Santander podem “ganhar capital” mesmo com imposto maior; entenda (InfoMoney) https://www.infomoney.com.br/mercados/bradesco-bb-e-santander-podem-ganhar-capital-mesmo-com-imposto-maior-entenda/
-· UST U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike (Investing.com) https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455
-· MRVL Marvell’s CEO Sees “a Line Out the Door” of New Customers for the Technology. Demand Isn’t the Problem (Yahoo Finance) https://finance.yahoo.com/technology/articles/marvell-ceo-sees-line-door-135157039.html
-· PLTR Palantir now offers Thinking Machines' open-weights models on its AIP (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:60fc9cdfe094b:0-palantir-now-offers-thinking-machines-open-weights-models-on-its-aip/
-· USDBRL Dólar sobe a R$ 5,71 e Bolsa cai a 166 mil pontos após Copom e Fed (UOL Economia) https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjhBVjloNW9vcTRnTzhLQmRyRmFWc0dvWVM3WnBUa2toUlZlVjg4U0ZIZXZnYmtaQjVsZzNUQng2OFZUNE9ZTlQ3NElxLXhPenNYaS1uQ3hSRDhtblI2bHBEaFhZY2lka0hhdE1tRXVmU01JYTc5MElId0paOG5VZzQ2QXVSZzFUVm9jd0hIck1yMGFSMlBieWRRUEVNVDJhMDkzdnF3djZldng5NmdDdTFn?oc=5
-· BTC OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjlWWUNtbWlTQ0RaNWw1Zm9jaWVTY1o1UnpTZ1BadmJkd3VtaUttNndpX0l0RWdfOXA0T2Z5NjY3dWRTaElKUjNhdENYNE9hZjJsQ0swd001Sl84TU9lb2xlNkVnNGhJckRnVnBCc2FLUjE3VkVRYmo2ZG5zZTltZkZXeHJFdVdfZW5Od1pjYVRUM3Jn?oc=5
-· BTC PowerCompute Mines 9.6 Bitcoin in November, Up 39.1% Year Over Year (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixgFBVV95cUxOa0JjdGwyWmItTGxtX1g1VTBhU1k3NmFVSWxIVUlTTFAzT1RwR3lJQUllNDlKLTVjWlh4X2FfTkhJaXNtYUgwQzBpcXp4MGhhNUdBMTdUMmFTcktBTTA0SVFzZEVUdURWa0J1UnlsbTZZclFmdFFraWNubTlFUGEwY1ZPMGZHWF8zMEVNTE1ldXFOYlFHWnk3R3dmT1RaY2plRVVNVE1iaFhzbVVaZ3NRcTNyc1RPY1hLM0pWMzF6VEhYTW1IaXc?oc=5
-· NVDA Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPMEdTR2EyYWpIaUhndExfT0MwYVVOd21MQXVLWmZaYi1XdVNZUWZIeUpTVk1zUGpSWFVjbmIwcDBaNndidjc2MTEyaXJVWFU1MVZGeVNNRkZDOTZKbElSU08yNE5ZTW9kckdWczNWRUo1LUQ0dmpmSmRLX0FfNjQ0SzQ4NWxsQ1hjb3c5TXpQNkx2eGtNeG9zRWdkalppQQ?oc=5
-· ETH Current price of Ethereum for Dec. 10, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VRUVieWRER3VOdDM3bmYyN3lmX0ZaOG9sb1NhNnhFMGdxSmV3ZVhBNnVndUk1ZmtRYm9UUUdtYjB0b1B6Q2xnVHpJcFpRc3VKNHpjbjg2MG84RndmUUFtUzBTbzh1ZURh?oc=5
-· AMD Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning? (Yahoo Finance) https://finance.yahoo.com/technology/articles/intel-foundry-bleeds-while-amd-134551526.html
-· DI Prefixado em alta e IPCA+ indefinido: como o Tesouro Direto reage à decisão do BC de Selic a 13,75% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/prefixado-em-alta-e-ipca-indefinido-como-o-tesouro-direto-reage-a-decisao-do-bc-de-selic-a-1375/
-· DI Prefixados do Tesouro sobem após Copom e Fed, enquanto IPCA+ recuam (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-10122026/
-· (+77 manchetes; lista completa em eventos/noticias.json)
+· (+89 manchetes; lista completa em eventos/noticias.json)
