@@ -2,7 +2,7 @@
  "pregao": "2026-12-09",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-09T21:45:38.043",
+ "atualizado_em": "2026-12-09T22:40:24.407",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -14,7 +14,7 @@
    "pai": null,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-09T20:32:49.49",
+   "atualizado_em": "2026-12-09T22:40:23.17",
    "arquivo": "",
    "pdf": ""
   },
@@ -32,27 +32,27 @@
    "id": 21,
    "nome": "Resumo de ações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-09T18:54:05.653",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-09T22:40:38.013",
+   "arquivo": "BDI_02-1_20261209.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-09/BDI_02-1_20261209.pdf"
   },
   {
    "id": 2,
    "nome": "Indicadores e informativos",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-09T21:41:07.903",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-09T22:40:38.013",
+   "arquivo": "BDI_02_20261209.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-09/BDI_02_20261209.pdf"
   },
   {
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "atrasado",
    "errata": false,
    "atualizado_em": "2026-12-09T18:51:59.433",
    "arquivo": "",
@@ -64,7 +64,7 @@
    "pai": 3,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-09T21:45:38.043",
+   "atualizado_em": "2026-12-09T22:40:38.013",
    "arquivo": "BDI_03-1_20261209.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-09/BDI_03-1_20261209.pdf"
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-09T21:40:18.933",
+   "atualizado_em": "2026-12-09T22:40:18.413",
    "arquivo": "",
    "pdf": ""
   },

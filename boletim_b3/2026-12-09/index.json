@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-09",
- "coletado_em": "2026-12-10T00:52:33Z",
+ "coletado_em": "2026-12-10T01:42:56Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -15,13 +15,13 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-09T00:00:00",
    "sla": null,
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-09T21:41:07.903",
+   "atualizado_em": "2026-12-09T22:31:00.783",
    "sla": "8:00:00",
    "linhas": 211,
    "truncada": false
@@ -39,31 +39,31 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-09T00:01:14.407",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 99,
    "truncada": false
   },
   "DailyAverageStocks": {
    "titulo": "Ações",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-09T00:00:38.007",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-09T22:40:17.733",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 9,
    "truncada": false
   },
   "StocksOperationSummary": {
    "titulo": "Ações - resumo das operações",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-09T00:00:38.007",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-09T22:40:18.003",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 55,
    "truncada": false
   },
   "AverageChart": {
    "titulo": "Médias diárias – volume em um ano (R$ em milhões)",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-09T00:01:13.24",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-09T22:31:21.487",
    "sla": "20:00:00",
-   "linhas": 12,
+   "linhas": 13,
    "truncada": false
   },
   "IOPV": {
@@ -76,10 +76,10 @@
   },
   "ForwardMarket": {
    "titulo": "Mercado a termo",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-09T00:00:38.007",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-09T22:40:03.53",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 141,
    "truncada": false
   },
   "NegotiStrategi": {
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-09T21:40:18.933",
+   "atualizado_em": "2026-12-09T22:40:18.413",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -167,7 +167,7 @@
    "situacao": "republicado",
    "atualizado_em": "2026-12-09T21:41:05.627",
    "sla": "8:00:00",
-   "linhas": 88,
+   "linhas": 100,
    "truncada": false
   },
   "DerivativesMtM": {
@@ -191,7 +191,7 @@
    "situacao": "aguardando",
    "atualizado_em": "2026-12-09T00:00:38.007",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 8,
    "truncada": false
   },
   "EletronicTerm": {
@@ -199,7 +199,7 @@
    "situacao": "aguardando",
    "atualizado_em": "2026-12-09T00:00:38.007",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 3,
    "truncada": false
   },
   "OTCRegistrationWCCP": {
@@ -284,10 +284,10 @@
   },
   "DebenturesBusiness": {
    "titulo": "Negócios de VM de renda fixa realizados no Puma",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-09T00:00:38.007",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-09T22:40:23.17",
    "sla": "20:00:00",
-   "linhas": 0,
+   "linhas": 80,
    "truncada": false
   },
   "SaleOff": {
@@ -365,7 +365,7 @@
   "Trade": {
    "titulo": "Negócio a negócio",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-09T21:13:26.207",
+   "atualizado_em": "2026-12-09T22:16:08.703",
    "sla": "18:00:00",
    "linhas": 27810,
    "truncada": false
@@ -398,9 +398,9 @@
   "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
  },
  "rf_cadastro": {
-  "papeis_no_dia": 1676,
-  "consultados": 20,
-  "achados": 20,
+  "papeis_no_dia": 1678,
+  "consultados": 0,
+  "achados": 0,
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
