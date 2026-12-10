@@ -1,39 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
-Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
-Link: https://seekingalpha.com/news/4681256-broadcom-rallies-8-amid-fiscal-q4-results-and-higher-ai-outlook
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Seeking Alpha: Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 10/12 12h02
-ids: E05-AVGO-7f2cec21ff-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU)
-Seeking Alpha · 10/12 11h45 · fonte única · licença: manchete
-Link: https://seekingalpha.com/article/4976732-micron-stock-was-downgraded-on-2028-memory-outlook-boom-or-bust
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: MU
-Como falar: 'saiu no Seeking Alpha: Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:MU); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 10/12 11h45
-ids: E05-MU-59ba45696e-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2…
-PR Newswire · 10/12 11h23 · fonte única · licença: integral
-Do texto:
-  – The firm has recovered hundreds of millions of dollars for investors since its founding in 1995.
-  – On November 9, 2026, the Financial Times published an article entitled "Alleged Chinese spy linked to Nvidia chief pitched AI chip deals to investors." On this news, Alibaba ADSs fell $4.07 per ADS, or 3.71%, to close a…
-  – On November 10, 2026, The New York Times published an article entitled "The Woman in the Middle of Nvidia's Spy Scandal." On this news, Alibaba ADSs fell $1.20 per ADS, or 1.16%, to close at $101.52 on November 11, 2026.
-  – To learn more about the Alibaba class action, go to www.faruqilaw.com/BABA or call Faruqi & Faruqi partner Josh Wilson directly at 877-247-4292 or 212-983-9330 (Ext.
-  – The lawsuit alleges that Alibaba Group Holding Limited ("Alibaba") made materially false and/or misleading public statements about its business, operations, and prospects during the Class Period.
-  – As a result, investors allegedly suffered damages when the truth about these risks and relationships was revealed through a series of media disclosures in November 2026.
-Link: https://www.prnewswire.com/news-releases/baba-equity-action-reminder-faruqi--faruqi-llp-reminds-alibaba-nyse-baba-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302961638.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no PR Newswire: BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors…; confirmar o número no texto antes de repassar'
-Fonte: PR Newswire 10/12 11h23
-ids: E05-BABA-2d90a6f384-2026-12-10
-
 (pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
 Yahoo Finance · 10/12 11h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -50,7 +16,7 @@ Como falar: 'saiu no Yahoo Finance: Broadcom Q4 Earnings Call Highlights Higher 
 Fonte: Yahoo Finance 10/12 11h00
 ids: E05-AVGO-77d112e617-2026-12-10
 
-[ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Adjusted earnings per share of $3.91 also beat the $3.81 forecast.
@@ -64,10 +30,9 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 10h26
-Push: intradia: 3 alertas de atenção — E05 AVGO, E05 AVGO, E05 BBAS3 · detalhe na sessão
 ids: E05-AVGO-70c91f949d-2026-12-10
 
-[ATENÇÃO] E05 · AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
 Yahoo Finance · 10/12 06h43 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – The AI chip giant said after Wednesday's closing bell that it earned $35.44 billion in revenue in its fiscal fourth quarter, nearly double the $18.02 billion it reported in the same quarter a year ago and above the $34.…
@@ -83,7 +48,7 @@ Como falar: 'saiu no Yahoo Finance: Broadcom stock climbs on strong outlook, rev
 Fonte: Yahoo Finance 10/12 06h43
 ids: E05-AVGO-291606a7c1-2026-12-10
 
-[ATENÇÃO] E05 · BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
+(pendente de slot anterior) [ATENÇÃO] E05 · BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
 Investing.com · 10/12 05h25 · fonte única · licença: manchete
 Link: https://br.investing.com/news/transcripts/banco-do-brasil-tem-lucro-abaixo-do-esperado-no-3o-tri-e-acoes-caem-93CH-2125258
 Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
@@ -92,29 +57,40 @@ Como falar: 'saiu no Investing.com: Banco do Brasil tem lucro abaixo do esperado
 Fonte: Investing.com 10/12 05h25
 ids: E05-BBAS3-cdd1a0d5cd-2026-12-10
 
-Info (só linha no Fechamento):
-· E05 AXIA3 · Axia paralisa obras de transmissão após acidente com seis mortos em Minas Gerais
-· E05 AMZN · Amazon seeing 'healthy' demand for cloud, AI; agent adoption still early: Susquehanna
-· E05 DI · Selic pode ficar em 13,75% durante todo 2027, projetam bancos
-· E05 BTC · Coinbase Sets January Deadline To Make Bitcoin Holdings Resistant To Quantum Attacks, Sets Year-End 2027 Target For All Assets
-· E05 NVDA · KeyBanc’s John Vinh on whether Nscale’s data center pause in West Virginia could impact Nvidia
-· E05 MU · Micron Earnings Preview: Street Expects $61.8 Billion Revenue, up 355%
-· E05 NVDA · Musk Says Digital Intelligence Will Be “Quadrillions More Than Human.” Nvidia and SpaceX Sell the Compute
-· E05 NVDA · Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That
-· E05 NVDA · Why Nvidia Stock’s 10-Q Relief Rally Is Already Fading
-· E05 KO · Coca-Cola Rises 8.8% in 3 Months: Should Investors Buy or Hold Now?
-· E05 BABA · Alibaba Is Down 44% This Year. Wu Now Sees Positive Cash Flow in “the Second Half of 2028”
-· E05 USDBRL · Dólar vai a R$ 5,75 e Bolsa recua mais de 1% após avanço de PEC no Senado
-· E05 SBSP3 · São José: Sabesp envia equipe para verificar água com cor alterada no Morumbi
-· E05 USDBRL · Ibovespa cai 1% após decisão de juros e pacote fiscal na Câmara; dólar sobe
-· E05 BTC · Dormant bitcoin address moves $28 million after 15 years
+[ATENÇÃO] E05 · UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
+Bloomberg · 10/12 13h53 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Bloomberg: Treasuries Slip as CPI Data Backs the Case for More Fed Hikes; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 10/12 13h53
+Push: [ATENÇÃO] UST · Treasuries Slip as CPI Data Backs the Case for More Fe · detalhe na sessão
+ids: E05-UST-284476905f-2026-12-10
 
+Info (só linha no Fechamento):
+· E05 BBAS3 · Banco do Brasil: alívio de capital anima, mas melhora só deve ganhar força em 2028
+· E05 USDBRL · Ações caem e dólar sobe, com perspectivas de alta das taxas de juros em destaque
+· E05 TSM · Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production
+· E05 JPM · REG - JPMorgan Japanese IT - Dividend Declaration
+· E05 BTC · Bitcoin holders see first paper losses in nearly 4 years
+· E05 AVGO · Marvell Grew Data Center Sales 75%. Broadcom’s AI Chips Just Grew 245%
+· E05 BTC · Bitcoin's Loss Could be Gold's Gain
+· E05 BBAS3 · Ibovespa e dólar hoje: IPCA, pacote fiscal e balanço do Banco do Brasil
+· E05 PLTR · Palantir teams up with Thinking Machines Lab: why it matters for the stock
+· E05 BTC · PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle
+· E05 PLTR · Palantir now offers Thinking Machines' open-weights models on its AIP
+· E05 NVDA · TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM)
+· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+
+Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-10 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· pendente  E05 UST — UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · pendente  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 · pendente  E05 AVGO — AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
 · pendente  E05 BBAS3 — BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
-· pendente  E05 AVGO — AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
+· expirado  E05 AVGO — AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
 · expirado  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
 · expirado  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
 · expirado  E05 BABA — BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: 
@@ -132,10 +108,10 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
 · expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
 · expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     F02 DXY — DXY sobe a 105,37 (cruzou 105) (parcial, intradia)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7425 (cruzou R$ 5,70) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 47.621 (cruzou US$ 50.000) (parcial, intradia)
-· linha     F06 ETH — ETH cai a US$ 1.473 (cruzou US$ 1.500) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 105,47 (cruzou 105) (parcial, intradia)
+· linha     F01 USDBRL — Real cai: USD/BRL 5,7577 (cruzou R$ 5,70) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 47.449 (cruzou US$ 50.000) (parcial, intradia)
+· linha     F06 ETH — ETH cai a US$ 1.465 (cruzou US$ 1.500) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+132 notícias só manchete, em noticias.md)
+· (+144 notícias só manchete, em noticias.md)
 

@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 10/12 14h05
+NOTÍCIAS E FATOS · 10/12 15h05
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 475 veículo fora da lista, 30 sem ativo, 3 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 400 veículo fora da lista, 36 sem ativo, 1 teto); 3 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,16 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (24)
+## NOTÍCIAS COM MATERIALIDADE (25)
+
+[ATENÇÃO] E05 · UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
+Bloomberg · 10/12 13h53 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no Bloomberg: Treasuries Slip as CPI Data Backs the Case for More Fed Hikes; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 10/12 13h53
+id: E05-UST-284476905f-2026-12-10 · status: pendente
 
 [ATENÇÃO] E05 · AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
 Yahoo Finance · 10/12 10h26 · fonte única · licença: resumo
@@ -90,7 +99,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 10/12 11h00
-id: E05-AVGO-77d112e617-2026-12-10 · status: pendente
+id: E05-AVGO-77d112e617-2026-12-10 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NASDAQ)
 Seeking Alpha · 10/12 12h02 · fonte única · licença: manchete
@@ -337,8 +346,20 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (125)
+## OUTRAS NOTÍCIAS (só manchete) (137)
 
+· BBAS3 Banco do Brasil: alívio de capital anima, mas melhora só deve ganhar força em 2028 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-alivio-de-capital-anima-mas-melhora-so-deve-ganhar-forca-em-2028/
+· USDBRL Ações caem e dólar sobe, com perspectivas de alta das taxas de juros em destaque (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47L0T4:0/
+· TSM Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production (Yahoo Finance) https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-nyse-tsm-171215292.html
+· JPM REG - JPMorgan Japanese IT - Dividend Declaration (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026-12-10:newsml_RSJ8363Ga:0-reg-jpmorgan-japanese-it-dividend-declaration/
+· BTC Bitcoin holders see first paper losses in nearly 4 years (Yahoo Finance) https://sg.finance.yahoo.com/news/bitcoin-holders-see-first-paper-170000778.html
+· AVGO Marvell Grew Data Center Sales 75%. Broadcom’s AI Chips Just Grew 245% (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/marvell-grew-data-center-sales-165130032.html
+· BTC Bitcoin's Loss Could be Gold's Gain (Barron's) https://www.barrons.com/investor-circle/community/bitcoins-loss-could-be-golds-gain-162
+· BBAS3 Ibovespa e dólar hoje: IPCA, pacote fiscal e balanço do Banco do Brasil (Investing.com) https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-ipca-pacote-fiscal-e-balanco-do-banco-do-brasil-2124760
+· PLTR Palantir teams up with Thinking Machines Lab: why it matters for the stock (TradingView (Reuters)) https://www.tradingview.com/news/invezz:70dc1724e094b:0-palantir-teams-up-with-thinking-machines-lab-why-it-matters-for-the-stock/
+· BTC PowerCompute Boosts Bitcoin Production 39%, but Nasdaq Listing Faces a Hurdle (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/powercompute-boosts-bitcoin-production-39-145900024.html
+· PLTR Palantir now offers Thinking Machines' open-weights models on its AIP (Seeking Alpha) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTNTcm1nYUtkSkp5MkZ3UlR2ZlZnUTR3ZjZ3bTduNGRQUWxHc3o2OFZuVUFGLUFpcW13YkIwLU1SNFJKcUMzQ0dvcEtTUjluckdzS3JtMVV1UHZkOEVCSEhBZjhfZFNBelpGQTdSeHc5NDRaREFBOHA1TS04WUdkTHpGWXdPdVNuWGJFdGUtR2NsZjFkcnRCZWpQN1g3Nnh1UVE4eFdVVVM5UQ?oc=5
+· NVDA TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) (Seeking Alpha) https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5
 · AXIA3 Axia paralisa obras de transmissão após acidente com seis mortos em Minas Gerais (UOL Economia) https://megawhat.uol.com.br/transmissao/axia-paralisa-obras-de-transmissao-apos-acidente-com-seis-mortos-em-minas-gerais/
 · AMZN Amazon seeing 'healthy' demand for cloud, AI; agent adoption still early: Susquehanna (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:c3784ae3e094b:0-amazon-seeing-healthy-demand-for-cloud-ai-agent-adoption-still-early-susquehanna/
 · DI Selic pode ficar em 13,75% durante todo 2027, projetam bancos (Suno Noticias) https://www.suno.com.br/noticias/selic-2027-juros-projecoes-bancos/
@@ -387,16 +408,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · AMD Intel’s Foundry Bleeds While AMD Prints 56% Margins—Who Actually Survives Next Year’s Chip Reckoning? (Yahoo Finance) https://finance.yahoo.com/technology/articles/intel-foundry-bleeds-while-amd-134551526.html
 · DI Prefixado em alta e IPCA+ indefinido: como o Tesouro Direto reage à decisão do BC de Selic a 13,75% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/prefixado-em-alta-e-ipca-indefinido-como-o-tesouro-direto-reage-a-decisao-do-bc-de-selic-a-1375/
 · DI Prefixados do Tesouro sobem após Copom e Fed, enquanto IPCA+ recuam (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-10122026/
-· BTC Bitcoin Futures Net Longs Near Record at 12% of Open Interest Despite Crypto Slump (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-futures-net-longs-near-130716817.html
-· USDBRL Dólar sobe com cautela externa e desidratação da PEC fiscal (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/10/dolar-sobe-com-cautela-externa-e-desidratacao-da-pec-fiscal.htm
-· CVX Chevron Keeps Permian Output Steady as Overseas Investment Rises (Yahoo Finance) https://finance.yahoo.com/energy/articles/chevron-keeps-permian-output-steady-125100453.html
-· BTC Bitcoin price today: ETFs add $809M in three days as BTC slides after Fed hike (TradingView (Reuters)) https://www.tradingview.com/news/invezz:23bcb8d3b094b:0-bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed-hike/
-· USDBRL Dólar supera R$ 5,70 com pacote fiscal, decisões de juros e inflação dos EUA no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-10122026/
-· GOOGL Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-could-benefit-google-asking-121629354.html
-· AVGO Broadcom stock jumps as AI chip boom doubles sales and lifts guidance (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXo4ZXR3dF9ldjN3a2Z5NURCVnVLcWZQd1B0ZTVHVWdUV3pBWk1wLVBpRmctSGVHcDJoalJfd0lsekE5SmhxSFR6RzhxdS1OeDZiTS1ZSUc5U0x3VnV1UGRGbjBsU3E4WWtVd2I2NGc2V2hHOFhaQjIzMXl1VWR3SFV3a2R1RmRTQ1huYjBDLTluNW1XaktZ?oc=5
-· NVDA Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDFtNGhiWnZ1TUtJU2FBS3NmbkJjVmNkaVNyMXYtV3h1M3QtaEtqM252d0ZuYUhueXNWWFFNVXBrM2p4eXNyTTJ4c1k1ZjlXSnRoblcxSUE4LWdHMVdwX0UyQzNUSGFQb1dhTzd6cmozVncySWdiSHdOckxKd1UwR215UVpJMEJ1dHJEempEeXpkMXNxQ1BxN2RB?oc=5
-· DI BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas (Bloomberg Linea) https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2d4b1JldlhVcVNrTjJMT0pacGNhRXhJYUpOcm8tMDhrSkRwSlhCYUpvdm8wbTJ6QV9IcFVtVHdYQ2Ztdmo3UlYtVWRocmx5V1E2akFKd1Vzb0Q3V3ZhZUpjTjVTRnlDRWtQcXhhc3V3QUhOWFpFUElCcFVUYWZaY3laVHpFa3UzWXNrVzB6WjVTdmRHVjZoNE82SU1NZjM1dXhCOTlKMEkxbHM0RGZXZnV6OUkzRWlPU0FUckJ2UUtBTWRDNWxR0gHbAUFVX3lxTE9iVnY3RHRrZVhNRVlZRExQOHlfYTJiSXlSdDc0WjNyNkNJS05fZngzdGF6aHlkQ3EySjd4RDlIXzcwODRRc01ranZSb1QtczlSMl9HLVBUSjFaZWlxUHVlNFRTOXhtTG5DVEUtOFVLRkZ1b3lMNlRFcE5xZzdCaHBOYmh3T2xIcmpJdHoyWVFRdW4tSjgtS1o0bnY4QzVNbDVTYUFxSjJLcFpCYXNPbkxfaUN2bnJVdThHU0FLWVBLY291VzFfU05Yblh3Z2xVcEVJZTVzVTNvOGZfOA?oc=5
-· TSLA Opinion: Tesla Could “Revisit the Low 300s and Then Have a Deal Come Together,” per Colin Rusch. Really? (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXpRM1hNTnhvcWRNWVhmbE9rZ2h6R2FCSHdZckwxdTQ3Q3FjT1JZTlVYMjhiQmdZRWhES1ptZXB2NU01MWNSX0YxQnpJTGxzZmY2OGUzVEFlTzZYcHZrU2VIN3YyZHprc2ZvWXBmRGdhaTZPdElJLWRiYVVISlluSklMczc3SEpLSng0Xy1SWHBxR2NFQzI2R2pIcHc?oc=5
-· USDBRL Dólar tem alta firme em meio à desconfiança do mercado com o pacote fiscal (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/10/dolar-tem-alta-firme-em-meio-a-desconfianca-do-mercado-com-o-pacote-fiscal.ghtml
-· USDBRL Dólar sobe após decisão de juros e aprovação de pacote fiscal na Câmara (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/mercado-financeiro-ibovespa-dolar-10-dezembro-2026/
-· (+65 manchetes; lista completa em eventos/noticias.json)
+· (+77 manchetes; lista completa em eventos/noticias.json)
