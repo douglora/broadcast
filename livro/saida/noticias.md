@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 11/12 16h06
+NOTÍCIAS E FATOS · 11/12 17h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 475 veículo fora da lista, 53 sem ativo, 0 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 477 veículo fora da lista, 53 sem ativo, 0 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -66,7 +66,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no Seeking Alpha: Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE); confirmar o número no texto antes de repassar'
 Fonte: Seeking Alpha 11/12 13h30
-id: E05-NVDA-3ef14a43f7-2026-12-11 · status: pendente
+id: E05-NVDA-3ef14a43f7-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
 Yahoo Finance · 11/12 12h33 · fonte única · licença: resumo
@@ -82,7 +82,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 12h33
-id: E05-BTC-db506119c2-2026-12-11 · status: pendente
+id: E05-BTC-db506119c2-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis
 Yahoo Finance · 11/12 11h35 · fonte única · licença: resumo
@@ -228,8 +228,18 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (114)
+## OUTRAS NOTÍCIAS (só manchete) (124)
 
+· UST US Treasury yields fall as oil drop eases inflation worries (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M128:0-us-treasury-yields-fall-as-oil-drop-eases-inflation-worries/
+· BBAS3 Banco do Brasil (BBAS3) leva mais um corte no crédito, mas tem um trunfo na manga para se recuperar (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-leva-mais-um-corte-no-credito-mas-tem-um-trunfo-na-manga-para-se-recuperar/
+· BBAS3 Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbsa3-sp-tesoura-perfil-de-credito-e-ve-2027-mais-dificil/
+· AVGO Broadcom: Everyone Wants To Control Their Own Destiny (Seeking Alpha) https://seekingalpha.com/article/4977219-broadcom-avgo-everyone-wants-to-control-their-own-destiny
+· BTC Bill Gates warns Bitcoin's security is at risk (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bill-gates-warns-bitcoins-security-193241830.html
+· NVDA “We’ve Passed Peak Incremental Demand Acceleration” for AI, per an Investor on Bloomberg. Nvidia’s Best Growth Is Behind It (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ve-passed-peak-incremental-demand-185047893.html
+· INTC Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-intel-biggest-183310669.html
+· BAC Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-stock-still-182317622.html
+· AVGO Broadcom Stocks Rise 1.99% as AI Chip Revenue Soars 245% to $22.3 Billion (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:4df180012094b:0-broadcom-stocks-rise-1-99-as-ai-chip-revenue-soars-245-to-22-3-billion/
+· PETR4 Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4% (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/
 · AVGO Broadcom: A 10x P/E Ratio Is A Crime (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977190-broadcom-a-10x-pe-ratio-is-a-crime
 · BBAS3 Banco do Brasil nega comunicação oficial sobre troca de presidente em meio à pressão por resultados (ADVFN) https://br.advfn.com/jornal/2026/12/banco-do-brasil-nega-comunicacao-oficial-sobre-troca-de-presidente-em-meio-a-pressao-por-resultados
 · BTC Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says (The Block) https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761
@@ -280,14 +290,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · INTC $1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/1-000-intel-10-years-122108194.html
 · USDBRL Dólar cai em sintonia com o exterior, enquanto pacote fiscal segue no radar Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-inicia-sessao-em-queda-ante-o-real-em-sintonia-com-o-exterior-2151921
 · NVDA Prediction: Nvidia Stock Will Do This in the First Half of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-first-half-120501664.html
-· JPM Airbnb rallies after JPMorgan turns bullish on the 2027 setup (ABNB:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4681566-airbnb-rallies-after-jpmorgan-turns-bullish-on-the-2027-setup
-· INTC Intel Stock And Two AI Chip Names Facing Export Control Pressure (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ1NHQm9jQ2tWMFk1RnZBZVMzVTQ5NVNaRk9fZWowSFNoZnJnOEx6OF9nQmRmblpZcFhrc2lhQV9yN0pmbHBzU1VNUGJJMHhmdXdBb05MQmM1NF9FcWpUd00wS2tHejJzNlJ3bTVFRkpobllpUENUTjRjU2ZCSEdxbUxzdURCSFNoc2wwdXJjRWc?oc=5
-· USDBRL Dólar abre em queda com desvalorização da moeda no exterior (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-desvalorizacao-da-moeda-no-exterior.shtml
-· USDBRL Dólar acompanha alívio externo e cai a R$ 5,74 (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/11/dolar-acompanha-alivio-externo-e-cai-a-r-574.ghtml
-· BRENT Dólar cai com IPCA e pacote fiscal em foco; petróleo recua 6% no exterior (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/
-· USDBRL Tempo real: Dólar cai com IPCA em linha com o esperado; fiscal segue no radar (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-11-12-26-lils-davs/
-· ETH Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:b96196e5f094b:0-ethereum-staking-1-5-million-eth-is-now-waiting-to-exit/
-· USDBRL Dólar cai com alívio externo e de olho em IPCA e Treasuries (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/11/dolar-cai-com-alivio-externo-e-de-olho-em-ipca-e-treasuries.htm
-· USDBRL Dólar recua com exterior e monitora dados de inflação e atividade (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/11/dolar-e-bolsa-abertura-11-de-dezembro-de-2026.ghtm
-· USDBRL Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/
-· (+54 manchetes; lista completa em eventos/noticias.json)
+· (+64 manchetes; lista completa em eventos/noticias.json)
