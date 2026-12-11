@@ -1,45 +1,58 @@
-ALERTAS · intradia
+ALERTAS · Fechamento 18h
 
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)
-Seeking Alpha · 11/12 13h30 · fonte única · licença: manchete
-Link: https://seekingalpha.com/news/4681740-dell-falls-nearly-8-amid-nvidias-supply-shift-weakened-pc-market-outlook
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA
-Como falar: 'saiu no Seeking Alpha: Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE); confirmar o número no texto antes de repassar'
-Fonte: Seeking Alpha 11/12 13h30
-ids: E05-NVDA-3ef14a43f7-2026-12-11
+[CRÍTICO] T05 · CVX -5,6% no dia a US$ 198,40: movimento de 4,3 desvios para uma vol de 20 dias de 21% a.a.
+1m -6,2% · 6m +7,8% · YTD +35%
+Por que importa: acima de 3 desvios o movimento sai do ruído e costuma vir de fato novo ou fluxo forçado
+Como falar: 'o movimento de hoje é atípico para este papel; antes de mexer, saber o motivo'
+Fonte: Yahoo Finance fech. 11/12
+Push: [CRÍTICO] CVX -5,6% no dia a US$ 198,40 · detalhe na sessão
+ids: T05-CVX-queda-2026-12-11
 
-(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
-Yahoo Finance · 11/12 12h33 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Bitcoin (CRYPTO: $BTC) could reach a new all-time high in 2027, although the next record may not mark the peak of its current market cycle, according to a new report by digital asset manager 21shares.
-  – Low-to-peak gains have shrunk from 114x to 21x to 8x, but twelve months after every cycle low, bitcoin has traded at least 2.2x higher," 21shares wrote.
-  – We doubt that is the top: the next halving comes in 2028, and the last three cycles each peaked about 18 months after one," the asset manager added.
-  – Beyond Bitcoin, 21shares also shared nine other predictions.
-  – The firm expects 15 of the 21 G20 members to have digital asset regulatory frameworks by the end of 2027.
-  – It also forecasts that stablecoins will surpass 100 million monthly active addresses, with annual card spending reaching $25 billion.
-Link: https://finance.yahoo.com/markets/crypto/articles/bitcoin-hit-time-high-2027-153300981.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 11/12 12h33
-ids: E05-BTC-db506119c2-2026-12-11
+[ATENÇÃO] E03 · SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Companhia”), vem a público, em cumprimento ao disposto no artigo 157, §4º, da Lei 6.40…
+CVM · entregue 11/12/2026 18:01
+Do documento:
+  – Additional information regarding the Buyback Program, including the information required  under Annex G to CVM Resolution No. 80, dated March 29, 2022, is set forth in the minutes  of the aforementioned Board of Directo…
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1600092
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou fato relevante sobre A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Compan…'
+Fonte: CVM 11/12
+Push: [ATENÇÃO] SBSP3 · Fato Relevante · detalhe na sessão
+ids: E03-SBSP3-1600092-2026-12-11
 
 Info (só linha no Fechamento):
-· E05 UST · US Treasury yields fall as oil drop eases inflation worries
-· E05 BBAS3 · Banco do Brasil (BBAS3) leva mais um corte no crédito, mas tem um trunfo na manga para se recuperar
-· E05 BBAS3 · Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil
-· E05 AVGO · Broadcom: Everyone Wants To Control Their Own Destiny
-· E05 BTC · Bill Gates warns Bitcoin's security is at risk
-· E05 NVDA · “We’ve Passed Peak Incremental Demand Acceleration” for AI, per an Investor on Bloomberg. Nvidia’s Best Growth Is Behind It
-· E05 INTC · Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”
-· E05 BAC · Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run
-· E05 AVGO · Broadcom Stocks Rise 1.99% as AI Chip Revenue Soars 245% to $22.3 Billion
-· E05 PETR4 · Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4%
+· C08 UST 2s10s +14 bps: na mínima de 252 pregões (11/12)
+· T02 VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) perdeu a MM50 pela 2ª sessão: US$ 102,78, já abaixo da MM200 (confirma tendência de baixa)
+· T02 MRVE3 perdeu a MM100 pela 2ª sessão: R$ 5,17, já abaixo da MM200 (confirma tendência de baixa)
+· T10 AVGO no máximo de força relativa em 63 sessões contra SOX: -3,7% vs -13% em 20 sessões (+10% relativo)
+· E05 NVDA · Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.
+· E05 USDBRL · Dólar cai a R$ 5,75 nesta sexta, mas fecha semana em alta de 0,74%
+· E05 USDBRL · Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu
+· E05 AMD · Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup
+· E05 USDBRL · Dólar fecha em queda após sessões com estresse fiscal
+· E05 COHR · Coherent: Why I'm More Bullish Than Ever Entering 2027 (NYSE:COHR)
+· E05 USDBRL · Dólar à vista fecha em baixa de 0,54%, a R$5,7503 na venda Por Reuters
+· E05 NVDA · Nvidia trades chip sales for rentals, taking on risks of aging hardware
+· E05 NVDA · NVIDIA ROIC Hits 80%: Why Its 2027 Growth Story Isn't Over
+· E05 TSLA · German far-right state premier says Tesla considering investment in Saxony-Anhalt
+· E05 NVDA · Should Nvidia (NVDA) Investors Worry About Control Weaknesses And Rising Competitive Pressure?
+· E05 PETR4 · Ibovespa sobe, mas tem ganhos limitados por tombo da Petrobras; dólar cai 0,54% e fecha a R$ 5,75
+· E05 KO · Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.
+· C03 DI em nível: F30 cruzou 14,00% (para baixo, agora 13,96%)
+· C06 Inflação implícita: implícita 2029 +21 bps na semana · implícita 2032 +229 bps acima do Focus · implícita 2031/32 (descasado) +228 bps acima do Focus
+· T03 TSM formou death cross: MM50 US$ 395,90 cruzou abaixo da MM200 US$ 400,11 pela 2ª sessão; preço US$ 330,64, -17% da MM200, +9,7% em 12m
+· T02 AMZN perdeu a MM50 e perdeu a MM100 pela 2ª sessão: US$ 252,39, ainda acima da MM200 (tendência longa preservada)
 
+Suprimidos pelo teto (viram linha do Fechamento): C03-DI-di-2026-12-11 (teto de atenção), C06-TESOURO-implicita-2026-12-11 (teto de atenção), T03-TSM-death-2026-12-11 (teto de atenção), T02-AMZN-perdeu_perdeu-2026-12-11 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· expirado  F03 BRENT — Brent cai a US$ 84,62 (-6,2% no dia · cruzou US$ 90) (parcial, intradia)
+· pendente  T05 CVX — CVX -5,6% no dia a US$ 198,40: movimento de 4,3 desvios para uma vol de 20 dias 
+· expirado  F03 BRENT — Brent cai a US$ 84,66 (-6,1% no dia · cruzou US$ 90)
+· linha     C03 DI — DI em nível: F30 cruzou 14,00% (para baixo, agora 13,96%)
+· linha     C06 TESOURO — Inflação implícita: implícita 2029 +21 bps na semana · implícita 2032 +229 bps a
+· linha     T03 TSM — TSM formou death cross: MM50 US$ 395,90 cruzou abaixo da MM200 US$ 400,11 pela 2
+· linha     T02 AMZN — AMZN perdeu a MM50 e perdeu a MM100 pela 2ª sessão: US$ 252,39, ainda acima da M
+· pendente  E03 SBSP3 — SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo 
 · expirado  E05 NVDA — NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlo
 · expirado  E05 BTC — BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
 · expirado  E05 KO — KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Bas
@@ -57,4 +70,8 @@ Alertas do dia (todos, com status):
 · expirado  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
 · expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· (+129 notícias só manchete, em noticias.md)
+· linha     C08 UST — UST 2s10s +14 bps: na mínima de 252 pregões (11/12)
+· linha     T02 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) pe
+· linha     T02 MRVE3 — MRVE3 perdeu a MM100 pela 2ª sessão: R$ 5,17, já abaixo da MM200 (confirma tendê
+· linha     T10 AVGO — AVGO no máximo de força relativa em 63 sessões contra SOX: -3,7% vs -13% em 20 s
+· (+142 notícias só manchete, em noticias.md)

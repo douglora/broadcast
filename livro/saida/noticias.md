@@ -1,8 +1,19 @@
-NOTÍCIAS E FATOS · 11/12 17h05
+NOTÍCIAS E FATOS · 11/12 18h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 477 veículo fora da lista, 53 sem ativo, 0 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 471 veículo fora da lista, 52 sem ativo, 7 teto) · cvm ok 1 novos de 13 (7 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
+
+[ATENÇÃO] E03 · SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Companhia”), vem a público, em cumprimento ao disposto no artigo 157, §4º, da Lei 6.40…
+CVM · entregue 11/12/2026 18:01
+Do documento:
+  – Additional information regarding the Buyback Program, including the information required  under Annex G to CVM Resolution No. 80, dated March 29, 2022, is set forth in the minutes  of the aforementioned Board of Directo…
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1600092
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou fato relevante sobre A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Compan…'
+Fonte: CVM 11/12
+id: E03-SBSP3-1600092-2026-12-11 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, nesta data, o resgate de 86.077.038 ações preferenciais classe “C” (“PNC”), equivalente a R$ 4,0 bilhões e 6…
 CVM · entregue 11/12/2026 07:29
@@ -228,8 +239,21 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (124)
+## OUTRAS NOTÍCIAS (só manchete) (137)
 
+· NVDA Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-44-below-record-203701234.html
+· USDBRL Dólar cai a R$ 5,75 nesta sexta, mas fecha semana em alta de 0,74% (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-cai-5-75-sexta-fecha-semana-alta-risco-fiscal-11-12-2026
+· USDBRL Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/
+· AMD Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html
+· USDBRL Dólar fecha em queda após sessões com estresse fiscal (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-apos-sessoes-com-estresse-fiscal/
+· COHR Coherent: Why I'm More Bullish Than Ever Entering 2027 (NYSE:COHR) (Seeking Alpha) https://seekingalpha.com/article/4977217-coherent-why-im-more-bullish-than-ever-entering-2027
+· USDBRL Dólar à vista fecha em baixa de 0,54%, a R$5,7503 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-054-a-r57503-na-venda-2152341
+· NVDA Nvidia trades chip sales for rentals, taking on risks of aging hardware (Reuters) https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/
+· NVDA NVIDIA ROIC Hits 80%: Why Its 2027 Growth Story Isn't Over (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-roic-hits-80-why-190000116.html
+· TSLA German far-right state premier says Tesla considering investment in Saxony-Anhalt (Yahoo Finance) https://uk.finance.yahoo.com/news/german-far-state-premier-says-185309869.html
+· NVDA Should Nvidia (NVDA) Investors Worry About Control Weaknesses And Rising Competitive Pressure? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-investors-worry-control-182213610.html
+· PETR4 Ibovespa sobe, mas tem ganhos limitados por tombo da Petrobras; dólar cai 0,54% e fecha a R$ 5,75 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/do-risco-fiscal-ao-futuro-da-selic-ibovespa-enfrenta-mais-um-teste-apos-semana-turbulenta/
+· KO Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027. (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1ljOVFUNVJobmJhb3Y5SGVfT3NQM3pfUnBtM0NsTFI2VEEzRWVkSnNJTV9wQ2s0WW9mbjc2Z0ZVSTVUV1ZWdWdyT21TdFM0MFlMeEU5UllYTDlJQzIwYWJsTkk0VXZrVmZnbTN2SkJZZDExZWItby1wMHdsS1YwaXhtcW5hY1FHd05WSVN4bUU5RGxGRk5nTG9SeDJiMUJ3?oc=5
 · UST US Treasury yields fall as oil drop eases inflation worries (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M128:0-us-treasury-yields-fall-as-oil-drop-eases-inflation-worries/
 · BBAS3 Banco do Brasil (BBAS3) leva mais um corte no crédito, mas tem um trunfo na manga para se recuperar (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-leva-mais-um-corte-no-credito-mas-tem-um-trunfo-na-manga-para-se-recuperar/
 · BBAS3 Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbsa3-sp-tesoura-perfil-de-credito-e-ve-2027-mais-dificil/
@@ -277,17 +301,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · KO A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/retiree-bought-1-000-coca-133222030.html
 · BTC Current price of Bitcoin for Dec. 11, 2026 (Fortune) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FR3EtalNIdlBTUy1CWDRKVGRmUkQxV3lady1QdDlSWUt3SVJReU9xZmxIT0d3RUNMbExzZFlROE83OHFHcFFwMEswQXQ5V2o1dGF4VGFtYlhxald0cFpEbzlTbW8wS1U?oc=5
 · UST Has The 10-Year Treasury Yield Premium Peaked? (Seeking Alpha) https://news.google.com/rss/articles/CBMiigFBVV95cUxNUlprX1kzcTQ1Ymhya2VCWGtqYUtVd0l6V09vUDVrei1OV2o4cnBSY0JHWHNEN0VQclRqNU54NFdweGJ2V3dHVGxzTGtVZ2g2VUwxTlBOQmoydlU1ZkJqZDFUeG5yQUVOSjJ6UHJxMUN2dHlUWHpyOW9oZkQxWUZROFFFVnVNbWFXcVE?oc=5
-· NVDA Palantir CEO Alex Karp on Nvidia’s Jensen Huang: “The Titan of This Industry for Decades” (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkViSXJON3JxcENKbkk3LWwzbC1RTHZNNG5aS3JVTi1Fd1VlMjJsVkpkc29rQ0NibU0xc18yUFJJMHJBbHhPZGJZQUxDczVuOEtpRkhMUm5Wby1RTzJqTXhQYkNhS1ZDNmhydmtoYUdza1FyUTBxaVJiZ0FhLTJYcHFVcTN2UUJtQjNoTXhJX29sdFJRR2VPZzF3?oc=5
-· PETR4 Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras (UOL Economia) https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnAxODU4RzFQN3h3djhGaE1QRTcwZk4tTFhzYks4MHZtc2tvNndwcWF0eTU4RU9vV29OeHZ1Z3AxeVA4RGpaWjBidk9MdkIzWHIycXlGYWNCRHNVUDZCOVNmQThITTNyUU1EZnVpUnk0NElyUG1OTWdabkVYUENtRTAxNWo1NExNS0lUVGg2bFR1ZGpkMk9oaEJqRlg3dnl2RC1HWmFlZGlyazRLZU54bnE4SUNfZw?oc=5
-· AVGO Broadcom's mystery AI chip customer could be SpaceX, analysts say (Yahoo Finance) https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html
-· AMZN Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amazon-could-big-winner-ai-134426095.html
-· BTC Bitcoin exchanges see net outflow of about 28,000 BTC since December 5 low, Glassnode says (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:81c3b5ca5094b:0-bitcoin-exchanges-see-net-outflow-of-about-28-000-btc-since-december-5-low-glassnode-says/
-· NVDA Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-hyperscalers-broadcom-marvell-132038112.html
-· ETH Current price of Ethereum for Dec. 11, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-11-2026/
-· BTC Kalshi traders price 35–41% chance Bitcoin hits $25,000 before $100,000 (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:76cf94b07094b:0-kalshi-traders-price-35-41-chance-bitcoin-hits-25-000-before-100-000/
-· NVDA Price of Nvidia black market chips may actually be underreported, Wedbush says (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:79c961ea8094b:0-price-of-nvidia-black-market-chips-may-actually-be-underreported-wedbush-says/
-· JPM AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:ee1d9bcbf094b:0-applovin-duolingo-and-roblox-among-jpmorgan-s-upgraded-stock-picks/
-· INTC $1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/1-000-intel-10-years-122108194.html
-· USDBRL Dólar cai em sintonia com o exterior, enquanto pacote fiscal segue no radar Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-inicia-sessao-em-queda-ante-o-real-em-sintonia-com-o-exterior-2151921
-· NVDA Prediction: Nvidia Stock Will Do This in the First Half of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-first-half-120501664.html
-· (+64 manchetes; lista completa em eventos/noticias.json)
+· (+77 manchetes; lista completa em eventos/noticias.json)
