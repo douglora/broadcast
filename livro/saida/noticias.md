@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 11/12 15h05
+NOTÍCIAS E FATOS · 11/12 16h06
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 474 veículo fora da lista, 56 sem ativo, 17 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 475 veículo fora da lista, 53 sem ativo, 0 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -98,7 +98,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 11h35
-id: E05-KO-a19dd03687-2026-12-11 · status: pendente
+id: E05-KO-a19dd03687-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
 Yahoo Finance · 11/12 10h17 · fonte única · licença: resumo
@@ -114,7 +114,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 10h17
-id: E05-KO-ea47ec0568-2026-12-11 · status: pendente
+id: E05-KO-ea47ec0568-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 TradingView (Reuters) · 11/12 09h00 · fonte única · licença: manchete
@@ -123,7 +123,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no TradingView (Reuters): Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 11/12 09h00
-id: E05-AVGO-93b7a2bf6c-2026-12-11 · status: pendente
+id: E05-AVGO-93b7a2bf6c-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 Yahoo Finance · 11/12 09h00 · fonte única · licença: resumo
@@ -228,8 +228,18 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (104)
+## OUTRAS NOTÍCIAS (só manchete) (114)
 
+· AVGO Broadcom: A 10x P/E Ratio Is A Crime (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977190-broadcom-a-10x-pe-ratio-is-a-crime
+· BBAS3 Banco do Brasil nega comunicação oficial sobre troca de presidente em meio à pressão por resultados (ADVFN) https://br.advfn.com/jornal/2026/12/banco-do-brasil-nega-comunicacao-oficial-sobre-troca-de-presidente-em-meio-a-pressao-por-resultados
+· BTC Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says (The Block) https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761
+· JPM JPMorgan Chase (JPM) Loses Daniel Pinto As Jamie Dimon Successor Search Continues (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-loses-daniel-182415492.html
+· NVDA Did Nvidia Just Change Its Business Model? (Barron's) https://www.barrons.com/articles/nvidia-leasing-hardware-megaspeed-exports-219f1d1b
+· NVDA NVIDIA Stocks Fall 5.46% After Delayed Filing Warns of Material Export Fines (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dbf0ef4b2094b:0-nvidia-stocks-fall-5-46-after-delayed-filing-warns-of-material-export-fines/
+· TSM TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a3123eb12094b:0-tsmc-stocks-fall-5-03-even-as-november-revenue-jumps-63-5-from-last-year/
+· AXIA3 AXIA3: Conselho aprova resgate de 86 milhões de ações PNC por R$ 4 bi (Suno Noticias) https://www.suno.com.br/noticias/axia3-resgate-acoes-pnc-conselho-aprova/
+· TSLA Tesla: Why Losing SpaceX Might Be The Better Deal (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4977149-tesla-why-losing-spacex-might-be-the-better-deal
+· AMD Prediction: This Will Be AMD's Stock Price by the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-amds-stock-price-end-132501921.html
 · PETR4 Raízen recebe aval para vender negócio à Petrobras por R$ 310 milhões (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/raizen-recebe-aval-para-vender-negocio-a-petrobras-por-r-310-milhoes/
 · BTC Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition (The Block) https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762
 · BTC Bitcoin eyes $45K as oil tumbles, tech stocks rebound (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:dfc3a13ae094b:0-bitcoin-eyes-45k-as-oil-tumbles-tech-stocks-rebound/
@@ -280,14 +290,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · USDBRL Dólar cai com alívio externo e de olho em IPCA e Treasuries (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/11/dolar-cai-com-alivio-externo-e-de-olho-em-ipca-e-treasuries.htm
 · USDBRL Dólar recua com exterior e monitora dados de inflação e atividade (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/11/dolar-e-bolsa-abertura-11-de-dezembro-de-2026.ghtm
 · USDBRL Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/
-· ITUB4 Itaú (ITUB4), Petrobras (PETR4), Banco do Brasil (BBAS3) e outros destaques desta sexta-feira (11) (Money Times) https://www.moneytimes.com.br/itau-itub4-petrobras-petr4-banco-do-brasil-bbas3-e-outros-destaques-desta-sexta-feira-mlem/
-· PLTR NHS contract with Palantir to cost three times original estimate (BBC) https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o
-· NVDA Broadcom Gains as Nvidia Faces New AI Risks (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2e9968c96094b:0-broadcom-gains-as-nvidia-faces-new-ai-risks/
-· USDBRL Dólar abre em queda, com inflação e fiscal no foco (g1) https://g1.globo.com/economia/noticia/2026/12/11/dolar-ibovespa.ghtml
-· BTC Key facts: Bitcoin's 21% November drop; $41,000 low; ETF inflows end (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:991c888827ecd:0-key-facts-bitcoin-s-21-november-drop-41-000-low-etf-inflows-end/
-· MU Micron Develops New Memory Chip That’s Immune to a Data-Center Slowdown (Barron's) https://www.barrons.com/articles/micron-stock-price-memory-data-center-529fd423
-· ETH Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years (The Block) https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2hFMDhBa0c0Tldzb2RSUGgtWGRsbUVlb3luYUxiSHpQaE8wajVVaU84S3RFS0QtSjBhSlhJSGEtdDJZQWJRV016bnRDMC1hTDJScnFUS2t4YXZ1NlI5TEhRcy1SSmFnVEZGUE9rVGI5Z2RHVWZtOW52aG10Mzd0bzlpbGxyd1NWTEM5UnM5bDdmWEVSN0NOSEtSaWtnemdfY1RmS1dZaDlKdEI0RkxhZllHU2ZobjFjYk9wNUJPTkhnMUVqMmhGSGYxRFBiN1oxOEZ1MTBubnE4em80NE01RA?oc=5
-· PLTR Palantir CEO Sounds AI Alarm, Calls Model Monopoly Disastrous for America (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2b8101338094b:0-palantir-ceo-sounds-ai-alarm-calls-model-monopoly-disastrous-for-america/
-· NVDA What Happens to Nvidia Stock if Jensen Huang Leaves for Good? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/happens-nvidia-stock-jensen-huang-105002991.html
-· DI Pacote fiscal confuso no Brasil e alta de juros nos EUA afastam cortes da Selic pelo Banco Central (Estadao) https://www.estadao.com.br/em-alta/economia/alvaro-gribel/pacote-fiscal-confuso-no-brasil-e-alta-de-juros-nos-eua-afastam-cortes-da-selic-pelo-banco-central/
-· (+44 manchetes; lista completa em eventos/noticias.json)
+· (+54 manchetes; lista completa em eventos/noticias.json)
