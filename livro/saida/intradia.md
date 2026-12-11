@@ -1,39 +1,15 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [CRÍTICO] F03 · Brent cai a US$ 85,26 (-5,5% no dia · cruzou US$ 90) (parcial, intradia)
-Em reais: R$ 490/barril (-6,0%)
-PETR4 -3,0% no dia
-CVX -1,1% no dia
+(pendente de slot anterior) [CRÍTICO] F03 · Brent cai a US$ 84,10 (-6,7% no dia · -8,2% em 5 sessões · cruzou US$ 90) (parcial, intradia)
+Em reais: R$ 483/barril (-7,3%)
+PETR4 -3,4% no dia
+CVX -5,1% no dia
+UGPA3 +1,2% no dia
 Por que importa: barril mais barato reduz a receita em dólar das produtoras e alivia a inflação via combustíveis
 Ativos: PETR4 ↓ · CVX ↓ · UGPA3 ↑
 Como falar: 'o petróleo caiu forte; para a Petrobras o efeito é diluído pela política de preços'
 Fonte: ICE via Yahoo 11/12
 ids: F03-BRENT-queda-2026-12-11
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
-CNN Brasil · 11/12 06h22 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A Petrobras anunciou nesta quinta-feira (12) a celebração de um acordo para adquirir 70% restante do capital da Logum Logística S.A., empresa especializada no transporte multimodal de combustíveis e biocombustíveis.
-  – O valor total da operação será de R$ 620 milhões.
-  – Atualmente, a Logum é controlada pelas empresas Raízen Energia S.A. (30%), Copersucar S.A. (30%) e Uniduto Logística S.A. (10%).
-  – A Petrobras detinha 30% do capital social da transportadora e, após a conclusão da aquisição, passará a possuir 100%.
-  – Com sede no Rio de Janeiro, a transportadora opera uma rede de dutos com mais de 1 mil km, além de possuir terminais em Uberaba (MG), Ribeirão Preto (SP) e Paulínia (SP).
-  – A primeira, de R$ 300 milhões, será efetuada no fechamento da operação.
-Link: https://www.cnnbrasil.com.br/infra/petrobras-compra-transportadora-de-combustiveis-por-r-620-milhoes/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PETR4
-Como falar: 'saiu no CNN Brasil: Petrobras compra transportadora de combustíveis por R$ 620 milhões; confirmar o número no texto antes de repassar'
-Fonte: CNN Brasil 11/12 06h22
-ids: E05-PETR4-bd73668a7f-2026-12-11
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
-TradingView (Reuters) · 11/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:6129e093c40f1:0-key-facts-broadcom-q4-growth-ai-outlook-up-targets-split-xpus-gain/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 11/12 05h00
-ids: E05-AVGO-ed4636b609-2026-12-11
 
 (pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira
 InfoMoney · 11/12 08h41 · + Estadao · licença: resumo
@@ -46,7 +22,7 @@ Como falar: 'saiu no InfoMoney: Petrobras (PETR4) detalha pagamento de R$ 15,3 b
 Fonte: InfoMoney 11/12 08h41
 ids: E05-PETR4-8a0c59fc9b-2026-12-11
 
-[ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 Yahoo Finance · 11/12 09h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Broadcom AVGO delivered better-than-expected fourth-quarter fiscal 2026 results and issued upbeat revenue guidance for the current quarter.
@@ -60,29 +36,74 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 09h00
-Push: [ATENÇÃO] AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concern · detalhe na sessão
 ids: E05-AVGO-762b05b2a2-2026-12-11
 
+[ATENÇÃO] E05 · KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis
+Yahoo Finance · 11/12 11h35 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Today, Coca-Cola (NYSE:KO) pays an annual per-share dividend of $2.12, creating a dividend yield of 2.2% on the current stock price of about $95.
+  – CEO Invests $2.6 Billion In One Stock.
+  – Our rare Total Conviction buy signal just flashed on it, and Motley Fool CEO Tom Gardner says it has his "highest conviction." Continue » Image source: Coca-Cola.
+  – Because of how long it has owned Coca-Cola stock, it will get a 65% yield on its cost basis this year.
+  – Dividends add up Berkshire Hathaway initiated a position in Coca-Cola under late CEO Warren Buffett's leadership in 1988 and spent $1.3 billion in total buying the stock over a six-year period.
+  – It owns approximately 400 million shares that were purchased at an average split-adjusted price of $3.24-$3.25 per share.
+Link: https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-gets-65-yield-143502980.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 11h35
+Push: intradia: 3 alertas de atenção — E05 KO, E05 KO, E05 AVGO · detalhe na sessão
+ids: E05-KO-a19dd03687-2026-12-11
+
+[ATENÇÃO] E05 · KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
+Yahoo Finance · 11/12 10h17 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Coca-Cola (KO) needs a 19% gain to hit $115, a premium valuation the stock's 41% run in 2026 suggests is attainable.
+  – - Analysts see only 4% upside, but Coca-Cola's seven straight earnings beats suggest 2027 forecasts may be too low.
+  – - Defensive strength stood out: after Q3 earnings, Coca-Cola shares rose 7% while the SPDR S&P 500 ETF (SPY) fell 5%.
+  – Coca-Cola (NYSE:KO) spent 2026 showing it can grow like more than a bond proxy.
+  – In its first year under CEO Henrique Braun, the beverage giant grew global unit case volume 5% in the third quarter, led by India, China, Mexico and Brazil.
+  – Coca-Cola Zero Sugar grew 16%.
+Link: https://finance.yahoo.com/markets/stocks/articles/coca-cola-could-more-just-131754892.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 10h17
+ids: E05-KO-ea47ec0568-2026-12-11
+
+[ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+TradingView (Reuters) · 11/12 09h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:5650b2ba1094b:0-broadcom-beats-q4-but-2028-ai-outlook-raises-concerns-etfs-in-focus/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 11/12 09h00
+ids: E05-AVGO-93b7a2bf6c-2026-12-11
+
 Info (só linha no Fechamento):
-· E05 AVGO · Broadcom's mystery AI chip customer could be SpaceX, analysts say
-· E05 AMZN · Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson
-· E05 BTC · Bitcoin exchanges see net outflow of about 28,000 BTC since December 5 low, Glassnode says
-· E05 NVDA · Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia
-· E05 ETH · Current price of Ethereum for Dec. 11, 2026
-· E05 BTC · Kalshi traders price 35–41% chance Bitcoin hits $25,000 before $100,000
-· E05 NVDA · Price of Nvidia black market chips may actually be underreported, Wedbush says
-· E05 JPM · AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks
-· E05 INTC · $1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324
-· E05 USDBRL · Dólar cai em sintonia com o exterior, enquanto pacote fiscal segue no radar Por Reuters
-· E05 NVDA · Prediction: Nvidia Stock Will Do This in the First Half of 2027
-· E05 JPM · Airbnb rallies after JPMorgan turns bullish on the 2027 setup (ABNB:NASDAQ)
-· E05 INTC · Intel Stock And Two AI Chip Names Facing Export Control Pressure
+· E05 BTC · Reports of bitcoin's death have always been greatly exaggerated
+· E05 MU · Micron: De-Risking Ahead (Earnings Preview) (NASDAQ:MU)
+· E05 BTC · Goldman Sachs Cancels Bitcoin Income ETF Before It Launches
+· E05 BTC · Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says
+· E05 NVDA · Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says
+· E05 BTC · TD Cowen cuts 2027 Bitcoin forecast, lowers Strategy and Strive targets after quantum-related selloff
+· E05 NVDA · Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners
+· E05 NOK · Arista Networks vs Nokia: Which AI Networking Stock Is Better for Retirees?
+· E05 AVGO · Should You Buy, Sell or Hold Broadcom Stock Post Q4 Earnings Beat?
+· E05 KO · A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling
+· E05 BTC · Current price of Bitcoin for Dec. 11, 2026
+· E05 UST · Has The 10-Year Treasury Yield Premium Peaked?
+· E05 NVDA · Palantir CEO Alex Karp on Nvidia’s Jensen Huang: “The Titan of This Industry for Decades”
+· E05 PETR4 · Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras
 
 
 Alertas do dia (todos, com status):
-· pendente  F03 BRENT — Brent cai a US$ 85,26 (-5,5% no dia · cruzou US$ 90) (parcial, intradia)
+· expirado  F03 BRENT — Brent cai a US$ 84,10 (-6,7% no dia · -8,2% em 5 sessões · cruzou US$ 90) (parci
+· pendente  E05 KO — KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Bas
+· pendente  E05 KO — KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
 · pendente  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
-· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
+· pendente  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
 · expirado  E05 PETR4 — PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
 · expirado  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, nesta data, o r
@@ -93,5 +114,5 @@ Alertas do dia (todos, com status):
 · expirado  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
 · expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· (+80 notícias só manchete, em noticias.md)
+· (+94 notícias só manchete, em noticias.md)
 

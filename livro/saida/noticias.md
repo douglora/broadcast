@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 11/12 11h05
+NOTÍCIAS E FATOS · 11/12 12h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 467 veículo fora da lista, 47 sem ativo, 2 teto); 1 falhas · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 422 veículo fora da lista, 49 sem ativo, 6 teto); 2 falhas · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -57,7 +57,48 @@ Fonte: CVM 10/12
 id: E03-PETR4-1599541-2026-12-10 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis
+Yahoo Finance · 11/12 11h35 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Today, Coca-Cola (NYSE:KO) pays an annual per-share dividend of $2.12, creating a dividend yield of 2.2% on the current stock price of about $95.
+  – CEO Invests $2.6 Billion In One Stock.
+  – Our rare Total Conviction buy signal just flashed on it, and Motley Fool CEO Tom Gardner says it has his "highest conviction." Continue » Image source: Coca-Cola.
+  – Because of how long it has owned Coca-Cola stock, it will get a 65% yield on its cost basis this year.
+  – Dividends add up Berkshire Hathaway initiated a position in Coca-Cola under late CEO Warren Buffett's leadership in 1988 and spent $1.3 billion in total buying the stock over a six-year period.
+  – It owns approximately 400 million shares that were purchased at an average split-adjusted price of $3.24-$3.25 per share.
+Link: https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-gets-65-yield-143502980.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 11h35
+id: E05-KO-a19dd03687-2026-12-11 · status: pendente
+
+[ATENÇÃO] E05 · KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
+Yahoo Finance · 11/12 10h17 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Coca-Cola (KO) needs a 19% gain to hit $115, a premium valuation the stock's 41% run in 2026 suggests is attainable.
+  – - Analysts see only 4% upside, but Coca-Cola's seven straight earnings beats suggest 2027 forecasts may be too low.
+  – - Defensive strength stood out: after Q3 earnings, Coca-Cola shares rose 7% while the SPDR S&P 500 ETF (SPY) fell 5%.
+  – Coca-Cola (NYSE:KO) spent 2026 showing it can grow like more than a bond proxy.
+  – In its first year under CEO Henrique Braun, the beverage giant grew global unit case volume 5% in the third quarter, led by India, China, Mexico and Brazil.
+  – Coca-Cola Zero Sugar grew 16%.
+Link: https://finance.yahoo.com/markets/stocks/articles/coca-cola-could-more-just-131754892.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 10h17
+id: E05-KO-ea47ec0568-2026-12-11 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+TradingView (Reuters) · 11/12 09h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:5650b2ba1094b:0-broadcom-beats-q4-but-2028-ai-outlook-raises-concerns-etfs-in-focus/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 11/12 09h00
+id: E05-AVGO-93b7a2bf6c-2026-12-11 · status: pendente
 
 [ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 Yahoo Finance · 11/12 09h00 · fonte única · licença: resumo
@@ -84,7 +125,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4
 Como falar: 'saiu no InfoMoney: Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 11/12 08h41
-id: E05-PETR4-8a0c59fc9b-2026-12-11 · status: pendente
+id: E05-PETR4-8a0c59fc9b-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
 CNN Brasil · 11/12 06h22 · fonte única · licença: resumo
@@ -162,8 +203,22 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (75)
+## OUTRAS NOTÍCIAS (só manchete) (89)
 
+· BTC Reports of bitcoin's death have always been greatly exaggerated (CoinDesk) https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated
+· MU Micron: De-Risking Ahead (Earnings Preview) (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4977090-micron-de-risking-ahead-earnings-preview
+· BTC Goldman Sachs Cancels Bitcoin Income ETF Before It Launches (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/goldman-sachs-cancels-bitcoin-income-141200941.html
+· BTC Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:0eee2bd7e094b:0-bitcoin-etfs-add-about-17-400-btc-after-month-of-net-selling-cryptoquant-says/
+· NVDA Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says (CNBC) https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html
+· BTC TD Cowen cuts 2027 Bitcoin forecast, lowers Strategy and Strive targets after quantum-related selloff (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:a1548fac6094b:0-td-cowen-cuts-2027-bitcoin-forecast-lowers-strategy-and-strive-targets-after-quantum-related-selloff/
+· NVDA Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/dan-ives-says-bears-rule-135415775.html
+· NOK Arista Networks vs Nokia: Which AI Networking Stock Is Better for Retirees? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/arista-networks-vs-nokia-ai-134845151.html
+· AVGO Should You Buy, Sell or Hold Broadcom Stock Post Q4 Earnings Beat? (Yahoo Finance) https://au.finance.yahoo.com/news/buy-sell-hold-broadcom-stock-134200182.html
+· KO A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/retiree-bought-1-000-coca-133222030.html
+· BTC Current price of Bitcoin for Dec. 11, 2026 (Fortune) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FR3EtalNIdlBTUy1CWDRKVGRmUkQxV3lady1QdDlSWUt3SVJReU9xZmxIT0d3RUNMbExzZFlROE83OHFHcFFwMEswQXQ5V2o1dGF4VGFtYlhxald0cFpEbzlTbW8wS1U?oc=5
+· UST Has The 10-Year Treasury Yield Premium Peaked? (Seeking Alpha) https://news.google.com/rss/articles/CBMiigFBVV95cUxNUlprX1kzcTQ1Ymhya2VCWGtqYUtVd0l6V09vUDVrei1OV2o4cnBSY0JHWHNEN0VQclRqNU54NFdweGJ2V3dHVGxzTGtVZ2g2VUwxTlBOQmoydlU1ZkJqZDFUeG5yQUVOSjJ6UHJxMUN2dHlUWHpyOW9oZkQxWUZROFFFVnVNbWFXcVE?oc=5
+· NVDA Palantir CEO Alex Karp on Nvidia’s Jensen Huang: “The Titan of This Industry for Decades” (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkViSXJON3JxcENKbkk3LWwzbC1RTHZNNG5aS3JVTi1Fd1VlMjJsVkpkc29rQ0NibU0xc18yUFJJMHJBbHhPZGJZQUxDczVuOEtpRkhMUm5Wby1RTzJqTXhQYkNhS1ZDNmhydmtoYUdza1FyUTBxaVJiZ0FhLTJYcHFVcTN2UUJtQjNoTXhJX29sdFJRR2VPZzF3?oc=5
+· PETR4 Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras (UOL Economia) https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnAxODU4RzFQN3h3djhGaE1QRTcwZk4tTFhzYks4MHZtc2tvNndwcWF0eTU4RU9vV29OeHZ1Z3AxeVA4RGpaWjBidk9MdkIzWHIycXlGYWNCRHNVUDZCOVNmQThITTNyUU1EZnVpUnk0NElyUG1OTWdabkVYUENtRTAxNWo1NExNS0lUVGg2bFR1ZGpkMk9oaEJqRlg3dnl2RC1HWmFlZGlyazRLZU54bnE4SUNfZw?oc=5
 · AVGO Broadcom's mystery AI chip customer could be SpaceX, analysts say (Yahoo Finance) https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html
 · AMZN Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amazon-could-big-winner-ai-134426095.html
 · BTC Bitcoin exchanges see net outflow of about 28,000 BTC since December 5 low, Glassnode says (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:81c3b5ca5094b:0-bitcoin-exchanges-see-net-outflow-of-about-28-000-btc-since-december-5-low-glassnode-says/
@@ -210,18 +265,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · ETH Ethereum Open Interest Hits 2.8M ETH on Binance Despite the Price Slump (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:98c79074e094b:0-ethereum-open-interest-hits-2-8m-eth-on-binance-despite-the-price-slump/
 · UST Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff (The Wall Street Journal) https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a
 · USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (11) (Money Times) https://www.moneytimes.com.br/agenda-economica-o-que-mexe-com-bolsa-dolar-nesta-sexta-feira-mlem/
-· MU Micron stock: why its latest breakthrough could fuel another 107% rally (TradingView (Reuters)) https://www.tradingview.com/news/invezz:7be56fcd4094b:0-micron-stock-why-its-latest-breakthrough-could-fuel-another-107-rally/
-· BTC Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling (The Wall Street Journal) https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9
-· NVDA Nvidia Stock Faces Export Probe And AI Project Funding Risks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-faces-export-probe-081307505.html
-· NVDA Key facts: NVIDIA Faces Export Probes, Lawsuits; $115.8B Revenue (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:4a8ef2b51fb51:0-key-facts-nvidia-faces-export-probes-lawsuits-115-8b-revenue/
-· DI Do risco fiscal ao futuro da Selic: Ibovespa enfrenta mais um teste após semana turbulenta (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/do-risco-fiscal-ao-futuro-da-selic-ibovespa-enfrenta-mais-um-teste-apos-semana-turbulenta/
-· BTC Goldman pulls the plug on its Bitcoin income ETF before it ever launches (CoinDesk) https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches
-· BRENT Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5
-· MINERIO Iron Ore Slumps to Three-Week Low on Weak China Steel Demand (Bloomberg) https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2R1SFhsZkxmempiT3Y2Rm9RcXpIQnNYSFRfNHBXR3RHck9TN194UXc5dDdhMHY4bE1iTlcwQnZtSEJ3M25oQ3k4end2TU12MnE5MW5jdDRWQ2VZd3R3NjR3eWdCemVTYTJVMVNCandrZjBvWmUwdGI2aHdIRUh2VVVjckdpa1hHbTFjSGt1aTlfUWNxUUNOUmhWZEJtRnRkTzduaVhkc1ctTHZMMU9pbg?oc=5
-· USDBRL Dólar sobe 1,69% e Bolsa cai 1,51% com PEC fiscal e pós-Copom (Poder360) https://news.google.com/rss/articles/CBMipwFBVV95cUxQanpNM2lSeDRRLU5HcU9jWkt6MWx5X0IxQVZSUDVjLWI3elVjU08xLXl4dnA1b241aVgyNVFpZ0RHZEFRZU9DYVUtMEdnZ0JLY1V4dDZETXkxS0EtYURTdXdtcllXM3VUOUxudEF6ckZuV2Y2T3dFYkZ2TDI4X3F0dlFjaTZiVjFpVFM0UTB4ZTVvZ05LRjl3LW9QQktfbzZqTDdUVkc2OA?oc=5
-· EWY Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5% (Seeking Alpha) https://seekingalpha.com/news/4681471-asia-markets-tumble-on-wall-street-tech-selloff-kospi-plunges-nearly-5
-· BTC Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/cramers-margin-warning-extends-bitcoin-060000571.html
-· BRENT Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (CNBC) https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html
-· PLTR Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/palantir-alex-karp-betting-against-000750615.html
-· BTC Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/does-extreme-fear-really-signal-221712876.html
-· (+15 manchetes; lista completa em eventos/noticias.json)
+· (+29 manchetes; lista completa em eventos/noticias.json)
