@@ -1,4 +1,16 @@
-ALERTAS · Manhã 08h30
+ALERTAS · intradia
+
+[CRÍTICO] F03 · Brent cai a US$ 85,39 (-5,3% no dia · cruzou US$ 90) (parcial, intradia)
+Em reais: R$ 490/barril (-6,1%)
+PETR4 +0,6% no dia
+CVX -1,1% no dia
+UGPA3 -2,4% no dia
+Por que importa: barril mais barato reduz a receita em dólar das produtoras e alivia a inflação via combustíveis
+Ativos: PETR4 ↓ · CVX ↓ · UGPA3 ↑
+Como falar: 'o petróleo caiu forte; para a Petrobras o efeito é diluído pela política de preços'
+Fonte: ICE via Yahoo 11/12
+Push: [CRÍTICO] BRENT Brent cai a US$ 85,39 (-5,3% no dia · cruzou US$ 90) (parcia · detalhe na sessão
+ids: F03-BRENT-queda-2026-12-11
 
 (pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 25: 26,2 (+27% no dia)
 VIX 26,2 (+27%), DXY +1,0%, USD/BRL +1,7%, BTC -7,0%
@@ -48,7 +60,7 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: MRVL Falls 2.19%; Lumentu
 Fonte: TradingView (Reuters) 11/12 05h00
 ids: E05-MRVL-aa808c6351-2026-12-11
 
-[ATENÇÃO] E05 · PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
+(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
 CNN Brasil · 11/12 06h22 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – A Petrobras anunciou nesta quinta-feira (12) a celebração de um acordo para adquirir 70% restante do capital da Logum Logística S.A., empresa especializada no transporte multimodal de combustíveis e biocombustíveis.
@@ -62,10 +74,9 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: PETR4
 Como falar: 'saiu no CNN Brasil: Petrobras compra transportadora de combustíveis por R$ 620 milhões; confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 11/12 06h22
-Push: Manhã 08h30: 2 alertas de atenção — E05 PETR4, E05 AVGO · detalhe na sessão
 ids: E05-PETR4-bd73668a7f-2026-12-11
 
-[ATENÇÃO] E05 · AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
 TradingView (Reuters) · 11/12 05h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:6129e093c40f1:0-key-facts-broadcom-q4-growth-ai-outlook-up-targets-split-xpus-gain/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -74,85 +85,47 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom Q4 Growth; AI Ou
 Fonte: TradingView (Reuters) 11/12 05h00
 ids: E05-AVGO-ed4636b609-2026-12-11
 
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira
+InfoMoney · 11/12 08h41 · + Estadao · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – (ii) a segunda parcela, no valor de R$ 0,59366387 por ação ordinária e preferencial em circulação, será paga em 22 de março de 2027, sendo R$ 0,23172427 sob a forma de JCP e R$ 0,36193960 sob a forma de dividendos.
+Link: https://www.infomoney.com.br/mercados/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-confira/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no InfoMoney: Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 11/12 08h41
+Push: [ATENÇÃO] PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhõ · detalhe na sessão
+ids: E05-PETR4-8a0c59fc9b-2026-12-11
+
 Info (só linha no Fechamento):
-· E05 PLTR · Palantir CEO Sounds AI Alarm, Calls Model Monopoly Disastrous for America
-· E05 NVDA · What Happens to Nvidia Stock if Jensen Huang Leaves for Good?
-· E05 DI · Pacote fiscal confuso no Brasil e alta de juros nos EUA afastam cortes da Selic pelo Banco Central
-· E05 NVDA · ‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’
-· E05 JPM · Logitech stock rating reiterated Underweight by JPMorgan on earnings risk
-· E05 TSLA · EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears
-· E05 AVGO · Zacks Investment Ideas feature highlights: Broadcom
-· E05 EWY · Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5%
-· E05 PLTR · Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers
-· E05 PLTR · Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate
-· E05 AVGO · Broadcom earnings analysis: questions answered and next catalysts
-· E05 ETH · VanEck Ethereum ETF (ETHV) Options Chain - Yahoo Finance
-· E05 BAC · Bank of America Projects Q4 IB Fees to Decline 10%: What's Next?
+· E05 USDBRL · Dólar abre em queda com desvalorização da moeda no exterior
+· E05 USDBRL · Dólar acompanha alívio externo e cai a R$ 5,74
+· E05 BRENT · Dólar cai com IPCA e pacote fiscal em foco; petróleo recua 6% no exterior
+· E05 USDBRL · Tempo real: Dólar cai com IPCA em linha com o esperado; fiscal segue no radar
+· E05 ETH · Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit
+· E05 USDBRL · Dólar cai com alívio externo e de olho em IPCA e Treasuries
+· E05 USDBRL · Dólar recua com exterior e monitora dados de inflação e atividade
+· E05 USDBRL · Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar
+· E05 ITUB4 · Itaú (ITUB4), Petrobras (PETR4), Banco do Brasil (BBAS3) e outros destaques desta sexta-feira (11)
+· E05 PLTR · NHS contract with Palantir to cost three times original estimate
+· E05 NVDA · Broadcom Gains as Nvidia Faces New AI Risks
+· E05 USDBRL · Dólar abre em queda, com inflação e fiscal no foco
+· E05 BTC · Key facts: Bitcoin's 21% November drop; $41,000 low; ETF inflows end
+· E05 MU · Micron Develops New Memory Chip That’s Immune to a Data-Center Slowdown
+· E05 ETH · Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years
 
 
 Alertas do dia (todos, com status):
-· expirado  T08 SOXX — SOXX entrou em queda de -40% do pico: -41% do pico de 52s (US$ 218,34 em 22/06) 
-· expirado  T08 EQTL3 — EQTL3 entrou em queda de -30% do pico: -32% do pico de 52s (R$ 50,75 em 09/10) a
-· expirado  T08 KLBN4 — KLBN4 entrou em queda de -30% do pico: -32% do pico de 52s (R$ 4,18 em 11/02) a 
-· expirado  T08 AXIA3 — AXIA3 entrou em queda de -30% do pico: -31% do pico de 52s (R$ 67,15 em 14/04) a
-· expirado  T08 SBSP3 — SBSP3 entrou em bear técnico: -22% do pico de 52s (R$ 35,21 em 20/04) a R$ 27,46
+· pendente  F03 BRENT — Brent cai a US$ 85,39 (-5,3% no dia · cruzou US$ 90) (parcial, intradia)
+· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
 · pendente  E05 PETR4 — PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
 · pendente  E05 AVGO — AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
-· pendente  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, nesta data, o r
-· pendente  E05 MMM — MMM · How Investors May Respond To 3M (MMM) AFFF Settlement
-· pendente  E05 MRVL — MRVL · Key facts: MRVL Falls 2.19%; Lumentum Deal, $0.06 Dividend
-· linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 3 de 5 séries (falt
+· expirado  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, nesta data, o r
+· expirado  E05 MMM — MMM · How Investors May Respond To 3M (MMM) AFFF Settlement
+· expirado  E05 MRVL — MRVL · Key facts: MRVL Falls 2.19%; Lumentum Deal, $0.06 Dividend
 · expirado  T13 VIX — VIX cruzou 25: 26,2 (+27% no dia)
 · expirado  T13 MERCADO — Dia de risk-off (4 de 5): VIX 26,2 (+27%) · DXY +1,0% · USD/BRL +1,7% · BTC -6,3
 · expirado  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
 · expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· linha     C06 TESOURO — Inflação implícita: implícita 2029 +34 bps na semana · implícita 2032 +237 bps a
-· linha     T01 SBSP3 — SBSP3 fechou abaixo da média de 200 dias pela 1ª sessão: R$ 27,46 vs MM200 R$ 28
-· linha     T04 KLBN4 — KLBN4 fechou na mínima de 52 semanas: R$ 2,83, -20% em 1m e -22% em 12m
-· linha     T05 MMM — MMM -4,3% no dia a US$ 184,46: movimento de 3,8 desvios para uma vol de 20 dias 
-· linha     T05 KLBN4 — KLBN4 -4,7% no dia a R$ 2,84: movimento de 3,3 desvios para uma vol de 20 dias d
-· linha     T05 DXY — DXY +1,0% no dia a US$ 105,67: movimento de 3,2 desvios para uma vol de 20 dias 
-· linha     T09 KLBN4 — KLBN4 -5,0% com volume 3,0x a mediana de 20 sessões, a R$ 2,83
-· linha     T10 KLBN4 — KLBN4 no mínimo de força relativa em 63 sessões contra IBOV: -18% vs -3,7% em 20
-· linha     T12 EQTL3 — EQTL3: 8 quedas seguidas (-10% acumulado) a R$ 34,63
-· linha     T12 KLBN4 — KLBN4: 8 quedas seguidas (-16% acumulado) a R$ 2,83
-· linha     T12 AXIA3 — AXIA3: 8 quedas seguidas (-8,6% acumulado) a R$ 46,59
-· expirado  E03 PETR4 — PETR4 · Fato Relevante: A distribuição da remuneração aos acionistas, aprovada n
-· expirado  E05 JPM — JPM · JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to
-· expirado  E05 KO — KO · Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 
-· pendente  T13 VIX — VIX cruzou 25: 26,2 (+27% no dia)
-· expirado  E05 UST — UST · Treasuries Slip as CPI Data Backs the Case for More Fed Hikes
-· expirado  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
-· expirado  E05 AVGO — AVGO · Broadcom stock climbs on strong outlook, revenue and earnings beats
-· expirado  E05 BBAS3 — BBAS3 · Banco do Brasil tem lucro abaixo do esperado no 3º tri e ações caem
-· expirado  E05 AVGO — AVGO · Broadcom Q4 Earnings Call Highlights Higher AI Sales Outlook
-· expirado  E05 AVGO — AVGO · Broadcom rallies 8% amid fiscal Q4 results and higher AI outlook (AVGO:NA
-· expirado  E05 MU — MU · Micron Stock Was Downgraded On 2028 Memory Outlook: Boom Or Bust? (NASDAQ:M
-· expirado  E05 BABA — BABA · BABA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: 
-· expirado  E05 AVGO — AVGO · Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles
-· expirado  E05 KLBN4 — KLBN4 · Klabin reduz investimentos em 2026, mas eleva projeção de custo de produ
-· expirado  E05 KLBN4 — KLBN4 · Klabin corta R$ 200 milhões em investimentos e vê pressão crescente nos 
-· expirado  E05 CVX — CVX · Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for 
-· expirado  E05 AVGO — AVGO · Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Deman
-· expirado  M01 MACRO — Agenda: CPI de novembro (BLS) hoje às 10:30 (10/12)
-· expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa
-· expirado  E05 KO — KO · Coca-Cola Now Yields Just 2.2%. Is It the Safest Dividend Stock to Buy for 
-· expirado  E05 BTC — BTC · Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes
-· expirado  E05 VALE3 — VALE3 · RBC Capital eleva recomendação da Vale com base no real e no minério de 
-· expirado  E05 DI — DI · Super Quarta: Copom mantém Selic em 13,75% e EUA anunciam alta de juros
-· expirado  E05 NVDA — NVDA · US stocks end flat, yields fall after Fed hikes; Nvidia up after hours
-· expirado  E05 UST — UST · VIEW Fed unanimously raises rates; Treasury yields pull back
-· expirado  E05 BTC — BTC · Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027
-· linha     T01 ALUP4 — ALUP4 fechou abaixo da média de 200 dias pela 1ª sessão: R$ 10,43 vs MM200 R$ 10
-· linha     T04 DXY — DXY fechou na máxima de 52 semanas: US$ 105,73, +3,4% em 1m e +7,0% em 12m
-· linha     T02 TSLA — TSLA perdeu a MM100 pela 2ª sessão: US$ 347,87, já abaixo da MM200 (confirma ten
-· linha     T09 QNTM — QNTM -1,7% com volume 2,8x a mediana de 20 sessões, a US$ 24,37
-· linha     T09 WQTM — WQTM -1,2% com volume 3,3x a mediana de 20 sessões, a US$ 30,50
-· linha     T12 BAC — BAC: 6 quedas seguidas (-6,4% acumulado) a US$ 45,30
-· linha     F02 DXY — DXY sobe a 105,67 (+1,0% no dia · cruzou 105)
-· linha     F01 USDBRL — Real cai: USD/BRL 5,7797 (+1,7% no dia) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 46.877 (-7,0% em 24h · cruzou US$ 50.000)
-· linha     F06 ETH — ETH cai a US$ 1.448 (cruzou US$ 1.500)
-· linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -4,0% na semana: 4.580 CNY/t (10/12)
-· (+231 notícias só manchete, em noticias.md)
+· (+67 notícias só manchete, em noticias.md)
