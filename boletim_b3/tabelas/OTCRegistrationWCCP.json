@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-09",
+ "pregao": "2026-12-10",
  "nome": "OTCRegistrationWCCP",
  "titulo": "Registro sem CCP",
  "sla": "8:00:00",
@@ -7,12 +7,12 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Instrumento financeiro"}, {"nome": "TradQty", "titulo": "Quantidade contratos"}, {"nome": "FinancialVol", "titulo": "Volume financeiro (R$)"}],
  "texto": ["Resume as operações de derivativos de renda fixa realizadas fora do registro da Câmara de Compensação Central (CCP). Os detalhes sobre as regras utilizadas, bem como a definição de cada um dos campos, estão disponíveis no <a href=\"https://www.b3.com.br/data/files/70/F3/F6/C4/73E609105FE89209AC094EA8/Glossario%20do%20BDI_v3.pdf\">Glossário</a>."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-10T01:03:02",
+ "atualizado_em": "2026-12-11T02:17:41.343",
  "truncada": false,
  "linhas": [
   ["BOX", 0, 0],
-  ["Opção Flexível", 2584, 2741803022.85],
-  ["Swap", 148, 6658525360.52],
-  ["Termo", 1194, 14590521134.97]
+  ["Opção Flexível", 2644, 6670276413.690001],
+  ["Swap", 506, 13843348744.78],
+  ["Termo", 1354, 20264993304.9]
  ]
 }
