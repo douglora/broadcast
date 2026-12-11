@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 11/12 12h05
+NOTÍCIAS E FATOS · 11/12 15h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 422 veículo fora da lista, 49 sem ativo, 6 teto); 2 falhas · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 474 veículo fora da lista, 56 sem ativo, 17 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -57,7 +57,32 @@ Fonte: CVM 10/12
 id: E03-PETR4-1599541-2026-12-10 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)
+Seeking Alpha · 11/12 13h30 · fonte única · licença: manchete
+Link: https://seekingalpha.com/news/4681740-dell-falls-nearly-8-amid-nvidias-supply-shift-weakened-pc-market-outlook
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Seeking Alpha: Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 11/12 13h30
+id: E05-NVDA-3ef14a43f7-2026-12-11 · status: pendente
+
+[ATENÇÃO] E05 · BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
+Yahoo Finance · 11/12 12h33 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Bitcoin (CRYPTO: $BTC) could reach a new all-time high in 2027, although the next record may not mark the peak of its current market cycle, according to a new report by digital asset manager 21shares.
+  – Low-to-peak gains have shrunk from 114x to 21x to 8x, but twelve months after every cycle low, bitcoin has traded at least 2.2x higher," 21shares wrote.
+  – We doubt that is the top: the next halving comes in 2028, and the last three cycles each peaked about 18 months after one," the asset manager added.
+  – Beyond Bitcoin, 21shares also shared nine other predictions.
+  – The firm expects 15 of the 21 G20 members to have digital asset regulatory frameworks by the end of 2027.
+  – It also forecasts that stablecoins will surpass 100 million monthly active addresses, with annual card spending reaching $25 billion.
+Link: https://finance.yahoo.com/markets/crypto/articles/bitcoin-hit-time-high-2027-153300981.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 12h33
+id: E05-BTC-db506119c2-2026-12-11 · status: pendente
 
 [ATENÇÃO] E05 · KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis
 Yahoo Finance · 11/12 11h35 · fonte única · licença: resumo
@@ -114,7 +139,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 09h00
-id: E05-AVGO-762b05b2a2-2026-12-11 · status: pendente
+id: E05-AVGO-762b05b2a2-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira
 InfoMoney · 11/12 08h41 · + Estadao · licença: resumo
@@ -203,8 +228,23 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (89)
+## OUTRAS NOTÍCIAS (só manchete) (104)
 
+· PETR4 Raízen recebe aval para vender negócio à Petrobras por R$ 310 milhões (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/raizen-recebe-aval-para-vender-negocio-a-petrobras-por-r-310-milhoes/
+· BTC Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition (The Block) https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762
+· BTC Bitcoin eyes $45K as oil tumbles, tech stocks rebound (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:dfc3a13ae094b:0-bitcoin-eyes-45k-as-oil-tumbles-tech-stocks-rebound/
+· BTC Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/investors-starting-pull-money-bitcoin-174333546.html
+· NVDA Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:156227951094b:0-nvidia-is-overhauling-its-chip-business-jensen-huang-s-new-plan-could-reshape-its-ai-revenue/
+· AMD AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:5f29d76bd094b:0-amd-stocks-fall-6-94-as-a-paused-45-billion-ai-campus-hits-chip-demand/
+· ITUB4 O ponto fraco da Riachuelo para 2027, segundo o Itaú BBA (O Globo) https://oglobo.globo.com/blogs/capital/post/2026/12/o-ponto-fraco-da-riachuelo-para-2027-segundo-o-itau-bba.ghtml
+· JPM The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale (Seeking Alpha) https://seekingalpha.com/news/4681747-the-fed-will-hike-rates-just-once-more-in-january-jpmorgan-s-phil-camporeale
+· BTC Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:75762fc81094b:0-goldman-sachs-scraps-bitcoin-income-etf-as-acquisitions-change-the-playbook/
+· JPM JPMorgan Turns Bullish on 3 Popular Tech Stocks for 2027 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e1e5a5527094b:0-jpmorgan-turns-bullish-on-3-popular-tech-stocks-for-2027/
+· MU The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ai-race-creating-three-very-164756410.html
+· NVDA What Could $1,000 in Nvidia Stock Be Worth by 2030? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/could-1-000-nvidia-stock-164507078.html
+· KO REG - Coca-Cola EP PLC - Director/PDMR Shareholding (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiwAFBVV95cUxOREFBNFg1b25Id0NIMEZPUmVmRDZLQzVXVllla1BQdzhKY3c3dzlFLW1rdTctbFVibjR0WW84MTNBcjB1OGlRSjFrLUQ3Uk53YXpBOWdnMVRWcHdpQ0hLUHZZcEM2d1hHVm1OQlR2Y3F5RFNSVmlLZ1VfejdhS3VGdGhONV9WcE42WElJenFRRUJtYU85TUZhM1lpVWVONWdhbm1ubjdCbVA4Vm9YLU1SZjNidnBQSDJDTVpCd2RtVTA?oc=5
+· NVDA TSMC Just Delivered Welcome News for Nvidia Stock Investors (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTNyTWU3bmhUendnLVpqSWp6bkxoLS1fOGRIMHMwZGVTVm53OTRhekhxTDJsNXphWEl0QXpiZWtRb2F2QTExdEg3Wl93LTc4aTFTREwxeXNEbTNKTm5JMnNtTGlTRkgzLXlFbGV1RUhseHloZ0N4NnNvbDlwSll1UTNkY2NSVHhNRlBPZFBYVFlDY09wV1hsV3QzM1N4OV9uMVJ0am0wcXQzZHVFc01lbHAyQkRMeGFoZ1JB?oc=5
+· PETR4 Ibovespa tenta virar após tombo de 1,5%, mas Petrobras segura alta; dólar cai (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaEZld2FVVjhnUmlBM2lySTRSQ3JBLUNzWXhpd3lrb1pCaTZjVDJoMDlvUDdvTHpCSk5nOUVqNi1Wcy1scWpORE9OcmpLeThleHpxMXFRemFoLUlJNTVpaFdmc1padkpyREZn?oc=5
 · BTC Reports of bitcoin's death have always been greatly exaggerated (CoinDesk) https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated
 · MU Micron: De-Risking Ahead (Earnings Preview) (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4977090-micron-de-risking-ahead-earnings-preview
 · BTC Goldman Sachs Cancels Bitcoin Income ETF Before It Launches (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/goldman-sachs-cancels-bitcoin-income-141200941.html
@@ -250,19 +290,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · PLTR Palantir CEO Sounds AI Alarm, Calls Model Monopoly Disastrous for America (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2b8101338094b:0-palantir-ceo-sounds-ai-alarm-calls-model-monopoly-disastrous-for-america/
 · NVDA What Happens to Nvidia Stock if Jensen Huang Leaves for Good? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/happens-nvidia-stock-jensen-huang-105002991.html
 · DI Pacote fiscal confuso no Brasil e alta de juros nos EUA afastam cortes da Selic pelo Banco Central (Estadao) https://www.estadao.com.br/em-alta/economia/alvaro-gribel/pacote-fiscal-confuso-no-brasil-e-alta-de-juros-nos-eua-afastam-cortes-da-selic-pelo-banco-central/
-· NVDA ‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’ (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:02f85d37f094b:0-incredibly-strong-leader-palantir-ceo-alex-karp-breaks-silence-on-jensen-huang-scandal-says-there-is-no-replacing-nvidia/
-· JPM Logitech stock rating reiterated Underweight by JPMorgan on earnings risk (Investing.com) https://in.investing.com/news/stock-market-news/logitech-stock-rating-reiterated-underweight-by-jpmorgan-on-earnings-risk-93CH-5752956
-· TSLA EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears (Reuters) https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/
-· AVGO Zacks Investment Ideas feature highlights: Broadcom (Yahoo Finance) https://sg.finance.yahoo.com/news/zacks-investment-ideas-feature-highlights-063000960.html
-· EWY Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5% (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:aac8afe2c094b:0-asia-markets-tumble-on-wall-street-tech-selloff-kospi-plunges-nearly-5/
-· PLTR Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/palantirs-karp-pitches-sovereign-ai-020400996.html
-· PLTR Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate (Yahoo Finance) https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html
-· AVGO Broadcom earnings analysis: questions answered and next catalysts (Yahoo Finance) https://news.google.com/rss/articles/CBMirwFBVV95cUxPMG9COWtYU2dYY2kxYmJTOU1qYlJHVDlRTkNBbVdmS3QwWmYtMUdzeWwxYTc2R2E1NVNFVDV4TzlNa2JMdlp3MkE5ZWs2QVo0b3JfaG82a0c3STZjOVp0aWJjUjJQb3RFSjY5WUxGdlNZbFlGbnlwanlKMlNwSWtGSi1OWFVTRWxUekhLMHEyNGdIZGotSnhneE4wWjJ2Q0NIUEg0SzB5Um1fOFlVU0lj?oc=5
-· ETH VanEck Ethereum ETF (ETHV) Options Chain - Yahoo Finance (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU5HZUs2cjlfUFRCenAxM3VCLWJMelcxNUN1RXhZdDN5RXJBRFBJVXhiWGdReHUyWUJfaTY0Tmt6UGNSQ3BxUl9yVUg4Z3I3eEc3LXRDSUNIbXpoSElWcklucWJxV1dEU1dKWjdyb0dyN2daTVc3NU1YUXFEVEFLeTczNlVPWXBBVzZ5a1RUQTZRdw?oc=5
-· BAC Bank of America Projects Q4 IB Fees to Decline 10%: What's Next? (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjFYNWpIbTlqcVlXZUhsZGxqYUticmpOOVlmWmRrOUl4Nnk0SDdPVDdYMV8yX0hHMVBzRDJNM2xzR05aWVU2cHA4WXotRVBlX2FtbjFkTlJzLWdHWWYyd20yQkw3bGI3eHJLcERwWFpQbVZYSUFsR2lLcGFJLWdjQ0dwU0k1NGUyZTVXRVRtQThfc1VHNFc4?oc=5
-· UST Treasury yields slide as investors seek shelter from stock sell-off (CNBC) https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html
-· USDBRL Investidores repercutem votação do pacote fiscal e IPCA; Ibovespa em dólar sobe nesta sexta-feira (10) (Money Times) https://www.moneytimes.com.br/investidores-repercutem-votacao-do-pacote-fiscal-e-ipca-ibovespa-em-dolar-sobe-nesta-sexta-feira-10-jcav/
-· ETH Ethereum Open Interest Hits 2.8M ETH on Binance Despite the Price Slump (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:98c79074e094b:0-ethereum-open-interest-hits-2-8m-eth-on-binance-despite-the-price-slump/
-· UST Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff (The Wall Street Journal) https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a
-· USDBRL Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (11) (Money Times) https://www.moneytimes.com.br/agenda-economica-o-que-mexe-com-bolsa-dolar-nesta-sexta-feira-mlem/
-· (+29 manchetes; lista completa em eventos/noticias.json)
+· (+44 manchetes; lista completa em eventos/noticias.json)

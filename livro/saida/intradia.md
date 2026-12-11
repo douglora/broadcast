@@ -1,27 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [CRÍTICO] F03 · Brent cai a US$ 84,10 (-6,7% no dia · -8,2% em 5 sessões · cruzou US$ 90) (parcial, intradia)
-Em reais: R$ 483/barril (-7,3%)
-PETR4 -3,4% no dia
-CVX -5,1% no dia
-UGPA3 +1,2% no dia
-Por que importa: barril mais barato reduz a receita em dólar das produtoras e alivia a inflação via combustíveis
-Ativos: PETR4 ↓ · CVX ↓ · UGPA3 ↑
-Como falar: 'o petróleo caiu forte; para a Petrobras o efeito é diluído pela política de preços'
-Fonte: ICE via Yahoo 11/12
-ids: F03-BRENT-queda-2026-12-11
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira
-InfoMoney · 11/12 08h41 · + Estadao · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – (ii) a segunda parcela, no valor de R$ 0,59366387 por ação ordinária e preferencial em circulação, será paga em 22 de março de 2027, sendo R$ 0,23172427 sob a forma de JCP e R$ 0,36193960 sob a forma de dividendos.
-Link: https://www.infomoney.com.br/mercados/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-confira/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no InfoMoney: Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 11/12 08h41
-ids: E05-PETR4-8a0c59fc9b-2026-12-11
-
 (pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 Yahoo Finance · 11/12 09h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -38,7 +16,7 @@ Como falar: 'saiu no Yahoo Finance: Broadcom Beats Q4, but 2028 AI Outlook Raise
 Fonte: Yahoo Finance 11/12 09h00
 ids: E05-AVGO-762b05b2a2-2026-12-11
 
-[ATENÇÃO] E05 · KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis
 Yahoo Finance · 11/12 11h35 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Today, Coca-Cola (NYSE:KO) pays an annual per-share dividend of $2.12, creating a dividend yield of 2.2% on the current stock price of about $95.
@@ -52,10 +30,9 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Basis; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 11h35
-Push: intradia: 3 alertas de atenção — E05 KO, E05 KO, E05 AVGO · detalhe na sessão
 ids: E05-KO-a19dd03687-2026-12-11
 
-[ATENÇÃO] E05 · KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
 Yahoo Finance · 11/12 10h17 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Quick Read - Coca-Cola (KO) needs a 19% gain to hit $115, a premium valuation the stock's 41% run in 2026 suggests is attainable.
@@ -71,7 +48,7 @@ Como falar: 'saiu no Yahoo Finance: Coca-Cola Could Be More Than Just a Dividend
 Fonte: Yahoo Finance 11/12 10h17
 ids: E05-KO-ea47ec0568-2026-12-11
 
-[ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 TradingView (Reuters) · 11/12 09h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/zacks:5650b2ba1094b:0-broadcom-beats-q4-but-2028-ai-outlook-raises-concerns-etfs-in-focus/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -80,29 +57,61 @@ Como falar: 'saiu no TradingView (Reuters): Broadcom Beats Q4, but 2028 AI Outlo
 Fonte: TradingView (Reuters) 11/12 09h00
 ids: E05-AVGO-93b7a2bf6c-2026-12-11
 
-Info (só linha no Fechamento):
-· E05 BTC · Reports of bitcoin's death have always been greatly exaggerated
-· E05 MU · Micron: De-Risking Ahead (Earnings Preview) (NASDAQ:MU)
-· E05 BTC · Goldman Sachs Cancels Bitcoin Income ETF Before It Launches
-· E05 BTC · Bitcoin ETFs add about 17,400 BTC after month of net selling, CryptoQuant says
-· E05 NVDA · Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says
-· E05 BTC · TD Cowen cuts 2027 Bitcoin forecast, lowers Strategy and Strive targets after quantum-related selloff
-· E05 NVDA · Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners
-· E05 NOK · Arista Networks vs Nokia: Which AI Networking Stock Is Better for Retirees?
-· E05 AVGO · Should You Buy, Sell or Hold Broadcom Stock Post Q4 Earnings Beat?
-· E05 KO · A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling
-· E05 BTC · Current price of Bitcoin for Dec. 11, 2026
-· E05 UST · Has The 10-Year Treasury Yield Premium Peaked?
-· E05 NVDA · Palantir CEO Alex Karp on Nvidia’s Jensen Huang: “The Titan of This Industry for Decades”
-· E05 PETR4 · Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras
+[ATENÇÃO] E05 · NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)
+Seeking Alpha · 11/12 13h30 · fonte única · licença: manchete
+Link: https://seekingalpha.com/news/4681740-dell-falls-nearly-8-amid-nvidias-supply-shift-weakened-pc-market-outlook
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Seeking Alpha: Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE); confirmar o número no texto antes de repassar'
+Fonte: Seeking Alpha 11/12 13h30
+Push: intradia: 2 alertas de atenção — E05 NVDA, E05 BTC · detalhe na sessão
+ids: E05-NVDA-3ef14a43f7-2026-12-11
 
+[ATENÇÃO] E05 · BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
+Yahoo Finance · 11/12 12h33 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Bitcoin (CRYPTO: $BTC) could reach a new all-time high in 2027, although the next record may not mark the peak of its current market cycle, according to a new report by digital asset manager 21shares.
+  – Low-to-peak gains have shrunk from 114x to 21x to 8x, but twelve months after every cycle low, bitcoin has traded at least 2.2x higher," 21shares wrote.
+  – We doubt that is the top: the next halving comes in 2028, and the last three cycles each peaked about 18 months after one," the asset manager added.
+  – Beyond Bitcoin, 21shares also shared nine other predictions.
+  – The firm expects 15 of the 21 G20 members to have digital asset regulatory frameworks by the end of 2027.
+  – It also forecasts that stablecoins will surpass 100 million monthly active addresses, with annual card spending reaching $25 billion.
+Link: https://finance.yahoo.com/markets/crypto/articles/bitcoin-hit-time-high-2027-153300981.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Bitcoin to Hit New All-Time High in 2027: 21shares; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 12h33
+ids: E05-BTC-db506119c2-2026-12-11
+
+Info (só linha no Fechamento):
+· E05 PETR4 · Raízen recebe aval para vender negócio à Petrobras por R$ 310 milhões
+· E05 BTC · Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition
+· E05 BTC · Bitcoin eyes $45K as oil tumbles, tech stocks rebound
+· E05 BTC · Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?
+· E05 NVDA · Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue
+· E05 AMD · AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand
+· E05 ITUB4 · O ponto fraco da Riachuelo para 2027, segundo o Itaú BBA
+· E05 JPM · The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale
+· E05 BTC · Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook
+· E05 JPM · JPMorgan Turns Bullish on 3 Popular Tech Stocks for 2027
+· E05 MU · The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron
+· E05 NVDA · What Could $1,000 in Nvidia Stock Be Worth by 2030?
+· E05 KO · REG - Coca-Cola EP PLC - Director/PDMR Shareholding
+· E05 NVDA · TSMC Just Delivered Welcome News for Nvidia Stock Investors
+· E05 PETR4 · Ibovespa tenta virar após tombo de 1,5%, mas Petrobras segura alta; dólar cai
+· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
+
+Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-11 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· expirado  F03 BRENT — Brent cai a US$ 84,10 (-6,7% no dia · -8,2% em 5 sessões · cruzou US$ 90) (parci
+· expirado  F03 BRENT — Brent cai a US$ 85,23 (-5,5% no dia · cruzou US$ 90) (parcial, intradia)
+· pendente  E05 NVDA — NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlo
+· pendente  E05 BTC — BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · pendente  E05 KO — KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Bas
 · pendente  E05 KO — KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
 · pendente  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
-· pendente  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+· expirado  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
 · expirado  E05 PETR4 — PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
@@ -114,5 +123,5 @@ Alertas do dia (todos, com status):
 · expirado  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
 · expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· (+94 notícias só manchete, em noticias.md)
+· (+109 notícias só manchete, em noticias.md)
 
