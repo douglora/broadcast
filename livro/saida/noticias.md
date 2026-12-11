@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 11/12 07h51
+NOTÍCIAS E FATOS · 11/12 08h20
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 411 veículo fora da lista, 36 sem ativo, 5 teto); 3 falhas · cvm ok 2 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 504 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
@@ -98,7 +98,32 @@ Fonte: SEC EDGAR 2026-12-10
 id: E04-TSM-26000870-2026-12-10 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (31)
+## NOTÍCIAS COM MATERIALIDADE (33)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
+CNN Brasil · 11/12 06h22 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A Petrobras anunciou nesta quinta-feira (12) a celebração de um acordo para adquirir 70% restante do capital da Logum Logística S.A., empresa especializada no transporte multimodal de combustíveis e biocombustíveis.
+  – O valor total da operação será de R$ 620 milhões.
+  – Atualmente, a Logum é controlada pelas empresas Raízen Energia S.A. (30%), Copersucar S.A. (30%) e Uniduto Logística S.A. (10%).
+  – A Petrobras detinha 30% do capital social da transportadora e, após a conclusão da aquisição, passará a possuir 100%.
+  – Com sede no Rio de Janeiro, a transportadora opera uma rede de dutos com mais de 1 mil km, além de possuir terminais em Uberaba (MG), Ribeirão Preto (SP) e Paulínia (SP).
+  – A primeira, de R$ 300 milhões, será efetuada no fechamento da operação.
+Link: https://www.cnnbrasil.com.br/infra/petrobras-compra-transportadora-de-combustiveis-por-r-620-milhoes/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PETR4
+Como falar: 'saiu no CNN Brasil: Petrobras compra transportadora de combustíveis por R$ 620 milhões; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 11/12 06h22
+id: E05-PETR4-bd73668a7f-2026-12-11 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
+TradingView (Reuters) · 11/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:6129e093c40f1:0-key-facts-broadcom-q4-growth-ai-outlook-up-targets-split-xpus-gain/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 11/12 05h00
+id: E05-AVGO-ed4636b609-2026-12-11 · status: pendente
 
 [ATENÇÃO] E05 · MMM · How Investors May Respond To 3M (MMM) AFFF Settlement
 Yahoo Finance · 11/12 07h15 · fonte única · licença: resumo
@@ -493,8 +518,21 @@ Fonte: TradingView (Reuters) 09/12 09h53
 id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (206)
+## OUTRAS NOTÍCIAS (só manchete) (219)
 
+· PLTR Palantir CEO Sounds AI Alarm, Calls Model Monopoly Disastrous for America (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2b8101338094b:0-palantir-ceo-sounds-ai-alarm-calls-model-monopoly-disastrous-for-america/
+· NVDA What Happens to Nvidia Stock if Jensen Huang Leaves for Good? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/happens-nvidia-stock-jensen-huang-105002991.html
+· DI Pacote fiscal confuso no Brasil e alta de juros nos EUA afastam cortes da Selic pelo Banco Central (Estadao) https://www.estadao.com.br/em-alta/economia/alvaro-gribel/pacote-fiscal-confuso-no-brasil-e-alta-de-juros-nos-eua-afastam-cortes-da-selic-pelo-banco-central/
+· NVDA ‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’ (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:02f85d37f094b:0-incredibly-strong-leader-palantir-ceo-alex-karp-breaks-silence-on-jensen-huang-scandal-says-there-is-no-replacing-nvidia/
+· JPM Logitech stock rating reiterated Underweight by JPMorgan on earnings risk (Investing.com) https://in.investing.com/news/stock-market-news/logitech-stock-rating-reiterated-underweight-by-jpmorgan-on-earnings-risk-93CH-5752956
+· TSLA EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears (Reuters) https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/
+· AVGO Zacks Investment Ideas feature highlights: Broadcom (Yahoo Finance) https://sg.finance.yahoo.com/news/zacks-investment-ideas-feature-highlights-063000960.html
+· EWY Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5% (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:aac8afe2c094b:0-asia-markets-tumble-on-wall-street-tech-selloff-kospi-plunges-nearly-5/
+· PLTR Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/palantirs-karp-pitches-sovereign-ai-020400996.html
+· PLTR Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate (Yahoo Finance) https://finance.yahoo.com/video/palantir-ceo-alex-karps-latest-ai-offering-fuels-the-open-vs-closed-model-debate-213220474.html
+· AVGO Broadcom earnings analysis: questions answered and next catalysts (Yahoo Finance) https://news.google.com/rss/articles/CBMirwFBVV95cUxPMG9COWtYU2dYY2kxYmJTOU1qYlJHVDlRTkNBbVdmS3QwWmYtMUdzeWwxYTc2R2E1NVNFVDV4TzlNa2JMdlp3MkE5ZWs2QVo0b3JfaG82a0c3STZjOVp0aWJjUjJQb3RFSjY5WUxGdlNZbFlGbnlwanlKMlNwSWtGSi1OWFVTRWxUekhLMHEyNGdIZGotSnhneE4wWjJ2Q0NIUEg0SzB5Um1fOFlVU0lj?oc=5
+· ETH VanEck Ethereum ETF (ETHV) Options Chain - Yahoo Finance (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU5HZUs2cjlfUFRCenAxM3VCLWJMelcxNUN1RXhZdDN5RXJBRFBJVXhiWGdReHUyWUJfaTY0Tmt6UGNSQ3BxUl9yVUg4Z3I3eEc3LXRDSUNIbXpoSElWcklucWJxV1dEU1dKWjdyb0dyN2daTVc3NU1YUXFEVEFLeTczNlVPWXBBVzZ5a1RUQTZRdw?oc=5
+· BAC Bank of America Projects Q4 IB Fees to Decline 10%: What's Next? (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjFYNWpIbTlqcVlXZUhsZGxqYUticmpOOVlmWmRrOUl4Nnk0SDdPVDdYMV8yX0hHMVBzRDJNM2xzR05aWVU2cHA4WXotRVBlX2FtbjFkTlJzLWdHWWYyd20yQkw3bGI3eHJLcERwWFpQbVZYSUFsR2lLcGFJLWdjQ0dwU0k1NGUyZTVXRVRtQThfc1VHNFc4?oc=5
 · UST Treasury yields slide as investors seek shelter from stock sell-off (CNBC) https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html
 · USDBRL Investidores repercutem votação do pacote fiscal e IPCA; Ibovespa em dólar sobe nesta sexta-feira (10) (Money Times) https://www.moneytimes.com.br/investidores-repercutem-votacao-do-pacote-fiscal-e-ipca-ibovespa-em-dolar-sobe-nesta-sexta-feira-10-jcav/
 · ETH Ethereum Open Interest Hits 2.8M ETH on Binance Despite the Price Slump (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:98c79074e094b:0-ethereum-open-interest-hits-2-8m-eth-on-binance-despite-the-price-slump/
@@ -542,17 +580,4 @@ id: E05-BTC-3d3ad269e6-2026-12-09 · status: expirado
 · BTC Bitcoin Just Did Something It Hasn't Done Since 2023. History Says This Happens Next. (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-just-did-something-hasnt-161824260.html
 · DI Taxa Selic: Copom, Fed e a difícil conta dos juros no Brasil (Suno Noticias) https://www.suno.com.br/noticias/colunas/danielle-lopes/selic-nao-cai-copom-fed-pacote-fiscal-dl/amp/
 · NVDA Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5
-· AXIA3 MME cobra medidas da Aneel após queda de torre da Axia deixar seis mortos (CNN Brasil) https://www.cnnbrasil.com.br/infra/mme-cobra-medidas-da-aneel-apos-queda-de-torre-da-axia-deixar-seis-mortos/
-· BRENT Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs (InfoMoney) https://www.infomoney.com.br/mercados/producao-de-petroleo-no-brasil-pode-atingir-pico-em-2028-preve-goldman-sachs/
-· EQTL3 Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como (g1) https://g1.globo.com/go/goias/noticia/2026/12/10/clientes-que-nao-receberam-eletrodomestico-de-programa-da-equatorial-podem-pedir-reembolso-ou-novo-prazo-veja-como.ghtml
-· NVDA Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html
-· NVDA Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low (Yahoo Finance) https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html
-· BTC Over 600,000 Bitcoin Moved To Quantum-Safe Addresses Since NSA Warning, Galaxy Research Says (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/over-600-000-bitcoin-moved-170123256.html
-· BTC Bitcoin holders see first paper losses in nearly 4 years (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-holders-see-first-paper-170000778.html
-· JPM See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper (The Wall Street Journal) https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9
-· USDBRL Dólar vai a R$ 5,77 e Bolsa recua mais de 1% após avanço de PEC no Senado (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWE1ZFZvMGl4Tkt2dGdQZlZHWl9UM2JaczNJTDNFWHJobmtUay1vaWh5R0tzVEtfTTVucy16YUZsZzBhVHppWUVMNFk5WDJGNENwckdaT1FxblRCdFJGcE51MVpSSW42VDZRUndUYnpyTkhCLXE5ckxZN2Nha1J0SHFfTW9XUF9iQ21nb0s5eE9lMmtCUHdTX1JCbWZlaFlZc25ucEhXeGUyemJsalFSWHdHMA?oc=5
-· UST 10-year Treasury yield ticks lower as investors move into safe havens amid equity sell-off (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5
-· NVDA Nvidia CEO Huang lays out new export controls in opening statement to House Intelligence Committee (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-new-export-controls-in-opening-statement-to-house-intelligence-committee-185506989.html
-· AVGO Broadcom: 3 Key Takeaways for Long-Term Investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-3-key-takeaways-long-185149075.html
-· ETH Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says (The Block) https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252
-· (+146 manchetes; lista completa em eventos/noticias.json)
+· (+159 manchetes; lista completa em eventos/noticias.json)

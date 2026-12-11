@@ -1,10 +1,10 @@
 BLOCO A
 ```
-MANHÃ DO LIVRO · sex 11/12 · 01h25 BRT (curvas D-1)
-Relógios: Yahoo 01h25 · DI ajuste 10/12 · Tesouro
+MANHÃ DO LIVRO · sex 11/12 · 08h20 BRT (curvas D-1)
+Relógios: Yahoo 08h20 · DI ajuste 10/12 · Tesouro
   base 10/12 · UST CMT 10/12 · PTAX 10/12
 
-ALERTAS DO DIA (58 · 5 críticos)
+ALERTAS DO DIA (64 · 5 críticos)
 [CRÍTICO] T08 SOXX entrou em queda de -40% do pico:
           -41% do pico de 52s (US$ 218,34 em 22/06)
           a US$ 128,74
@@ -19,53 +19,53 @@ ALERTAS DO DIA (58 · 5 críticos)
           R$ 46,59
 [CRÍTICO] T08 SBSP3 entrou em bear técnico: -22% do
           pico de 52s (R$ 35,21 em 20/04) a R$ 27,46
-[ATENÇÃO] T13 VIX cruzou 25: 26,2 (+27% no dia)
-[ATENÇÃO] T13 Dia de risk-off (4 de 5): VIX 26,2
-          (+27%) · DXY +1,0% · USD/BRL +1,7% · BTC
-          -6,3%
-[ATENÇÃO] M01 Agenda: IPCA de novembro (IBGE) hoje
-          às 09:00 (11/12)
-(+50 em alertas.md)
+[ATENÇÃO] E05 PETR4 · Petrobras compra
+          transportadora de combustíveis por R$ 620
+          milhões
+[ATENÇÃO] E05 AVGO · Key facts: Broadcom Q4 Growth;
+          AI Outlook Up; Targets Split; XPUs Gain
+[ATENÇÃO] E03 AXIA3 · Fato Relevante: O seu Conselho
+          de Administração aprovou, nesta data, o
+          resgate de 86.077.038 ações preferenciais
+          classe “C” (“PNC”), equivalente a R$ 4,0
+          bilhões e 6…
+(+56 em alertas.md)
 
-ALTAS  AVGO +2,0% · USDBRL +1,7% · DXY +1,0% · BRENT
-       +0,5% · IUAA +0,4%
-BAIXAS INTC -7,4% · AMD -6,9% · BTC -6,3% · GFS
+ALTAS  AVGO +2,0% · USDBRL +1,7% · DXY +1,0% · PETR4
+       +0,6% · BRENT +0,5%
+BAIXAS INTC -7,4% · BTC -7,0% · AMD -6,9% · GFS
        -5,9% · MRVL -5,7%
 
-NOTÍCIAS E FATOS (28 com materialidade ·
+NOTÍCIAS E FATOS (33 com materialidade ·
   noticias.md)
+· PETR4 Petrobras compra transportadora de
+  combustíveis por R$ 620 milhões (CNN Brasil)
+· AVGO Key facts: Broadcom Q4 Growth; AI Outlook Up;
+  Targets Split; XPUs Gain (TradingView (Reuters))
+· AXIA3 Fato Relevante: O seu Conselho de
+  Administração aprovou, nesta data, o resgate de
+  86.077.038 ações preferenciais classe “C” (“PNC”),
+  equivalente a R$ 4,0 bilhões e 6… (CVM)
+· MMM How Investors May Respond To 3M (MMM) AFFF
+  Settlement (Yahoo Finance)
+· MRVL Key facts: MRVL Falls 2.19%; Lumentum Deal,
+  $0.06 Dividend (TradingView (Reuters))
 · MACRO Agenda: IPCA de novembro (IBGE) hoje às
   09:00 (11/12) (agenda)
-· BABA BABA INVESTOR ALERT: Robbins Geller Rudman &
-  Dowd LLP Announces that Alibaba Group Holding
-  Limited Investors with Substantial Losses May Seek
-  to Lead… (Business Wire)
-· PETR4 Petrobras (PETR4) detalha pagamento de R$
-  15,3 bilhões em dividendos e JCP; veja as datas
-  (Money Times)
-· PETR4 Fato Relevante: A distribuição da
-  remuneração aos acionistas, aprovada naquela data
-  pelo Conselho de Administração, no valor de R$
-  15,30 bilhões, equivalente a R$ 1,… (CVM)
-· JPM JPMorgan Leaves Bitcoin Out of Its 2027
-  Outlook, Weeks After Tipping It to Beat Gold
-  (Yahoo Finance)
-· KO Nike vs. Coca-Cola: Which Dividend Stock Is the
-  Better Buy Over the Next 5 Years? (Yahoo Finance)
-  (+22)
+  (+27)
 
 CURVAS · taxa (Δ bps)
 DI (ajuste 10/12, Δ dia·sem bps) F28 13,74 (+0·+6)
     F29 13,83 (-2·+8) F30 14,03 (-3·+6) F32 14,27
     (-3·+8) F35 14,41 (-2·+9)
     FECHOU; F35-F28 +66 bps (-2)
-TD (base 10/12, site do TD 18h00, Δ desde 09/12) Pre
-    2029 13,89 (-8) · Pre 2031 14,33 (-17) · Pre
-    2032 14,38 (-7) · IPCA+ 2032 7,53 (+5) · IPCA+
-    2035 7,48 (-14) · IPCA+ 2040 7,20 (+2) · IPCA+
-    2050 7,18 (0) · IPCA+ 2029 7,19 (-16)
-    Implícita 2029 6,25% · 2032 6,37% · 2031/32
-    (descasado) 6,32% vs Focus IPCA 2027 5,32%
+TD (base 10/12, Δ desde 09/12) Pre 2029 13,86 (-11)
+    · Pre 2031 14,28 (-5) · Pre 2032 14,41 (-4) ·
+    IPCA+ 2032 7,53 (+5) · IPCA+ 2035 7,48 (0) ·
+    IPCA+ 2040 7,21 (+3) · IPCA+ 2050 7,19 (+1) ·
+    IPCA+ 2029 7,15 (-4)
+    Implícita 2029 6,26% · 2032 6,40% · 2031/32
+    (descasado) 6,28% vs Focus IPCA 2027 5,32%
 UST (CMT 10/12) 2y 4,78 (0) · 10y 4,93 (+1) · 30y
     5,30 (-1) · 2s10s +15 (+1)
 Regime: VIX 26,2 (+27%) · score risco 4 de 5 ·
@@ -93,35 +93,9 @@ ter 22/12 ex-dividendo GFS US$ 0,12 (último
 ter 22/12 ex-dividendo PETR4 R$ 1,19 (último
     provento, Yahoo)
 
-LACUNAS: WUTI: barra de 10/12 não bate com a cotação
-  do Yahoo às 14:35 (70,49 contra 70,24, -0.35%);
-  variação do dia a confirmar; SAPR4: barra de 10/12
-  não bate com a cotação do Yahoo às 18:04 (6,3800
-  contra 6,4100, +0.47%); variação do dia a
-  confirmar; KLBN4: barra de 10/12 não bate com a
-  cotação do Yahoo às 18:05 (2,8300 contra 2,8400,
-  +0.35%); variação do dia a confirmar; PETR4: barra
-  de 10/12 não bate com a cotação do Yahoo às 18:05
-  (41,62 contra 41,42, -0.48%); variação do dia a
-  confirmar; UGPA3: barra de 10/12 não bate com a
-  cotação do Yahoo às 18:05 (31,12 contra 31,01,
-  -0.35%); variação do dia a confirmar; BBAS3: barra
-  de 10/12 não bate com a cotação do Yahoo às 18:09
-  (15,5600 contra 15,6200, +0.39%); variação do dia
-  a confirmar; SBSP3: barra de 10/12 não bate com a
-  cotação do Yahoo às 18:05 (27,46 contra 27,56,
-  +0.36%); variação do dia a confirmar; DIRR3: barra
-  de 10/12 não bate com a cotação do Yahoo às 18:05
-  (8,6600 contra 8,6900, +0.35%); variação do dia a
-  confirmar; MRVE3: barra de 10/12 não bate com a
-  cotação do Yahoo às 18:05 (5,1200 contra 5,1600,
-  +0.78%); variação do dia a confirmar;
-  alertas_segurados: alertas não emitidos por dado
-  não confirmado: T05 KLBN4 (KLBN4: barra de 10/12
-  não bate com a cotação do Yahoo às 18:05 (2,8300
-  contra 2,8400, +0.35%)).
-Fontes: Yahoo Finance · B3 Boletim Diário · site do
-  Tesouro Direto · Treasury.gov CMT · BCB
+LACUNAS: nenhuma perna falhou.
+Fontes: Yahoo Finance · B3 Boletim Diário · Tesouro
+  Transparente · Treasury.gov CMT · BCB
 ```
 
 BLOCO B
@@ -132,7 +106,7 @@ VWRA   Mundo    178,56 -1,8 -3,3 -4,5 -2,8 +5,9 +4,7
 CSPX   S&P500   770,84 -1,8 -3,6 -4,8 -1,8 +5,1 +4,4
 CNDX   Nasdaq    1.517 -1,7 -4,5 -4,6 -8,3 +3,2 +3,4
 VHYA   AltDiv   103,42 -1,8 -2,1 -3,4 +1,2  +14  +12
-WUTI*  Utilit        -    -    -    -    -    -    -
+WUTI   Utilit    70,49 -0,2 -1,5 -0,4 +0,4 +8,7 +6,5
 RBOT   Robot     17,98 -2,7 -6,0 -8,6 -9,9 +9,5  +10
 IUAA   RF EUA     5,71 +0,4 +1,2 +0,8 -0,3 +0,1 -0,7
 IB01   T-bill   122,96  0,0 +0,1 +0,3 +1,9 +3,7 +3,4
@@ -182,31 +156,31 @@ Hipótese (ETF país, a confirmar)
 EWY    Coreia   142,93 -5,3 -7,9 +2,7  -28  +51  +47
 MCHI   China     46,66 -1,1 -0,9 -8,7  -14  -23  -22
 BR (R$)
-EQTL3  Equatr    34,63 -2,2 -6,1 +2,9  -10 -9,2 -9,5
-SAPR4* Sanepar       -    -    -    -    -    -    -
-KLBN4* Klabin        -    -    -    -    -    -    -
-ALUP4  Alupar    10,43 -2,9 -6,4 +0,9 +2,8 +6,1 +5,4
-ITUB4  Itau      38,59 -0,7 -5,1 -6,3 -3,6 +3,1 +0,6
+EQTL3  Equatr    34,59 -2,3 -6,2 +2,8  -11 -9,3 -9,6
+SAPR4  Sanepar    6,41 -1,4 -5,0 -0,5  -12 -8,8  -17
+KLBN4  Klabin     2,84 -4,7  -11  -20  -15  -22  -24
+ALUP4  Alupar    10,40 -3,2 -6,6 +0,6 +2,6 +5,8 +5,1
+ITUB4  Itau      38,58 -0,7 -5,1 -6,3 -3,6 +3,0 +0,6
 BBDC4  Bradesc   13,80 -2,3 -5,2 -5,0  -19  -18  -19
-PETR4* Petro         -    -    -    -    -    -    -
-VALE3  Vale      57,37 -1,5 -0,7  -11  -25  -13  -18
-MELI34 MeLi      68,21 -1,4 -3,5 -1,5 -0,4  -25  -26
-UGPA3* Ultra         -    -    -    -    -    -    -
-AXIA3  Axia      46,59 -0,6 -4,9 -4,0  -11  -27 -7,9
+PETR4  Petro     41,42 +0,6 +3,0 -5,1 +5,3  +46  +47
+VALE3  Vale      57,33 -1,5 -0,7  -12  -25  -13  -18
+MELI34 MeLi      68,14 -1,5 -3,6 -1,6 -0,5  -25  -26
+UGPA3  Ultra     31,01 -2,4 +2,6 +5,6  +32  +59  +58
+AXIA3  Axia      46,47 -0,8 -5,2 -4,2  -11  -27 -8,2
 ITSA4  Itausa    12,73 -1,3 -4,9 -4,6 -0,1  +15  +12
-BBAS3* BB            -    -    -    -    -    -    -
-SBSP3* Sabesp        -    -    -    -    -    -    -
-SMAL11 SmallC    98,28 -2,6 -5,6  0,0  -10  -13  -13
-RARA11 TerrasR   11,44 -1,6 -7,8  -11    -    -    -
-DIRR3* Direc         -    -    -    -    -    -    -
-MRVE3* MRV           -    -    -    -    -    -    -
-CURY3  Cury      24,32 -1,3 -7,7 -8,1  -20  -22  -19
+BBAS3  BB        15,62 -1,4 -0,1 -8,7  -19  -26  -27
+SBSP3  Sabesp    27,56 -2,1 -4,0 +3,5 +1,7  +11 +7,0
+SMAL11 SmallC    98,00 -2,9 -5,9 -0,3  -10  -13  -13
+RARA11 TerrasR   11,41 -1,9 -8,1  -12    -    -    -
+DIRR3  Direc      8,69 +0,1 -4,1 -5,1  -36  -45  -38
+MRVE3  MRV        5,16 -3,4 -4,8  +15 -1,0  -38  -34
+CURY3  Cury      24,28 -1,5 -7,9 -8,3  -21  -22  -19
 Macro
 USDBRL USD/BRL  5,7797 +1,7 +1,8 +3,5  +11 +6,4 +5,5
 DXY    DXY      105,67 +1,0 +0,6 +3,4 +5,8 +7,0 +7,5
 BRENT  Brent     90,18 +0,5 -3,0 -1,4 -0,2  +45  +48
-BTC    BTC      47.239 -6,3  -10  -36  -26  -49  -46
-ETH    ETH       1.461 -3,2 -9,3  -29  -13  -56  -51
+BTC    BTC      46.877 -7,0  -11  -36  -26  -49  -46
+ETH    ETH       1.448 -4,1  -10  -29  -13  -56  -51
 MINER* Minerio   90,98 -0,5 -1,7 -1,7  -10  -15  -15
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
@@ -223,6 +197,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 636 CNY/t (2026-12-11).
-Celulose: proxy SHFE SP (fibra longa) 4.586 CNY/t;
+Minério: proxy Dalian 634 CNY/t (2026-12-11).
+Celulose: proxy SHFE SP (fibra longa) 4.572 CNY/t;
 BHKP sem série diária.
