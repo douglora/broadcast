@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-08",
+ "pregao": "2026-12-10",
  "nome": "OptionsPurshase",
  "titulo": "Ações mais negociadas - opções de compra",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Mostra as opções de compra mais negociadas, indicando as ações com maior interesse dos investidores."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-08T22:31:04.457",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-10T21:43:03.153",
  "truncada": false,
  "linhas": [
-  ["BOVAC119", "2027-03-19T20:59:59", 119, 14910.5, 2.1579245527630837],
-  ["BOVAA118", "2027-01-15T20:59:59", 118, 14638.75816, 2.1185966704956196],
-  ["BOVAC12", "2027-03-19T20:59:59", 125, 13201.588119999999, 1.9106020012483442],
-  ["BOVAA124", "2027-01-15T20:59:59", 124, 13046.645, 1.8881778328482428],
-  ["SUZBL481", "2026-12-18T20:59:59", 48.13, 6669.686, 0.9652713979155764]
+  ["BOVVA173W1", "2027-01-08T20:59:59", 173, 32760, 2.8739381568446936],
+  ["BOVVA171W1", "2027-01-08T20:59:59", 171, 18120, 1.5896141453609847],
+  ["PETRF458", "2027-06-18T20:59:59", 43.46, 7918, 0.6946227816207657],
+  ["ENGIC525", "2027-03-19T20:59:59", 52, 7188, 0.6305820351465098],
+  ["PETRF29", "2027-06-18T20:59:59", 43.71, 6870, 0.6026848332577243]
  ]
 }

@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 09/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-10T14:53:24Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-11T00:53:35Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -16,7 +16,7 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: prêmio alto.** DIXE12 (Dix Empreendimentos, debênture incentivada): negociada a IPCA+ 10,49%, 334 pb acima do juro real de mercado de prazo equivalente, em R$ 8,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 09/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 775 mi líquidos em 07/12; no mês, até 07/12, saldo de -R$ 5.198 mi. _(B3, SharesInvesVolum, 07/12)_
 - **Juros.** A curva de juros fechou: DI1F29 −10 pb, para 13,85%, DI1F30 −12 pb, para 14,06%, DI1F32 −10 pb, para 14,30%, DI1F35 −11 pb, para 14,43%. _(B3, TradeInformationConsolidated, 09/12)_
-- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: CURY3 (1º), UGPA3 (7º), MRVE3 (9º); maiores baixas do Ibovespa: BBAS3 (8º); mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), BBDC4 (4º). _(B3, tabelas de maiores oscilacoes, 09/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: CURY3 (1º), UGPA3 (7º), MRVE3 (9º); maiores baixas do Ibovespa: BBAS3 (8º); mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), BBDC4 (4º); calls mais negociadas: BBDCF172 (1º), PETRA360 (4º), PETRL335 (5º); puts mais negociadas: BBDCR172 (1º). _(B3, tabelas de maiores oscilacoes, 09/12)_
 
 **Já vinham de pregões anteriores**
 
@@ -258,10 +258,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 ## Lacunas e pendências
 
 - aluguel por corretora: ignorado
-- Forward: atrasado
 - cadastro de instrumentos: aguardando
-- OptionsPurshase: atrasado
-- OptionsSelling: atrasado
 - RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.

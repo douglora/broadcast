@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-09",
+ "pregao": "2026-12-10",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-09T18:51:59.433",
+ "atualizado_em": "2026-12-10T18:55:11.203",
  "truncada": false,
  "linhas": [
-  ["RCFA11", "CI", 0.42, -16],
-  ["RRES11", "CI  ER", 8.5, -15.67],
-  ["R2PD34", "DRN", 8.02, -12.15],
-  ["FSTU11", "CI", 0.16, -11.11],
-  ["K1SS34", "DRN ED", 138.94, -10.62],
-  ["C1DP34", "DRN", 43.64, -9.46],
-  ["IFCM3", "ON      NM", 0.68, -9.33],
-  ["KNRE11", "CI", 0.2, -9.09],
-  ["SCHW34", "DRN", 66.29, -9.09],
-  ["IBBP11", "CI  ER", 7.1, -8.74]
+  ["F2VR34", "DRN", 2.33, -29.17],
+  ["GFSA12", "BNS ORD NM", 0.05, -28.57],
+  ["HCST11", "CI", 31.4, -18.56],
+  ["COTY34", "DRN", 10.49, -16.81],
+  ["AMGN34", "DRN", 97.6, -14.38],
+  ["AZTE11", "BNS ORD", 0.06, -14.28],
+  ["AZEV3", "ON", 10.25, -13.93],
+  ["DHER34", "DRN", 45.9, -13.39],
+  ["ONCO11", "BNS ORD NM", 0.07, -12.5],
+  ["XRXB34", "DRN", 4, -11.11]
  ]
 }

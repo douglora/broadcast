@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-08",
+ "pregao": "2026-12-10",
  "nome": "OptionsSelling",
  "titulo": "Ações mais negociadas - opções de venda",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Apresenta as opções de venda mais ativas, refletindo as ações que atraem maior volume de negociação."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-08T22:30:52.517",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-10T21:43:17.017",
  "truncada": false,
  "linhas": [
-  ["IBOVX169", "2026-12-16T20:59:59", 169000, 14074.4, 2.03691984342636],
-  ["IBOVO165", "2027-03-17T20:59:59", 165000, 13065.0884, 1.8908470569317029],
-  ["ISAEX272", "2026-12-18T20:59:59", 26.81, 8448.896, 1.222767856352356],
-  ["VBBRM325", "2027-01-15T20:59:59", 32.69, 7827.226, 1.1327965638593998],
-  ["VALEX914", "2026-12-18T20:59:59", 84.7, 6519.1, 0.943477814420564]
+  ["BOVVX182W2", "2026-12-11T20:59:59", 182, 99630, 8.740245987986473],
+  ["VALEM691", "2027-01-15T20:59:59", 67.39, 39405.451, 3.4569239687598867],
+  ["BOVVM173W1", "2027-01-08T20:59:59", 173, 37980, 3.3318733576606063],
+  ["BOVVX180W2", "2026-12-11T20:59:59", 180, 36560, 3.207300946710684],
+  ["IBOVO178", "2027-03-17T20:59:59", 178000, 33479.7, 2.937075314704313]
  ]
 }

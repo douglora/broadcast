@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-09",
- "coletado_em": "2026-12-10T14:51:55Z",
+ "coletado_em": "2026-12-11T00:51:29Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-10T10:52:36.827",
+   "atualizado_em": "2026-12-10T15:45:03.733",
    "sla": "8:00:00",
    "linhas": 442,
    "truncada": false
@@ -132,26 +132,26 @@
   },
   "Forward": {
    "titulo": "Ações mais negociadas - a termo",
-   "situacao": "atrasado",
-   "atualizado_em": "2026-12-10T08:07:40.213",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T15:44:37.91",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "OptionsPurshase": {
    "titulo": "Ações mais negociadas - opções de compra",
-   "situacao": "atrasado",
-   "atualizado_em": "2026-12-10T08:07:40.213",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T15:44:32.177",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "OptionsSelling": {
    "titulo": "Ações mais negociadas - opções de venda",
-   "situacao": "atrasado",
-   "atualizado_em": "2026-12-10T08:07:40.213",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T15:44:32.383",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "DailyAverageDerivatives2": {
