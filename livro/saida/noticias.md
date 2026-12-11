@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 11/12 10h05
+NOTÍCIAS E FATOS · 11/12 11h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 493 veículo fora da lista, 52 sem ativo, 12 teto) · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 467 veículo fora da lista, 47 sem ativo, 2 teto); 1 falhas · cvm ok 0 novos de 12 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -57,7 +57,23 @@ Fonte: CVM 10/12
 id: E03-PETR4-1599541-2026-12-10 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+Yahoo Finance · 11/12 09h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom AVGO delivered better-than-expected fourth-quarter fiscal 2026 results and issued upbeat revenue guidance for the current quarter.
+  – However, its cautious assessment of 2028 data center deployment timelines has raised fresh questions about the sustainability of the artificial intelligence (AI) infrastructure boom.
+  – The chipmaker reported revenues of $35.44 billion, nearly double the $18.02 billion recorded a year earlier and above the Zacks Consensus Estimate of $34.86 billion.
+  – Adjusted earnings came in at $3.91 per share compared with $1.95 a year ago, also beating the Zacks Consensus Estimate of $3.82 per share.
+  – Broadcom has beaten earnings estimates in each of the past four quarters, with an average earnings surprise of 2.51%.
+  – For the current quarter, Broadcom expects revenues of approximately $38.7 billion, comfortably above the Zacks Consensus Estimate of $37.01 billion.
+Link: https://finance.yahoo.com/technology/ai/articles/broadcom-beats-q4-2028-ai-120000969.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 09h00
+id: E05-AVGO-762b05b2a2-2026-12-11 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; confira
 InfoMoney · 11/12 08h41 · + Estadao · licença: resumo
@@ -84,7 +100,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: PETR4
 Como falar: 'saiu no CNN Brasil: Petrobras compra transportadora de combustíveis por R$ 620 milhões; confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 11/12 06h22
-id: E05-PETR4-bd73668a7f-2026-12-11 · status: pendente
+id: E05-PETR4-bd73668a7f-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
 TradingView (Reuters) · 11/12 05h00 · fonte única · licença: manchete
@@ -93,7 +109,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 11/12 05h00
-id: E05-AVGO-ed4636b609-2026-12-11 · status: pendente
+id: E05-AVGO-ed4636b609-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · MMM · How Investors May Respond To 3M (MMM) AFFF Settlement
 Yahoo Finance · 11/12 07h15 · fonte única · licença: resumo
@@ -146,8 +162,21 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (62)
+## OUTRAS NOTÍCIAS (só manchete) (75)
 
+· AVGO Broadcom's mystery AI chip customer could be SpaceX, analysts say (Yahoo Finance) https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html
+· AMZN Amazon Could Be a Big Winner as AI Cloud Rivals Face $515B Spending Cut, Says Investor Joseph Carlson (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amazon-could-big-winner-ai-134426095.html
+· BTC Bitcoin exchanges see net outflow of about 28,000 BTC since December 5 low, Glassnode says (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:81c3b5ca5094b:0-bitcoin-exchanges-see-net-outflow-of-about-28-000-btc-since-december-5-low-glassnode-says/
+· NVDA Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-hyperscalers-broadcom-marvell-132038112.html
+· ETH Current price of Ethereum for Dec. 11, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-11-2026/
+· BTC Kalshi traders price 35–41% chance Bitcoin hits $25,000 before $100,000 (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:76cf94b07094b:0-kalshi-traders-price-35-41-chance-bitcoin-hits-25-000-before-100-000/
+· NVDA Price of Nvidia black market chips may actually be underreported, Wedbush says (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:79c961ea8094b:0-price-of-nvidia-black-market-chips-may-actually-be-underreported-wedbush-says/
+· JPM AppLovin, Duolingo, and Roblox among JPMorgan's upgraded stock picks (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:ee1d9bcbf094b:0-applovin-duolingo-and-roblox-among-jpmorgan-s-upgraded-stock-picks/
+· INTC $1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/1-000-intel-10-years-122108194.html
+· USDBRL Dólar cai em sintonia com o exterior, enquanto pacote fiscal segue no radar Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-inicia-sessao-em-queda-ante-o-real-em-sintonia-com-o-exterior-2151921
+· NVDA Prediction: Nvidia Stock Will Do This in the First Half of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-first-half-120501664.html
+· JPM Airbnb rallies after JPMorgan turns bullish on the 2027 setup (ABNB:NASDAQ) (Seeking Alpha) https://seekingalpha.com/news/4681566-airbnb-rallies-after-jpmorgan-turns-bullish-on-the-2027-setup
+· INTC Intel Stock And Two AI Chip Names Facing Export Control Pressure (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ1NHQm9jQ2tWMFk1RnZBZVMzVTQ5NVNaRk9fZWowSFNoZnJnOEx6OF9nQmRmblpZcFhrc2lhQV9yN0pmbHBzU1VNUGJJMHhmdXdBb05MQmM1NF9FcWpUd00wS2tHejJzNlJ3bTVFRkpobllpUENUTjRjU2ZCSEdxbUxzdURCSFNoc2wwdXJjRWc?oc=5
 · USDBRL Dólar abre em queda com desvalorização da moeda no exterior (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-com-desvalorizacao-da-moeda-no-exterior.shtml
 · USDBRL Dólar acompanha alívio externo e cai a R$ 5,74 (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/11/dolar-acompanha-alivio-externo-e-cai-a-r-574.ghtml
 · BRENT Dólar cai com IPCA e pacote fiscal em foco; petróleo recua 6% no exterior (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-11-dezembro-2026/
@@ -195,17 +224,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · BRENT Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation (CNBC) https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html
 · PLTR Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/palantir-alex-karp-betting-against-000750615.html
 · BTC Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/does-extreme-fear-really-signal-221712876.html
-· GOOGL Quantum eMotion Corp. (QNC) Launches VPN Gateway on AWS and Google Cloud Marketplaces (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:49e68aa846eb2:0-quantum-emotion-corp-qnc-launches-vpn-gateway-on-aws-and-google-cloud-marketplaces/
-· JPM JPMorgan Chase: Preferred Yields Now Rival Common Stock Earnings Yields (Seeking Alpha) https://seekingalpha.com/article/4976955-jpmorgan-chase-preferred-yields-now-rival-common-stock-earnings-yields
-· AVGO What Lies Ahead in 2027 for Broadcom (AVGO)? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lies-ahead-2027-broadcom-avgo-025041062.html
-· MINERIO Iron ore heads for weekly loss as China stimulus hopes fade (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M03T:0-iron-ore-heads-for-weekly-loss-as-china-stimulus-hopes-fade/
-· BTC Bitcoin Transfers to Binance Reveal Where Traders Turn During a Crash (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:e5548f837094b:0-bitcoin-transfers-to-binance-reveal-where-traders-turn-during-a-crash/
-· NVDA US lawmakers blast Nvidia despite new move to fight chip smuggling (Reuters) https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/
-· ITUB4 Itaú recebe aval da FDIC para criar banco nos EUA (Poder360) https://www.poder360.com.br/poder-economia/itau-recebe-aval-da-fdic-para-criar-banco-nos-eua/
-· USDBRL Bolsa de valores brasileira fecha em queda e dólar comercial sobe (g1) https://g1.globo.com/google/amp/jornal-nacional/video/bolsa-de-valores-brasileira-fecha-em-queda-e-dolar-comercial-sobe-15325636.ghtml
-· USDBRL Dólar tem alta forte e Ibovespa cai com pacote fiscal e perspectiva de juros elevados (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47L15W:0/
-· AVGO Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-q4-earnings-232300809.html
-· USDBRL Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco
-· PLTR Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US (Yahoo Finance) https://finance.yahoo.com/technology/article/palantir-ceo-alex-karp-warns-one-ai-model-to-rule-them-all-would-be-disastrous-for-the-us-230349858.html
-· BBAS3 Com inadimplência do agro, Senado desenha ajuda tributária sob medida para o Banco do Brasil (BBAS3) (Seu Dinheiro) https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeGp6NEVuWmVCZktURG9IbFlwc0NUbTZ4b0hwTFQ2amh3OVYwa2RXN2VRTDVwUDhMOFFSbnRvSmtjZDg2UlBicUd5ZlR5eTJUVURhWG5aTkQzNno3SU5uVmtBSXlHbVNXVWw5OUNqZ2V6NENWeXBpV3pyQjBKLU1PdEtCSE1lZzhaS3pEMDJ5ZlRyeW83TEV5bkFoRkN3RE1DemlCMHItTWtEejFyUUJTZ2dBVVFGbVBTLVFsRHc5VjVuU0ppQ1VPWUxmNGZ5WTJGbHc0TVpwMXRFVkJ0bW1kcmsybw?oc=5
-· (+2 manchetes; lista completa em eventos/noticias.json)
+· (+15 manchetes; lista completa em eventos/noticias.json)
