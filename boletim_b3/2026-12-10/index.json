@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-10",
- "coletado_em": "2026-12-11T00:53:35Z",
+ "coletado_em": "2026-12-11T04:42:05Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-10T21:41:27.907",
+   "atualizado_em": "2026-12-11T01:32:33.133",
    "sla": "8:00:00",
    "linhas": 211,
    "truncada": false
@@ -92,18 +92,18 @@
   },
   "IbovespaStockBiggestHighs": {
    "titulo": "Ações do IBOVESPA - maiores altas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T23:30:30.473",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 10,
    "truncada": false
   },
   "IbovespaStockBiggestLow": {
    "titulo": "Ações do IBOVESPA - maiores baixas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T23:30:30.597",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 10,
    "truncada": false
   },
   "InCashMarketBiggestHighs": {
@@ -125,7 +125,7 @@
   "InCash": {
    "titulo": "Ações mais negociadas - à vista",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-10T21:22:55.697",
+   "atualizado_em": "2026-12-11T00:14:51.253",
    "sla": "8:00:00",
    "linhas": 5,
    "truncada": false
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-10T20:40:29.493",
+   "atualizado_em": "2026-12-10T22:40:31.593",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -165,9 +165,9 @@
   "DerivativesOperation2": {
    "titulo": "Derivativos - resumo das operações",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-10T20:41:29.967",
+   "atualizado_em": "2026-12-10T22:41:30.743",
    "sla": "8:00:00",
-   "linhas": 103,
+   "linhas": 116,
    "truncada": false
   },
   "DerivativesMtM": {
@@ -188,18 +188,18 @@
   },
   "SwapFlex": {
    "titulo": "Swap",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T22:00:59.117",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 3,
    "truncada": false
   },
   "EletronicTerm": {
    "titulo": "Termo eletrônico",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T22:00:58.487",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "OTCRegistrationWCCP": {
@@ -236,18 +236,18 @@
   },
   "ProventionCreditVariable": {
    "titulo": "Crédito de proventos",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-10T22:00:56.17",
    "sla": "00:00:00",
-   "linhas": 0,
+   "linhas": 97,
    "truncada": false
   },
   "Custody": {
    "titulo": "Ações custodiadas - programa de ADR",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T00:42:32.453",
    "sla": "7:00:00",
-   "linhas": 0,
+   "linhas": 64,
    "truncada": false
   },
   "FugibleCustody": {
@@ -324,10 +324,10 @@
   },
   "DIover": {
    "titulo": "DI over",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T00:54:18.123",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "BTBLendingOpenPosition": {
@@ -348,10 +348,10 @@
   },
   "PreviaQuadrimestral": {
    "titulo": "Composição das carteiras de índices",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-10T00:01:29.293",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-10T23:31:47.423",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 2253,
    "truncada": false
   },
   "Previa": {
@@ -359,23 +359,23 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-10T00:01:29.987",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 2008,
    "truncada": false
   },
   "Trade": {
    "titulo": "Negócio a negócio",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-10T21:24:58.887",
+   "atualizado_em": "2026-12-11T00:42:48.113",
    "sla": "18:00:00",
-   "linhas": 37813,
+   "linhas": 38321,
    "truncada": false
   },
   "BTBTrade": {
    "titulo": "Negócios",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-11T00:00:45.617",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 53020,
    "truncada": false
   }
  },
@@ -399,9 +399,9 @@
  },
  "rf_cadastro": {
   "papeis_no_dia": 1588,
-  "consultados": 16,
+  "consultados": 0,
   "achados": 0,
-  "sem_cadastro": 16,
+  "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
   "no_cache": 4032

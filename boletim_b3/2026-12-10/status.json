@@ -2,7 +2,7 @@
  "pregao": "2026-12-10",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-10T21:47:35.01",
+ "atualizado_em": "2026-12-11T01:35:38.213",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -14,7 +14,7 @@
    "pai": null,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-10T21:12:53.213",
+   "atualizado_em": "2026-12-11T00:54:18.123",
    "arquivo": "",
    "pdf": ""
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-10T21:45:38.04",
+   "atualizado_em": "2026-12-11T01:35:38.213",
    "arquivo": "BDI_02_20261210.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-10/BDI_02_20261210.pdf"
   },
@@ -52,11 +52,11 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-10T21:43:17.017",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-11T00:15:38.333",
+   "arquivo": "BDI_02-3_20261210.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-10/BDI_02-3_20261210.pdf"
   },
   {
    "id": 31,
@@ -64,7 +64,7 @@
    "pai": 3,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-10T20:42:17.71",
+   "atualizado_em": "2026-12-10T22:45:38.007",
    "arquivo": "BDI_03-1_20261210.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-10/BDI_03-1_20261210.pdf"
   },
@@ -74,7 +74,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-10T00:00:38.027",
+   "atualizado_em": "2026-12-10T22:00:59.473",
    "arquivo": "",
    "pdf": ""
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-10T21:47:35.01",
+   "atualizado_em": "2026-12-11T01:32:54.587",
    "arquivo": "",
    "pdf": ""
   },
@@ -92,11 +92,11 @@
    "id": 41,
    "nome": "Clearing e depositária",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-10T00:00:38.027",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-11T00:45:38.487",
+   "arquivo": "BDI_04-1_20261210.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-10/BDI_04-1_20261210.pdf"
   },
   {
    "id": 42,

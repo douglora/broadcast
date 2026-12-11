@@ -1,11 +1,11 @@
 # Boletim da B3: pregão de 10/12/2026 (quinta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-11T00:54:46Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-11T04:42:31Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (10)
+## Sinais do dia (12)
 
 **Novos hoje**
 
@@ -18,7 +18,12 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: prêmio alto.** ASER12 (Aguas do Sertao, debênture incentivada): taxa indicativa da ANBIMA de 10/12 a IPCA+ 14,14%, 702 pb acima do juro real de mercado de prazo equivalente; na B3, negócios de 10/12 a IPCA+ 13,40% em R$ 24,2 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 10/12)_
 - **Crédito: prêmio alto.** 26H4706937 (Opea Securitizadora, CRI): negociada a CDI+ 6,79%, em R$ 6,8 mi. _(B3, Trade + InstrumentRegistration (preliminar), 10/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 1.468 mi líquidos em 08/12; no mês, até 08/12, saldo de -R$ 6.666 mi. _(B3, SharesInvesVolum, 08/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), BBAS3 (4º); calls mais negociadas: PETRF458 (3º), PETRF29 (5º); puts mais negociadas: VALEM691 (2º). _(B3, tabelas de maiores oscilacoes, 10/12)_
+- **Paridade.** RARA11 fez -1,89% contra -4,02% de REMX em reais (-3,44% lá fora, câmbio -0,60%): descolamento de +2,13 ponto no dia. _(B3, TradeInformationConsolidated + series do livro, 10/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: DIRR3 (3º), PETR4 (6º); mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), BBAS3 (4º); calls mais negociadas: PETRF458 (3º), PETRF29 (5º); puts mais negociadas: VALEM691 (2º). _(B3, tabelas de maiores oscilacoes, 10/12)_
+
+**Já vinham de pregões anteriores**
+
+- **Prévia de índice.** 1ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 10/12 · 8º pregão seguido)_
 
 ## Índices
 
@@ -119,7 +124,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 98,30 | -0,31% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 -1,89% contra REMX em reais -2,18% (lá fora -3,18%, câmbio +1,03%); desvio de +0,29%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 -1,89% contra REMX em reais -4,02% (lá fora -3,44%, câmbio -0,60%); desvio de +2,13%. Fechamentos em horários diferentes: é aproximação.
 
 **Volume fora do padrão no mercado:** KLBN4 2,6x (-4,69%), GGPS3 2,4x (-0,97%), ALPA4 2,3x (-0,83%).
 
@@ -132,8 +137,8 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
 | Debêntures incentivadas | R$ 3,0 bi | IPCA+ 8,20% | +80 pb |
-| CRI | R$ 943,1 mi | IPCA+ 8,65% e CDI+ 1,09% | +130 pb |
-| CRA | R$ 286,3 mi | IPCA+ 9,85% e CDI+ 2,81% | +244 pb |
+| CRI | R$ 943,3 mi | IPCA+ 8,65% e CDI+ 1,09% | +130 pb |
+| CRA | R$ 286,6 mi | IPCA+ 9,79% e CDI+ 2,81% | +244 pb |
 
 Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 10/12) foi IPCA+ 8,17%.
 
@@ -191,6 +196,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (09/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
 - Comunicado (10/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
 - Comunicado (30/11): Edital da OPA Voluntária da Kepler Weber
+- 1ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (80 papéis, R$ 394,5 mi)
 
@@ -208,19 +214,13 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - quadro de posições em aberto: aguardando
 - saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
-- Custody: aguardando
-- DIover: aguardando
+- aluguel por corretora: ignorado
 - posições em aberto (opções e futuros): aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
 - cadastro de instrumentos: aguardando
-- ProventionCreditVariable: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 09/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 10/12 de MELI nas séries do livro.
