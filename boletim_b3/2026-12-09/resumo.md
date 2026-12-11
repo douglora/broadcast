@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 09/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-11T11:52:52Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-11T15:45:10Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -226,7 +226,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 09/12) foi I
 
 **Abriram taxa pela indicativa da ANBIMA:** CASN23 +12,5 pb contra 08/12, para IPCA+ 9,65% (R$ 3,0 mi); CHSF13 +7,2 pb contra 08/12, para IPCA+ 7,92% (R$ 116,3 mi); SBSPB6 +6,4 pb contra 08/12, para IPCA+ 6,03% (R$ 15,3 mi); NEOE16 +5,7 pb contra 08/12, para IPCA+ 7,49% (R$ 11,8 mi); CLCD27 +4,4 pb contra 08/12, para IPCA+ 7,92% (R$ 74,7 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** RIS424 -12,2 pb contra 08/12, para IPCA+ 14,40% (R$ 3,0 mi); SBSPI8 -10,8 pb contra 08/12, para IPCA+ 7,97% (R$ 31,4 mi); PLSB1A -10,6 pb contra 08/12, para IPCA+ 9,84% (R$ 3,0 mi); RUMOA4 -9,1 pb contra 08/12, para IPCA+ 8,54% (R$ 4,8 mi); CEEBF3 -8,1 pb contra 08/12, para 14,70% pré (R$ 4,2 mi).
-**Abriram taxa pelos negócios da B3:** 23H0190135 +69 pb contra 07/12, para IPCA+ 10,27% (R$ 3,5 mi); INEE11 +48 pb contra 23/11, para IPCA+ 9,85% (R$ 3,3 mi); CESE11 +27 pb contra 03/12, para IPCA+ 8,63% (R$ 4,2 mi); CRA022006N5 +17 pb contra 08/12, para IPCA+ 8,90% (R$ 10,6 mi); 22G0282170 +15 pb contra 08/12, para CDI+ 1,36% (R$ 3,5 mi).
+**Abriram taxa pelos negócios da B3:** 23H0190135 +69 pb contra 07/12, para IPCA+ 10,27% (R$ 3,5 mi); INEE11 +48 pb contra 23/11, para IPCA+ 9,85% (R$ 3,3 mi); CESE11 +27 pb contra 03/12, para IPCA+ 8,63% (R$ 4,2 mi); CRA022006N5 +17 pb contra 08/12, para IPCA+ 8,90% (R$ 10,6 mi); 22F0315398 +15 pb contra 27/11, para CDI+ 0,42% (R$ 13,2 mi).
 **Fecharam taxa pelos negócios da B3:** CRA020002GZ -422 pb contra 04/12, para IPCA+ 17,44% (R$ 3,5 mi); CRA022002Y3 -129 pb contra 01/10, para IPCA+ 9,14% (R$ 3,1 mi); PCHV11 -63 pb contra 10/11, para IPCA+ 9,71% (R$ 8,6 mi); CODN12 -57 pb contra 05/11, para IPCA+ 8,76% (R$ 3,9 mi); USIB11 -39 pb contra 30/11, para IPCA+ 8,98% (R$ 92,1 mi).
 **Prêmio alto:** RIS424 a IPCA+ 14,40% (ANBIMA indicativa de 09/12), +693 pb na duration, R$ 3,0 mi; CRA020002H1 a IPCA+ 14,31% (B3 negócios de 09/12), +691 pb no vencimento, R$ 3,4 mi; IRJS14 a IPCA+ 12,83% (ANBIMA indicativa de 09/12), +534 pb na duration, R$ 4,3 mi; CRA026004BL a CDI+ 5,00% (B3 negócios de 09/12), R$ 6,0 mi; DIXE12 a IPCA+ 10,49% (B3 negócios de 09/12), +334 pb no vencimento, R$ 8,2 mi.
 
