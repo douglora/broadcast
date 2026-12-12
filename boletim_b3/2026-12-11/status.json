@@ -2,7 +2,7 @@
  "pregao": "2026-12-11",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-12T01:25:38.01",
+ "atualizado_em": "2026-12-12T08:45:38.007",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -12,11 +12,11 @@
    "id": 1,
    "nome": "Renda fixa",
    "pai": null,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T20:23:33.33",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-12T05:25:38.013",
+   "arquivo": "BDI_01_20261211.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_01_20261211.pdf"
   },
   {
    "id": 20,
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-12T01:25:38.01",
+   "atualizado_em": "2026-12-12T08:45:38.007",
    "arquivo": "BDI_02_20261211.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_02_20261211.pdf"
   },
@@ -72,39 +72,39 @@
    "id": 33,
    "nome": "Derivativos de balcão",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T22:00:36.17",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-12T03:35:38.02",
+   "arquivo": "BDI_03-3_20261211.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_03-3_20261211.pdf"
   },
   {
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-12T00:00:38.013",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-12T07:55:38.01",
+   "arquivo": "BDI_03-4_20261211.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_03-4_20261211.pdf"
   },
   {
    "id": 41,
    "nome": "Clearing e depositária",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T21:51:58.953",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-12T02:35:38.013",
+   "arquivo": "BDI_04-1_20261211.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_04-1_20261211.pdf"
   },
   {
    "id": 42,
    "nome": "Empréstimos de ativos",
    "pai": 4,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "atualizado_em": "2026-12-12T07:05:38.01",
    "arquivo": "BDI_04-2_20261211.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_04-2_20261211.pdf"
   },
@@ -112,11 +112,11 @@
    "id": 43,
    "nome": "COE",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T00:00:38.01",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-12T03:35:38.02",
+   "arquivo": "BDI_04-3_20261211.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_04-3_20261211.pdf"
   }
  ]
 }

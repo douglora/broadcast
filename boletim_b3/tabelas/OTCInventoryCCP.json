@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-11",
  "nome": "OTCInventoryCCP",
  "titulo": "Estoque com CCP",
  "sla": "8:00:00",
@@ -7,11 +7,11 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Instrumento financeiro"}, {"nome": "TradQty", "titulo": "Quantidade contratos"}, {"nome": "FinancialVol", "titulo": "Volume financeiro (R$)"}],
  "texto": ["Transações liquidadas por meio de uma Câmara de Compensação Central (CCP), que atua como intermediária. Os detalhes sobre as regras utilizadas, bem como a definição de cada um dos campos, estão disponíveis no <a href=\"https://www.b3.com.br/data/files/70/F3/F6/C4/73E609105FE89209AC094EA8/Glossario%20do%20BDI_v3.pdf\">Glossário</a>."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-11T02:24:04.937",
+ "atualizado_em": "2026-12-12T03:33:07.257",
  "truncada": false,
  "linhas": [
-  ["Opção", 488262, 91067264911.55],
-  ["Swap", 16909, 44142073280.36],
-  ["Termo", 151, 978321635.42]
+  ["Opção", 488771, 91721456815.58],
+  ["Swap", 16947, 44145350280.36],
+  ["Termo", 150, 986977631.04]
  ]
 }
