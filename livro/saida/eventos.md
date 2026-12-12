@@ -1,106 +1,95 @@
 ALERTAS · eventos
 
-(pendente de slot anterior) [CRÍTICO] T08 · 5 ativos: SOXX, EQTL3, KLBN4, AXIA3, SBSP3
-· SOXX entrou em queda de -40% do pico: -41% do pico de 52s (US$ 218,34 em 22/06) a US$ 128,74
-  1m -12% · 6m -34% · 12m +22%
-· EQTL3 entrou em queda de -30% do pico: -32% do pico de 52s (R$ 50,75 em 09/10) a R$ 34,63
-  1m +2,9% · 6m -10% · 12m -9,2%
-· KLBN4 entrou em queda de -30% do pico: -32% do pico de 52s (R$ 4,18 em 11/02) a R$ 2,83
-  1m -20% · 6m -16% · 12m -22%
-· AXIA3 entrou em queda de -30% do pico: -31% do pico de 52s (R$ 67,15 em 14/04) a R$ 46,59
-  1m -4,0% · 6m -11% · 12m -27%
-· SBSP3 entrou em bear técnico: -22% do pico de 52s (R$ 35,21 em 20/04) a R$ 27,46
-  1m +3,1% · 6m +1,4% · 12m +11%
-Por que importa: -40% do pico é o limiar que a indústria chama de queda de -40% do pico; recuperar o pico exige +70%
-Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
-Fonte: Yahoo Finance fech. 10/12
-ids: T08-SOXX--40-2026-12-10, T08-EQTL3--30-2026-12-10, T08-KLBN4--30-2026-12-10, T08-AXIA3--30-2026-12-10, T08-SBSP3--20-2026-12-10
+(pendente de slot anterior) [CRÍTICO] T05 · CVX -5,5% no dia a US$ 198,47: movimento de 4,3 desvios para uma vol de 20 dias de 21% a.a.
+1m -6,2% · 6m +7,8% · YTD +35%
+Por que importa: acima de 3 desvios o movimento sai do ruído e costuma vir de fato novo ou fluxo forçado
+Como falar: 'o movimento de hoje é atípico para este papel; antes de mexer, saber o motivo'
+Fonte: Yahoo Finance fech. 11/12
+ids: T05-CVX-queda-2026-12-11
 
-(pendente de slot anterior) [ATENÇÃO] E03 · PETR4 · Fato Relevante: A distribuição da remuneração aos acionistas, aprovada naquela data pelo Conselho de Administração, no valor de R$ 15,30 bilhões, equivalente a R$ 1,…
-CVM · entregue 10/12/2026 18:00
+(pendente de slot anterior) [ATENÇÃO] E03 · SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Companhia”), vem a público, em cumprimento ao disposto no artigo 157, §4º, da Lei 6.40…
+CVM · entregue 11/12/2026 18:01
 Do documento:
-  – (ii) a segunda parcela, no valor de R$ 0,59366387 por ação ordinária e preferencial em circulação,  será paga em 22 de março de 2027, sendo R$ 0,23172427 sob a forma de JCP e R$ 0,36193960  sob a forma de dividendos.
-  – As demais informações permanecem inalteradas, conforme Fato Relevante de 10 de novembro de 2026.
-  – Por fim, cabe mencionar que os valores a serem pagos serão descontados da remuneração aos acionistas  a ser aprovada na Assembleia Geral Ordinária de 2027 relativa ao exercício de 2026.
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1599431
+  – Additional information regarding the Buyback Program, including the information required  under Annex G to CVM Resolution No. 80, dated March 29, 2022, is set forth in the minutes  of the aforementioned Board of Directo…
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1600092
 Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: PETR4
-Como falar: 'a Petrobras publicou fato relevante sobre A distribuição da remuneração aos acionistas, aprovada naquela data p…'
-Fonte: CVM 10/12
-ids: E03-PETR4-1599431-2026-12-10
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou fato relevante sobre A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Compan…'
+Fonte: CVM 11/12
+ids: E03-SBSP3-1600092-2026-12-11
 
-(pendente de slot anterior) [ATENÇÃO] E05 · JPM · JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold
-Yahoo Finance · 10/12 17h00 · fonte única · licença: resumo
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Rises
+Yahoo Finance · 11/12 18h14 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – JPMorgan's 2027 outlook backs artificial intelligence (AI) stocks and gold, targeting 8,200 for the S&P 500 and $4,500 for gold.
-  – Seven weeks earlier, JPMorgan's asset management arm projected Bitcoin would return 10% a year over 10 to 15 years, ahead of gold.
-  – Bitcoin now trades near $47,539, down over 6% in 24 hours.
-  – How JPMorgan Ties Its 2027 Outlook to AI and Gold JPMorgan Global Research published the outlook this week, linking the S&P 500 target to above-trend earnings growth from the AI buildout.
-  – "Within the AI theme, bottlenecks migrated from the physical world to financing and regulation in 2026, which should extend the AI buildout rather than curtail spending." The bank also expects Federal Reserve (Fed) hike…
-  – On gold, JPMorgan sees $4,500 by the fourth quarter of 2027, about 20% above the XAU/USD price of $3,738 as of this writing.
-Link: https://finance.yahoo.com/markets/crypto/articles/jpmorgan-leaves-bitcoin-2027-outlook-200000176.html
+  – - We will now look at how Broadcom's investment narrative is shaped by this 245% AI semiconductor surge and upgraded outlook.
+  – The latest quarter, with AI chips at the center and revenue guidance of about US$38.7b for Q1 FY 2027, reinforces that story rather than changing it.
+  – The most relevant announcement is Broadcom lifting its fiscal 2027 AI semiconductor revenue outlook to US$125b and tying that to Q1 guidance that implies revenue doubling year over year.
+  – That higher AI target sits alongside an 11% dividend increase and a new US$20b buyback plan, which signal confidence in cash generation but also increase the stakes if AI orders disappoint.
+  – Ivoed reaches a fair value of US$610.00 per Broadcom share by applying a narrative that assumes revenue can compound at 34.7% a year and that future profit margins settle at 42.9%, which together support meaningfully hi…
+  – Uncover why Broadcom's fair value indicates an 89% potential upside to its current price that could narrow quickly.
+Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-gains-attention-ai-211430212.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Rises; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 18h14
+ids: E05-AVGO-d3dceb4770-2026-12-11
+
+(pendente de slot anterior) [ATENÇÃO] E05 · BRENT · Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout
+Yahoo Finance · 11/12 07h56 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – (Bloomberg) -- Brent oil sank below $85 a barrel for the first time since August as an earlier risk-off mood hit global markets, adding to pressure from a robust supply outlook despite escalating attacks on tankers in t…
+Link: https://finance.yahoo.com/markets/commodities/articles/brent-oil-dives-below-85-105617369.html
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: JPM · BTC
-Como falar: 'saiu no Yahoo Finance: JPMorgan Leaves Bitcoin Out of Its 2027 Outlook, Weeks After Tipping It to Beat Gold; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 10/12 17h00
-ids: E05-JPM-27737a5a51-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] T13 · 2 ativos: VIX, MERCADO
-· VIX cruzou 25: 26,2 (+27% no dia)
-  VIX 26,2 (+27%), DXY +1,0%, USD/BRL +1,7%, BTC -6,3%
-· Dia de risk-off (4 de 5): VIX 26,2 (+27%) · DXY +1,0% · USD/BRL +1,7% · BTC -6,3%
-Por que importa: VIX acima de 20 é o mercado pagando por proteção; acima de 30 as correlações vão a 1 e o que manda é o tamanho da posição
-Como falar: 'dia de aversão a risco: não é hora de decidir pelo preço de tela'
-Fonte: Cboe via Yahoo, fech. 11/12 · Yahoo, B3, Treasury.gov, fech. 11/12
-ids: T13-VIX-vix25-2026-12-11, T13-MERCADO-score4-2026-12-11
-
-(pendente de slot anterior) [ATENÇÃO] M01 · Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
-O que está no preço: F28 13,74% · F35 14,41% · Focus IPCA 2027 5,32%
-Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
-Ativos: DI · Tesouro · USD/BRL
-Como falar: 'IPCA de novembro sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
-Fonte: config/calendario.yaml
-ids: M01-MACRO-D0_1112-2026-12-11
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead…
-Business Wire · 10/12 19h30 · fonte única · licença: integral
-Link: https://www.businesswire.com/news/home/20261210346702/en/BABA-INVESTOR-ALERT-Robbins-Geller-Rudman-Dowd-LLP-Announces-that-Alibaba-Group-Holding-Limited-Investors-with-Substantial-Losses-May-Seek-to-Lead-Class-Action-Lawsuit-Before-January-19-2027-Deadline
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no Business Wire: BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alibaba Group Holdin…; confirmar o número no texto antes de repassar'
-Fonte: Business Wire 10/12 19h30
-ids: E05-BABA-2b81900d73-2026-12-10
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; veja as datas
-Money Times · 10/12 18h34 · + Seu Dinheiro, UOL Economia · licença: integral
-Do texto:
-  – O montante, aprovado pelo conselho de administração da estatal em novembro, corresponde a R$ 1,18732774 por ação ordinária e preferencial em circulação e será pago em duas parcelas, ambas previstas para o primeiro trime…
-  – A primeira parcela, de R$ 0,59366387 por ação, será depositada em 22 de fevereiro de 2027 e terá pagamento integral na forma de juros sobre capital próprio (JCP).
-  – Já a segunda parcela, também de R$ 0,59366387 por ação, será paga em 22 de março de 2027.
-  – Desse valor, R$ 0,23172427 por ação serão distribuídos como JCP e R$ 0,36193960 por ação como dividendos.
-  – A companhia ressaltou que os valores de cada parcela serão corrigidos pela variação da taxa Selic entre 31 de dezembro de 2026 e as respectivas datas de pagamento.
-  – A Petrobras também informou que os valores distribuídos serão descontados da remuneração aos acionistas que ainda será submetida à Assembleia Geral Ordinária de 2027, referente ao exercício social de 2026.
-Link: https://www.moneytimes.com.br/petrobras-petr4-detalha-pagamento-de-r-153-bilhoes-em-dividendos-e-jcp-veja-as-datas/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no Money Times: Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; veja as datas; confirmar o número no texto antes de repassar'
-Fonte: Money Times 10/12 18h34
-ids: E05-PETR4-b0c025a49d-2026-12-10
+Ativos: BRENT
+Como falar: 'saiu no Yahoo Finance: Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 11/12 07h56
+ids: E05-BRENT-307c0b194d-2026-12-11
 
 Info (só linha no Fechamento):
-· E05 EWY · Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5%
-· E05 BTC · Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed
-· E05 BRENT · Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation
-· E05 PLTR · Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry
-· E05 BTC · Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise
-· E05 GOOGL · Quantum eMotion Corp. (QNC) Launches VPN Gateway on AWS and Google Cloud Marketplaces
+· E05 NVDA · Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing
+· E05 NVDA · Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang
+· E05 UST · Treasury Yields Snapshot: December 11, 2026
+· E05 BTC · Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis
+· E05 NVDA · Prediction: This Is How Nvidia Stock Will Finish the Month of December
+· E05 TSLA · Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says
+· E05 PETR4 · Petrobras reajusta preço do querosene de aviação em 0,8%
+· C03 DI em nível: F30 cruzou 14,00% (para baixo, agora 13,96%)
+· C06 Inflação implícita: implícita 2029 +21 bps na semana · implícita 2032 +229 bps acima do Focus · implícita 2031/32 (descasado) +228 bps acima do Focus
+· T03 TSM formou death cross: MM50 US$ 395,90 cruzou abaixo da MM200 US$ 400,11 pela 2ª sessão; preço US$ 330,64, -17% da MM200, +9,7% em 12m
+· T02 AMZN perdeu a MM50 e perdeu a MM100 pela 2ª sessão: US$ 252,39, ainda acima da MM200 (tendência longa preservada)
 
+Suprimidos pelo teto (viram linha do Fechamento): C03-DI-di-2026-12-11 (teto de atenção), C06-TESOURO-implicita-2026-12-11 (teto de atenção), T03-TSM-death-2026-12-11 (teto de atenção), T02-AMZN-perdeu_perdeu-2026-12-11 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  T13 VIX — VIX cruzou 25: 26,2 (+27% no dia)
-· pendente  T13 MERCADO — Dia de risk-off (4 de 5): VIX 26,2 (+27%) · DXY +1,0% · USD/BRL +1,7% · BTC -6,3
-· pendente  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
-· pendente  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
-· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· (+24 notícias só manchete, em noticias.md)
+· expirado  T05 CVX — CVX -5,5% no dia a US$ 198,47: movimento de 4,3 desvios para uma vol de 20 dias 
+· expirado  F03 BRENT — Brent cai a US$ 84,49 (-6,3% no dia · cruzou US$ 90)
+· pendente  E05 AVGO — AVGO · Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Ri
+· pendente  E05 BRENT — BRENT · Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout
+· linha     C03 DI — DI em nível: F30 cruzou 14,00% (para baixo, agora 13,96%)
+· linha     C06 TESOURO — Inflação implícita: implícita 2029 +21 bps na semana · implícita 2032 +229 bps a
+· linha     T03 TSM — TSM formou death cross: MM50 US$ 395,90 cruzou abaixo da MM200 US$ 400,11 pela 2
+· linha     T02 AMZN — AMZN perdeu a MM50 e perdeu a MM100 pela 2ª sessão: US$ 252,39, ainda acima da M
+· expirado  E03 SBSP3 — SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo 
+· expirado  E05 NVDA — NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlo
+· expirado  E05 BTC — BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
+· expirado  E05 KO — KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Bas
+· expirado  E05 KO — KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
+· expirado  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+· expirado  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
+· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
+· expirado  E05 PETR4 — PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
+· expirado  E05 AVGO — AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
+· expirado  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, nesta data, o r
+· expirado  E05 MMM — MMM · How Investors May Respond To 3M (MMM) AFFF Settlement
+· expirado  E05 MRVL — MRVL · Key facts: MRVL Falls 2.19%; Lumentum Deal, $0.06 Dividend
+· expirado  T13 VIX — VIX cruzou 25: 26,2 (+27% no dia)
+· expirado  T13 MERCADO — Dia de risk-off (4 de 5): VIX 26,2 (+27%) · DXY +1,0% · USD/BRL +1,7% · BTC -6,3
+· expirado  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
+· expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
+· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
+· linha     C08 UST — UST 2s10s +14 bps: na mínima de 252 pregões (11/12)
+· linha     T02 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) pe
+· linha     T02 MRVE3 — MRVE3 perdeu a MM100 pela 2ª sessão: R$ 5,17, já abaixo da MM200 (confirma tendê
+· linha     T10 AVGO — AVGO no máximo de força relativa em 63 sessões contra SOX: -3,7% vs -13% em 20 s
+· (+164 notícias só manchete, em noticias.md)
 
