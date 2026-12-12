@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-11",
  "nome": "InCashMarketBiggestHighs",
  "titulo": "Mercado à vista - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores valorizações de ativos no mercado à vista, destacando as melhores performances."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-10T18:55:10.483",
+ "atualizado_em": "2026-12-11T19:00:52.05",
  "truncada": false,
  "linhas": [
-  ["SCHW34", "DRN", 72.89, 9.95],
-  ["BFPI39", "DRE", 40.06, 10.62],
-  ["ICDI11", "CI  ER", 105, 11.7],
-  ["FSTU11", "CI", 0.18, 12.5],
-  ["PRSV11", "CI", 28.43, 13.72],
-  ["TCSA3", "ON      NM", 6.35, 14.82],
-  ["RRES11", "CI  ER", 10, 17.64],
-  ["PRIF11", "CI  ER", 14, 20.37],
-  ["DDNB34", "DRN", 888.16, 35.95],
-  ["THGI34", "DRN", 668.58, 48.43]
+  ["BIYZ39", "DRE", 78.34, 12.47],
+  ["MAPT3", "ON", 2.85, 13.54],
+  ["AZTE11", "BNS ORD", 0.07, 16.66],
+  ["RAIZ55", "PNA P   N2", 17.5, 16.66],
+  ["AZUL99", "UNT     N2", 0.6, 20],
+  ["BUAE39", "DRE", 66.22, 20.4],
+  ["ESPA3", "ON      NM", 6.79, 26.2],
+  ["AZUL97", "UNT     N2", 0.65, 30],
+  ["GFSA12", "BNS ORD NM", 0.07, 40],
+  ["C1AB34", "DRN", 17.44, 100]
  ]
 }

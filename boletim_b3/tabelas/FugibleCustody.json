@@ -1,16 +1,19 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-11",
  "nome": "FugibleCustody",
  "titulo": "Custódia fungível",
  "sla": "00:00:00",
  "paginas": 1,
  "colunas": [{"nome": "SbscrptnDeadline", "titulo": "Prazo final subscrição"}, {"nome": "DeadlineAssgnmnt", "titulo": "Prazo final cessão"}, {"nome": "TckrSymb", "titulo": "Emissor"}, {"nome": "IsinOrigin", "titulo": "Código ISIN origem"}, {"nome": "IsinRight", "titulo": "Código ISIN direito"}, {"nome": "IsinSbscrptn", "titulo": "Código ISIN subscrição"}],
  "texto": ["Informações sobre ativos que estão sob custódia, mas não são de propriedade do investidor. O objetivo é fornecer transparência sobre a gestão de ativos que pertencem a terceiros, garantindo controle e rastreabilidade. Os agentes de custódia que pretenderem exercer o direito de subscrição e/ou solicitar cessão de direitos da(s) empresa(s) abaixo relacionada(s) deverão manifestar-se nos prazos mencionados."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-10T00:00:32.09",
+ "situacao": "republicado",
+ "atualizado_em": "2026-12-11T21:40:41.69",
  "truncada": false,
  "linhas": [
   ["2026-12-31", "2026-12-31", "JOAO FORTES ENGENHARIA S.A.", "BRJFENACNOR0 62", "BRJFEND12OR2 62", "BRJFENR12OR2 62"],
-  ["2027-01-05", "2027-01-05", "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.", "BRSMFTACNOR1 121", "BRSMFTD05OR7 121", "BRSMFTR05OR7 121"]
+  ["2027-01-05", "2027-01-05", "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.", "BRSMFTACNOR1 121", "BRSMFTD05OR7 121", "BRSMFTR05OR7 121"],
+  ["2026-12-28", "2026-12-28", "CAPITÂNIA LOGÍSTICA FDO DE INV IMOB - RESP LIM", "BRCPLGCTF006 127", "BRCPLGD04M13 127", "BRCPLGR07M14 128"],
+  ["2026-12-28", "2026-12-28", "HCO CURITIBA I FUNDO DE INVES IMOB RESP LIM", "BRHCTBCTF007 100", "BRHCTBD01M13 100", "BRHCTBR04M14 101"],
+  ["2027-06-11", "2027-06-11", "FII REC RECEBIVEIS IMOBILIARIOS RESP LIM", "BRRECRCTF004 183", "BRRECRD08M13 183", "BRRECRR17M16 184"]
  ]
 }
