@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 12/12 03h27
+NOTÍCIAS E FATOS · 12/12 07h58
 
-Pernas: noticias ok 7 novas (18 consultas; descartadas: 486 veículo fora da lista, 49 sem ativo, 0 teto) · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 453 veículo fora da lista, 46 sem ativo, 9 teto); 2 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
@@ -77,7 +77,21 @@ Fonte: CVM 10/12
 id: E03-PETR4-1599541-2026-12-10 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (15)
+## NOTÍCIAS COM MATERIALIDADE (16)
+
+[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
+PR Newswire · 12/12 00h00 · fonte única · licença: integral
+Do texto:
+  – Get Help Alibaba investors should visit us at https://claimsfiler.com/cases/nyse-baba-3/ or call toll-free (833) 538-3604.
+  – Alibaba Group Holding Limited et al., No. 26-cv-10158.
+  – About ClaimsFiler ClaimsFiler has a single mission: to serve as the information source to help retail investors recover their share of billions of dollars from securities class action settlements.
+  – (833) 538-3604 SOURCE ClaimsFiler
+Link: https://www.prnewswire.com/news-releases/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limited---baba-302964936.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 12/12 00h00
+id: E05-BABA-dfb7e61230-2026-12-12 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · AVGO · Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Rises
 Yahoo Finance · 11/12 18h14 · fonte única · licença: resumo
@@ -93,7 +107,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Rises; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 18h14
-id: E05-AVGO-d3dceb4770-2026-12-11 · status: pendente
+id: E05-AVGO-d3dceb4770-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · BRENT · Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout
 Yahoo Finance · 11/12 07h56 · fonte única · licença: resumo
@@ -104,7 +118,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BRENT
 Como falar: 'saiu no Yahoo Finance: Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 11/12 07h56
-id: E05-BRENT-307c0b194d-2026-12-11 · status: pendente
+id: E05-BRENT-307c0b194d-2026-12-11 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook (DELL:NYSE)
 Seeking Alpha · 11/12 13h30 · fonte única · licença: manchete
@@ -275,8 +289,23 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (158)
+## OUTRAS NOTÍCIAS (só manchete) (173)
 
+· BTC Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html
+· NVDA Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire (Fortune) https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/
+· AVGO Broadcom Inc. (AVGO) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/AVGO/
+· NVDA Broadcom: A Dividend Growth Machine Coming For Nvidia (Seeking Alpha) https://seekingalpha.com/article/4977343-broadcom-dividend-growth-machine-coming-for-nvidia
+· COHR Coherent: Invest In The Leading Independent Player In Western AI Photonics (NYSE:COHR) (Seeking Alpha) https://seekingalpha.com/article/4977340-coherent-invest-in-the-leading-independent-player-in-western-ai-photonics
+· PLTR Palantir Just Crossed A Historical Moment (NASDAQ:PLTR) (Seeking Alpha) https://seekingalpha.com/article/4977337-palantir-just-crossed-a-historical-moment
+· NVDA Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b68000d85198e:0-key-facts-nvidia-posts-115-8b-revenue-stonex-peers-cut-targets/
+· BTC Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/goldman-sachs-abandons-bitcoin-premium-073817206.html
+· GOOGL Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4977316-microsoft-is-under-attack-from-alphabet-and-anthropic
+· BTC Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-did-goldman-kill-boomer-064519189.html
+· BTC Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/tom-lee-says-hes-very-062257522.html
+· BTC Bitcoin rebounds above $47k as miner distress and capital outflows weigh (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-above-47k-miner-061507294.html
+· NVDA Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For A… (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html
+· NVDA Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy (Investing.com) https://www.investing.com/analysis/nvidias-china-chip-controversy-exposes-deep-cracks-in-us-export-policy-200693434
+· BTC Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjRGcXA5Nk1vMlBGeDVPY1BWSGN1NzF4YWtUYVVXN0xucVFNYlZHeEtsQkYtckZzR2hpTU52TDV4cmVldjRDaFp0czI1ZFNaOHU4RXFXQXZib3QxRHZVNGR5TlVXXzJ6eXE2aTJVUk1NUWVwZHg3R20xOVhxS0tiaGhQVXNIZzYyc0ZWamotSHV6TGlLSWEzdlRTTDlUNGY5T2c?oc=5
 · NVDA Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership
 · NVDA Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang (The Wall Street Journal) https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6
 · UST Treasury Yields Snapshot: December 11, 2026 (Seeking Alpha) https://seekingalpha.com/article/4977291-treasury-yields-snapshot-december-11-2026
@@ -322,19 +351,4 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · AVGO Broadcom Stocks Rise 1.99% as AI Chip Revenue Soars 245% to $22.3 Billion (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:4df180012094b:0-broadcom-stocks-rise-1-99-as-ai-chip-revenue-soars-245-to-22-3-billion/
 · PETR4 Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4% (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/
 · AVGO Broadcom: A 10x P/E Ratio Is A Crime (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977190-broadcom-a-10x-pe-ratio-is-a-crime
-· BBAS3 Banco do Brasil nega comunicação oficial sobre troca de presidente em meio à pressão por resultados (ADVFN) https://br.advfn.com/jornal/2026/12/banco-do-brasil-nega-comunicacao-oficial-sobre-troca-de-presidente-em-meio-a-pressao-por-resultados
-· BTC Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says (The Block) https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761
-· JPM JPMorgan Chase (JPM) Loses Daniel Pinto As Jamie Dimon Successor Search Continues (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-loses-daniel-182415492.html
-· NVDA Did Nvidia Just Change Its Business Model? (Barron's) https://www.barrons.com/articles/nvidia-leasing-hardware-megaspeed-exports-219f1d1b
-· NVDA NVIDIA Stocks Fall 5.46% After Delayed Filing Warns of Material Export Fines (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dbf0ef4b2094b:0-nvidia-stocks-fall-5-46-after-delayed-filing-warns-of-material-export-fines/
-· TSM TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a3123eb12094b:0-tsmc-stocks-fall-5-03-even-as-november-revenue-jumps-63-5-from-last-year/
-· AXIA3 AXIA3: Conselho aprova resgate de 86 milhões de ações PNC por R$ 4 bi (Suno Noticias) https://www.suno.com.br/noticias/axia3-resgate-acoes-pnc-conselho-aprova/
-· TSLA Tesla: Why Losing SpaceX Might Be The Better Deal (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4977149-tesla-why-losing-spacex-might-be-the-better-deal
-· AMD Prediction: This Will Be AMD's Stock Price by the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-amds-stock-price-end-132501921.html
-· PETR4 Raízen recebe aval para vender negócio à Petrobras por R$ 310 milhões (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/raizen-recebe-aval-para-vender-negocio-a-petrobras-por-r-310-milhoes/
-· BTC Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition (The Block) https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762
-· BTC Bitcoin eyes $45K as oil tumbles, tech stocks rebound (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:dfc3a13ae094b:0-bitcoin-eyes-45k-as-oil-tumbles-tech-stocks-rebound/
-· BTC Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/investors-starting-pull-money-bitcoin-174333546.html
-· NVDA Nvidia Is Overhauling Its Chip Business. Jensen Huang's New Plan Could Reshape Its AI Revenue (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:156227951094b:0-nvidia-is-overhauling-its-chip-business-jensen-huang-s-new-plan-could-reshape-its-ai-revenue/
-· AMD AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:5f29d76bd094b:0-amd-stocks-fall-6-94-as-a-paused-45-billion-ai-campus-hits-chip-demand/
-· (+98 manchetes; lista completa em eventos/noticias.json)
+· (+113 manchetes; lista completa em eventos/noticias.json)
