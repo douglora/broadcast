@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-11",
- "coletado_em": "2026-12-12T11:51:40Z",
+ "coletado_em": "2026-12-12T15:04:34Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-12T08:42:40.497",
+   "atualizado_em": "2026-12-12T10:52:31.567",
    "sla": "8:00:00",
    "linhas": 442,
    "truncada": false
