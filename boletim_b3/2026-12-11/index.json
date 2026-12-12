@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-11",
- "coletado_em": "2026-12-12T00:52:54Z",
+ "coletado_em": "2026-12-12T04:28:26Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T21:41:17.95",
+   "atualizado_em": "2026-12-12T01:22:20.327",
    "sla": "8:00:00",
    "linhas": 212,
    "truncada": false
@@ -92,18 +92,18 @@
   },
   "IbovespaStockBiggestHighs": {
    "titulo": "Ações do IBOVESPA - maiores altas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T23:30:07.133",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 10,
    "truncada": false
   },
   "IbovespaStockBiggestLow": {
    "titulo": "Ações do IBOVESPA - maiores baixas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T23:30:07.293",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 10,
    "truncada": false
   },
   "InCashMarketBiggestHighs": {
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T20:50:45.7",
+   "atualizado_em": "2026-12-11T22:40:20.997",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -165,15 +165,15 @@
   "DerivativesOperation2": {
    "titulo": "Derivativos - resumo das operações",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T20:52:09.423",
+   "atualizado_em": "2026-12-11T22:41:01.95",
    "sla": "8:00:00",
-   "linhas": 94,
+   "linhas": 106,
    "truncada": false
   },
   "DerivativesMtM": {
    "titulo": "Derivativos - mark to market",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-12T00:00:38.013",
    "sla": "20:00:00",
    "linhas": 5,
    "truncada": false
@@ -188,18 +188,18 @@
   },
   "SwapFlex": {
    "titulo": "Swap",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T22:00:34.407",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 3,
    "truncada": false
   },
   "EletronicTerm": {
    "titulo": "Termo eletrônico",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T22:00:33.987",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "OTCRegistrationWCCP": {
@@ -236,8 +236,8 @@
   },
   "ProventionCreditVariable": {
    "titulo": "Crédito de proventos",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-11T21:51:58.953",
    "sla": "00:00:00",
    "linhas": 40,
    "truncada": false
@@ -348,10 +348,10 @@
   },
   "PreviaQuadrimestral": {
    "titulo": "Composição das carteiras de índices",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-11T00:01:31.833",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-11T23:31:24.427",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 2253,
    "truncada": false
   },
   "Previa": {
@@ -359,23 +359,23 @@
    "situacao": "publicado",
    "atualizado_em": "2026-12-11T00:01:32.543",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 2008,
    "truncada": false
   },
   "Trade": {
    "titulo": "Negócio a negócio",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T21:24:31.827",
+   "atualizado_em": "2026-12-11T21:59:00.887",
    "sla": "18:00:00",
    "linhas": 27645,
    "truncada": false
   },
   "BTBTrade": {
    "titulo": "Negócios",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-12T00:00:38.013",
    "sla": "21:00:00",
-   "linhas": 0,
+   "linhas": 61499,
    "truncada": false
   }
  },
@@ -399,9 +399,9 @@
  },
  "rf_cadastro": {
   "papeis_no_dia": 1536,
-  "consultados": 8,
-  "achados": 6,
-  "sem_cadastro": 2,
+  "consultados": 0,
+  "achados": 0,
+  "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
   "no_cache": 4044

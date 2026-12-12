@@ -2,7 +2,7 @@
  "pregao": "2026-12-11",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-11T21:45:38.04",
+ "atualizado_em": "2026-12-12T01:25:38.01",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -34,7 +34,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T20:50:38.193",
+   "atualizado_em": "2026-12-12T00:00:38.013",
    "arquivo": "BDI_02-1_20261211.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_02-1_20261211.pdf"
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T21:45:38.04",
+   "atualizado_em": "2026-12-12T01:25:38.01",
    "arquivo": "BDI_02_20261211.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_02_20261211.pdf"
   },
@@ -52,9 +52,9 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "atrasado",
    "errata": false,
-   "atualizado_em": "2026-12-11T19:01:52.66",
+   "atualizado_em": "2026-12-11T23:30:07.293",
    "arquivo": "",
    "pdf": ""
   },
@@ -64,7 +64,7 @@
    "pai": 3,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-11T20:52:09.423",
+   "atualizado_em": "2026-12-12T00:00:38.013",
    "arquivo": "BDI_03-1_20261211.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_03-1_20261211.pdf"
   },
@@ -74,7 +74,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "atualizado_em": "2026-12-11T22:00:36.17",
    "arquivo": "",
    "pdf": ""
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-11T20:50:45.7",
+   "atualizado_em": "2026-12-12T00:00:38.013",
    "arquivo": "",
    "pdf": ""
   },
@@ -94,7 +94,7 @@
    "pai": 4,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-11T21:40:41.69",
+   "atualizado_em": "2026-12-11T21:51:58.953",
    "arquivo": "",
    "pdf": ""
   },

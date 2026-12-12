@@ -6,8 +6,8 @@
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Emissor"}, {"nome": "Code", "titulo": "Código ISIN"}, {"nome": "EarningsType", "titulo": "Tipo de provento"}, {"nome": "DateAge", "titulo": "Data de aprovação"}, {"nome": "Value", "titulo": "Valor (R$)"}, {"nome": "CreditDate", "titulo": "Data de crédito"}],
  "texto": ["Crédito de proventos é o montante recebido por investidores como retorno sobre investimentos em ações ou outros ativos de renda variável. Nesta tabela, estão informações sobre esses rendimentos."],
- "situacao": "aguardando",
- "atualizado_em": "2026-12-11T00:00:38.01",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-11T21:51:58.953",
  "truncada": false,
  "linhas": [
   ["RBR TESOURARIA FII CDI FDO DE INV IMOB RESP LIM", "BRTPOSR01M14 104", "RENDIMENTO", "2026-12-04", 1.3, "2026-12-11"],

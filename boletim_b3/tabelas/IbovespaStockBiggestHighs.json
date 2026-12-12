@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-11",
  "nome": "IbovespaStockBiggestHighs",
  "titulo": "Ações do IBOVESPA - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA com os maiores percentuais de valorização em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-10T23:30:30.473",
+ "atualizado_em": "2026-12-11T23:30:07.133",
  "truncada": false,
  "linhas": [
-  ["TAEE11", "UNT     N2", 38.5, -0.59],
-  ["SUZB3", "ON      NM", 50.34, -0.45],
-  ["DIRR3", "ON      NM", 8.69, 0.11],
-  ["NATU3", "ON      NM", 4.27, 0.47],
-  ["BEEF3", "ON      NM", 3.73, 0.53],
-  ["PETR4", "PN  ED  N2", 41.42, 0.58],
-  ["POMO4", "PN      N2", 3.07, 0.65],
-  ["PETR3", "ON  ED  N2", 46.92, 0.77],
-  ["TEND3", "ON      NM", 14.55, 1.11],
-  ["MBRF3", "ON      NM", 17.89, 4.98]
+  ["MGLU3", "ON      NM", 8.63, 1.52],
+  ["MULT3", "ON      N2", 28.12, 1.58],
+  ["EMBJ3", "ON      NM", 113.01, 1.62],
+  ["RENT3", "ON      NM", 27.61, 1.65],
+  ["VIVA3", "ON      NM", 14.49, 1.82],
+  ["AZZA3", "ON      NM", 13.92, 2.12],
+  ["TEND3", "ON      NM", 14.86, 2.13],
+  ["AXIA3", "ON      NM", 47.65, 2.53],
+  ["CURY3", "ON      NM", 25.16, 3.62],
+  ["YDUQ3", "ON      NM", 10.45, 5.55]
  ]
 }
