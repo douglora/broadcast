@@ -1,10 +1,20 @@
 {
- "gerado_em": "2026-12-08T03:02:34Z",
+ "gerado_em": "2026-12-13T03:22:41Z",
  "canal": "https://www.youtube.com/@KineaInvestimentos",
  "listagem": "yt-dlp",
  "fora_do_tema": 0,
  "fonte": "YouTube (legenda publicada pelo proprio YouTube; a automatica e transcricao de maquina e pode errar nome proprio)",
  "videos": [
+  {
+   "id": "mMHf2ST6v3w",
+   "titulo": "O Ajuste Fiscal Resolve a Dívida? | Kinea Expresso #08 com Marcos Mendes",
+   "aba": "videos",
+   "url": "https://www.youtube.com/watch?v=mMHf2ST6v3w",
+   "data": "2026-12-10",
+   "descricao": "Neste episódio do Kinea Expresso, o economista Marcos Mendes retoma a experiência do Plano Real e do teto de gastos para explicar por que os instrumentos usados em outros momentos não oferecem a mesma margem de manobra hoje. Ao examinar o orçamento de 2027, ele discute as premissas de arrecadação e despesa, o peso dos gastos obrigatórios e o efeito das operações de crédito e garantias públicas sobre a dívida. Mendes defende o que chama de “choque de gradualismo”: aprovar desde já medidas cujos efeitos sobre as contas públicas se acumulam ao longo do tempo, como mudanças na Previdência, na indexação de benefícios e no desenho dos programas sociais. A conversa também aborda o que tornaria esse pacote viável no Congresso e por que a credibilidade das medidas importa para os juros e para o crescimento.\n\nNeste vídeo:\n00:00 – Introdução\n01:32 – O ajuste fiscal por trás do Plano Real\n08:30 – Orçamento de 2027 e pressão sobre a dívida\n12:20 – O que é o “choque de gradualismo”\n15:31 – Programas sociais, Previdência e indexação\n22:33 – Arcabouço fiscal e viabilidade das reformas\n33:16 – O custo de adiar o ajuste\n40:23 – Juros, câmbio e percepção de risco\n\n#KineaInvestimentos #AjusteFiscal #MercadoFinanceiro #ContasPublicas\n\nAcesse a comunidade da Kinea no WhatsApp e fique por dentro de tudo: https://kinea.me/3KrOUkb \n\nInscreva-se para receber as informações sobre os próximos episódios do Kafé com Kinea:\nhttps://www.kinea.com.br/lp-kafe-com-kinea/\n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/",
+   "coleta": 2,
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] mMHf2ST6v3w: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
   {
    "id": "G-JS0auUmKM",
    "titulo": "O futuro do Brasil com Lula 4, Trump e IA | Live Economia e Mercados ref. Novembro/26",
@@ -40,19 +50,6 @@
    "capitulos": [],
    "ao_vivo": false,
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] 14tRYXpfiiw: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
-  },
-  {
-   "id": "gl-tsZJe-WA",
-   "titulo": "IA na descoberta de medicamentos | Resumo Kinea Insights",
-   "aba": "videos",
-   "url": "https://www.youtube.com/watch?v=gl-tsZJe-WA",
-   "data": "2026-11-14",
-   "descricao": "IA na descoberta de medicamentos: analisamos como essa tecnologia transforma a pesquisa e pode criar oportunidades de investimento. Neste Resumo Kinea Insights, explicamos como a inteligência artificial ajuda a compreender alvos de doenças, selecionar moléculas promissoras e aperfeiçoar candidatos a novos tratamentos. Com o exemplo de uma chave e uma fechadura, mostramos o papel de modelos como o AlphaFold e por que os avanços no computador ainda precisam ser comprovados no laboratório e nos testes em humanos. Desenvolver um medicamento continua sendo um processo longo, caro e sujeito a falhas, e acelerar as primeiras etapas não garante a aprovação de novos remédios. É nessa diferença entre descoberta e comprovação que apresentamos nossa tese de investimento: mais moléculas candidatas podem ampliar a demanda por equipamentos e reagentes utilizados nas ciências da vida. Discutimos por que essa infraestrutura pode se beneficiar do avanço da biotecnologia, enquanto os resultados para as empresas que desenvolvem medicamentos permanecem incertos. \n\nAssista ao vídeo Kinea Insights - IA, Biotecnologia e a luta para derrotar a morte - O Sétimo Selo: https://youtu.be/CiaBjk0LC5s\n\nPara ler este conteúdo, acesse o blog da Kinea em: https://www.kinea.com.br/blog/kinea-insights-a-bela-adormecida/\n\nAcesse a comunidade da Kinea no Whatsapp e fique por dentro de tudo: https://kinea.me/3KrOUkb  \n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/",
-   "coleta": 2,
-   "duracao_min": null,
-   "capitulos": [],
-   "ao_vivo": false,
-   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] gl-tsZJe-WA: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
   },
   {
    "id": "5vkhf-BhJlg",
@@ -182,6 +179,14 @@
    "descricao": "",
    "coleta": 2,
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] 2kiNjyZxmq0: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
+  {
+   "id": "6HAV-h4ZSHc",
+   "titulo": "O Fim da Mão de Obra Barata na China e o Impacto da IA | Corte do Kafé com Kinea #61",
+   "aba": "videos",
+   "coleta": 2,
+   "url": "https://www.youtube.com/watch?v=6HAV-h4ZSHc",
+   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
   },
   {
    "id": "kvh6MnqHKAY",
@@ -327,6 +332,6 @@
   }
  ],
  "log": [
-  "parei em 8Emnyp82MmY: 6 videos seguidos sem legenda por erro do YouTube"
+  "parei em kvh6MnqHKAY: 6 videos seguidos sem legenda por erro do YouTube"
  ]
 }
