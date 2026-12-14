@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 12/12 07h58
+NOTÍCIAS E FATOS · 14/12 08h20
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 453 veículo fora da lista, 46 sem ativo, 9 teto); 2 falhas · cvm ok 0 novos de 11 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 22 novas (18 consultas; descartadas: 479 veículo fora da lista, 28 sem ativo, 43 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
 [ATENÇÃO] E03 · SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo S.A. (“Companhia”), vem a público, em cumprimento ao disposto no artigo 157, §4º, da Lei 6.40…
 CVM · entregue 11/12/2026 18:01
@@ -40,58 +40,108 @@ Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Outros Comun
 Fonte: CVM 11/12
 id: E03-BBAS3-1600219-2026-12-11 · status: linha
 
-[INFO] E03 · AXIA3 · Aviso aos Acionistas: Outros avisos
-CVM · entregue 11/12/2026 07:31 · Outros avisos
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1599849
-Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
-Ativos: AXIA3
-Como falar: 'a Axia Energia publicou aviso aos acionistas sobre Outros avisos'
-Fonte: CVM 11/12
-id: E03-AXIA3-1599849-2026-12-11 · status: linha
 
-[INFO] E03 · BBAS3 · Comunicado ao Mercado: Esclarecimentos sobre questionamentos da CVM/B3
-CVM · entregue 10/12/2026 20:33 · Esclarecimentos sobre questionamentos da CVM/B3
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1599791
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: BBAS3
-Como falar: 'a Banco do Brasil publicou comunicado ao mercado sobre Esclarecimentos sobre questionamentos da CVM/B3'
-Fonte: CVM 10/12
-id: E03-BBAS3-1599791-2026-12-10 · status: linha
+## NOTÍCIAS COM MATERIALIDADE (22)
 
-[INFO] E03 · ALUP4 · Aviso aos Acionistas: Outros avisos
-CVM · entregue 10/12/2026 20:11 · Outros avisos
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1599778
-Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
-Ativos: ALUP4
-Como falar: 'a Alupar publicou aviso aos acionistas sobre Outros avisos'
-Fonte: CVM 10/12
-id: E03-ALUP4-1599778-2026-12-10 · status: linha
-
-[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 10/12/2026 18:23 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1599541
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: PETR4
-Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 10/12
-id: E03-PETR4-1599541-2026-12-10 · status: linha
-
-
-## NOTÍCIAS COM MATERIALIDADE (16)
-
-[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
-PR Newswire · 12/12 00h00 · fonte única · licença: integral
+[ATENÇÃO] E05 · SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes
+Money Times · 14/12 08h15 · fonte única · licença: integral
 Do texto:
-  – Get Help Alibaba investors should visit us at https://claimsfiler.com/cases/nyse-baba-3/ or call toll-free (833) 538-3604.
-  – Alibaba Group Holding Limited et al., No. 26-cv-10158.
-  – About ClaimsFiler ClaimsFiler has a single mission: to serve as the information source to help retail investors recover their share of billions of dollars from securities class action settlements.
-  – (833) 538-3604 SOURCE ClaimsFiler
-Link: https://www.prnewswire.com/news-releases/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limited---baba-302964936.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
-Fonte: PR Newswire 12/12 00h00
-id: E05-BABA-dfb7e61230-2026-12-12 · status: pendente · íntegra disponível
+  – Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes A Sabesp (SBSP3) prepara uma captação de R$ 5 bilhões no mercado de dívida.
+  – A companhia formalizou sua 43ª emissão de debêntures, dividida em até três séries, com vencimentos previstos para 2031, 2033 e 2036.
+  – A escritura da operação foi assinada digitalmente em 11 de dezembro, com a Pentágono como agente fiduciário.
+  – A emissão dos títulos está prevista para esta segunda-feira (15).
+  – Ao todo, serão emitidas 5 milhões de debêntures, com valor nominal de R$ 1 mil cada.
+  – A primeira série terá prazo de cinco anos, com vencimento em 15 de dezembro de 2031 e spread limitado a 0,70% ao ano.
+Link: https://www.moneytimes.com.br/sabesp-sbsp3-prepara-emissao-de-r-5-bilhoes-em-debentures-veja-prazos-e-condicoes-bdap/
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: SBSP3
+Como falar: 'saiu no Money Times: Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes; confirmar o número no texto antes de repassar'
+Fonte: Money Times 14/12 08h15
+id: E05-SBSP3-a0367b8b07-2026-12-14 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes
+The Wall Street Journal · 14/12 07h03 · fonte única · licença: manchete
+Link: https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no The Wall Street Journal: U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes; confirmar o número no texto antes de repassar'
+Fonte: The Wall Street Journal 14/12 07h03
+id: E05-UST-633c3c6f3d-2026-12-14 · status: pendente
+
+[ATENÇÃO] E05 · PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho
+Exame · 14/12 07h02 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Uma nova aquisição ampliaria a presença da estatal no segmento em que entrou em novembro, com um acordo de R$ 2,8 bilhões na produtora de etanol de milho controlada pela CerradinhoBio.
+  – Pelo acordo, a Petrobras passará a deter 42% da Neomille, enquanto a CerradinhoBio manterá o controle, com 58%.
+  – Dos R$ 2,8 bilhões previstos na transação, R$ 1,8 bilhão vai direto para o caixa da produtora, por meio da subscrição de novas ações, para financiar sua expansão.
+  – A expansão no etanol de milho ocorre enquanto a Petrobras avalia voltar à distribuição de combustíveis.
+  – Em agosto de 2025, o conselho de administração incluiu a distribuição de GLP no plano estratégico.
+  – Na ocasião, afirmou que a decisão servia para “deixar portas abertas” e que ainda não havia projeto de aquisição de uma distribuidora na mesa.
+Link: https://exame.com/insight/apos-acordo-de-r-28-bilhoes-na-neomille-petrobras-avalia-nova-aquisicao-em-etanol-de-milho/p/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: PETR4
+Como falar: 'saiu no Exame: Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de m…; confirmar o número no texto antes de repassar'
+Fonte: Exame 14/12 07h02
+id: E05-PETR4-3ccc70efed-2026-12-14 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Nvidia: Evercore cuts price target on rising neocloud financing risks
+Yahoo Finance · 14/12 03h06 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Evercore ISI cut its price target on Nvidia (NASDAQ:NVDA) to $151 from $184, while maintaining an "In-Line" rating, citing increased risks to revenue from neocloud partners in calendar 2028.
+  – The brokerage lowered its calendar 2028 revenue and earnings per share estimates by 12% and 15%, respectively, to $815 billion and $19.
+  – Evercore analysts said Nvidia's 11 largest neocloud partners had announced plans to deploy 6.2 gigawatts of data centre capacity in 2027, potentially translating into $211 billion in Nvidia sales, or 29% of its total re…
+  – CoreWeave (NASDAQ:CRWV), Nebius (NASDAQ:NBIS) and Firmus are expected to account for $123 billion of that contribution.
+  – For 2028, the partners have outlined plans to deploy 5.3 GW of capacity, which Evercore estimates could represent $177 billion, or 19% of Nvidia's sales.
+  – Lambda's 352-megawatt Beacon Point Phase 2 project faces contractual termination risks following developments involving Hut 8 and Anthropic.
+Link: https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Nvidia: Evercore cuts price target on rising neocloud financing risks; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 14/12 03h06
+id: E05-NVDA-3e5487626d-2026-12-14 · status: linha
+
+[ATENÇÃO] E05 · NVDA · “About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia
+Yahoo Finance · 14/12 02h46 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Key Takeaways - Nvidia (NVDA) stands to benefit from Morgan Stanley's forecast of $1.6 trillion in hyperscaler capital spending in 2027.
+  – - Microsoft (MSFT) increased annual capital spending by 80% to $116 billion in fiscal 2026, while Amazon (AMZN) spent $132 billion in 2025.
+  – - Alphabet (GOOG) and Meta Platforms (META) expect 2026 capital expenditures of up to $205 billion and $145 billion, respectively.
+  – - Wall Street expects Nvidia's annual revenue to grow 72% in its fiscal year ending January 2028.
+  – 11 questioning whether AI spending was about to roll over.
+  – Morgan Stanley still sees it rising sharply in 2027, and that's great news for Nvidia.
+Link: https://finance.yahoo.com/technology/articles/70-increase-hyperscaler-capex-means-054644519.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: “About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 14/12 02h46
+id: E05-NVDA-fbc8e75d06-2026-12-14 · status: linha
+
+[ATENÇÃO] E05 · NVDA · Nvidia needs to lower 2027 guidance to reset expectations: Klay Group
+CNBC · 13/12 23h55 · + Yahoo Finance · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – 04:23 Sun, Dec 13 20269:56 PM EST
+Link: https://www.cnbc.com/video/2026/12/14/nvidia-needs-to-lower-2027-guidance-to-reset-expectations-klay-group.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no CNBC: Nvidia needs to lower 2027 guidance to reset expectations: Klay Group; confirmar o número no texto antes de repassar'
+Fonte: CNBC 13/12 23h55
+id: E05-NVDA-80df6308ef-2026-12-14 · status: linha
+
+[ATENÇÃO] E05 · ITUB4 · Estratégia busca ‘turbinar’ dividendos de Petrobras (PETR4), Vale (VALE3), Itaú (ITUB4) e mais; conheça
+Money Times · 13/12 10h00 · fonte única · licença: integral
+Do texto:
+  – Estratégia busca ‘turbinar’ dividendos de Petrobras (PETR4), Vale (VALE3), Itaú (ITUB4) e mais; conheça Petrobras (PETR4), Vale (VALE3) e Itaú (ITUB4) são algumas das ações preferidas dos investidores focados em gerar r…
+  – Isso não é à toa, afinal trata-se das empresas da B3 que mais distribuíram dividendos e juros sobre capital próprio (JCP) nos últimos 5 anos.
+  – A informação é de um levantamento da XP, que analisou a parcela de lucros pagos por empresas brasileiras entre novembro de 2021 e outubro de 2026.
+  – As três companhias acumulam centenas de bilhões de reais em remuneração aos acionistas no período: - Petrobras (PETR4): R$ 529,16 bilhões; - Vale (VALE3): R$ 126,02 bilhões; - Itaú (ITUB4): R$ 108,08 bilhões.
+  – Brasil lidera distribuição de proventos na América Latina Em 2026, Petrobras e Vale mantiveram o posto de maiores pagadoras de proventos entre as empresas listadas na B3.
+  – Segundo a consultoria Elos Ayta, que analisou as distribuições ao longo do ano entre janeiro e setembro, PETR4 e VALE3 pagaram R$ 27,5 bilhões e R$ 23,1 bilhões aos acionistas, respectivamente.
+Link: https://www.moneytimes.com.br/estrategia-busca-turbinar-dividendos-de-petrobras-petr4-vale-vale3-itau-itub4-e-mais-conheca-lbrdbb120/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4 · PETR4 · VALE3
+Como falar: 'saiu no Money Times: Estratégia busca ‘turbinar’ dividendos de Petrobras (PETR4), Vale (VALE3), Itaú (ITUB4) e…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 13/12 10h00
+id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 [ATENÇÃO] E05 · AVGO · Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Rises
 Yahoo Finance · 11/12 18h14 · fonte única · licença: resumo
@@ -289,35 +339,26 @@ Fonte: Money Times 10/12 18h34
 id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (173)
+## OUTRAS NOTÍCIAS (só manchete) (27)
 
-· BTC Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-drop-bull-case-changed-101316523.html
-· NVDA Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire (Fortune) https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/
-· AVGO Broadcom Inc. (AVGO) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/AVGO/
-· NVDA Broadcom: A Dividend Growth Machine Coming For Nvidia (Seeking Alpha) https://seekingalpha.com/article/4977343-broadcom-dividend-growth-machine-coming-for-nvidia
-· COHR Coherent: Invest In The Leading Independent Player In Western AI Photonics (NYSE:COHR) (Seeking Alpha) https://seekingalpha.com/article/4977340-coherent-invest-in-the-leading-independent-player-in-western-ai-photonics
-· PLTR Palantir Just Crossed A Historical Moment (NASDAQ:PLTR) (Seeking Alpha) https://seekingalpha.com/article/4977337-palantir-just-crossed-a-historical-moment
-· NVDA Key facts: NVIDIA Posts $115.8B Revenue; StoneX, Peers Cut Targets (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b68000d85198e:0-key-facts-nvidia-posts-115-8b-revenue-stonex-peers-cut-targets/
-· BTC Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/goldman-sachs-abandons-bitcoin-premium-073817206.html
-· GOOGL Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4977316-microsoft-is-under-attack-from-alphabet-and-anthropic
-· BTC Why Did Goldman Kill Its “Boomer Candy” Bitcoin Fund? A Bloomberg Analyst Weighs In (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-did-goldman-kill-boomer-064519189.html
-· BTC Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/tom-lee-says-hes-very-062257522.html
-· BTC Bitcoin rebounds above $47k as miner distress and capital outflows weigh (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-above-47k-miner-061507294.html
-· NVDA Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For A… (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/dan-ives-stock-picks-2027-055757165.html
-· NVDA Nvidia’s China Chip Controversy Exposes Deep Cracks in US Export Policy (Investing.com) https://www.investing.com/analysis/nvidias-china-chip-controversy-exposes-deep-cracks-in-us-export-policy-200693434
-· BTC Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjRGcXA5Nk1vMlBGeDVPY1BWSGN1NzF4YWtUYVVXN0xucVFNYlZHeEtsQkYtckZzR2hpTU52TDV4cmVldjRDaFp0czI1ZFNaOHU4RXFXQXZib3QxRHZVNGR5TlVXXzJ6eXE2aTJVUk1NUWVwZHg3R20xOVhxS0tiaGhQVXNIZzYyc0ZWamotSHV6TGlLSWEzdlRTTDlUNGY5T2c?oc=5
-· NVDA Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership
-· NVDA Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang (The Wall Street Journal) https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6
-· UST Treasury Yields Snapshot: December 11, 2026 (Seeking Alpha) https://seekingalpha.com/article/4977291-treasury-yields-snapshot-december-11-2026
-· BTC Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-brian-armstrong-says-041151404.html
+· AVGO Broadcom: 4 Reasons To Accumulate Aggressively Before 2027 (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977578-broadcom-4-reasons-to-accumulate-aggressively-before-2027?source=feed_tag_long_ideas
+· NVDA Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on (MarketWatch) https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c
+· USDBRL Bitcoin (BTC) cai e perde US$ 47 mil com volta da pressão do dólar, liquidações e temor sobre segurança; veja preços das criptomoedas hoje (14) (Money Times) https://www.moneytimes.com.br/bitcoin-btc-cai-e-perde-us-47-mil-com-volta-da-pressao-do-dolar-liquidacoes-e-temor-sobre-seguranca-veja-precos-das-criptomoedas-hoje-14-rens/
+· BTC Mapping the Market: Bitcoin on the verge of bigger losses (Reuters) https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/
+· DI Ata do Copom e encontro de Trump com Xi marcam a semana no mercado (UOL Economia) https://economia.uol.com.br/colunas/por-dentro-da-bolsa/2026/12/14/ata-do-copom-varejo-nos-eua-e-encontro-de-trump-com-xi-marcam-a-semana-no-mercado.amp.htm
+· DI A dor do outro: investidores tentam reverter maré vermelha na bolsa de olho em reunião do G20, ata do Copom, juros na Europa e no Japão e equipe de T… (Seu Dinheiro) https://www.seudinheiro.com/2026/colunistas/dor-do-outro-investidores-tentam-reverter-mare-vermelha-bolsa-g20-ata-copom-juros-equipe-trabuco-rsgp/
+· BAC A year after selling BofA's revival, Moynihan confronts a tougher reality (Reuters) https://www.reuters.com/business/finance/year-after-selling-bofas-revival-moynihan-confronts-tougher-reality-2026-12-14/
+· USDBRL Ibovespa tenta reverter maré vermelha de olho no G20; Ibovespa em dólar sobe nesta segunda-feira (14) (Money Times) https://www.moneytimes.com.br/ibovespa-tenta-reverter-mare-vermelha-de-olho-no-g20-ibovespa-em-dolar-sobe-nesta-segunda-feira-14-jcav/
+· AVGO Broadcom: Upside Just Got Cut In Half (Rating Downgrade) (Seeking Alpha) https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUhfZUtZY3ZWdllHVEJFdnhad1RuYVlaaW81aUlDajR0LVlKOF9KOUxsVnZ6enJ4ZHNReVFJcUtoLV93WDlpUURKM3RSdi1Xc2VXWlU3SWRMbzZndzhzSmVnQnplOGhQd2p1UmNWQThGWExHN3Rsb1BjQ0kzajJMM0E5MXVfZXg2MzFRWUFoeTVmbHlReDVWdzJR?oc=5
+· ETH ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead (CoinDesk) https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTBSOGlQVHd2OTdEZk44N0tKcE1FYVUyOGZXakY4bGZsalNpWHFwWmVraTNsZHVyVUR6bzVUWDlZTGM3T0oxTzFOTmNV?oc=5
+· NVDA The Zacks Analyst Blog Highlights NVIDIA (Yahoo Finance) https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXJ0T183SzNJWjNVUVl4OVFfazg0Mkt4cTFBUlJ4cWpYN3BjSDVhZm1QdlFkanBucmctd01LZ0RmRUlHaUVPLVYwQ1pwVzlQbGNwMHRGOHNPT1RHXzhJTldsbUhuWUVpTHBRNWZORnBKdHZOVkRZZzhHWERCNlNSbWJTN0xIYWlic0F4Vmp2Q0NEampjSlBSTV9wS094LW5JVkVn?oc=5
+· BTC Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjB5RUNWX0RTZGdDaVN0eWNuTUtfazN4SjNxeFhDNUw3SnZYTEk4cVotVVJlYmNZNTRJbXlLM3NsU0NHb1hpT3JkRzNBWGhva3B2OFU5aXIxczROVWp6MTJQa19UVXVpeTdhekotS1FJdVNnQmM3SXhhdk1KTFFadkJ0d3MxUmNkVjJBa0hxNmRTNGhDYmRTNDhyRHQ?oc=5
+· AVGO Will Broadcom Stock Rejoin the $2 Trillion Club in 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxQTE5BSFNQa29RQzhvNGRLb0czVi0zeTRpN0JGaFI2Zk1ONXV3VGN6cThCamJuYzBXTHB0X1pLZTJfejlrdUlXWUM1cWw4Zlh3U3dRTEVQeGx6U1prbG9DR3ZFQlpOclpIWmwtRkNDZVRZRU5jaVA1aTI5dmg0M1NES1FKb3pqNURTREdwajVDQ0NMU21rdHItaThScms2dw?oc=5
+· MINERIO Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year (The Wall Street Journal) https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXpaWFVpU3I3a2toN1otNDZQWlpSdzdaalpYUUprRjVwOTFuYjRIWE9WRVJKLU5HWC1OSXlxV2l2cVpfcDgxM1RGM1FzSXRhb3dubUpKZS1WeDI5U2FMVldhRXA0V0NPWWtDNFA4bDJ4UXZmSEdNUHdNT2hadzU1MXV3ZGRmb2ZQTnphTUxlRGp1VDkzbGlkVnFzcy0?oc=5
+· UST U.S. Treasury yields edge higher as investors weigh further rates hikes (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5
 · NVDA Prediction: This Is How Nvidia Stock Will Finish the Month of December (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-finish-month-162001608.html
 · TSLA Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-optimus-ambitions-already-priced-160927856.html
 · PETR4 Petrobras reajusta preço do querosene de aviação em 0,8% (Estadao) https://www.estadao.com.br/em-alta/economia/petrobras-reajusta-preco-querosene-aviacao-dezembro-2026/
-· AVGO Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-shares-soar-investors-023705008.html
-· BTC Jack Dorsey's Block is airing 'Buy Bitcoin' commercials across the US (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:3e777a40e094b:0-jack-dorsey-s-block-is-airing-buy-bitcoin-commercials-across-the-us/
-· INTC Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-001546226.html
-· NVDA Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/brad-gerstner-says-nvidia-trading-000759028.html
-· USDBRL Bolsa fecha a semana em queda de 3%; Dólar cai nesta sexta-feira (g1) https://g1.globo.com/google/amp/jornal-nacional/video/bolsa-fecha-a-semana-em-queda-de-3-dolar-cai-nesta-sexta-feira-15329046.ghtml
 · USDBRL Ibovespa cai mais de 1,5% e dólar sobe a R$ 5,78 com PEC fiscal desidratada e tombo das Bolsas de NY (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/ibovespa-mira-inflacao-dos-eua-apos-a-superquarta-o-que-esta-em-jogo-para-os-juros/
 · USDBRL Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana
 · AXIA3 Axia Energia (ex-Eletobras) aprova resgate de R$ 4 bilhões em ações PNC (CNN Brasil) https://www.cnnbrasil.com.br/infra/axia-energia-ex-eletobras-aprova-resgate-de-r-4-bilhoes-em-acoes-pnc/
@@ -327,28 +368,3 @@ id: E05-PETR4-b0c025a49d-2026-12-10 · status: expirado · íntegra disponível
 · USDBRL Dólar fecha em baixa: pacote fiscal ajuda, mas cenário externo dita movimento da moeda (O Globo) https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/dolar-fecha-em-baixa-pacote-fiscal-ajuda-mas-cenario-externo-dita-movimento-da-moeda.ghtml
 · UST The 10-year Treasury yield is falling fast in December as investors flip between relief and fear (MarketWatch) https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUVlMllaSVFOcTJoLU83U2s5MFRmRkVQME9DY1J2djhucDZOSnhaUThXODh4N2pMV05PMnR6SHNQVzVMVTFDMXRMVVFBU1FjY0tKUUszRnpkcEtyQlNGX0o2cDZMUkNWZkZVa0Nvb2pPVDNJUFBIYVJRSTVoWmVxSmZGODl4RWdhcTlxTU5Kdl94RmtIaHFFZnhmaGlrYzFMLV9zSG4zZHlwZlVYQWQxTEV5ZE1CRlRXSXhzcEcwRFJPdTF4dmYxU2FJTDZnODhRXzZHbEtR?oc=5
 · UST Treasury Yields Bounce Back Up as Stocks Recover (The Wall Street Journal) https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5
-· NVDA Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-44-below-record-203701234.html
-· USDBRL Dólar cai a R$ 5,75 nesta sexta, mas fecha semana em alta de 0,74% (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-cai-5-75-sexta-fecha-semana-alta-risco-fiscal-11-12-2026
-· USDBRL Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/
-· AMD Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html
-· USDBRL Dólar fecha em queda após sessões com estresse fiscal (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-apos-sessoes-com-estresse-fiscal/
-· COHR Coherent: Why I'm More Bullish Than Ever Entering 2027 (NYSE:COHR) (Seeking Alpha) https://seekingalpha.com/article/4977217-coherent-why-im-more-bullish-than-ever-entering-2027
-· USDBRL Dólar à vista fecha em baixa de 0,54%, a R$5,7503 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-054-a-r57503-na-venda-2152341
-· NVDA Nvidia trades chip sales for rentals, taking on risks of aging hardware (Reuters) https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/
-· NVDA NVIDIA ROIC Hits 80%: Why Its 2027 Growth Story Isn't Over (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-roic-hits-80-why-190000116.html
-· TSLA German far-right state premier says Tesla considering investment in Saxony-Anhalt (Yahoo Finance) https://uk.finance.yahoo.com/news/german-far-state-premier-says-185309869.html
-· NVDA Should Nvidia (NVDA) Investors Worry About Control Weaknesses And Rising Competitive Pressure? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-investors-worry-control-182213610.html
-· PETR4 Ibovespa sobe, mas tem ganhos limitados por tombo da Petrobras; dólar cai 0,54% e fecha a R$ 5,75 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/do-risco-fiscal-ao-futuro-da-selic-ibovespa-enfrenta-mais-um-teste-apos-semana-turbulenta/
-· KO Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027. (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1ljOVFUNVJobmJhb3Y5SGVfT3NQM3pfUnBtM0NsTFI2VEEzRWVkSnNJTV9wQ2s0WW9mbjc2Z0ZVSTVUV1ZWdWdyT21TdFM0MFlMeEU5UllYTDlJQzIwYWJsTkk0VXZrVmZnbTN2SkJZZDExZWItby1wMHdsS1YwaXhtcW5hY1FHd05WSVN4bUU5RGxGRk5nTG9SeDJiMUJ3?oc=5
-· UST US Treasury yields fall as oil drop eases inflation worries (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M128:0-us-treasury-yields-fall-as-oil-drop-eases-inflation-worries/
-· BBAS3 Banco do Brasil (BBAS3) leva mais um corte no crédito, mas tem um trunfo na manga para se recuperar (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-leva-mais-um-corte-no-credito-mas-tem-um-trunfo-na-manga-para-se-recuperar/
-· BBAS3 Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbsa3-sp-tesoura-perfil-de-credito-e-ve-2027-mais-dificil/
-· AVGO Broadcom: Everyone Wants To Control Their Own Destiny (Seeking Alpha) https://seekingalpha.com/article/4977219-broadcom-avgo-everyone-wants-to-control-their-own-destiny
-· BTC Bill Gates warns Bitcoin's security is at risk (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bill-gates-warns-bitcoins-security-193241830.html
-· NVDA “We’ve Passed Peak Incremental Demand Acceleration” for AI, per an Investor on Bloomberg. Nvidia’s Best Growth Is Behind It (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ve-passed-peak-incremental-demand-185047893.html
-· INTC Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-intel-biggest-183310669.html
-· BAC Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-stock-still-182317622.html
-· AVGO Broadcom Stocks Rise 1.99% as AI Chip Revenue Soars 245% to $22.3 Billion (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:4df180012094b:0-broadcom-stocks-rise-1-99-as-ai-chip-revenue-soars-245-to-22-3-billion/
-· PETR4 Ibovespa Hoje Ao Vivo: Bolsa sobe após aprovação do pacote fiscal; PETR4 cai 4% (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/
-· AVGO Broadcom: A 10x P/E Ratio Is A Crime (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977190-broadcom-a-10x-pe-ratio-is-a-crime
-· (+113 manchetes; lista completa em eventos/noticias.json)
