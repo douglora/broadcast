@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 14/12 15h05
+NOTÍCIAS E FATOS · 14/12 16h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 481 veículo fora da lista, 39 sem ativo, 0 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 477 veículo fora da lista, 37 sem ativo, 4 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (15)
 
@@ -208,8 +208,22 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (92)
+## OUTRAS NOTÍCIAS (só manchete) (106)
 
+· VALE3 Vale (VALE3) cai 4% e puxa Ibovespa para o negativo; o que está por trás da queda? (Money Times) https://www.moneytimes.com.br/vale-vale3-cai-4-e-puxa-ibovespa-para-o-negativo-o-que-esta-por-tras-da-queda-lils/
+· USDBRL Empresários veem inflação mais alta, dólar a R$ 5,50 e crescimento menor da economia em 2027 (Exame) https://exame.com/economia/empresarios-veem-inflacao-mais-alta-dolar-a-r-550-e-crescimento-menor-da-economia-em-2027/
+· JPM JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still 18% Undervalued? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-issues-fresh-181243784.html
+· VALE3 Vale tomba mais de 3% e perde R$ 10 bilhões em valor de mercado só hoje (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/vale-tomba-mais-de-3-e-perde-r-10-bilhoes-em-valor-de-mercado-so-hoje/
+· BAC Bank of America Makes Bold Call on Carnival Stock for 2027 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:95bfd489e094b:0-bank-of-america-makes-bold-call-on-carnival-stock-for-2027/
+· AMD AMD Sees Over 80% Revenue Growth in 2027 As AI Demand Outruns Supply: Rosenblatt (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:23c8acb1a094b:0-amd-sees-over-80-revenue-growth-in-2027-as-ai-demand-outruns-supply-rosenblatt/
+· BAC Coherent Stocks Surge 7.54% on a Bank of America Upgrade and a $325 Target (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:32b2f971b094b:0-coherent-stocks-surge-7-54-on-a-bank-of-america-upgrade-and-a-325-target/
+· BTC Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:1bfbcedd8094b:0-bitcoin-slips-below-47k-as-us-stocks-rise-ahead-of-trump-xi-talks/
+· VALE3 Tempo real: Ibovespa cai 1% e perde os 164 mil pontos com Vale (VALE3) e piora de NY; dólar sobe (Money Times) https://www.moneytimes.com.br/tempo-real-14-12-26-lils-davs/
+· NVDA Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4977654-nvidia-the-market-is-pricing-in-a-disaster
+· TSM TSMC Stocks Rise 1.08% After Record November Revenue Jumps 63.5% (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:4cc690ed2094b:0-tsmc-stocks-rise-1-08-after-record-november-revenue-jumps-63-5/
+· AVGO Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e73ce4b36094b:0-broadcom-stocks-rise-4-11-after-lifting-2027-ai-revenue-target-to-125-billion/
+· NVDA Bank of America Sends a Chilling Warning to Nvidia Stock Investors (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f81094b39094b:0-bank-of-america-sends-a-chilling-warning-to-nvidia-stock-investors/
+· AMD AMD Rises 103% in a Year: Should You Buy, Sell or Hold the Stock? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWR0RUZadjF5OWJqUnN4NXBlcDluQ09RU3hGMFRoOUFKZEtKSUJfUGZNSllaQ2ZDTXpXaTVUZHV2NkFLdk9LRzJ4c0dSQnREdmRJaXlqb0pCX3ZhTkhJVVRlSDg3RGotWkJ2dENhYjhBSnBOOEFXdXk4azF3azI4eHBDZEdYMWVMTlVkZXNiNW1IV1JsNlg4cWJVWnZzSEx4TWdPNFV4aXZlNEktYkEtckJmRmFfVWM0?oc=5
 · PLTR Palantir CEO Alex Karp on the sovereign AI revolution and enterprise adoption (CNBC) https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html
 · NVDA Nvidia faces custom chip competition as BofA cuts forecasts (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-faces-custom-chip-competition-173100633.html
 · GOOGL Amazon, Google, Meta, SpaceX to accelerate capex in 2027, moderate in 2028: WF (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:a3e81a0d8094b:0-amazon-google-meta-spacex-to-accelerate-capex-in-2027-moderate-in-2028-wf/
@@ -256,18 +270,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · BTC Current price of Bitcoin for December 14, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-14-2026/
 · USDBRL Dólar sobe com avanço da moeda americana no exterior; Bolsa cai (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-acompanhando-avanco-da-moeda-americana-no-exterior.shtml
 · USDBRL Dólar sobe ante o real em sintonia com o exterior (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/14/dolar-abre-em-alta-ante-o-real-em-sintonia-com-exterior.htm
-· COHR Bull of the Day: Coherent (COHR) (TradingView (Reuters)) https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTZVbWRvWldxenBXelBxZFJSdUlFWTF6NkFqWExqOWVlSUJ4MU41RjdHMkVxcjY0N1ktZ3o0S2xzU2NLYUNkV0h2dDVtTWtZT2c0VVY3dmxpMkktVzQzcHIyNktFSWJjOFZTYlA5bEZWdlhFMDlzSi1Gd0xZZ2Rxd3ZPRmFWdmpIWHdzYmJB?oc=5
-· MU Weekly Recap: Micron's buyback authorization activates and revenue sets records (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXlwVndSa29UU3RjQ09aLVNDY2pXT2FOZVNzMVVFQ1MzRDdwWUpqMC1RaDhfREtBRHFwVW9FOHJUQjZYMnUwWE9XcjNWbXBaNWdDdDVYSFNtcEFmaHhCeC1GaUpZaFJwV0R1MmFnUXlBcEljMHRfcy1nVUktZzV2MzQ0YmlaeHpTd0dBS3FUY1VkZVhKOEhHVTR3c2ZPdFdXMWMwZW5TZFpUR3ZoY1FuTDJrUlpDYlpxZEFFaHBnMXNWQWc3RkFETURiUEpRd3lJSFAxQkNodw?oc=5
-· ITUB4 Por que comprar WEG (WEGE3) se ela passou ilesa pela queda das ações de IA? Itaú BBA responde (Money Times) https://www.moneytimes.com.br/por-que-comprar-weg-wege3-se-ela-passou-ilesa-pela-queda-das-acoes-de-ia-itau-bba-responde-mazv/
-· VALE3 Ibovespa cai na contramão do exterior com tombo de Vale; dólar sobe (Exame) https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/
-· VALE3 Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério (InfoMoney) https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/
-· BAC Bank Of America: Series N Now Becomes Attractive (NYSE:BAC.PR.N) (Seeking Alpha) https://seekingalpha.com/article/4977619-bank-of-america-series-n-now-becomes-attractive
-· JPM Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET) (Seeking Alpha) https://seekingalpha.com/news/4682116-arista-networks-coherent-added-to-jp-morgans-analyst-focus-list
-· BTC Strategy Buys Another 500 Bitcoin As Price Crumbles (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-another-500-bitcoin-134500407.html
-· ITUB4 A ação que segue como 'queridinha' do Itaú BBA (O Globo) https://oglobo.globo.com/blogs/capital/post/2026/12/a-acao-que-segue-como-queridinha-do-itau-bba.ghtml
-· BAC Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:f441a010e094b:0-marvell-coherent-lattice-semiconductor-upgraded-by-bank-of-america/
-· VALE3 Ibovespa recua com Vale e desconfiança fiscal em dia de liquidez reduzida | Finanças (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-recua-com-vale-e-desconfianca-fiscal-em-dia-de-liquidez-reduzida.ghtml
-· MU Micron Can Finally Buy Back Its Stock. Should You? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-finally-buy-back-stock-132702411.html
-· NVDA “I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/m-expecting-nvidia-30-says-132448584.html
-· DI BTG Pactual vê Selic 'parada', inflação alta e baixo crescimento em 2027; onde investir neste cenário? (Money Times) https://www.moneytimes.com.br/btg-pactual-ve-selic-parada-inflacao-alta-e-baixo-crescimento-em-2027-onde-investir-neste-cenario-lbrdjm059/
-· (+32 manchetes; lista completa em eventos/noticias.json)
+· (+46 manchetes; lista completa em eventos/noticias.json)
