@@ -1,8 +1,62 @@
-NOTÍCIAS E FATOS · 14/12 12h05
+NOTÍCIAS E FATOS · 14/12 13h29
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 462 veículo fora da lista, 42 sem ativo, 5 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 480 veículo fora da lista, 41 sem ativo, 9 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas
+Valor Economico · 14/12 13h00 · + TradingView (Reuters), UOL Economia · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – As plataformas P-25 e P-31, que estavam a caminho do descomissionamento, foram recuperadas e modernizadas para continuar operando até a entrada em funcionamento da nova plataforma P-88, cujo primeiro óleo está previsto…
+  – Os investimentos para extensão da vida útil das duas unidades fazem parte do plano de negócios 2027-2031 da Petrobras, informou a empresa.
+  – Após o encerramento do processo de venda de Albacora, em 2022, a Petrobras manteve as duas plataformas em seu portfólio e iniciou uma nova etapa de revitalização do campo.
+Link: https://valor.globo.com/empresas/noticia/2026/12/14/petrobras-retoma-produo-em-albacora-e-prev-investir-us-400-milhes-em-plataformas.ghtml
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: PETR4
+Como falar: 'saiu no Valor Economico: Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas; confirmar o número no texto antes de repassar'
+Fonte: Valor Economico 14/12 13h00
+id: E05-PETR4-4e356dc337-2026-12-14 · status: pendente
+
+[ATENÇÃO] E05 · MRVL · The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close
+Yahoo Finance · 14/12 12h53 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Key Takeaways - Marvell Technology (MRVL:NASDAQ) CEO Matt Murphy told Jim Cramer the Lumentum (LITE:NASDAQ) deal creates $10 billion of operating income by 2030, from $11 billion of revenue synergies and $3 billion of c…
+  – - At 20x forward earnings, well below its five-year average of 32x, Marvell's stock isn't pricing in the synergies.
+  – CNBC's Jim Cramer pointed to the $11 billion of revenue synergies Marvell expects: "I've never heard of that big a revenue synergy gain." Murphy's response?
+  – "It's actually even bigger than that." Now that's confidence.
+  – How Murphy gets to $10 billion The $11 billion is the deal's revenue synergy figure for 2030.
+  – TIKR tracks 42 analysts on Marvell.
+Link: https://finance.yahoo.com/markets/stocks/articles/lumentum-merger-creates-10-billion-155352297.html
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: MRVL · LITE
+Como falar: 'saiu no Yahoo Finance: The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 14/12 12h53
+id: E05-MRVL-3f78bcccf3-2026-12-14 · status: pendente
+
+[ATENÇÃO] E05 · BTC · Bitcoin falls below $47,000 as traders price in more Fed rate hikes
+Yahoo Finance · 14/12 12h05 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Bitcoin (BTC-USD) fell more than 2% on Monday, trading below $47,000 as investors priced in further Federal Reserve interest rate tightening next year.
+  – Louis Fed president Alberto Musalem said on Monday that interest rates are still too low and that additional hikes will be needed to bring inflation back to the central bank's 2% target.
+  – The Federal Reserve raised rates by 25 basis points last week and released its dot plot projection, pointing to at least two more hikes next year.
+  – Polymarket bettors placed a 35% chance on two rate increases in 2027, and 22% believe that three are on the table.
+  – The move comes after bitcoin briefly surpassed $50,000 last week, bouncing off a more-than-two-year low.
+  – "For crypto, liquidity likely remains a near-term headwind, although I think prices have already reflected a good deal of that risk," said Fundstrat's head of digital assets Sean Farrell on Friday.
+Link: https://finance.yahoo.com/markets/article/bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-150500872.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 14/12 12h05
+id: E05-BTC-ace25438f2-2026-12-14 · status: pendente
+
+[ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan names CFO successor and raises 2027 expense outlook
+TradingView (Reuters) · 14/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:789c99ef807a7:0-weekly-recap-jpmorgan-names-cfo-successor-and-raises-2027-expense-outlook/
+Por que importa: troca no comando reabre a discussao de estrategia e de alocacao de capital
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan names CFO successor and raises 2027 expense outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 14/12 08h00
+id: E05-JPM-51ef55665b-2026-12-14 · status: linha
 
 [ATENÇÃO] E05 · CURY3 · Cury Construtora (CURY3) paga dividendos nesta segunda-feira
 Suno Noticias · 14/12 09h00 · fonte única · licença: resumo
@@ -145,8 +199,23 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (58)
+## OUTRAS NOTÍCIAS (só manchete) (73)
 
+· NVDA Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) (Seeking Alpha) https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment
+· VALE3 Dólar sobe em sintonia com o exterior e Ibovespa cai penalizada por Vale (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0MK:0/
+· NVDA Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4977655-nvidia-the-market-is-making-a-historic-mistake
+· BTC Strive - Purchases 768 Bitcoin At $45,620 Per Bitcoin - SEC Filing (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P0WE:0-strive-purchases-768-bitcoin-at-45-620-per-bitcoin-sec-filing/
+· BAC Lattice Semiconductor climbs 8% on Bank of America upgrade, hits 52-week high (LSCC) (Seeking Alpha) https://seekingalpha.com/news/4682167-lattice-semiconductor-climbs-8-percent-on-bank-of-america-upgrade-hits-52-week-high
+· NVDA Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says (MarketWatch) https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd
+· BTC Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/wall-street-s-grand-bitcoin-experiment-is-showing-its-cracks
+· NVDA Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4977645-nvidia-a-closer-look-at-10-q-disclosures-export-controls-and-valuation
+· BABA BABA Shareholder Alert: Investors With Losses May Seek to (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/14/3420910/3080/en/baba-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-alibaba-group-holding-limited-securities-lawsuit-contact-levi-korsinsky.html
+· NVDA Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street (Barron's) https://www.barrons.com/articles/nvidia-stocks-catalyst-lutnick-huang-250819f4
+· NVDA Nvidia in talks with Nscale on financing its West Virginia data center - NYT (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWUwM2NRVmlGYkZMa3VPR25pSDBKaXBQYmxrNWloNzdCU0VBRjlNeU1zNmZzNXUxM21Yb2E4VE5HeGpTeWN5YzZVbkNDcWZIRXF6UWJXODZ0N2gxS2ZoR2hmWWNESTFYWWdkLVU1M2JkR21MdmNaMFJ5TWxid0RCZWhQd3dZcVNhY1B6cmw1RjQwaTRUaXJJX21CZWR5dkZVUDJwbERmTG1FQTRZMktTSFJzd284ZVN3SktKOGcwcS15YmJ5WWtoeHdMUUxPRmJXaVlB?oc=5
+· MU Susquehanna’s Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxPT19ZRThiV0ZFQTJvcXpLRmtPdjJfXzZFTDVkZkdvdW82NkUwZkR0dEN5SHh6OWVpSk5tZGk5MFNQZ0JqR1hTZ0VzT3U3MExROVpXcVBRa2Jnb0RpMHpNWXRHaUg0ejhjX1VRLTRsV0Y4MmYtWkk5VkRkLUp3VXhUUWhvMmFncXdPcUNDaGZwdmtMbWVhVmZaVEdNMEZFSGNBUERNMQ?oc=5
+· BAC Fed Finalizes Capital Rules: Can Bank of America Accelerate Buybacks? (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxONVZaTlNmTG5OckJZSnJ0eW1NS1RUNUQzd3hiVXFtTWd4amJ0X0hsUFhKT0RMdVBLQVlWSlZmdmNoSFRZcWtNb2dkRkF5bTZuWmJYZ0Q2azl2Q09ZRFNZcmF6cGFvSE1Td3dwMW5hcHd6Y1RIYVpsUzlQMDhLck1INEJzQzFZN3ZSWEpvNjZmTTlTYUNiOEwzZVhDQmVaUQ?oc=5
+· NVDA ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5
+· BTC Strategy Buys 500 More Bitcoin, Sells $365 Million in Stock (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitgFBVV95cUxPWndvUUVqVWM1VzRRQ1VPYzhMWWlnZW1xYzVWdzc1TUFITHpsZzlfVklDbnREclRzaXJWNkMtTFo4Q0RaSDhqMERKNWRkTnF6blZmTUdhQm9fZnZ5TjVmSU0tSEhubGo3VldsTkozS3VWYk52czlxOGNIcXNwYThIXzFHQ0x6cnRtSlFNYWhweVpnMF9EakNVRHc1cXZXTFlzMUNubnp1bk1ndFJzN0cwNWVjLXdYQQ?oc=5
 · NVDA Nvidia in talks with Nscale on financing its West Virginia data center - NYT (NVDA) (Seeking Alpha) https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt
 · MELI34 Mercado Livre cobra mais de vendedor e consumidor ao mesmo tempo. Até quando? (Exame) https://exame.com/invest/mercados/mercado-livre-cobra-mais-de-vendedor-e-consumidor-ao-mesmo-tempo-ate-quando/
 · PETR4 Petrobras retoma produção no campo de Albacora e prevê adicionar ao menos 30 mil bpd (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0I6:0/
@@ -192,16 +261,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · KO PepsiCo Turned $10,000 Into $16,000, Far Behind Coca-Cola (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxNRG0xb0RUbGQ1STc1bm9KTDNVcEhpTGNyNEMzc00zN1ZKRzJyUzBUTlQzbDlRRlVPdGpsM2NDanZibG1Yajh5YTlJQXRpQVhyWnFsOGNvWWFvYVpVX0NFd3hwbHFkckMyZVltLXRHaHRDeTNYYWRIY1B4X2o0MWVOZmNWV0FwVFdBcFJ2WnowSzctek0?oc=5
 · AVGO Broadcom: 4 Reasons To Accumulate Aggressively Before 2027 (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977578-broadcom-4-reasons-to-accumulate-aggressively-before-2027?source=feed_tag_long_ideas
 · NVDA Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on (MarketWatch) https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c
-· USDBRL Bitcoin (BTC) cai e perde US$ 47 mil com volta da pressão do dólar, liquidações e temor sobre segurança; veja preços das criptomoedas hoje (14) (Money Times) https://www.moneytimes.com.br/bitcoin-btc-cai-e-perde-us-47-mil-com-volta-da-pressao-do-dolar-liquidacoes-e-temor-sobre-seguranca-veja-precos-das-criptomoedas-hoje-14-rens/
-· BTC Mapping the Market: Bitcoin on the verge of bigger losses (Reuters) https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-14/
-· DI Ata do Copom e encontro de Trump com Xi marcam a semana no mercado (UOL Economia) https://economia.uol.com.br/colunas/por-dentro-da-bolsa/2026/12/14/ata-do-copom-varejo-nos-eua-e-encontro-de-trump-com-xi-marcam-a-semana-no-mercado.amp.htm
-· DI A dor do outro: investidores tentam reverter maré vermelha na bolsa de olho em reunião do G20, ata do Copom, juros na Europa e no Japão e equipe de T… (Seu Dinheiro) https://www.seudinheiro.com/2026/colunistas/dor-do-outro-investidores-tentam-reverter-mare-vermelha-bolsa-g20-ata-copom-juros-equipe-trabuco-rsgp/
-· BAC A year after selling BofA's revival, Moynihan confronts a tougher reality (Reuters) https://www.reuters.com/business/finance/year-after-selling-bofas-revival-moynihan-confronts-tougher-reality-2026-12-14/
-· USDBRL Ibovespa tenta reverter maré vermelha de olho no G20; Ibovespa em dólar sobe nesta segunda-feira (14) (Money Times) https://www.moneytimes.com.br/ibovespa-tenta-reverter-mare-vermelha-de-olho-no-g20-ibovespa-em-dolar-sobe-nesta-segunda-feira-14-jcav/
-· AVGO Broadcom: Upside Just Got Cut In Half (Rating Downgrade) (Seeking Alpha) https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUhfZUtZY3ZWdllHVEJFdnhad1RuYVlaaW81aUlDajR0LVlKOF9KOUxsVnZ6enJ4ZHNReVFJcUtoLV93WDlpUURKM3RSdi1Xc2VXWlU3SWRMbzZndzhzSmVnQnplOGhQd2p1UmNWQThGWExHN3Rsb1BjQ0kzajJMM0E5MXVfZXg2MzFRWUFoeTVmbHlReDVWdzJR?oc=5
-· ETH ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead (CoinDesk) https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFRibWNOTzJpTVd4WnRHN2YtNk5IY3JLbGFtc2ZIaV9CNmNqaEFESkk5WW1zT2FiaUNoSUVkQXppSVJiYURzTXdfZWJEWGVEaC1fWXJPQVV5VmJ3Wjd2TzkzbG9EUXZlUHZJY0R5dS15ZEtObTBSOGlQVHd2OTdEZk44N0tKcE1FYVUyOGZXakY4bGZsalNpWHFwWmVraTNsZHVyVUR6bzVUWDlZTGM3T0oxTzFOTmNV?oc=5
-· NVDA The Zacks Analyst Blog Highlights NVIDIA (Yahoo Finance) https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXJ0T183SzNJWjNVUVl4OVFfazg0Mkt4cTFBUlJ4cWpYN3BjSDVhZm1QdlFkanBucmctd01LZ0RmRUlHaUVPLVYwQ1pwVzlQbGNwMHRGOHNPT1RHXzhJTldsbUhuWUVpTHBRNWZORnBKdHZOVkRZZzhHWERCNlNSbWJTN0xIYWlic0F4Vmp2Q0NEampjSlBSTV9wS094LW5JVkVn?oc=5
-· BTC Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over? (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjB5RUNWX0RTZGdDaVN0eWNuTUtfazN4SjNxeFhDNUw3SnZYTEk4cVotVVJlYmNZNTRJbXlLM3NsU0NHb1hpT3JkRzNBWGhva3B2OFU5aXIxczROVWp6MTJQa19UVXVpeTdhekotS1FJdVNnQmM3SXhhdk1KTFFadkJ0d3MxUmNkVjJBa0hxNmRTNGhDYmRTNDhyRHQ?oc=5
-· AVGO Will Broadcom Stock Rejoin the $2 Trillion Club in 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxQTE5BSFNQa29RQzhvNGRLb0czVi0zeTRpN0JGaFI2Zk1ONXV3VGN6cThCamJuYzBXTHB0X1pLZTJfejlrdUlXWUM1cWw4Zlh3U3dRTEVQeGx6U1prbG9DR3ZFQlpOclpIWmwtRkNDZVRZRU5jaVA1aTI5dmg0M1NES1FKb3pqNURTREdwajVDQ0NMU21rdHItaThScms2dw?oc=5
-· MINERIO Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year (The Wall Street Journal) https://news.google.com/rss/articles/CBMinAFBVV95cUxNLXpaWFVpU3I3a2toN1otNDZQWlpSdzdaalpYUUprRjVwOTFuYjRIWE9WRVJKLU5HWC1OSXlxV2l2cVpfcDgxM1RGM1FzSXRhb3dubUpKZS1WeDI5U2FMVldhRXA0V0NPWWtDNFA4bDJ4UXZmSEdNUHdNT2hadzU1MXV3ZGRmb2ZQTnphTUxlRGp1VDkzbGlkVnFzcy0?oc=5
-· UST U.S. Treasury yields edge higher as investors weigh further rates hikes (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5
+· (+13 manchetes; lista completa em eventos/noticias.json)
