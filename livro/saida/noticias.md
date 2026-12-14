@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 14/12 17h05
+NOTÍCIAS E FATOS · 14/12 18h05
 
-Pernas: noticias ok 8 novas (18 consultas; descartadas: 483 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 478 veículo fora da lista, 30 sem ativo, 4 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (16)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$400 mi em plataformas Por Reuters
+Investing.com · 14/12 11h31 · fonte única · licença: manchete
+Link: https://br.investing.com/news/commodities-news/petrobras-retoma-producao-no-campo-de-albacora-e-preve-adicionar-ao-menos-30-mil-bpd-2153360
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: PETR4
+Como falar: 'saiu no Investing.com: Petrobras retoma produção em Albacora e prevê investir US$400 mi em plataformas Por Reute…; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 14/12 11h31
+id: E05-PETR4-b7f1080b1a-2026-12-14 · status: pendente
 
 [ATENÇÃO] E05 · BABA · INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadli…
 PR Newswire · 14/12 17h00 · fonte única · licença: integral
@@ -224,8 +233,21 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (113)
+## OUTRAS NOTÍCIAS (só manchete) (126)
 
+· MU Options Action: Micron reports earnings Thursday (CNBC) https://www.cnbc.com/video/2026/12/14/options-action-micron-reports-earnings-thursday.html
+· SBSP3 "Vai demorar para cidadão perceber melhoria no saneamento", diz Tarcísio sobre Sabesp (InfoMoney) https://www.infomoney.com.br/politica/vai-demorar-para-cidadao-perceber-melhoria-no-saneamento-diz-tarcisio-sobre-sabesp/
+· BRENT Treasuries Rise as Gains Fade for US Stocks and Oil Prices (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices
+· BRENT Petróleo fecha em leve alta em meio a novas tensões no Oriente Médio (Money Times) https://www.moneytimes.com.br/petroleo-fecha-em-alta-buscando-recuperacao-em-meio-a-novas-tensoes-no-oriente-medio-davs/
+· USDBRL Fechamento: Dólar sobe 0,41% e fecha a R$ 5,77. Focus e expectativa de juros mais altos nos EUA pressionam o real (ADVFN) https://br.advfn.com/jornal/2026/12/fechamento-dolar-sobe-0-41-e-fecha-a-r-5-77-focus-e-expectativa-de-juros-mais-altos-nos-eua-pressionam-o-real
+· USDBRL Dólar fecha em alta de 0,41% com pressão fiscal no Brasil e expectativa de aperto monetário nos EUA (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-alta-de-041-com-pressao-fiscal-no-brasil-e-expectativa-de-aperto-monetario-nos-eua-davs/
+· USDBRL Dólar acompanha exterior e fecha sessão em alta ante o real (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/14/dolar-a-vista-fecha-em-alta-de-040-a-r57733-na-venda.htm
+· USDBRL Dólar à vista fecha em alta de 0,40%, a R$5,7733 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-040-a-r57733-na-venda-2153550
+· SBSP3 Sabesp: Tarcísio pede paciência e diz que melhora vai demorar a ser sentida (UOL Economia) https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/sabesp-tarcisio-pede-paciencia-e-diz-que-melhora-vai-demorar-a-ser-sentida.ghtm
+· COHR Coherent (COHR) Stock Looks Stretched After Fresh AI Optics Buzz (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-stock-looks-stretched-190832752.html
+· MU Should You Buy, Hold, or Sell Micron Stock Ahead of Q1 Earnings? (Yahoo Finance) https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUc5Qm5ZSGVMMTJKbmlFZ2xra0VmYzNfTGNMU1haX3FkamZFUHV1dnFJOHI0aGwtRjBjTTY5dTlkTko1eVhsZ3VOVlFHS0VCMXVRNEhSSmZtZ1JFbnpvaUUyd0lJRXdnX050NlQ4SUllTkM0S1hyMlNOZXZEbDJIVQ?oc=5
+· AMD AMD just delivered a massive AI demand signal, not unlike Broadcom (Yahoo Finance) https://news.google.com/rss/articles/CBMivwFBVV95cUxOckI1NF9icjE2SkFnN1ZRRFUycWdmeTRyNHZUZHd1LTI0UEdUTG45QklNZU0xcURoLWtWeG9aS0dxQ2VCcllSSGRsVEZibUlzYXA3X2p3SVpvMExhMTFoMy1MZFp1WW1Hdkl0N2RIYlE3ZlJGQ2pqai0zdTVnZm9xNmRsNUt1b1psTUZ6UFZUSU5wQkxPOFpEemlsSmpYVEptZWxBYmREbFpFTlg0dHgzYUxubzlTTHAwUUlidnNZYw?oc=5
+· GOOGL Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick (TradingView (Reuters)) https://news.google.com/rss/articles/CBMizwFBVV95cUxPdnJiOGp4YklhSjJvSVc3U3djV0tZTTZVUmgzUGRqdHJTMi10R2lpZ25qdjNCM1lPbkhrQ1hfR1BGY05Tczhrb1lFV0xURGVxZXppMDlXVkVMRVdVZzhraWNUTUdLZklZLVBDLVA3ZzlleWJ2SjhSU1NWM1I5bVVaY3NZN1RjRHpER3pTYWticlpOYWFxdTRmdWVqSHlhMG5ydXFWcVpOOXkwdGNJQVJIekYySE56NUZGcHZnRFNzeWFXQjdRNVY4VFhJTTNLdGs?oc=5
 · SBSP3 Tarcísio pede paciência com resultados da privatização da Sabesp (Poder360) https://www.poder360.com.br/poder-economia/tarcisio-pede-paciencia-com-resultados-da-privatizacao-da-sabesp/
 · SBSP3 Vai demorar para a população perceber melhorias da privatização da Sabesp, diz Tarcísio (Valor Economico) https://valor.globo.com/politica/noticia/2026/12/14/vai-demorar-para-a-populacao-perceber-melhorias-da-privatizacao-da-sabesp-diz-tarcisio.ghtml
 · NVDA Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia (MarketWatch) https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36
@@ -273,17 +295,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · BAC Lattice Semiconductor climbs 8% on Bank of America upgrade, hits 52-week high (LSCC) (Seeking Alpha) https://seekingalpha.com/news/4682167-lattice-semiconductor-climbs-8-percent-on-bank-of-america-upgrade-hits-52-week-high
 · NVDA Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says (MarketWatch) https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd
 · BTC Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/wall-street-s-grand-bitcoin-experiment-is-showing-its-cracks
-· NVDA Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4977645-nvidia-a-closer-look-at-10-q-disclosures-export-controls-and-valuation
-· BABA BABA Shareholder Alert: Investors With Losses May Seek to (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/14/3420910/3080/en/baba-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-alibaba-group-holding-limited-securities-lawsuit-contact-levi-korsinsky.html
-· NVDA Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street (Barron's) https://www.barrons.com/articles/nvidia-stocks-catalyst-lutnick-huang-250819f4
-· NVDA Nvidia in talks with Nscale on financing its West Virginia data center - NYT (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeWUwM2NRVmlGYkZMa3VPR25pSDBKaXBQYmxrNWloNzdCU0VBRjlNeU1zNmZzNXUxM21Yb2E4VE5HeGpTeWN5YzZVbkNDcWZIRXF6UWJXODZ0N2gxS2ZoR2hmWWNESTFYWWdkLVU1M2JkR21MdmNaMFJ5TWxid0RCZWhQd3dZcVNhY1B6cmw1RjQwaTRUaXJJX21CZWR5dkZVUDJwbERmTG1FQTRZMktTSFJzd284ZVN3SktKOGcwcS15YmJ5WWtoeHdMUUxPRmJXaVlB?oc=5
-· MU Susquehanna’s Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxPT19ZRThiV0ZFQTJvcXpLRmtPdjJfXzZFTDVkZkdvdW82NkUwZkR0dEN5SHh6OWVpSk5tZGk5MFNQZ0JqR1hTZ0VzT3U3MExROVpXcVBRa2Jnb0RpMHpNWXRHaUg0ejhjX1VRLTRsV0Y4MmYtWkk5VkRkLUp3VXhUUWhvMmFncXdPcUNDaGZwdmtMbWVhVmZaVEdNMEZFSGNBUERNMQ?oc=5
-· BAC Fed Finalizes Capital Rules: Can Bank of America Accelerate Buybacks? (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxONVZaTlNmTG5OckJZSnJ0eW1NS1RUNUQzd3hiVXFtTWd4amJ0X0hsUFhKT0RMdVBLQVlWSlZmdmNoSFRZcWtNb2dkRkF5bTZuWmJYZ0Q2azl2Q09ZRFNZcmF6cGFvSE1Td3dwMW5hcHd6Y1RIYVpsUzlQMDhLck1INEJzQzFZN3ZSWEpvNjZmTTlTYUNiOEwzZVhDQmVaUQ?oc=5
-· NVDA ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5
-· BTC Strategy Buys 500 More Bitcoin, Sells $365 Million in Stock (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitgFBVV95cUxPWndvUUVqVWM1VzRRQ1VPYzhMWWlnZW1xYzVWdzc1TUFITHpsZzlfVklDbnREclRzaXJWNkMtTFo4Q0RaSDhqMERKNWRkTnF6blZmTUdhQm9fZnZ5TjVmSU0tSEhubGo3VldsTkozS3VWYk52czlxOGNIcXNwYThIXzFHQ0x6cnRtSlFNYWhweVpnMF9EakNVRHc1cXZXTFlzMUNubnp1bk1ndFJzN0cwNWVjLXdYQQ?oc=5
-· NVDA Nvidia in talks with Nscale on financing its West Virginia data center - NYT (NVDA) (Seeking Alpha) https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt
-· MELI34 Mercado Livre cobra mais de vendedor e consumidor ao mesmo tempo. Até quando? (Exame) https://exame.com/invest/mercados/mercado-livre-cobra-mais-de-vendedor-e-consumidor-ao-mesmo-tempo-ate-quando/
-· PETR4 Petrobras retoma produção no campo de Albacora e prevê adicionar ao menos 30 mil bpd (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0I6:0/
-· VALE3 Ibovespa recua abaixo de 164 mil pontos com pressão de Vale (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/
-· BTC Strategy’s Saylor Doubles Down on Bitcoin With $23.8 Million Buy (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/strategy-s-saylor-doubles-down-on-bitcoin-with-23-8-million-buy
-· (+53 manchetes; lista completa em eventos/noticias.json)
+· (+66 manchetes; lista completa em eventos/noticias.json)
