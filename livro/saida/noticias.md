@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 14/12 13h29
+NOTÍCIAS E FATOS · 14/12 14h05
 
-Pernas: noticias ok 19 novas (18 consultas; descartadas: 480 veículo fora da lista, 41 sem ativo, 9 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 441 veículo fora da lista, 37 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (14)
 
@@ -71,7 +71,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CURY3
 Como falar: 'saiu no Suno Noticias: Cury Construtora (CURY3) paga dividendos nesta segunda-feira; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 14/12 09h00
-id: E05-CURY3-00943f5be2-2026-12-14 · status: pendente
+id: E05-CURY3-00943f5be2-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate
 Yahoo Finance · 14/12 09h15 · fonte única · licença: resumo
@@ -199,8 +199,18 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (73)
+## OUTRAS NOTÍCIAS (só manchete) (83)
 
+· AVGO Broadcom: Don't Let This Opportunity Slip Away Heading Into 2027 (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977667-broadcom-dont-let-this-opportunity-slip-away-heading-into-2027
+· BAC Marvell Stock Jumps. Bank of America Delivers a Stunning Upgrade (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2ab5b0a77094b:0-marvell-stock-jumps-bank-of-america-delivers-a-stunning-upgrade/
+· VALE3 Ibovespa recua com pressão da Vale e temor fiscal; dólar avança (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-14-dezembro-2026/
+· BAC Should Bank Of America (BAC) Investors Worry About Its Bear Market Warning? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-investors-worry-161202990.html
+· BTC Strive Adds Another 100 BTC to Its Growing Bitcoin Stash (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strive-adds-another-100-btc-155900114.html
+· BTC Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-weekly-death-cross-153746508.html
+· PETR4 Petrobras retoma produção em Albacora e estende vida útil da P-25 e P-31 (eixos) https://eixos.com.br/petroleo-e-gas/petrobras-retoma-producao-em-albacora-e-estende-vida-util-da-p-25-e-p-31/
+· VALE3 Ibovespa começa a semana sob pressão e dólar vai a R$ 5,76; Vale cai mais de 2% com tombo do minério (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/
+· BAC Lattice Semiconductor stock rating upgraded by BofA on AI server opportunity (Investing.com) https://in.investing.com/news/stock-market-news/lattice-semiconductor-stock-rating-upgraded-by-bofa-on-ai-server-opportunity-93CH-5756327
+· PLTR Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/PTX.F/
 · NVDA Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) (Seeking Alpha) https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment
 · VALE3 Dólar sobe em sintonia com o exterior e Ibovespa cai penalizada por Vale (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0MK:0/
 · NVDA Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4977655-nvidia-the-market-is-making-a-historic-mistake
@@ -251,14 +261,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · USDBRL Dólar hoje acompanha exterior e opera em alta; fiscal segue no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/
 · MU If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4? (Yahoo Finance) https://uk.finance.yahoo.com/news/micron-sales-forecast-rise-107-122346955.html
 · BAC Premarket movers: Coherent, Marvell Rise on BofA upgrades; Anthropic, Vanda slide (Investing.com) https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097
-· NVDA Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidias-10-q-filing-mess-122102874.html
-· USDBRL Dólar abre a R$ 5,77 em linha com fortalecimento da moeda no exterior (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/14/dolar-abre-a-r-577-em-linha-com-fortalecimento-da-moeda-no-exterior.ghtm
-· ETH Current price of Ethereum for Dec. 14, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-14-2026/
-· CVX What Just Happened To Chevron Stock On Friday? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/just-happened-chevron-stock-friday-121359032.html
-· USDBRL Dólar volta a atingir máxima de 21 meses com perspectivas de novas altas de juros pelo Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/dlar-volta-a-atingir-mxima-de-21-meses-com-perspectivas-de-novas-altas-de-juros-pelo-fed.ghtml
-· PETR4 Petrobras lidera lista das 10 empresas mais valiosas da América Latina ao fim de 2026 (Bloomberg Linea) https://www.bloomberglinea.com.br/mercados/petrobras-lidera-lista-das-10-empresas-mais-valiosas-da-america-latina-ao-fim-de-2026/
-· MU 3 Crucial Things to Watch Ahead of Micron Earnings (Barron's) https://news.google.com/rss/articles/CBMieEFVX3lxTE9oS2luMjBScWF1d09jNDNWeGlYeWFLNm44NDFvWFVfaUx1dU1haGNrZmlQcmtRbVU4UmhFV2xzUHJFRmpmejF2WnMtTDlzUVJ5d24xeE9vR25FVmNtQjVHekx2aE5jLXFJZTFHQ0ZaNDlHa0RtMEdpUQ?oc=5
-· KO PepsiCo Turned $10,000 Into $16,000, Far Behind Coca-Cola (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxNRG0xb0RUbGQ1STc1bm9KTDNVcEhpTGNyNEMzc00zN1ZKRzJyUzBUTlQzbDlRRlVPdGpsM2NDanZibG1Yajh5YTlJQXRpQVhyWnFsOGNvWWFvYVpVX0NFd3hwbHFkckMyZVltLXRHaHRDeTNYYWRIY1B4X2o0MWVOZmNWV0FwVFdBcFJ2WnowSzctek0?oc=5
-· AVGO Broadcom: 4 Reasons To Accumulate Aggressively Before 2027 (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977578-broadcom-4-reasons-to-accumulate-aggressively-before-2027?source=feed_tag_long_ideas
-· NVDA Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on (MarketWatch) https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c
-· (+13 manchetes; lista completa em eventos/noticias.json)
+· (+23 manchetes; lista completa em eventos/noticias.json)
