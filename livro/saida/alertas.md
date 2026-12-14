@@ -1,4 +1,4 @@
-ALERTAS · Manhã 08h30
+ALERTAS · intradia
 
 (pendente de slot anterior) [ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
 PR Newswire · 12/12 00h00 · fonte única · licença: integral
@@ -14,7 +14,7 @@ Como falar: 'saiu no PR Newswire: Alibaba Group Shareholder Alert: ClaimsFiler R
 Fonte: PR Newswire 12/12 00h00
 ids: E05-BABA-dfb7e61230-2026-12-12
 
-[ATENÇÃO] E05 · SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes
+(pendente de slot anterior) [ATENÇÃO] E05 · SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes
 Money Times · 14/12 08h15 · fonte única · licença: integral
 Do texto:
   – Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes A Sabesp (SBSP3) prepara uma captação de R$ 5 bilhões no mercado de dívida.
@@ -28,10 +28,9 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: SBSP3
 Como falar: 'saiu no Money Times: Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes; confirmar o número no texto antes de repassar'
 Fonte: Money Times 14/12 08h15
-Push: Manhã 08h30: 4 alertas de atenção — E05 SBSP3, E05 UST, E05 PETR4, S01 SISTEMA · detalhe na sessão
 ids: E05-SBSP3-a0367b8b07-2026-12-14
 
-[ATENÇÃO] E05 · UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes
+(pendente de slot anterior) [ATENÇÃO] E05 · UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes
 The Wall Street Journal · 14/12 07h03 · fonte única · licença: manchete
 Link: https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f
 Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
@@ -40,7 +39,7 @@ Como falar: 'saiu no The Wall Street Journal: U.S. Two- to 10-Year Yield Spread 
 Fonte: The Wall Street Journal 14/12 07h03
 ids: E05-UST-633c3c6f3d-2026-12-14
 
-[ATENÇÃO] E05 · PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho
+(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho
 Exame · 14/12 07h02 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Uma nova aquisição ampliaria a presença da estatal no segmento em que entrou em novembro, com um acordo de R$ 2,8 bilhões na produtora de etanol de milho controlada pela CerradinhoBio.
@@ -56,71 +55,65 @@ Como falar: 'saiu no Exame: Após acordo de R$ 2,8 bilhões na Neomille, Petrobr
 Fonte: Exame 14/12 07h02
 ids: E05-PETR4-3ccc70efed-2026-12-14
 
-[ATENÇÃO] S01 · coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram ptax_venda, selic_meta, ipca_mes, ipca_12m, cdi_dia)
-O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+(pendente de slot anterior) [ATENÇÃO] S01 · 2 ativos: SISTEMA, SISTEMA
+· coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram ptax_venda, selic_meta, ipca_mes, ipca_12m, cdi_dia)
+  O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+· coleta do slot intradia saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram ptax_venda, selic_meta, ipca_mes, ipca_12m, cdi_dia)
+  O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
 Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
 Fonte: manifest do runner
-ids: S01-SISTEMA-manha-2026-12-14
+ids: S01-SISTEMA-manha-2026-12-14, S01-SISTEMA-intradia-2026-12-14
+
+[ATENÇÃO] E05 · AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate
+Yahoo Finance · 14/12 09h15 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Broadcom's AI business dwarfs Marvell's: Hock Tan raised the fiscal 2027 AI target to $125 billion from $115 billion as demand exceeds supply.
+  – - Marvell guided fiscal 2028 revenue above $22 billion, yet shares sank as gross margin slipped and its Lumentum deal raised risk.
+  – - Broadcom's $13 billion quarterly free cash flow and 28% software growth give it a durability cushion Marvell lacks.
+  – Marvell posted record revenue of $3.155 billion on December 1.
+  – Broadcom followed on December 9 with $35.44 billion.
+  – Data Center Carries Marvell as Custom XPUs Carry Broadcom Marvell's Data Center segment brought in $2.65 billion, up 75% and equal to 84% of revenue.
+Link: https://finance.yahoo.com/technology/articles/marvell-drops-8-raising-guidance-121531277.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: AVGO · MRVL
+Como falar: 'saiu no Yahoo Finance: Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 14/12 09h15
+Push: intradia: 2 alertas de atenção — E05 AVGO, E05 AVGO · detalhe na sessão
+ids: E05-AVGO-f6a302d8c5-2026-12-14
+
+[ATENÇÃO] E05 · AVGO · Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset price targets
+TradingView (Reuters) · 14/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:32eca1d2e1a57:0-weekly-recap-broadcom-raises-ai-outlook-to-125b-and-analysts-reset-price-targets/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset price targets; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 14/12 08h00
+ids: E05-AVGO-7df54144be-2026-12-14
 
 Info (só linha no Fechamento):
-· E01 MU: resultado sai em 3 sessões (17/12)
-· M01 Agenda: Ata do Copom amanhã às 08:00 (15/12)
-· E05 AVGO · Broadcom: 4 Reasons To Accumulate Aggressively Before 2027 (AVGO)
-· E05 NVDA · Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on
-· E05 USDBRL · Bitcoin (BTC) cai e perde US$ 47 mil com volta da pressão do dólar, liquidações e temor sobre segurança; veja preços das criptomoedas hoje (14)
-· E05 BTC · Mapping the Market: Bitcoin on the verge of bigger losses
-· E05 DI · Ata do Copom e encontro de Trump com Xi marcam a semana no mercado
-· E05 DI · A dor do outro: investidores tentam reverter maré vermelha na bolsa de olho em reunião do G20, ata do Copom, juros na Europa e no Japão e equipe de T…
-· E05 BAC · A year after selling BofA's revival, Moynihan confronts a tougher reality
-· E05 USDBRL · Ibovespa tenta reverter maré vermelha de olho no G20; Ibovespa em dólar sobe nesta segunda-feira (14)
-· E05 AVGO · Broadcom: Upside Just Got Cut In Half (Rating Downgrade)
-· E05 ETH · ECB, BOE and BOJ interest-rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead
-· E05 NVDA · The Zacks Analyst Blog Highlights NVIDIA
-· E05 BTC · Bitcoin Buyers Step In, ETF Inflows Return After 6-Week Drought: Is The Worst Over?
-· E05 AVGO · Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?
-· E05 MINERIO · Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year
-· E05 UST · U.S. Treasury yields edge higher as investors weigh further rates hikes
-· E05 NVDA · Nvidia: Evercore cuts price target on rising neocloud financing risks
-· E05 NVDA · “About a 70% Increase in Hyperscaler CapEx” Means $1.6 Trillion, per Morgan Stanley. That’s Still Great News for Nvidia
-· E05 NVDA · Nvidia needs to lower 2027 guidance to reset expectations: Klay Group
-· E05 ITUB4 · Estratégia busca ‘turbinar’ dividendos de Petrobras (PETR4), Vale (VALE3), Itaú (ITUB4) e mais; conheça
+· E05 USDBRL · Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar
+· E05 USDBRL · Dólar sobe ante real, fortalecido no exterior e com cautela fiscal no radar
+· E05 USDBRL · Dólar à vista volta a subir em linha com dinâmica externa
+· E05 USDBRL · Dólar abre em alta ante o real em sintonia com exterior
+· E05 USDBRL · Dólar hoje acompanha exterior e opera em alta; fiscal segue no radar
+· E05 MU · If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4?
+· E05 BAC · Premarket movers: Coherent, Marvell Rise on BofA upgrades; Anthropic, Vanda slide
+· E05 NVDA · Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers
+· E05 USDBRL · Dólar abre a R$ 5,77 em linha com fortalecimento da moeda no exterior
+· E05 ETH · Current price of Ethereum for Dec. 14, 2026
+· E05 CVX · What Just Happened To Chevron Stock On Friday?
+· E05 USDBRL · Dólar volta a atingir máxima de 21 meses com perspectivas de novas altas de juros pelo Fed
+· E05 PETR4 · Petrobras lidera lista das 10 empresas mais valiosas da América Latina ao fim de 2026
+· E05 MU · 3 Crucial Things to Watch Ahead of Micron Earnings
+· E05 KO · PepsiCo Turned $10,000 Into $16,000, Far Behind Coca-Cola
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-NVDA-3e5487626d-2026-12-14 (teto de noticias), E05-NVDA-fbc8e75d06-2026-12-14 (teto de noticias), E05-NVDA-80df6308ef-2026-12-14 (teto de noticias), E05-ITUB4-4fb70faee3-2026-12-13 (teto de noticias)
 
 Alertas do dia (todos, com status):
-· expirado  T05 CVX — CVX -5,5% no dia a US$ 198,47: movimento de 4,3 desvios para uma vol de 20 dias 
-· expirado  F03 BRENT — Brent cai a US$ 84,77 (-6,0% no dia · cruzou US$ 90)
+· pendente  E05 AVGO — AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI 
+· pendente  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset pric
+· pendente  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltar
 · pendente  E05 SBSP3 — SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os de
 · pendente  E05 UST — UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of M
 · pendente  E05 PETR4 — PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisiç
 · pendente  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
-· linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 1 de 5 séries (falt
-· expirado  E05 AVGO — AVGO · Broadcom Stock Gains Attention After AI Revenue Jumps 245% And Outlook Ri
-· expirado  E05 BRENT — BRENT · Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout
-· linha     C03 DI — DI em nível: F30 cruzou 14,00% (para baixo, agora 13,96%)
-· linha     C06 TESOURO — Inflação implícita: implícita 2029 +21 bps na semana · implícita 2032 +229 bps a
-· linha     T03 TSM — TSM formou death cross: MM50 US$ 395,90 cruzou abaixo da MM200 US$ 400,11 pela 2
-· linha     T02 AMZN — AMZN perdeu a MM50 e perdeu a MM100 pela 2ª sessão: US$ 252,39, ainda acima da M
-· expirado  E03 SBSP3 — SBSP3 · Fato Relevante: A Companhia de Saneamento Básico do Estado de São Paulo 
-· expirado  E05 NVDA — NVDA · Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlo
-· expirado  E05 BTC — BTC · Bitcoin to Hit New All-Time High in 2027: 21shares
-· expirado  E05 KO — KO · Berkshire Hathaway Gets a 65% Yield From Coca-Cola's Dividend on a Cost Bas
-· expirado  E05 KO — KO · Coca-Cola Could Be More Than Just a Dividend Stock, 19% Upside Ahead
-· expirado  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
-· expirado  E05 AVGO — AVGO · Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus
-· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· expirado  E05 PETR4 — PETR4 · Petrobras compra transportadora de combustíveis por R$ 620 milhões
-· expirado  E05 AVGO — AVGO · Key facts: Broadcom Q4 Growth; AI Outlook Up; Targets Split; XPUs Gain
-· expirado  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, nesta data, o r
-· expirado  E05 MMM — MMM · How Investors May Respond To 3M (MMM) AFFF Settlement
-· expirado  E05 MRVL — MRVL · Key facts: MRVL Falls 2.19%; Lumentum Deal, $0.06 Dividend
-· expirado  T13 VIX — VIX cruzou 25: 26,2 (+27% no dia)
-· expirado  T13 MERCADO — Dia de risk-off (4 de 5): VIX 26,2 (+27%) · DXY +1,0% · USD/BRL +1,7% · BTC -6,3
-· expirado  M01 MACRO — Agenda: IPCA de novembro (IBGE) hoje às 09:00 (11/12)
-· expirado  E05 BABA — BABA · BABA INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Announces that Alib
-· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e J
-· linha     C08 UST — UST 2s10s +14 bps: na mínima de 252 pregões (11/12)
-· linha     T02 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) pe
-· linha     T02 MRVE3 — MRVE3 perdeu a MM100 pela 2ª sessão: R$ 5,17, já abaixo da MM200 (confirma tendê
-· linha     T10 AVGO — AVGO no máximo de força relativa em 63 sessões contra SOX: -3,7% vs -13% em 20 s
-· (+34 notícias só manchete, em noticias.md)
+· (+36 notícias só manchete, em noticias.md)
