@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 14/12 16h05
+NOTÍCIAS E FATOS · 14/12 17h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 477 veículo fora da lista, 37 sem ativo, 4 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 8 novas (18 consultas; descartadas: 483 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (15)
+## NOTÍCIAS COM MATERIALIDADE (16)
+
+[ATENÇÃO] E05 · BABA · INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadli…
+PR Newswire · 14/12 17h00 · fonte única · licença: integral
+Do texto:
+  – Alibaba Group Holding Limited, No. 26-cv-10158 (S.D.N.Y.), the Alibaba class action lawsuit charges Alibaba and its CEO with violations of the Securities Exchange Act of 1934.
+  – On this news, the price of Alibaba ADSs fell nearly 4% on November 9, 2026, and a further 2.5% the following day, the complaint alleges.
+  – Our Firm ranked #1 on the most recent ISS Securities Class Action Services Top 50 Report, recovering more than $916 million for investors in 2025.
+  – This marks our fourth #1 ranking in the past five years.
+  – And in those five years alone, Robbins Geller recovered $8.4 billion for investors – $3.4 billion more than any other law firm.
+  – Contact: Robbins Geller Rudman & Dowd LLP Ken Dolitsky Michael Albert 655 W.
+Link: https://www.prnewswire.com/news-releases/investor-notice-alibaba-group-holding-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline---baba-302964196.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 14/12 17h00
+id: E05-BABA-47304d4f4d-2026-12-14 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
 TradingView (Reuters) · 14/12 11h51 · fonte única · licença: manchete
@@ -11,7 +27,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: BAC
 Como falar: 'saiu no TradingView (Reuters): Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 14/12 11h51
-id: E05-BAC-c4c007ecde-2026-12-14 · status: pendente
+id: E05-BAC-c4c007ecde-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas
 Valor Economico · 14/12 13h00 · + TradingView (Reuters), UOL Economia · licença: resumo
@@ -208,8 +224,15 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (106)
+## OUTRAS NOTÍCIAS (só manchete) (113)
 
+· SBSP3 Tarcísio pede paciência com resultados da privatização da Sabesp (Poder360) https://www.poder360.com.br/poder-economia/tarcisio-pede-paciencia-com-resultados-da-privatizacao-da-sabesp/
+· SBSP3 Vai demorar para a população perceber melhorias da privatização da Sabesp, diz Tarcísio (Valor Economico) https://valor.globo.com/politica/noticia/2026/12/14/vai-demorar-para-a-populacao-perceber-melhorias-da-privatizacao-da-sabesp-diz-tarcisio.ghtml
+· NVDA Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia (MarketWatch) https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36
+· USDBRL Dólar canadense cai após maior recuo mensal do CPI desde dezembro de 2022 (Investing.com) https://br.investing.com/news/forex-news/dolar-canadense-cai-apos-maior-recuo-mensal-do-cpi-desde-dezembro-de-2022-2153526
+· USDBRL Ouro fecha em queda de 1,45% com dólar forte perspectiva de alta dos juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-145-com-dolar-forte-perspectiva-de-alta-dos-juros-nos-eua-davs/
+· AMD AMD Rises 103% in a Year: Should You Buy, Sell or Hold the Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-rises-103-buy-sell-161000176.html
+· AVGO Prediction: This Will Be Broadcom’s Stock Price in 2027 After Its Phenomenal Q4 Results (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-broadcom-stock-price-2027-133501325.html
 · VALE3 Vale (VALE3) cai 4% e puxa Ibovespa para o negativo; o que está por trás da queda? (Money Times) https://www.moneytimes.com.br/vale-vale3-cai-4-e-puxa-ibovespa-para-o-negativo-o-que-esta-por-tras-da-queda-lils/
 · USDBRL Empresários veem inflação mais alta, dólar a R$ 5,50 e crescimento menor da economia em 2027 (Exame) https://exame.com/economia/empresarios-veem-inflacao-mais-alta-dolar-a-r-550-e-crescimento-menor-da-economia-em-2027/
 · JPM JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still 18% Undervalued? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-issues-fresh-181243784.html
@@ -263,11 +286,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · PETR4 Petrobras retoma produção no campo de Albacora e prevê adicionar ao menos 30 mil bpd (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0I6:0/
 · VALE3 Ibovespa recua abaixo de 164 mil pontos com pressão de Vale (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/
 · BTC Strategy’s Saylor Doubles Down on Bitcoin With $23.8 Million Buy (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/strategy-s-saylor-doubles-down-on-bitcoin-with-23-8-million-buy
-· JPM Arista Networks, Coherent added to JP Morgan's Analyst Focus List (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:6a4cef697094b:0-arista-networks-coherent-added-to-jp-morgan-s-analyst-focus-list/
-· MU Micron Likely to Beat Q1 Earnings Estimates: How to Play MU Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-likely-beat-q1-earnings-132700589.html?.tsrc=rss
-· VALE3 Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/
-· GOOGL Broadcom Is the Real Winner of Anthropic’s $121 Billion Google Cloud Pledge (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-real-winner-anthropic-121-130308095.html
-· BTC Current price of Bitcoin for December 14, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-14-2026/
-· USDBRL Dólar sobe com avanço da moeda americana no exterior; Bolsa cai (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-acompanhando-avanco-da-moeda-americana-no-exterior.shtml
-· USDBRL Dólar sobe ante o real em sintonia com o exterior (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/14/dolar-abre-em-alta-ante-o-real-em-sintonia-com-exterior.htm
-· (+46 manchetes; lista completa em eventos/noticias.json)
+· (+53 manchetes; lista completa em eventos/noticias.json)
