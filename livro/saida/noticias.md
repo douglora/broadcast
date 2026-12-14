@@ -1,8 +1,23 @@
-NOTÍCIAS E FATOS · 14/12 11h05
+NOTÍCIAS E FATOS · 14/12 12h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 428 veículo fora da lista, 35 sem ativo, 13 teto); 2 falhas · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 462 veículo fora da lista, 42 sem ativo, 5 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+## NOTÍCIAS COM MATERIALIDADE (10)
+
+[ATENÇÃO] E05 · CURY3 · Cury Construtora (CURY3) paga dividendos nesta segunda-feira
+Suno Noticias · 14/12 09h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Negócios Cury Construtora (CURY3) paga dividendos nesta segunda-feira A Cury Construtora (CURY3) vai pagar dividendos aos seus acionistas nesta segunda-feira (14).
+  – Os dividendos da Cury Construtora que serão pagos hoje (14/12) somam R$ 0,0973 por ação.
+  – Para receber os proventos da companhia, os acionistas tinham que deter papéis da empresa até 04 de fevereiro.
+  – Desde 05 de fevereiro, as ações são negociadas sem direito aos dividendos.
+  – No caso dos JCP, os acionistas precisam pagar 15% de IR sobre o valor recebido da empresa.
+Link: https://www.suno.com.br/noticias/cury-construtora-cury3-agenda-dividendos-14122026/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: CURY3
+Como falar: 'saiu no Suno Noticias: Cury Construtora (CURY3) paga dividendos nesta segunda-feira; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 14/12 09h00
+id: E05-CURY3-00943f5be2-2026-12-14 · status: pendente
 
 [ATENÇÃO] E05 · AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate
 Yahoo Finance · 14/12 09h15 · fonte única · licença: resumo
@@ -18,7 +33,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: AVGO · MRVL
 Como falar: 'saiu no Yahoo Finance: Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 14/12 09h15
-id: E05-AVGO-f6a302d8c5-2026-12-14 · status: pendente
+id: E05-AVGO-f6a302d8c5-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset price targets
 TradingView (Reuters) · 14/12 08h00 · fonte única · licença: manchete
@@ -27,7 +42,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset price targets; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 14/12 08h00
-id: E05-AVGO-7df54144be-2026-12-14 · status: pendente
+id: E05-AVGO-7df54144be-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes
 Money Times · 14/12 08h15 · fonte única · licença: integral
@@ -130,8 +145,22 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (44)
+## OUTRAS NOTÍCIAS (só manchete) (58)
 
+· NVDA Nvidia in talks with Nscale on financing its West Virginia data center - NYT (NVDA) (Seeking Alpha) https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt
+· MELI34 Mercado Livre cobra mais de vendedor e consumidor ao mesmo tempo. Até quando? (Exame) https://exame.com/invest/mercados/mercado-livre-cobra-mais-de-vendedor-e-consumidor-ao-mesmo-tempo-ate-quando/
+· PETR4 Petrobras retoma produção no campo de Albacora e prevê adicionar ao menos 30 mil bpd (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0I6:0/
+· VALE3 Ibovespa recua abaixo de 164 mil pontos com pressão de Vale (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/
+· BTC Strategy’s Saylor Doubles Down on Bitcoin With $23.8 Million Buy (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/strategy-s-saylor-doubles-down-on-bitcoin-with-23-8-million-buy
+· JPM Arista Networks, Coherent added to JP Morgan's Analyst Focus List (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:6a4cef697094b:0-arista-networks-coherent-added-to-jp-morgan-s-analyst-focus-list/
+· MU Micron Likely to Beat Q1 Earnings Estimates: How to Play MU Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-likely-beat-q1-earnings-132700589.html?.tsrc=rss
+· VALE3 Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-14122026/
+· GOOGL Broadcom Is the Real Winner of Anthropic’s $121 Billion Google Cloud Pledge (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-real-winner-anthropic-121-130308095.html
+· BTC Current price of Bitcoin for December 14, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-14-2026/
+· USDBRL Dólar sobe com avanço da moeda americana no exterior; Bolsa cai (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-acompanhando-avanco-da-moeda-americana-no-exterior.shtml
+· USDBRL Dólar sobe ante o real em sintonia com o exterior (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/14/dolar-abre-em-alta-ante-o-real-em-sintonia-com-exterior.htm
+· COHR Bull of the Day: Coherent (COHR) (TradingView (Reuters)) https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTZVbWRvWldxenBXelBxZFJSdUlFWTF6NkFqWExqOWVlSUJ4MU41RjdHMkVxcjY0N1ktZ3o0S2xzU2NLYUNkV0h2dDVtTWtZT2c0VVY3dmxpMkktVzQzcHIyNktFSWJjOFZTYlA5bEZWdlhFMDlzSi1Gd0xZZ2Rxd3ZPRmFWdmpIWHdzYmJB?oc=5
+· MU Weekly Recap: Micron's buyback authorization activates and revenue sets records (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXlwVndSa29UU3RjQ09aLVNDY2pXT2FOZVNzMVVFQ1MzRDdwWUpqMC1RaDhfREtBRHFwVW9FOHJUQjZYMnUwWE9XcjNWbXBaNWdDdDVYSFNtcEFmaHhCeC1GaUpZaFJwV0R1MmFnUXlBcEljMHRfcy1nVUktZzV2MzQ0YmlaeHpTd0dBS3FUY1VkZVhKOEhHVTR3c2ZPdFdXMWMwZW5TZFpUR3ZoY1FuTDJrUlpDYlpxZEFFaHBnMXNWQWc3RkFETURiUEpRd3lJSFAxQkNodw?oc=5
 · ITUB4 Por que comprar WEG (WEGE3) se ela passou ilesa pela queda das ações de IA? Itaú BBA responde (Money Times) https://www.moneytimes.com.br/por-que-comprar-weg-wege3-se-ela-passou-ilesa-pela-queda-das-acoes-de-ia-itau-bba-responde-mazv/
 · VALE3 Ibovespa cai na contramão do exterior com tombo de Vale; dólar sobe (Exame) https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/
 · VALE3 Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério (InfoMoney) https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/
