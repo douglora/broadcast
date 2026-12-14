@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 14/12 10h05
+NOTÍCIAS E FATOS · 14/12 11h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 469 veículo fora da lista, 40 sem ativo, 28 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 428 veículo fora da lista, 35 sem ativo, 13 teto); 2 falhas · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (9)
 
@@ -43,7 +43,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: SBSP3
 Como falar: 'saiu no Money Times: Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os detalhes; confirmar o número no texto antes de repassar'
 Fonte: Money Times 14/12 08h15
-id: E05-SBSP3-a0367b8b07-2026-12-14 · status: pendente · íntegra disponível
+id: E05-SBSP3-a0367b8b07-2026-12-14 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes
 The Wall Street Journal · 14/12 07h03 · fonte única · licença: manchete
@@ -52,7 +52,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: UST
 Como falar: 'saiu no The Wall Street Journal: U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes; confirmar o número no texto antes de repassar'
 Fonte: The Wall Street Journal 14/12 07h03
-id: E05-UST-633c3c6f3d-2026-12-14 · status: pendente
+id: E05-UST-633c3c6f3d-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de milho
 Exame · 14/12 07h02 · fonte única · licença: resumo
@@ -68,7 +68,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: PETR4
 Como falar: 'saiu no Exame: Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisição em etanol de m…; confirmar o número no texto antes de repassar'
 Fonte: Exame 14/12 07h02
-id: E05-PETR4-3ccc70efed-2026-12-14 · status: pendente
+id: E05-PETR4-3ccc70efed-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia: Evercore cuts price target on rising neocloud financing risks
 Yahoo Finance · 14/12 03h06 · fonte única · licença: resumo
@@ -130,8 +130,22 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (44)
 
+· ITUB4 Por que comprar WEG (WEGE3) se ela passou ilesa pela queda das ações de IA? Itaú BBA responde (Money Times) https://www.moneytimes.com.br/por-que-comprar-weg-wege3-se-ela-passou-ilesa-pela-queda-das-acoes-de-ia-itau-bba-responde-mazv/
+· VALE3 Ibovespa cai na contramão do exterior com tombo de Vale; dólar sobe (Exame) https://exame.com/invest/mercados/ibovespa-hoje-14-12-2026/
+· VALE3 Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério (InfoMoney) https://www.infomoney.com.br/mercados/acoes-de-vale-vale3-e-siderurgicas-caem-com-terceira-baixa-seguida-do-minerio/
+· BAC Bank Of America: Series N Now Becomes Attractive (NYSE:BAC.PR.N) (Seeking Alpha) https://seekingalpha.com/article/4977619-bank-of-america-series-n-now-becomes-attractive
+· JPM Arista Networks, Coherent added to JP Morgan's Analyst Focus List (ANET) (Seeking Alpha) https://seekingalpha.com/news/4682116-arista-networks-coherent-added-to-jp-morgans-analyst-focus-list
+· BTC Strategy Buys Another 500 Bitcoin As Price Crumbles (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-buys-another-500-bitcoin-134500407.html
+· ITUB4 A ação que segue como 'queridinha' do Itaú BBA (O Globo) https://oglobo.globo.com/blogs/capital/post/2026/12/a-acao-que-segue-como-queridinha-do-itau-bba.ghtml
+· BAC Marvell, Coherent, Lattice Semiconductor upgraded by Bank of America (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:f441a010e094b:0-marvell-coherent-lattice-semiconductor-upgraded-by-bank-of-america/
+· VALE3 Ibovespa recua com Vale e desconfiança fiscal em dia de liquidez reduzida | Finanças (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/ibovespa-recua-com-vale-e-desconfianca-fiscal-em-dia-de-liquidez-reduzida.ghtml
+· MU Micron Can Finally Buy Back Its Stock. Should You? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-finally-buy-back-stock-132702411.html
+· NVDA “I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/m-expecting-nvidia-30-says-132448584.html
+· DI BTG Pactual vê Selic 'parada', inflação alta e baixo crescimento em 2027; onde investir neste cenário? (Money Times) https://www.moneytimes.com.br/btg-pactual-ve-selic-parada-inflacao-alta-e-baixo-crescimento-em-2027-onde-investir-neste-cenario-lbrdjm059/
+· VALE3 Ibovespa recua nos primeiros negócios com Vale entre maiores pressões (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/14/ibovespa-recua-nos-primeiros-negocios-com-vale-entre-maiores-pressoes.htm
+· BBAS3 Banco do Brasil coloca R$ 10 bilhões em carteira de crédito à venda e revê estratégia (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/banco-do-brasil-coloca-r-10-bilhoes-em-carteira-de-credito-a-venda-e-reve-estrategia/
 · USDBRL Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/juros-futuros-iniciam-sessao-em-alta-com-risco-fiscal-e-dolar-mais-forte-no-radar.ghtml
 · USDBRL Dólar sobe ante real, fortalecido no exterior e com cautela fiscal no radar (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/14/dolar-sobe-ante-real-fortalecido-no-exterior-e-com-cautela-fiscal-no-radar.htm
 · USDBRL Dólar à vista volta a subir em linha com dinâmica externa (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/dolar-a-vista-volta-a-subir-em-linha-com-dinamica-externa.ghtml
