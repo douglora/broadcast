@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 14/12 14h05
+NOTÍCIAS E FATOS · 14/12 15h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 441 veículo fora da lista, 37 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 481 veículo fora da lista, 39 sem ativo, 0 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (14)
+## NOTÍCIAS COM MATERIALIDADE (15)
+
+[ATENÇÃO] E05 · BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
+TradingView (Reuters) · 14/12 11h51 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:09c6336fc094b:0-fed-raises-interest-rates-again-can-bac-s-nii-gain-momentum/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: BAC
+Como falar: 'saiu no TradingView (Reuters): Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 14/12 11h51
+id: E05-BAC-c4c007ecde-2026-12-14 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas
 Valor Economico · 14/12 13h00 · + TradingView (Reuters), UOL Economia · licença: resumo
@@ -15,7 +24,7 @@ Por que importa: evento operacional afeta producao e custo no trimestre corrente
 Ativos: PETR4
 Como falar: 'saiu no Valor Economico: Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas; confirmar o número no texto antes de repassar'
 Fonte: Valor Economico 14/12 13h00
-id: E05-PETR4-4e356dc337-2026-12-14 · status: pendente
+id: E05-PETR4-4e356dc337-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · MRVL · The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It Has to Close
 Yahoo Finance · 14/12 12h53 · fonte única · licença: resumo
@@ -31,7 +40,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: MRVL · LITE
 Como falar: 'saiu no Yahoo Finance: The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marvell’s CEO. Now It…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 14/12 12h53
-id: E05-MRVL-3f78bcccf3-2026-12-14 · status: pendente
+id: E05-MRVL-3f78bcccf3-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Bitcoin falls below $47,000 as traders price in more Fed rate hikes
 Yahoo Finance · 14/12 12h05 · fonte única · licença: resumo
@@ -47,7 +56,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Bitcoin falls below $47,000 as traders price in more Fed rate hikes; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 14/12 12h05
-id: E05-BTC-ace25438f2-2026-12-14 · status: pendente
+id: E05-BTC-ace25438f2-2026-12-14 · status: expirado
 
 [ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan names CFO successor and raises 2027 expense outlook
 TradingView (Reuters) · 14/12 08h00 · fonte única · licença: manchete
@@ -199,8 +208,17 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (83)
+## OUTRAS NOTÍCIAS (só manchete) (92)
 
+· PLTR Palantir CEO Alex Karp on the sovereign AI revolution and enterprise adoption (CNBC) https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html
+· NVDA Nvidia faces custom chip competition as BofA cuts forecasts (Yahoo Finance) https://ca.finance.yahoo.com/news/nvidia-faces-custom-chip-competition-173100633.html
+· GOOGL Amazon, Google, Meta, SpaceX to accelerate capex in 2027, moderate in 2028: WF (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:a3e81a0d8094b:0-amazon-google-meta-spacex-to-accelerate-capex-in-2027-moderate-in-2028-wf/
+· USDBRL Dólar sobe enquanto operadores aguardam decisões de bancos centrais (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47P0ZB:0/
+· GOOGL Alphabet: Neon Is A True Game-Changer (Rating Upgrade) (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4977671-alphabet-neon-true-game-changer-rating-upgrade
+· AVGO Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-rise-4-11-165526944.html
+· BAC Fed Finalizes Capital Rules: Can Bank of America Accelerate Buybacks? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:6511a4f18094b:0-fed-finalizes-capital-rules-can-bank-of-america-accelerate-buybacks/
+· GOOGL Alphabet After 33% Sell-Off: Why I'm Upgrading To Buy Again (GOOGL) (Seeking Alpha) https://seekingalpha.com/article/4977629-alphabet-after-33-percent-sell-off-why-im-upgrading-to-buy-again
+· BAC Lattice Semiconductor stock rating upgraded by BofA on AI server opportunity (Investing.com) https://ng.investing.com/news/stock-market-news/lattice-semiconductor-stock-rating-upgraded-by-bofa-on-ai-server-opportunity-93CH-2859535
 · AVGO Broadcom: Don't Let This Opportunity Slip Away Heading Into 2027 (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977667-broadcom-dont-let-this-opportunity-slip-away-heading-into-2027
 · BAC Marvell Stock Jumps. Bank of America Delivers a Stunning Upgrade (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2ab5b0a77094b:0-marvell-stock-jumps-bank-of-america-delivers-a-stunning-upgrade/
 · VALE3 Ibovespa recua com pressão da Vale e temor fiscal; dólar avança (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-14-dezembro-2026/
@@ -252,13 +270,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · MU Micron Can Finally Buy Back Its Stock. Should You? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-finally-buy-back-stock-132702411.html
 · NVDA “I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/m-expecting-nvidia-30-says-132448584.html
 · DI BTG Pactual vê Selic 'parada', inflação alta e baixo crescimento em 2027; onde investir neste cenário? (Money Times) https://www.moneytimes.com.br/btg-pactual-ve-selic-parada-inflacao-alta-e-baixo-crescimento-em-2027-onde-investir-neste-cenario-lbrdjm059/
-· VALE3 Ibovespa recua nos primeiros negócios com Vale entre maiores pressões (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/14/ibovespa-recua-nos-primeiros-negocios-com-vale-entre-maiores-pressoes.htm
-· BBAS3 Banco do Brasil coloca R$ 10 bilhões em carteira de crédito à venda e revê estratégia (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/banco-do-brasil-coloca-r-10-bilhoes-em-carteira-de-credito-a-venda-e-reve-estrategia/
-· USDBRL Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/juros-futuros-iniciam-sessao-em-alta-com-risco-fiscal-e-dolar-mais-forte-no-radar.ghtml
-· USDBRL Dólar sobe ante real, fortalecido no exterior e com cautela fiscal no radar (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/14/dolar-sobe-ante-real-fortalecido-no-exterior-e-com-cautela-fiscal-no-radar.htm
-· USDBRL Dólar à vista volta a subir em linha com dinâmica externa (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/14/dolar-a-vista-volta-a-subir-em-linha-com-dinamica-externa.ghtml
-· USDBRL Dólar abre em alta ante o real em sintonia com exterior (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0DW:0/
-· USDBRL Dólar hoje acompanha exterior e opera em alta; fiscal segue no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-14122026/
-· MU If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4? (Yahoo Finance) https://uk.finance.yahoo.com/news/micron-sales-forecast-rise-107-122346955.html
-· BAC Premarket movers: Coherent, Marvell Rise on BofA upgrades; Anthropic, Vanda slide (Investing.com) https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097
-· (+23 manchetes; lista completa em eventos/noticias.json)
+· (+32 manchetes; lista completa em eventos/noticias.json)

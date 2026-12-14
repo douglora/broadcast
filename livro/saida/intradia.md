@@ -1,20 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · CURY3 · Cury Construtora (CURY3) paga dividendos nesta segunda-feira
-Suno Noticias · 14/12 09h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Negócios Cury Construtora (CURY3) paga dividendos nesta segunda-feira A Cury Construtora (CURY3) vai pagar dividendos aos seus acionistas nesta segunda-feira (14).
-  – Os dividendos da Cury Construtora que serão pagos hoje (14/12) somam R$ 0,0973 por ação.
-  – Para receber os proventos da companhia, os acionistas tinham que deter papéis da empresa até 04 de fevereiro.
-  – Desde 05 de fevereiro, as ações são negociadas sem direito aos dividendos.
-  – No caso dos JCP, os acionistas precisam pagar 15% de IR sobre o valor recebido da empresa.
-Link: https://www.suno.com.br/noticias/cury-construtora-cury3-agenda-dividendos-14122026/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CURY3
-Como falar: 'saiu no Suno Noticias: Cury Construtora (CURY3) paga dividendos nesta segunda-feira; confirmar o número no texto antes de repassar'
-Fonte: Suno Noticias 14/12 09h00
-ids: E05-CURY3-00943f5be2-2026-12-14
-
 (pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas
 Valor Economico · 14/12 13h00 · + TradingView (Reuters), UOL Economia · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -60,23 +45,33 @@ Como falar: 'saiu no Yahoo Finance: Bitcoin falls below $47,000 as traders price
 Fonte: Yahoo Finance 14/12 12h05
 ids: E05-BTC-ace25438f2-2026-12-14
 
+[ATENÇÃO] E05 · BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
+TradingView (Reuters) · 14/12 11h51 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/zacks:09c6336fc094b:0-fed-raises-interest-rates-again-can-bac-s-nii-gain-momentum/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: BAC
+Como falar: 'saiu no TradingView (Reuters): Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 14/12 11h51
+Push: [ATENÇÃO] BAC · Fed Raises Interest Rates Again · detalhe na sessão
+ids: E05-BAC-c4c007ecde-2026-12-14
+
 Info (só linha no Fechamento):
-· E05 AVGO · Broadcom: Don't Let This Opportunity Slip Away Heading Into 2027 (NASDAQ:AVGO)
-· E05 BAC · Marvell Stock Jumps. Bank of America Delivers a Stunning Upgrade
-· E05 VALE3 · Ibovespa recua com pressão da Vale e temor fiscal; dólar avança
-· E05 BAC · Should Bank Of America (BAC) Investors Worry About Its Bear Market Warning?
-· E05 BTC · Strive Adds Another 100 BTC to Its Growing Bitcoin Stash
-· E05 BTC · Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed?
-· E05 PETR4 · Petrobras retoma produção em Albacora e estende vida útil da P-25 e P-31
-· E05 VALE3 · Ibovespa começa a semana sob pressão e dólar vai a R$ 5,76; Vale cai mais de 2% com tombo do minério
+· E05 PLTR · Palantir CEO Alex Karp on the sovereign AI revolution and enterprise adoption
+· E05 NVDA · Nvidia faces custom chip competition as BofA cuts forecasts
+· E05 GOOGL · Amazon, Google, Meta, SpaceX to accelerate capex in 2027, moderate in 2028: WF
+· E05 USDBRL · Dólar sobe enquanto operadores aguardam decisões de bancos centrais
+· E05 GOOGL · Alphabet: Neon Is A True Game-Changer (Rating Upgrade) (NASDAQ:GOOG)
+· E05 AVGO · Broadcom Stocks Rise 4.11% After Lifting 2027 AI Revenue Target to $125 Billion
+· E05 BAC · Fed Finalizes Capital Rules: Can Bank of America Accelerate Buybacks?
+· E05 GOOGL · Alphabet After 33% Sell-Off: Why I'm Upgrading To Buy Again (GOOGL)
 · E05 BAC · Lattice Semiconductor stock rating upgraded by BofA on AI server opportunity
-· E05 PLTR · Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History
 
 
 Alertas do dia (todos, com status):
-· pendente  E05 PETR4 — PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões e
-· pendente  E05 MRVL — MRVL · The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marve
-· pendente  E05 BTC — BTC · Bitcoin falls below $47,000 as traders price in more Fed rate hikes
+· pendente  E05 BAC — BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
+· expirado  E05 PETR4 — PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões e
+· expirado  E05 MRVL — MRVL · The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marve
+· expirado  E05 BTC — BTC · Bitcoin falls below $47,000 as traders price in more Fed rate hikes
 · expirado  E05 CURY3 — CURY3 · Cury Construtora (CURY3) paga dividendos nesta segunda-feira
 · expirado  E05 AVGO — AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI 
 · expirado  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset pric
@@ -84,5 +79,5 @@ Alertas do dia (todos, com status):
 · expirado  E05 UST — UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of M
 · expirado  E05 PETR4 — PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisiç
 · expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
-· (+90 notícias só manchete, em noticias.md)
+· (+99 notícias só manchete, em noticias.md)
 
