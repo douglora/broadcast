@@ -1,54 +1,66 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
-TradingView (Reuters) · 14/12 11h51 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/zacks:09c6336fc094b:0-fed-raises-interest-rates-again-can-bac-s-nii-gain-momentum/
+(pendente de slot anterior) [ATENÇÃO] E05 · DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos EUA, Ata do Copom e mais
+ADVFN · 15/12 07h51 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/bom-dia-advfn-oracle-divulga-balanco-e-supera-projecao-inflacao-ao-produtor-ppi-nos-eua-ata-do-copom-e-mais
 Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: BAC
-Como falar: 'saiu no TradingView (Reuters): Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 14/12 11h51
-ids: E05-BAC-c4c007ecde-2026-12-14
+Ativos: DI
+Como falar: 'saiu no ADVFN: Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos…; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 15/12 07h51
+ids: E05-DI-9fe706e9ed-2026-12-15
 
-[ATENÇÃO] E05 · BABA · INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadli…
-PR Newswire · 14/12 17h00 · fonte única · licença: integral
+(pendente de slot anterior) [ATENÇÃO] E05 · USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)
+Money Times · 15/12 07h43 · fonte única · licença: integral
 Do texto:
-  – Alibaba Group Holding Limited, No. 26-cv-10158 (S.D.N.Y.), the Alibaba class action lawsuit charges Alibaba and its CEO with violations of the Securities Exchange Act of 1934.
-  – On this news, the price of Alibaba ADSs fell nearly 4% on November 9, 2026, and a further 2.5% the following day, the complaint alleges.
-  – Our Firm ranked #1 on the most recent ISS Securities Class Action Services Top 50 Report, recovering more than $916 million for investors in 2025.
-  – This marks our fourth #1 ranking in the past five years.
-  – And in those five years alone, Robbins Geller recovered $8.4 billion for investors – $3.4 billion more than any other law firm.
-  – Contact: Robbins Geller Rudman & Dowd LLP Ken Dolitsky Michael Albert 655 W.
-Link: https://www.prnewswire.com/news-releases/investor-notice-alibaba-group-holding-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline---baba-302964196.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no PR Newswire: INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek…; confirmar o número no texto antes de repassar'
-Fonte: PR Newswire 14/12 17h00
-Push: [ATENÇÃO] BABA · INVESTOR NOTICE · detalhe na sessão
-ids: E05-BABA-47304d4f4d-2026-12-14
+  – Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15) A taxa de juros no Brasil vai continuar em 13,75% ao ano por algum tempo.
+  – É a sinalização de uma resposta a essa pergunta que os investidores procuram hoje (15) na ata da última reunião do Comitê de Política Monetária (Copom) do Banco Central (BC).
+  – A expectativa é de que o documento esclareça até que ponto uma desaceleração mais acentuada da economia será capaz de reduzir os riscos inflacionários e abrir espaço para um novo ciclo de corte da taxa Selic em 2027.
+  – Eles também repercutem a inflação ao produtor nos Estados Unidos e monitoram o andamento da reunião de cúpula do G20.
+  – Mercado brasileiro O Ibovespa encerrou o pregão desta segunda-feira (14) no vermelho, pressionado pela queda das ações da Vale (VALE3) e dos grandes bancos, em meio à deterioração das expectativas econômicas no Brasil.
+  – O principal índice da B3 fechou a sessão com recuo de 0,98%, aos 163.550,43 pontos.
+Link: https://www.moneytimes.com.br/bolsa-busca-recuperacao-com-investidores-de-olho-na-ata-do-copom-ibovespa-em-dolar-sobe-nesta-terca-feira-15-jcav/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: USDBRL · DI
+Como falar: 'saiu no Money Times: Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 15/12 07h43
+ids: E05-USDBRL-c9669711e6-2026-12-15
+
+[ATENÇÃO] E05 · BTC · Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?
+TradingView (Reuters) · 15/12 09h07 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/newsbtc:f8c9fad39094b:0-tether-s-27-billion-bet-how-much-damage-has-the-bitcoin-crash-done/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 15/12 09h07
+Push: [ATENÇÃO] BTC · Tether’s $27 Billion Bet · detalhe na sessão
+ids: E05-BTC-7dac015c8f-2026-12-15
 
 Info (só linha no Fechamento):
-· E05 SBSP3 · Tarcísio pede paciência com resultados da privatização da Sabesp
-· E05 SBSP3 · Vai demorar para a população perceber melhorias da privatização da Sabesp, diz Tarcísio
-· E05 NVDA · Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia
-· E05 USDBRL · Dólar canadense cai após maior recuo mensal do CPI desde dezembro de 2022
-· E05 USDBRL · Ouro fecha em queda de 1,45% com dólar forte perspectiva de alta dos juros nos EUA
-· E05 AMD · AMD Rises 103% in a Year: Should You Buy, Sell or Hold the Stock?
-· E05 AVGO · Prediction: This Will Be Broadcom’s Stock Price in 2027 After Its Phenomenal Q4 Results
+· E05 GOOGL · 12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey
+· E05 DI · Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027
+· E05 MU · Micron Stock’s New Resilience Defies Memory Warning
+· E05 NVDA · Nvidia Could Get Micronized at This Rate. Here’s Why
+· E05 NVDA · Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny
+· E05 USDBRL · Dólar oscila com atenção à ata do Copom e incertezas sobre IA no exterior
+· E05 MINERIO · Rio Tinto Is Preparing For Life Beyond Iron Ore (Upgrade) (RIO)
+· E05 DI · Taxas de juros rondam ajustes após ata do Copom, com viés de alta
+· E05 USDBRL · Após abrir em queda, dólar sobe com ata do Copom indicando juro restritivo
+· E05 MU · Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU)
+· E05 USDBRL · Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom
+· E05 VALE3 · Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair?
+· E05 DI · Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior
+· E05 DI · Incerteza com relação ao cenário externo segue em níveis elevados, diz ata do Copom
+· E05 USDBRL · Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça
 
 
 Alertas do dia (todos, com status):
-· pendente  E05 BABA — BABA · INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial
-· expirado  E05 BAC — BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
-· expirado  E05 PETR4 — PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões e
-· expirado  E05 MRVL — MRVL · The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marve
-· expirado  E05 BTC — BTC · Bitcoin falls below $47,000 as traders price in more Fed rate hikes
-· expirado  E05 CURY3 — CURY3 · Cury Construtora (CURY3) paga dividendos nesta segunda-feira
-· expirado  E05 AVGO — AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI 
-· expirado  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset pric
-· expirado  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 SBSP3 — SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os de
-· expirado  E05 UST — UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of M
-· expirado  E05 PETR4 — PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisiç
-· expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
-· (+120 notícias só manchete, em noticias.md)
+· pendente  E05 BTC — BTC · Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?
+· pendente  E05 DI — DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produ
+· pendente  E05 USDBRL — USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibove
+· expirado  M01 MACRO — Agenda: Ata do Copom hoje às 08:00 (15/12)
+· expirado  E04 KO — KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
+· expirado  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
+· expirado  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
+· expirado  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
+· (+62 notícias só manchete, em noticias.md)
 
