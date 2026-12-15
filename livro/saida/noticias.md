@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 12h21
+NOTÍCIAS E FATOS · 15/12 13h05
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 495 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 487 veículo fora da lista, 32 sem ativo, 5 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,32 @@ Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?
+Seu Dinheiro · 15/12 12h45 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos.
+  – Banco vê menos espaço para valorização depois do rali e lucro em ritmo mais lento O check-up do Fleury (FLRY3) que a receita cresce, a operação de diagnósticos vai bem e a dívida está sob controle.
+  – O preço-alvo do banco é de R$ 24 para o fim de 2027, o que representa um potencial de alta de 11% sobre os R$ 21,60 usados no relatório, feito na segunda-feira (14).
+  – O Itaú BBA projeta retorno com dividendos (dividend yield), incluindo juros sobre capital próprio (JCP), de 6,7% em 2027 e 7,7% em 2028.
+  – Na prática, quem tivesse R$ 10 mil em ações, ao preço usado no relatório, receberia cerca de R$ 670 brutos em 2027 e R$ 770 em 2028, se as projeções se confirmarem.
+  – No fim do terceiro trimestre, a dívida líquida, sem contar os aluguéis, equivalia a uma vez o Ebitda (lucro antes de juros, impostos, depreciação e amortização) de 12 meses.
+Link: https://www.seudinheiro.com/2026/empresas/fleury-flry3-perde-recomendacao-de-compra-do-itau-bba-mas-ainda-promete-bons-dividendos-vale-a-pena-ficar-com-a-acao-mazv/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4
+Como falar: 'saiu no Seu Dinheiro: Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendo…; confirmar o número no texto antes de repassar'
+Fonte: Seu Dinheiro 15/12 12h45
+id: E05-ITUB4-31ab2a9f37-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
+TradingView (Reuters) · 15/12 12h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/seekingalpha:e69e42ab4094b:0-jpmorgan-dividend-leaders-etf-declares-quarterly-distribution-of-0-2659/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 15/12 12h00
+id: E05-JPM-b1115a95d6-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%
 InfoMoney · 15/12 11h05 · fonte única · licença: resumo
@@ -49,7 +74,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: DI · TESOURO
 Como falar: 'saiu no InfoMoney: Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 15/12 11h05
-id: E05-DI-58907eacf9-2026-12-15 · status: pendente
+id: E05-DI-58907eacf9-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
 Yahoo Finance · 15/12 08h17 · fonte única · licença: resumo
@@ -65,7 +90,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 15/12 08h17
-id: E05-BTC-5985b72806-2026-12-15 · status: pendente
+id: E05-BTC-5985b72806-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · BTC · The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes
 Yahoo Finance · 15/12 10h04 · fonte única · licença: resumo
@@ -160,8 +185,21 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (93)
+## OUTRAS NOTÍCIAS (só manchete) (106)
 
+· TSLA Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock (Barron's) https://www.barrons.com/articles/tesla-stock-price-self-driving-europe-approval-5c87b4e1
+· NVDA Nvidia reportedly pauses AI chip shipments to China (TechCrunch) https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+· DI Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosa (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/ata-do-copom-reforca-necessidade-de-politicas-fiscal-e-monetaria-harmoniosas/
+· NVDA Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First (Yahoo Finance) https://finance.yahoo.com/technology/articles/data-center-build-outs-really-150403946.html
+· GOOGL Arrow Electronics partners with Google Cloud to expand AI for SMBs (Investing.com) https://www.investing.com/news/company-news/arrow-electronics-partners-with-google-cloud-to-expand-ai-for-smbs-93CH-5087634
+· PETR4 PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-recebe-parcela-subvencao-diesel-gasolina/
+· GOOGL Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally (Business Wire) https://www.businesswire.com/news/home/20261215537646/en/Ingram-Micro-Expands-Partnership-with-Google-Cloud-to-Accelerate-AI-Adoption-Globally
+· TSLA SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane (NASDAQ:SPCX) (Seeking Alpha) https://seekingalpha.com/article/4977931-spacex-thinking-of-getting-tesla-on-the-cheap-is-insane
+· NVDA Neocloud Deals Reach $32B: Can Partners Fund NVIDIA's AI Growth? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:64694ee0f094b:0-neocloud-deals-reach-32b-can-partners-fund-nvidia-s-ai-growth/
+· BABA Investors Heavily Search Alibaba Group Holding Limited (BABA): Here is What You Need to Know (Yahoo Finance) https://sg.finance.yahoo.com/news/investors-heavily-search-alibaba-group-130009407.html
+· USDBRL Ibovespa ronda estabilidade na abertura com ata do BC em foco; dólar sobe (CNN Brasil) https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnhNUEdBOEs3bkoySDA1eTE2TF9sNXRKYk9PbEFOMVRSUkR1NnVRQUF2VXZ3Q005dk1sbkFKR2VnVGpfbk9ZbnU3TXd2VHJoRWlYQUdHMUlyNTJWd1J6cW02WmpIeV8zOFZzUG1uUkRVeHVZaDhtcmNqWWNxbkpaY3JMZmdSeEZxMUtfbXA3NUhiN0tQQ2djSFRwVk1CMlRDQk14RC1n?oc=5
+· USDBRL Dólar tem oscilações limitadas ante o real com ata do Copom e exterior no radar (UOL Economia) https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXpYQWxxUVI3WkpOTjItLXBHdVJOM1VXbEhHQkIwcmFidkJRVm9SMEd5X1VkSVJkSzlrSElWamtfREVuNnp3V0VJUWlQTVNrWDZXb05ENjJ4dkY5V0hTUnVpMDZvczdVRU1nbWlVRlJfQmJzc3F3SFJqX1FsRnVmc1puRVhuZU5IQzFQZHJ6X01ZZEwwUG1nbm9GWDZvVHpQbjZjMjZSZDFrSEk4bzByVEhR?oc=5
+· NOK Nokia Is Down 57% From Its June High. Jim Cramer Calls It “a Buy Right Here.” Is He Right? (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxQRG9vT3RrQ085dEU5MDNmWnEtdEJOcnpTcXZZSnBYN3JnU0hiTGxKbkJ4QWJnQktfUHhjdTNZUkVDb3FkdG1mYUNPWTFFQm5HcVRaX3Z0RmY3MEI2MXd4emZNRXB5TUsxQXQwRjhqTG5fbWdVb3J2Y3RlNUpCakM4WEs0VUlDczM4SDJ3S1VzTlhwQQ?oc=5
 · GOOGL Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer (Barron's) https://www.barrons.com/articles/alphabet-stock-google-search-ai-cloud-8397d66e
 · NVDA Nvidia stopping shipments of approved AI chips to China: Report (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html
 · BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/15/3421817/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
@@ -209,17 +247,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · VALE3 Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair? (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/
 · DI Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-ata-do-copom-e-duvidas-sobre-ia-no-exterior/
 · DI Incerteza com relação ao cenário externo segue em níveis elevados, diz ata do Copom (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/incerteza-com-relacao-ao-cenario-externo-segue-em-niveis-elevados-diz-ata-do-copom.htm
-· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça (InfoMoney) https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5
-· DI Economia esfria, mas inflação não da trégua: o recado do Copom sobre a Selic (Money Times) https://www.moneytimes.com.br/economia-esfria-mas-inflacao-nao-da-tregua-o-recado-do-copom-na-ata-jcav/
-· DI Copom defende firmeza para conter inflação e necessidade de juro restritivo (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/copom-defende-firmeza-para-conter-inflacao-e-necessidade-de-juro-restritivo/
-· DI Ata do Copom cita desaceleração econômica insuficiente para corte de juros (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/15/ata-283-reuniao-do-copom.ghtm
-· ETH Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch (The Block) https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300
-· DI BC divulga Ata da 283ª reunião do Copom (Banco Central do Brasil) https://www.bcb.gov.br/detalhenoticia/21360/nota
-· DI BC divulga ata do Copom que explica manutenção da Selic em 13,75% pela 2ª vez seguida (O Globo) https://oglobo.globo.com/economia/noticia/2026/12/15/bc-divulga-ata-do-copom-que-explica-manutencao-da-selic-em-1375percent-pela-2a-vez-seguida.ghtml
-· DI Aceita que dói menos: Ibovespa busca recuperação nos sinais da ata do Copom (Seu Dinheiro) https://www.seudinheiro.com/2026/colunistas/aceita-que-doi-menos-ibovespa-busca-recuperacao-sinais-ata-do-copom-rsgp/
-· DI Agenda do dia: Ata do Copom e PPI nos EUA são destaque (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/15/agenda-do-dia-ata-do-copom-e-ppi-nos-eua-sao-destaque.ghtml
-· MU Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-buy-740-heres-105202253.html
-· NVDA Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA) (Seeking Alpha) https://seekingalpha.com/news/4682420-alibaba-executives-firm-was-a-customer-of-alleged-nvidia-smuggler-report
-· DI Ata do Copom no Brasil e preços ao produtor nos EUA movem mercado hoje (UOL Economia) https://economia.uol.com.br/colunas/por-dentro-da-bolsa/2026/12/15/ata-do-copom-precos-ao-produtor-nos-eua-e-jantar-de-trump-com-xi-movem-o-mercado-na-terca.htm
-· BTC Bitcoin cai à mínima em uma semana com apostas em novas altas dos juros nos EUA (Estadao) https://www.estadao.com.br/einvestidor/cripto/bitcoin-cai-a-minima-em-uma-semana-com-apostas-em-novas-altas-dos-juros-nos-eua/
-· (+33 manchetes; lista completa em eventos/noticias.json)
+· (+46 manchetes; lista completa em eventos/noticias.json)
