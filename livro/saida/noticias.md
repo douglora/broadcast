@@ -1,8 +1,66 @@
-NOTÍCIAS E FATOS · 14/12 18h05
+NOTÍCIAS E FATOS · 15/12 05h40
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 478 veículo fora da lista, 30 sem ativo, 4 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 450 veículo fora da lista, 31 sem ativo, 42 teto); 1 falhas · cvm ok 1 novos de 1 (1 cias casadas) · sec ok 1 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 14/12/2026 22:23 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1600768
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: PETR4
+Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 14/12
+id: E03-PETR4-1600768-2026-12-14 · status: linha
+
+
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+
+[ATENÇÃO] E04 · KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
+SEC EDGAR · aceito 14/12 18h38 · 8-K
+Do documento:
+  – On December 9, 2026, the Board of Directors (the “Board”) of The Coca-Cola Company (the “Company”) increased the size of the Board to 13 members and elected Howard G.
+  – Buffett previously served on the Board from late 2010 to 2017.
+  – The Compensation Plan is described further starting on page 38 of the Company’s 2026 Proxy Statement.
+  – Buffett has an interest requiring disclosure under Item 404(a) of Regulation S-K.
+  – Buffett to the Board is furnished with this report as Exhibit 99.1.
+  – EXHIBIT INDEX   Exhibit  No. Description   Exhibit 99.1   Press Release of The Coca-Cola Company, dated December 9, 2026.
+Link: https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm
+Por que importa: troca de diretor ou conselheiro reabre a discussao de estrategia
+Ativos: KO
+Como falar: 'a KO protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou conselheiro)'
+Fonte: SEC EDGAR 2026-12-14
+id: E04-KO-26000573-2026-12-14 · status: pendente · íntegra disponível
+
+
+## NOTÍCIAS COM MATERIALIDADE (20)
+
+[ATENÇÃO] E05 · KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?
+Yahoo Finance · 14/12 21h10 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNRUVYQ0ZqWU1laW90YWZaSVZEOElMNnFmcWZtSGdocUpUOWdEMHBEby1hb0lnTWlvbm5YOUk2S1pwU1ZUZjU3emlxSVNWLWRrRk1HZEZzS0FtaHN3Sm9SNDdma3RZSkhQbl9KcWZ0cUhtNEZGcEVUUGFHd2QxSlhwYkFhX0NNNVlvVTVTY2g5NFF5MjdHa3dSeEx3?oc=5
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 14/12 21h10
+id: E05-KO-942da5de57-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda para R$ 500 milhões
+UOL Economia · 14/12 20h07 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMi8gFBVV95cUxONTVtYzV3UTl0c0dkVUJIbDF2LXpyQWFtQkt0ZU43OHVoclBkeVMwUGVRVWprYjVqd25QcDZfcC1URTcweUdzaEtQTkdndERFZ1BERGIxXzdja3lHeVlrVGZjbHk4dng2QzF3dXNyOVVCd2ExcVlnS21yc1JiRVp6YXZQNXBjNHFaQkxlVERBbTA5ZExpSDJ4Z2pCZjdCN0U4TXdoTGtHLUlIbkhKRUppcGVHc3VJQVAwbWNLR0thQmpJYnV1ZXNzWm9qY1Y1YjRVVERxeWpTUmtENzJtODRZODY1aEF2MjJfOHNOMWpYMXIzZw?oc=5
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PETR4
+Como falar: 'saiu no UOL Economia: Petrobras aprova ampliação de investimento no Programa Autonomia e Renda para R$ 500 milh…; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 14/12 20h07
+id: E05-PETR4-0a1e490930-2026-12-14 · status: pendente
+
+[ATENÇÃO] E05 · UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes
+The Wall Street Journal · 14/12 18h02 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: UST
+Como falar: 'saiu no The Wall Street Journal: U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes; confirmar o número no texto antes de repassar'
+Fonte: The Wall Street Journal 14/12 18h02
+id: E05-UST-c24474eb8f-2026-12-14 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$400 mi em plataformas Por Reuters
 Investing.com · 14/12 11h31 · fonte única · licença: manchete
@@ -27,7 +85,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial Losses May Seek…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 14/12 17h00
-id: E05-BABA-47304d4f4d-2026-12-14 · status: pendente · íntegra disponível
+id: E05-BABA-47304d4f4d-2026-12-14 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
 TradingView (Reuters) · 14/12 11h51 · fonte única · licença: manchete
@@ -233,8 +291,23 @@ Fonte: Money Times 13/12 10h00
 id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (126)
+## OUTRAS NOTÍCIAS (só manchete) (141)
 
+· AVGO Broadcom: VMware Works Without Private AI, And That Cuts Both Ways (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREt1MGlGeS1aMDdDT3lzNnFPam9HdktUc1RJMnN4ejlCR3dQM0NnU1Y5Qi1nd1JEUnMxUGlSNEFwMGEyWTFWSFRnbE90N09scFVxU29MZ2N5SDlwNWNJcVJZcERYOWhlLWs4alBVSlVWTFhMTi1zZHZZTE8wVTdKZUFBakJCUTE3bl8zbG11c29LWV82VUZRV1Zwd1QyMDhTUi1yN2N4QTRGeGVzMW5TQXhkd2RXYTU2WE52THFOZUxBN29MdU9YMUVabmMyREZf?oc=5
+· BTC Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting (The Block) https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzhMZXk4S3JmQklHM1puaUwtS0NHMmxCXzN0b2dHaGpTbXNqRm8tRnVtZFVqUGQ2YjJIN0FxZGNmc09WQzdiYjNGcEtGTWVuYTFfcG1PbFFBZUt1Y3ZuMEU2NFRHaEdFTlJkVGd2cnBXbDBINDdDVHd3VEhpUjZsN2RycVJaUXFmekNxcURSQV9HUQ?oc=5
+· DI Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15 (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5
+· NVDA Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxQNmJOOXk0elM5eUpCVE1RbWlLcVlGYjhLMEs1Y1YtaE5qVlZ2aXZ4a2tNSTI5TWJGTVgteF9rdGxfMXJvbE1VZFA3Y3BvUmFEeFo0aUF2T3Y2YVNXSUxBZW1seTY0ZHdZc2Rzb0RWcGpmcm4tZ1U4LUhxSlNtbldpVERRQ2RQWnFNSE1pc3lKMHRVaFhiWEdVbGs2SUZuUQ?oc=5
+· UST U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals (The Wall Street Journal) https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5
+· BTC Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTloxMkY3RDYtV3hzaWtudWFTMENwLTBNT0dVOWI4ajEzcTRHS1FvUGZvY1JPbHVDejFkeWFIVGJfT1JmOTBuNUZzRlNkeDlQWGVEMWNSeGZ5TElyazUzdzdIYU54UUZJVm5JMTVWM1dPQmc4a0pPdnR0aHlaaUtBbmFrZldQTUZTUXhuS2RibzhnU0FoRldubHl2MHJmWTBNaGFVUHFxLWJHSXVueTZsaExSSkZacU9zTGNaajd4cXljeDlOczB2QUZmNmc3RVpHNUlCWXRFUHE?oc=5
+· DI Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros (Estadao) https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5
+· UST Treasury yields steady as traders brace for wholesale inflation data (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
+· ETH Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof (The Block) https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGNzcnlJVWtiYVNqUjRVckh0TVNKOWdTQ2I5TC1BX3d2aUFKaC10T3dJOXdnY2RGMUNwLXhqWTZNa3hnNkMtTUI1QkNsUklxZ1JNQ24wT2ZMOXRSc19sRGVyZVh3UlA4ZlRPcWNOdG9fcERoeE9VSUM3azJxUHBFUFVnTllWZ0o1eWpYRWQ1ak8xS2Z4Vmc0eGd1UXRxVVhoMEZOeQ?oc=5
+· NVDA NVDA: Nvidia Stock Sinks to 18-Month Low as AI Financing Fears Deepen $2.8 Trillion Selloff (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTN2M3BWbUNKU3JWQkZHRzFzNUpNRDAtYlFuSTA2U2FmbGIzU3hHdzhOVm1feTB0cExESkw1Tm9LMXM1RFNrSG9QT20xUF9vX1lwLTdRZy00d1NpRGRNSnY0Z04tRkY5UDlrOXlPM2s5VE9vTzcxNE1wUms2MVExd3h2UFhsMURUVFN0ZFJjYVRmSTRoTllfVEg3djkweHdZNEQzeUVhQmRUUGthb2xFSTZ0MURSdVNLSDk0UUlFZkFQeWxWdEMtTXNmX1BCVmxFZ0E2VTdpU1hxWHFKWTB4eWpNaTZ4dw?oc=5
+· COHR Piper Sandler initiates Coherent stock at Overweight, sets $330 target By Investing.com (Investing.com) https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHRxZnpkbTltaG9Ua3hfcjd4T1VfUVdReEw5MUpsVEktRG1WWE5uNVVheXdGOXpXX0lHbnJTQkNWZFZLakJIcTB4akpnWTBBOExlLWRicEFuY3REQzBsN1FrTGFCal9oY2w3T0h3bFYtUVZXMGU4UmNaWkVSXzdzcFRwUnoxa0pvZWptNWZYaXBsbWpTSzR5QmxHTG5hVGdyNjUwWllUclhGOWlxVUdQNjNnN05lN0JRV1lSWlRJRkFONHRsemc0Tw?oc=5
+· BTC Bitcoin Weakens as Macro Headwinds Compound Security Concerns (Bloomberg) https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5
+· NVDA Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say (CNBC) https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5
+· BTC Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1hJeFdsNUFfSkV5UHVHdEZYMGpwS050bERza2RYQTVGaU1FR1RERlhUejV1Nk5wNjdTN0t3LVQ1V0hQVmZTT19yWTBfbUF0Y0dqVFdKUlBCcEp6VjBrMk50QmNlaWpid2o1dkdDem4xOFpHSVN0bGlKODNhWEw0akRIeTZBeGJiZHNVOFFBOG1ZU00?oc=5
+· BTC Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa3dVNUIxMHJ2aWlBNXhDUGFlZjBmZkVOVzh0VTBrMVdKb0dObTF2cEFkVVVoNjVyMkRJcVpoNElESlluZVd4TUhkeHZ5WWFvR1FUVXpzYVpSN2hYYl9menNhSGRHZmR1aWgwdlR3d2Vubm1yNTd0dWRCaE1WYXpYZkh6enhYRmx1VjJ0alM1WGtMTndiNWpuZS1lcFU1ZW9NVXJaaWlFMUxjVkJlVWJOb2pjNkcycENJQlFiQUs2M2pNVDVVeC1DZnZDS1JJXzVZbXh6VHhjY3VhZHZyLVozRXhHaVRtamM?oc=5
 · MU Options Action: Micron reports earnings Thursday (CNBC) https://www.cnbc.com/video/2026/12/14/options-action-micron-reports-earnings-thursday.html
 · SBSP3 "Vai demorar para cidadão perceber melhoria no saneamento", diz Tarcísio sobre Sabesp (InfoMoney) https://www.infomoney.com.br/politica/vai-demorar-para-cidadao-perceber-melhoria-no-saneamento-diz-tarcisio-sobre-sabesp/
 · BRENT Treasuries Rise as Gains Fade for US Stocks and Oil Prices (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices
@@ -280,19 +353,4 @@ id: E05-ITUB4-4fb70faee3-2026-12-13 · status: linha · íntegra disponível
 · BAC Lattice Semiconductor stock rating upgraded by BofA on AI server opportunity (Investing.com) https://ng.investing.com/news/stock-market-news/lattice-semiconductor-stock-rating-upgraded-by-bofa-on-ai-server-opportunity-93CH-2859535
 · AVGO Broadcom: Don't Let This Opportunity Slip Away Heading Into 2027 (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977667-broadcom-dont-let-this-opportunity-slip-away-heading-into-2027
 · BAC Marvell Stock Jumps. Bank of America Delivers a Stunning Upgrade (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2ab5b0a77094b:0-marvell-stock-jumps-bank-of-america-delivers-a-stunning-upgrade/
-· VALE3 Ibovespa recua com pressão da Vale e temor fiscal; dólar avança (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-dolar-ibovespa-14-dezembro-2026/
-· BAC Should Bank Of America (BAC) Investors Worry About Its Bear Market Warning? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-investors-worry-161202990.html
-· BTC Strive Adds Another 100 BTC to Its Growing Bitcoin Stash (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strive-adds-another-100-btc-155900114.html
-· BTC Bitcoin Nears a Weekly Death Cross: What Happened the Last Time It Flashed? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-nears-weekly-death-cross-153746508.html
-· PETR4 Petrobras retoma produção em Albacora e estende vida útil da P-25 e P-31 (eixos) https://eixos.com.br/petroleo-e-gas/petrobras-retoma-producao-em-albacora-e-estende-vida-util-da-p-25-e-p-31/
-· VALE3 Ibovespa começa a semana sob pressão e dólar vai a R$ 5,76; Vale cai mais de 2% com tombo do minério (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-comeca-a-semana-sob-pressao-apos-cair-3-e-aguarda-novos-dados-da-economia/
-· BAC Lattice Semiconductor stock rating upgraded by BofA on AI server opportunity (Investing.com) https://in.investing.com/news/stock-market-news/lattice-semiconductor-stock-rating-upgraded-by-bofa-on-ai-server-opportunity-93CH-5756327
-· PLTR Palantir Technologies Inc. (PTX.F) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/PTX.F/
-· NVDA Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) (Seeking Alpha) https://seekingalpha.com/news/4682233-perplexity-ceo-says-revenue-soaring-latest-fundraising-included-nvidia-investment
-· VALE3 Dólar sobe em sintonia com o exterior e Ibovespa cai penalizada por Vale (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L2N47P0MK:0/
-· NVDA Nvidia: The Market Is Making A Historic Mistake (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4977655-nvidia-the-market-is-making-a-historic-mistake
-· BTC Strive - Purchases 768 Bitcoin At $45,620 Per Bitcoin - SEC Filing (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P0WE:0-strive-purchases-768-bitcoin-at-45-620-per-bitcoin-sec-filing/
-· BAC Lattice Semiconductor climbs 8% on Bank of America upgrade, hits 52-week high (LSCC) (Seeking Alpha) https://seekingalpha.com/news/4682167-lattice-semiconductor-climbs-8-percent-on-bank-of-america-upgrade-hits-52-week-high
-· NVDA Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says (MarketWatch) https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd
-· BTC Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-14/wall-street-s-grand-bitcoin-experiment-is-showing-its-cracks
-· (+66 manchetes; lista completa em eventos/noticias.json)
+· (+81 manchetes; lista completa em eventos/noticias.json)
