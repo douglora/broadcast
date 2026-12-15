@@ -25,36 +25,50 @@ Como falar: 'saiu no TradingView (Reuters): JPMorgan Dividend Leaders ETF declar
 Fonte: TradingView (Reuters) 15/12 12h00
 ids: E05-JPM-b1115a95d6-2026-12-15
 
-[ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
+(pendente de slot anterior) [ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
 Reuters · 15/12 13h20 · fonte única · licença: manchete
 Link: https://www.reuters.com/legal/litigation/amazon-owes-278-million-lawsuit-over-dietary-supplements-us-jury-says-2026-12-15/
 Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
 Ativos: AMZN
 Como falar: 'saiu no Reuters: Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
 Fonte: Reuters 15/12 13h20
-Push: [ATENÇÃO] AMZN · Amazon owes $27.8 million in lawsuit over dietary sup · detalhe na sessão
 ids: E05-AMZN-08b96ce8ae-2026-12-15
 
-Info (só linha no Fechamento):
-· E05 TSLA · Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky
-· E05 TSLA · GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape
-· E05 BBDC4 · Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos
-· E05 TSLA · Tesla Shares Gain 2.5% as EU Backs Assisted Driving Rollout
-· E05 AVGO · Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO)
-· E05 DI · Ata do Copom diz que inflação está acelerando e cita cautela com juros
-· E05 KO · Coca-Cola Stock Is Up 35% in 2026. Here's Why It Can Still Beat the Market in 2027.
-· E05 NVDA · Opinion: Nvidia Has “Less of an Impact on the Stock Market,” per Schwab’s Liz Ann Sonders. Index Holders Can Breathe
-· E05 AVGO · Why Is Broadcom Stock Gaining Tuesday?
-· E05 BTC · Scaramucci Reveals Key to Surviving Bitcoin Crashes
-· E05 MU · Samsung Reportedly Moves HBM4E for Nvidia’s Rubin Ultra Up Three Months, to March. Micron’s HBM Share Faces a Faster Rival
-· E05 JPM · Less AI Capex Means “Less Wholesale Loan Growth,” Says JPMorgan’s CFO. Jamie Dimon’s Bank Isn’t Insulated After All
-· E05 PLTR · Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?
+[ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
+TradingView (Reuters) · 15/12 13h14 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q0XN:0-amazon-owes-27-8-million-in-lawsuit-over-dietary-supplements-us-jury-says/
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: AMZN
+Como falar: 'saiu no TradingView (Reuters): Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 15/12 13h14
+Push: [ATENÇÃO] AMZN · Amazon owes $27.8 million in lawsuit over dietary sup · detalhe na sessão
+ids: E05-AMZN-bd6446cfa7-2026-12-15
 
+Info (só linha no Fechamento):
+· E05 MRVL · Marvell: 5x 2031 Earnings Is Hard To Ignore (NASDAQ:MRVL)
+· E05 SBSP3 · Leonardo Sakamoto: Tarcísio levará três anos para agir na Sabesp, como levou na ViaMobilidade?
+· E05 GOOGL · Google Cloud shuts down blockchain node services amid institutional push
+· E05 AMZN · Amazon: AWS Surge Justifies Capex Spending (NASDAQ:AMZN)
+· E05 TSLA · Tesla gets green light to sell its assisted driving software across the EU
+· E05 AVGO · Why Cantor Fitzgerald Says Broadcom (AVGO) “Told Us a Completely Opposite Story”
+· E05 BAC · Advanced Micro Devices (AMD): Why BofA Kept Its Buy After a Cut
+· E05 TSM · Is Taiwan Semiconductor Manufacturing (TSM) Undervalued After Record November Revenue?
+· E05 MU · Micron: Earnings Are A Given, The Stock Is Not (NASDAQ:MU)
+· E05 JPM · Microsoft Stocks Move Higher After JPMorgan Adds Shares to Focus List
+· E05 MU · Micron Stock Faces a Wave of Price Target Cuts Just Days Before Earnings
+· E05 PLTR · Palantir CEO Alex Karp Calls Anthropic’s Dario Amodei ‘Absolute Titan’, But Warns Against One AI Giant Ruling Them All
+· E05 USDBRL · Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar
+· E05 MU · Is Micron (MU) a 'Buy' Ahead of Earnings?
+· T13 VIX cruzou 25: 25,2 (+2,4% no dia)
+
+Suprimidos pelo teto (viram linha do Fechamento): T13-VIX-vix25-2026-12-15 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· linha     T13 VIX — VIX cruzou 25: 25,2 (+2,4% no dia)
 · pendente  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
-· pendente  E05 ITUB4 — ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda prome
-· pendente  E05 JPM — JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
+· pendente  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
+· expirado  E05 ITUB4 — ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda prome
+· expirado  E05 JPM — JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
 · expirado  E05 DI — DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sob
 · expirado  E05 BTC — BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
 · expirado  E05 BTC — BTC · The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Ra
@@ -67,6 +81,6 @@ Alertas do dia (todos, com status):
 · expirado  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
 · expirado  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
 · expirado  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
-· linha     F03 BRENT — Brent cai a US$ 82,91 (-8,6% em 5 sessões) (parcial, intradia)
-· (+121 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent cai a US$ 83,05 (-8,5% em 5 sessões) (parcial, intradia)
+· (+135 notícias só manchete, em noticias.md)
 

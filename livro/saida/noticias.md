@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 14h05
+NOTÍCIAS E FATOS · 15/12 15h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 488 veículo fora da lista, 33 sem ativo, 5 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 399 veículo fora da lista, 25 sem ativo, 4 teto); 3 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,16 @@ Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
+TradingView (Reuters) · 15/12 13h14 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q0XN:0-amazon-owes-27-8-million-in-lawsuit-over-dietary-supplements-us-jury-says/
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: AMZN
+Como falar: 'saiu no TradingView (Reuters): Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 15/12 13h14
+id: E05-AMZN-bd6446cfa7-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
 Reuters · 15/12 13h20 · fonte única · licença: manchete
@@ -58,7 +67,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4
 Como falar: 'saiu no Seu Dinheiro: Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendo…; confirmar o número no texto antes de repassar'
 Fonte: Seu Dinheiro 15/12 12h45
-id: E05-ITUB4-31ab2a9f37-2026-12-15 · status: pendente
+id: E05-ITUB4-31ab2a9f37-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
 TradingView (Reuters) · 15/12 12h00 · fonte única · licença: manchete
@@ -67,7 +76,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: JPM
 Como falar: 'saiu no TradingView (Reuters): JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 15/12 12h00
-id: E05-JPM-b1115a95d6-2026-12-15 · status: pendente
+id: E05-JPM-b1115a95d6-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%
 InfoMoney · 15/12 11h05 · fonte única · licença: resumo
@@ -194,8 +203,22 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (119)
+## OUTRAS NOTÍCIAS (só manchete) (133)
 
+· MRVL Marvell: 5x 2031 Earnings Is Hard To Ignore (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4978024-marvell-5x-2031-earnings-is-hard-to-ignore
+· SBSP3 Leonardo Sakamoto: Tarcísio levará três anos para agir na Sabesp, como levou na ViaMobilidade? (UOL Economia) https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/15/tarcisio-levara-tres-anos-para-agir-na-sabesp-como-levou-na-viamobilidade.htm
+· GOOGL Google Cloud shuts down blockchain node services amid institutional push (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:9c28f3c1b094b:0-google-cloud-shuts-down-blockchain-node-services-amid-institutional-push/
+· AMZN Amazon: AWS Surge Justifies Capex Spending (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4978020-amazon-aws-surge-justifies-capex-spending
+· TSLA Tesla gets green light to sell its assisted driving software across the EU (TechCrunch) https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/
+· AVGO Why Cantor Fitzgerald Says Broadcom (AVGO) “Told Us a Completely Opposite Story” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-cantor-fitzgerald-says-broadcom-172100337.html
+· BAC Advanced Micro Devices (AMD): Why BofA Kept Its Buy After a Cut (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-why-172041953.html
+· TSM Is Taiwan Semiconductor Manufacturing (TSM) Undervalued After Record November Revenue? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-undervalued-171005765.html
+· MU Micron: Earnings Are A Given, The Stock Is Not (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4978013-micron-earnings-are-a-given-the-stock-is-not
+· JPM Microsoft Stocks Move Higher After JPMorgan Adds Shares to Focus List (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:6458c38e4094b:0-microsoft-stocks-move-higher-after-jpmorgan-adds-shares-to-focus-list/
+· MU Micron Stock Faces a Wave of Price Target Cuts Just Days Before Earnings (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2b4598f39094b:0-micron-stock-faces-a-wave-of-price-target-cuts-just-days-before-earnings/
+· PLTR Palantir CEO Alex Karp Calls Anthropic’s Dario Amodei ‘Absolute Titan’, But Warns Against One AI Giant Ruling Them All (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/palantir-ceo-alex-karp-calls-163005956.html
+· USDBRL Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNIbVk3UUV1LURsdEczNmlIZ3RYaUtJN0phTGZuNXBqeWkxakYtb2V1S3pIOW81MXJEVnRxaC0tTnc4dmV0XzdzNEpoSVJKdnhtVExnN3ljS0RVSVdrSDZnWVJLS2xTaDVFUERnRnRqZWx5anpZMnFXRE1waDRsemx2Wkh5ellXWDduaTVRQm9neTNFSmkxM1VHYS3SAaIBQVVfeXFMUDBzam5heVQ0U1RMcURNM2dFSkt6OTVIT2NxeENCYkNaUzVIaFo3ejhLNVFySGQxSTVrYVdOcjN6ZnNnR1ZEaDFWU2wyWi15Y19fYURieEJ3bmtWLVN3aFFkRnFIUzZqc3BCSjdyeU5uUUhfZlVGSkpXdHJfYS1jY042bGFndzlHWkJDczgwQlJaTEszbmRXTlQ3Rnl1ZTU4TVVR?oc=5
+· MU Is Micron (MU) a 'Buy' Ahead of Earnings? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2x3UW5jbVdtVG53RDdLTVVmQlhWUDlHM1haRW93UHYwS0ExNzFnUFBJdG5fYUNWZDdOZGx5d3dyQkhaeFIxSTRlNTVDLWFsRTEzcEpwdTNVOURIMmJnMy1tc2QzQ1gwYm1jazB1Tm80VDI0WmQ1M3NlcTdwMm9FdDl4MHp3UWxQcWdLZWJ4ZndfS2duOUJ3?oc=5
 · TSLA Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/buying-tesla-ve-cut-earnings-164133692.html
 · TSLA GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape (The Wall Street Journal) https://www.wsj.com/business/autos/gm-names-mark-reuss-as-vice-chair-sterling-anderson-as-president-89233ceb
 · BBDC4 Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/esta-nas-maos-de-lula-projeto-que-eleva-imposto-dos-bancos-pode-render-presente-inesperado-a-banco-do-brasil-bbas3-e-bradesco-bbdc4-miql/
@@ -242,18 +265,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · TSM TSMC Is Up Just 11% in a Year as November Sales Jumped 63.5%. Time to Load Up? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html
 · JPM Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) (Seeking Alpha) https://seekingalpha.com/news/4682513-microsoft-rises-as-jpmorgan-adds-to-analyst-focus-list
 · JPM Comcast upgraded at JPMorgan ahead of NBCU separation (CMCSA) (Seeking Alpha) https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmVFZkRCUEd0dXNKNlNEd0NNcXI3cnR3d0hpRkVIWmZHY3BPZWFOYXVHVmExQ3Foa1RmUjNKWTJDd2M2VjgtMU40MDRuc180VUVOeFJDNllGTHdnc2c3cFJDaElvbWllLTRndkdmVVhXdWxDZEJvMUQtVHBLVklqM1pnNTFaZm0xQVdRWmZFR0hXS1g3U2c?oc=5
-· MINERIO Rio Tinto Is Preparing For Life Beyond Iron Ore (Rating Upgrade) (RIO) (Seeking Alpha) https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnVhTHJGdkJoa3J6aExLNE1UdGJjWkFpWThNOWZSSXVEM083UnBQVnFvRU9Vc3BFVWVva25CRzZ5M0FwcEFMbFBDUE9jTDJISEliNXNCdzU1akxZZGhzd01QU3BZYm1zYzRzLURXWm1ZWk1BN1Zjcmdld19jZEhjYmxxNHdITU9XcVdNM3V0azFQWmhLcWI0NWQ5UEU?oc=5
-· GOOGL Pax8 Expands Google Cloud Partnership to Provide More AI (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/15/3421643/0/en/pax8-expands-google-cloud-partnership-to-provide-more-ai-solutions-to-partners-and-smbs-across-north-america-and-emea.html
-· NVDA AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4977777-amd-everything-wrong-with-nvidia-but-worse
-· BTC Strategy: Bitcoin Not Current Priority (MSTR) (Seeking Alpha) https://seekingalpha.com/article/4977936-strategy-bitcoin-not-current-priority
-· COHR Coherent in focus as Piper Sandler initiates with Overweight rating (COHR) (Seeking Alpha) https://seekingalpha.com/news/4682547-coherent-in-focus-as-piper-sandler-initiates-with-overweight-rating
-· ETH RedStone, Securitize test post-quantum signatures for data from BlackRock's BUIDL and other tokenized funds on Ethereum (The Block) https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426
-· DI Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosas (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/ata-do-copom-reforca-necessidade-de-politicas-fiscal-e-monetaria-harmoniosas.htm
-· DI Ata: Copom adota tom mais duro e sinaliza Selic elevada por mais tempo. Desaceleração da economia não garante corte de juros (ADVFN) https://br.advfn.com/jornal/2026/12/ata-copom-adota-tom-mais-duro-e-sinaliza-selic-elevada-por-mais-tempo-desaceleracao-da-economia-nao-garante-corte-de-juros
-· MU Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/microns-q1-results-dram-nand-122000441.html
-· BTC Australia sold half its gold, and that makes bitcoin's future at central banks looks shakier: Crypto Daily (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier
-· DI Ibovespa hoje: ata do Copom e dado de inflação dos EUA podem mexer com as apostas para os juros (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-ata-do-copom-e-inflacao-nos-eua-podem-mudar-as-apostas-para-os-juros/
-· NVDA The US Must Give Nvidia a Hand in Tracking Chips (Bloomberg) https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmtBMGVPT3BGNzhabllxcDRGS241aWNsaUFLUFJuaDVtQ1pXb0RPRHRTNFNJY0JQamR2N2RtZUJxME5uNHFsWXNCVko4WEFtYXhOOFFkdUlJSXhZakRxMzhxcndPdmtyNldHZjNmcHc5WHM0dVRnQm5abTVqenNLTGw1cG5VMFRyQktWUFNVVVJmbzdyWDRtOVprOTZmT3VOQ3NLYg?oc=5
-· UST 10-year Treasury yield ticks higher after November core producer prices was higher than expected (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
-· GOOGL 12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey (PR Newswire) https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html
-· (+59 manchetes; lista completa em eventos/noticias.json)
+· (+73 manchetes; lista completa em eventos/noticias.json)
