@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 15h05
+NOTÍCIAS E FATOS · 15/12 16h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 399 veículo fora da lista, 25 sem ativo, 4 teto); 3 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 493 veículo fora da lista, 30 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,32 @@ Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (14)
+## NOTÍCIAS COM MATERIALIDADE (16)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia Por Reuters
+Investing.com · 15/12 15h23 · fonte única · licença: manchete
+Link: https://br.investing.com/news/commodities-news/petrobras-bate-novo-recorde-de-producao-em-buzios-com-13-mi-de-barris-por-dia-2154609
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: PETR4
+Como falar: 'saiu no Investing.com: Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia Por Reute…; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 15/12 15h23
+id: E05-PETR4-cc466328ef-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance
+Yahoo Finance · 15/12 15h09 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – For the quarter ended November 1, 2026, Broadcom reported sales of US$35.44b, compared with US$18.02b a year earlier.
+  – Net income was US$15.72b, with basic earnings per share from continuing operations of US$3.29 and diluted EPS of US$3.22.
+  – Across the full fiscal year, the semiconductor and software group recorded US$106.53b in revenue and US$45.47b in net profit.
+  – Basic EPS from continuing operations reached US$9.56, while diluted EPS came in at US$9.31.
+  – It still trades near US$348.12 after a 12.22% 7 day share price gain and a modest 2.61% 90 day share price return.
+  – The 3 year total shareholder return above 200% shows how strong the longer run has been even as shorter term momentum has only recently picked back up.
+Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-could-43-undervalued-180923575.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 15h09
+id: E05-AVGO-42cb2c22f0-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
 TradingView (Reuters) · 15/12 13h14 · fonte única · licença: manchete
@@ -51,7 +76,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: AMZN
 Como falar: 'saiu no Reuters: Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
 Fonte: Reuters 15/12 13h20
-id: E05-AMZN-08b96ce8ae-2026-12-15 · status: pendente
+id: E05-AMZN-08b96ce8ae-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?
 Seu Dinheiro · 15/12 12h45 · fonte única · licença: resumo
@@ -203,8 +228,19 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (133)
+## OUTRAS NOTÍCIAS (só manchete) (144)
 
+· USDBRL Ouro fecha em alta, mas tem recuperação limitada por dólar valorizado (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/ouro-fecha-em-alta-mas-tem-recuperacao-limitada-por-dolar-valorizado.htm
+· USDBRL Dólar canadense sobe levemente com queda do dólar após dados de inflação (Investing.com) https://br.investing.com/news/forex-news/dolar-canadense-sobe-levemente-com-queda-do-dolar-americano-apos-dados-de-inflacao-2154618
+· PETR4 Petrobras (PETR4) informa que campo de Búzios superou 1,3 milhão de barris por dia (Money Times) https://www.moneytimes.com.br/petrobras-petr4-informa-que-campo-de-buzios-superou-13-milhao-de-barris-por-dia-mlem/
+· AMZN Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources (Yahoo Finance) https://finance.yahoo.com/small-business/articles/amazon-weighs-lawsuit-against-nyc-183550796.html
+· BTC Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/saylor-strategy-now-25-billion-183328050.html
+· NVDA The outlook for Nvidia looks increasingly challenged, says Seaport's Jay Goldberg (CNBC) https://www.cnbc.com/video/2026/12/15/the-outlook-for-nvidia-looks-increasingly-challenged-says-seaports-jay-goldberg.html
+· BTC Bitcoin Is Now Down 64% From Its Peak: What Happens Next? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-now-down-64-peak-171536144.html
+· NVDA Alphabet: Nvidia's Woes May Slow Capex Growth For 2027 (Upgrade) (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4978014-alphabet-nvidias-woes-may-slow-capex-growth-for-2027-upgrade?source=feed_all_articles
+· BTC Bitcoin seven-day realized losses hit a record $5.15 billion per day (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:aa854f0d5094b:0-bitcoin-seven-day-realized-losses-hit-a-record-5-15-billion-per-day/
+· GOOGL Pax8 Expands Google Cloud Partnership to Provide More AI Solutions to Partners and SMBs Across North America and EMEA (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q0OC:0-pax8-expands-google-cloud-partnership-to-provide-more-ai-solutions-to-partners-and-smbs-across-north-america-and-emea/
+· MU Micron vs. Intel Stock: 1 Is the Better AI Chip Bargain to Buy for the Next Decade (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-vs-intel-stock-1-123002228.html
 · MRVL Marvell: 5x 2031 Earnings Is Hard To Ignore (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4978024-marvell-5x-2031-earnings-is-hard-to-ignore
 · SBSP3 Leonardo Sakamoto: Tarcísio levará três anos para agir na Sabesp, como levou na ViaMobilidade? (UOL Economia) https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/15/tarcisio-levara-tres-anos-para-agir-na-sabesp-como-levou-na-viamobilidade.htm
 · GOOGL Google Cloud shuts down blockchain node services amid institutional push (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:9c28f3c1b094b:0-google-cloud-shuts-down-blockchain-node-services-amid-institutional-push/
@@ -254,15 +290,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · UST U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4
 · BAC Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/warren-buffett-first-bought-bank-143823762.html
 · BTC Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-michael-saylor-says-bitcoin-142400119.html
-· DI Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado (InfoMoney) https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/
-· BAC What Baird Sees in Broadcom (AVGO) That BofA Is Cautious On (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/baird-sees-broadcom-avgo-bofa-141543354.html
-· KO What Morgan Stanley Sees in Coca-Cola (KO) for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-coca-cola-141536187.html
-· DI Tesouro Direto hoje: juros dos prefixados sobem a 14,32% ao ano após ata do Copom (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-juros-dos-prefixados-sobem-a-1432-ao-ano-apos-ata-do-copom/
-· GOOGL Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/ingram-micro-expands-partnership-google-140000370.html
-· GOOGL Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/arrow-electronics-announces-global-agreement-140000112.html
-· BTC US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/us-ppi-cools-5-7-134353132.html
-· UST Treasury yields edge up as hot core producer prices offset softer annual inflation (Investing.com) https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825
-· TSM TSMC Is Up Just 11% in a Year as November Sales Jumped 63.5%. Time to Load Up? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html
-· JPM Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) (Seeking Alpha) https://seekingalpha.com/news/4682513-microsoft-rises-as-jpmorgan-adds-to-analyst-focus-list
-· JPM Comcast upgraded at JPMorgan ahead of NBCU separation (CMCSA) (Seeking Alpha) https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmVFZkRCUEd0dXNKNlNEd0NNcXI3cnR3d0hpRkVIWmZHY3BPZWFOYXVHVmExQ3Foa1RmUjNKWTJDd2M2VjgtMU40MDRuc180VUVOeFJDNllGTHdnc2c3cFJDaElvbWllLTRndkdmVVhXdWxDZEJvMUQtVHBLVklqM1pnNTFaZm0xQVdRWmZFR0hXS1g3U2c?oc=5
-· (+73 manchetes; lista completa em eventos/noticias.json)
+· (+84 manchetes; lista completa em eventos/noticias.json)
