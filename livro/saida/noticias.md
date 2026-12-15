@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 16h05
+NOTÍCIAS E FATOS · 15/12 17h05
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 493 veículo fora da lista, 30 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 499 veículo fora da lista, 30 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -67,7 +67,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: AMZN
 Como falar: 'saiu no TradingView (Reuters): Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 15/12 13h14
-id: E05-AMZN-bd6446cfa7-2026-12-15 · status: pendente
+id: E05-AMZN-bd6446cfa7-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
 Reuters · 15/12 13h20 · fonte única · licença: manchete
@@ -228,8 +228,22 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (144)
+## OUTRAS NOTÍCIAS (só manchete) (158)
 
+· DI Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/15/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries.htm
+· USDBRL Ouro sobe com recuo do dólar no exterior e dos rendimentos dos Treasuries (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/15/ouro-sobe-com-recuo-do-dolar-no-exterior-e-dos-rendimentos-dos-treasuries.ghtml
+· USDBRL Ouro sobe mais de 1% em recuperação e ignora valorização do dólar (Money Times) https://www.moneytimes.com.br/ouro-15-12-26-lils/
+· JPM JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:440f5954a094b:0-jpmorgan-sets-wall-street-s-lowest-2027-s-p-500-target-adds-microsoft-to-top-stock-list/
+· GOOGL Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ties-google-cloud-191019171.html
+· AMD AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-97-tumbled-21-past-190225234.html
+· JPM JPMorgan Says Microsoft Investors Miss the Bigger Story (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:87306f5c2094b:0-jpmorgan-says-microsoft-investors-miss-the-bigger-story/
+· BTC Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:3811d8632094b:0-bitcoin-buyers-stack-over-250m-in-orders-near-40k-glassnode-warns-a-retest-of-crypto-crash-low-is-a-real-risk/
+· AMD AMD Stocks Move Lower After Bank of America Cuts Target to $550 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:645d79755094b:0-amd-stocks-move-lower-after-bank-of-america-cuts-target-to-550/
+· NVDA NVIDIA (NVDA): Quarterly Revenue Doubles as Insatiable AI Computing Demand Endures (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-nvda-quarterly-revenue-doubles-165654771.html
+· TSLA Tesla Is “Increasingly Cash Flow Negative” as Capex Climbs, per George Noble. Can Optimus and Cybercab Pay for It? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-increasingly-cash-flow-negative-165235476.html
+· GFS GLOBALFOUNDRIES Inc. (GFS) stock price, news, quote and history (Yahoo Finance) https://au.finance.yahoo.com/quote/GFS/
+· GOOGL Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_TUAC3PVPH:0-arrow-electronics-announces-global-agreement-with-google-cloud-to-support-broader-ai-adoption/
+· UST 10-year Treasury yield slides as traders once again seek safety from equity sell-off (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
 · USDBRL Ouro fecha em alta, mas tem recuperação limitada por dólar valorizado (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/ouro-fecha-em-alta-mas-tem-recuperacao-limitada-por-dolar-valorizado.htm
 · USDBRL Dólar canadense sobe levemente com queda do dólar após dados de inflação (Investing.com) https://br.investing.com/news/forex-news/dolar-canadense-sobe-levemente-com-queda-do-dolar-americano-apos-dados-de-inflacao-2154618
 · PETR4 Petrobras (PETR4) informa que campo de Búzios superou 1,3 milhão de barris por dia (Money Times) https://www.moneytimes.com.br/petrobras-petr4-informa-que-campo-de-buzios-superou-13-milhao-de-barris-por-dia-mlem/
@@ -276,18 +290,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · PETR4 PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-recebe-parcela-subvencao-diesel-gasolina/
 · GOOGL Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally (Business Wire) https://www.businesswire.com/news/home/20261215537646/en/Ingram-Micro-Expands-Partnership-with-Google-Cloud-to-Accelerate-AI-Adoption-Globally
 · TSLA SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane (NASDAQ:SPCX) (Seeking Alpha) https://seekingalpha.com/article/4977931-spacex-thinking-of-getting-tesla-on-the-cheap-is-insane
-· NVDA Neocloud Deals Reach $32B: Can Partners Fund NVIDIA's AI Growth? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:64694ee0f094b:0-neocloud-deals-reach-32b-can-partners-fund-nvidia-s-ai-growth/
-· BABA Investors Heavily Search Alibaba Group Holding Limited (BABA): Here is What You Need to Know (Yahoo Finance) https://sg.finance.yahoo.com/news/investors-heavily-search-alibaba-group-130009407.html
-· USDBRL Ibovespa ronda estabilidade na abertura com ata do BC em foco; dólar sobe (CNN Brasil) https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnhNUEdBOEs3bkoySDA1eTE2TF9sNXRKYk9PbEFOMVRSUkR1NnVRQUF2VXZ3Q005dk1sbkFKR2VnVGpfbk9ZbnU3TXd2VHJoRWlYQUdHMUlyNTJWd1J6cW02WmpIeV8zOFZzUG1uUkRVeHVZaDhtcmNqWWNxbkpaY3JMZmdSeEZxMUtfbXA3NUhiN0tQQ2djSFRwVk1CMlRDQk14RC1n?oc=5
-· USDBRL Dólar tem oscilações limitadas ante o real com ata do Copom e exterior no radar (UOL Economia) https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXpYQWxxUVI3WkpOTjItLXBHdVJOM1VXbEhHQkIwcmFidkJRVm9SMEd5X1VkSVJkSzlrSElWamtfREVuNnp3V0VJUWlQTVNrWDZXb05ENjJ4dkY5V0hTUnVpMDZvczdVRU1nbWlVRlJfQmJzc3F3SFJqX1FsRnVmc1puRVhuZU5IQzFQZHJ6X01ZZEwwUG1nbm9GWDZvVHpQbjZjMjZSZDFrSEk4bzByVEhR?oc=5
-· NOK Nokia Is Down 57% From Its June High. Jim Cramer Calls It “a Buy Right Here.” Is He Right? (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxQRG9vT3RrQ085dEU5MDNmWnEtdEJOcnpTcXZZSnBYN3JnU0hiTGxKbkJ4QWJnQktfUHhjdTNZUkVDb3FkdG1mYUNPWTFFQm5HcVRaX3Z0RmY3MEI2MXd4emZNRXB5TUsxQXQwRjhqTG5fbWdVb3J2Y3RlNUpCakM4WEs0VUlDczM4SDJ3S1VzTlhwQQ?oc=5
-· GOOGL Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer (Barron's) https://www.barrons.com/articles/alphabet-stock-google-search-ai-cloud-8397d66e
-· NVDA Nvidia stopping shipments of approved AI chips to China: Report (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html
-· BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/15/3421817/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
-· ITUB4 O sinal vermelho do Itaú BBA para a Natura (NATU3) que fez a ação cair mais de 7% e entrar em leilão (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/sinal-vermelho-itau-bba-rebaixa-natura-natu3-para-venda-e-acoes-caem-ate-7-lmrs/
-· GOOGL Ingram Micro expands partnership with Google Cloud to increase SMB AI adoption (Seeking Alpha) https://seekingalpha.com/news/4682587-ingram-micro-expands-partnership-with-google-cloud-to-increase-smb-ai-adoption
-· SBSP3 Tarcísio pede paciência com resultados da privatização da Sabesp e diz que melhora vai demorar (UOL Economia) https://www.uol.com.br/flash/?c=6b21380117267a0c5349a150
-· UST U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4
-· BAC Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/warren-buffett-first-bought-bank-143823762.html
-· BTC Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-michael-saylor-says-bitcoin-142400119.html
-· (+84 manchetes; lista completa em eventos/noticias.json)
+· (+98 manchetes; lista completa em eventos/noticias.json)
