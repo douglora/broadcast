@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 10h05
+NOTÍCIAS E FATOS · 15/12 11h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 489 veículo fora da lista, 25 sem ativo, 21 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 470 veículo fora da lista, 28 sem ativo, 1 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,38 @@ Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (6)
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · BTC · The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes
+Yahoo Finance · 15/12 10h04 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Unfortunately, interest rate pressures are small fries compared to the AI and quantum fears that sent Bitcoin (CRYPTO:BTC) to almost $41,000 on Dec.
+  – 5 -- its lowest price since early 2024.
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – 2, the National Security Agency said companies and organizations need to "immediately accelerate" the transition to post-quantum cryptography.
+  – It isn't an easy fix, particularly because there are millions of at-risk Bitcoin in wallets that are dormant.
+Link: https://finance.yahoo.com/markets/crypto/articles/contrarian-case-investing-bitcoin-regardless-130402771.html
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 10h04
+id: E05-BTC-495fb069fe-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
+Yahoo Finance · 15/12 08h17 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – 5 low, slipping back to around $44,000 in early Tuesday trading.
+  – At Bitcoin Well Inc., a Canadian Bitcoin services company, a lender sold about 164 Bitcoin pledged as collateral after falling prices breached loan thresholds.
+  – Britain's Smarter Web Co. sold another 805 tokens to repay a Coinbase credit facility and eliminate the risk of forced liquidation.
+  – At Tether, the exposure takes a different form: Paper losses on Bitcoin and gold can erode the financial cushion behind a digital currency designed to be worth $1.
+  – "This state of affairs represents a version of wrong-way risk," said Yesha Yadav, a professor of law and associate dean at Vanderbilt Law School.
+  – Tether said in a statement that its excess reserves exceed $6 billion and could be increased further if needed.
+Link: https://au.finance.yahoo.com/news/tether-27-billion-gold-bitcoin-111731243.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 08h17
+id: E05-BTC-f56a1fcb2d-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · BTC · Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?
 TradingView (Reuters) · 15/12 09h07 · fonte única · licença: manchete
@@ -51,7 +82,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: DI
 Como falar: 'saiu no ADVFN: Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos…; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 15/12 07h51
-id: E05-DI-9fe706e9ed-2026-12-15 · status: pendente
+id: E05-DI-9fe706e9ed-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)
 Money Times · 15/12 07h43 · fonte única · licença: integral
@@ -67,7 +98,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: USDBRL · DI
 Como falar: 'saiu no Money Times: Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 15/12 07h43
-id: E05-USDBRL-c9669711e6-2026-12-15 · status: pendente · íntegra disponível
+id: E05-USDBRL-c9669711e6-2026-12-15 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027?
 Yahoo Finance · 14/12 21h10 · fonte única · licença: manchete
@@ -97,8 +128,20 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (60)
+## OUTRAS NOTÍCIAS (só manchete) (72)
 
+· GOOGL Pax8 Expands Google Cloud Partnership to Provide More AI (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/15/3421643/0/en/pax8-expands-google-cloud-partnership-to-provide-more-ai-solutions-to-partners-and-smbs-across-north-america-and-emea.html
+· NVDA AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4977777-amd-everything-wrong-with-nvidia-but-worse
+· BTC Strategy: Bitcoin Not Current Priority (MSTR) (Seeking Alpha) https://seekingalpha.com/article/4977936-strategy-bitcoin-not-current-priority
+· COHR Coherent in focus as Piper Sandler initiates with Overweight rating (COHR) (Seeking Alpha) https://seekingalpha.com/news/4682547-coherent-in-focus-as-piper-sandler-initiates-with-overweight-rating
+· ETH RedStone, Securitize test post-quantum signatures for data from BlackRock's BUIDL and other tokenized funds on Ethereum (The Block) https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426
+· DI Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosas (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/ata-do-copom-reforca-necessidade-de-politicas-fiscal-e-monetaria-harmoniosas.htm
+· DI Ata: Copom adota tom mais duro e sinaliza Selic elevada por mais tempo. Desaceleração da economia não garante corte de juros (ADVFN) https://br.advfn.com/jornal/2026/12/ata-copom-adota-tom-mais-duro-e-sinaliza-selic-elevada-por-mais-tempo-desaceleracao-da-economia-nao-garante-corte-de-juros
+· MU Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/microns-q1-results-dram-nand-122000441.html
+· BTC Australia sold half its gold, and that makes bitcoin's future at central banks looks shakier: Crypto Daily (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier
+· DI Ibovespa hoje: ata do Copom e dado de inflação dos EUA podem mexer com as apostas para os juros (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-ata-do-copom-e-inflacao-nos-eua-podem-mudar-as-apostas-para-os-juros/
+· NVDA The US Must Give Nvidia a Hand in Tracking Chips (Bloomberg) https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmtBMGVPT3BGNzhabllxcDRGS241aWNsaUFLUFJuaDVtQ1pXb0RPRHRTNFNJY0JQamR2N2RtZUJxME5uNHFsWXNCVko4WEFtYXhOOFFkdUlJSXhZakRxMzhxcndPdmtyNldHZjNmcHc5WHM0dVRnQm5abTVqenNLTGw1cG5VMFRyQktWUFNVVVJmbzdyWDRtOVprOTZmT3VOQ3NLYg?oc=5
+· UST 10-year Treasury yield ticks higher after November core producer prices was higher than expected (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
 · GOOGL 12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey (PR Newswire) https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html
 · DI Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027 (Seu Dinheiro) https://www.seudinheiro.com/2026/financas-pessoais/juros-altos-e-inflacao-fora-da-meta-os-recados-da-ata-copom-do-bc-para-o-seu-bolso-e-onde-deixar-o-dinheiro-em-2027-rmjk/
 · MU Micron Stock’s New Resilience Defies Memory Warning (Barron's) https://www.barrons.com/articles/micron-stock-price-memory-chips-59007bee
@@ -147,15 +190,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · AVGO Broadcom: VMware Works Without Private AI, And That Cuts Both Ways (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREt1MGlGeS1aMDdDT3lzNnFPam9HdktUc1RJMnN4ejlCR3dQM0NnU1Y5Qi1nd1JEUnMxUGlSNEFwMGEyWTFWSFRnbE90N09scFVxU29MZ2N5SDlwNWNJcVJZcERYOWhlLWs4alBVSlVWTFhMTi1zZHZZTE8wVTdKZUFBakJCUTE3bl8zbG11c29LWV82VUZRV1Zwd1QyMDhTUi1yN2N4QTRGeGVzMW5TQXhkd2RXYTU2WE52THFOZUxBN29MdU9YMUVabmMyREZf?oc=5
 · BTC Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting (The Block) https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzhMZXk4S3JmQklHM1puaUwtS0NHMmxCXzN0b2dHaGpTbXNqRm8tRnVtZFVqUGQ2YjJIN0FxZGNmc09WQzdiYjNGcEtGTWVuYTFfcG1PbFFBZUt1Y3ZuMEU2NFRHaEdFTlJkVGd2cnBXbDBINDdDVHd3VEhpUjZsN2RycVJaUXFmekNxcURSQV9HUQ?oc=5
 · DI Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15 (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5
-· NVDA Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxQNmJOOXk0elM5eUpCVE1RbWlLcVlGYjhLMEs1Y1YtaE5qVlZ2aXZ4a2tNSTI5TWJGTVgteF9rdGxfMXJvbE1VZFA3Y3BvUmFEeFo0aUF2T3Y2YVNXSUxBZW1seTY0ZHdZc2Rzb0RWcGpmcm4tZ1U4LUhxSlNtbldpVERRQ2RQWnFNSE1pc3lKMHRVaFhiWEdVbGs2SUZuUQ?oc=5
-· UST U.S. Treasury Yields Trade Mixed, Investors Wary of Recession Signals (The Wall Street Journal) https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5
-· BTC Zcash Slides To 4-Month Low, But Arthur Hayes Sees 377% Upside If Bitcoin Hits $70K (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTloxMkY3RDYtV3hzaWtudWFTMENwLTBNT0dVOWI4ajEzcTRHS1FvUGZvY1JPbHVDejFkeWFIVGJfT1JmOTBuNUZzRlNkeDlQWGVEMWNSeGZ5TElyazUzdzdIYU54UUZJVm5JMTVWM1dPQmc4a0pPdnR0aHlaaUtBbmFrZldQTUZTUXhuS2RibzhnU0FoRldubHl2MHJmWTBNaGFVUHFxLWJHSXVueTZsaExSSkZacU9zTGNaajd4cXljeDlOczB2QUZmNmc3RVpHNUlCWXRFUHE?oc=5
-· DI Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros (Estadao) https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5
-· UST Treasury yields steady as traders brace for wholesale inflation data (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
-· ETH Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof (The Block) https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGNzcnlJVWtiYVNqUjRVckh0TVNKOWdTQ2I5TC1BX3d2aUFKaC10T3dJOXdnY2RGMUNwLXhqWTZNa3hnNkMtTUI1QkNsUklxZ1JNQ24wT2ZMOXRSc19sRGVyZVh3UlA4ZlRPcWNOdG9fcERoeE9VSUM3azJxUHBFUFVnTllWZ0o1eWpYRWQ1ak8xS2Z4Vmc0eGd1UXRxVVhoMEZOeQ?oc=5
-· NVDA NVDA: Nvidia Stock Sinks to 18-Month Low as AI Financing Fears Deepen $2.8 Trillion Selloff (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTN2M3BWbUNKU3JWQkZHRzFzNUpNRDAtYlFuSTA2U2FmbGIzU3hHdzhOVm1feTB0cExESkw1Tm9LMXM1RFNrSG9QT20xUF9vX1lwLTdRZy00d1NpRGRNSnY0Z04tRkY5UDlrOXlPM2s5VE9vTzcxNE1wUms2MVExd3h2UFhsMURUVFN0ZFJjYVRmSTRoTllfVEg3djkweHdZNEQzeUVhQmRUUGthb2xFSTZ0MURSdVNLSDk0UUlFZkFQeWxWdEMtTXNmX1BCVmxFZ0E2VTdpU1hxWHFKWTB4eWpNaTZ4dw?oc=5
-· COHR Piper Sandler initiates Coherent stock at Overweight, sets $330 target By Investing.com (Investing.com) https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHRxZnpkbTltaG9Ua3hfcjd4T1VfUVdReEw5MUpsVEktRG1WWE5uNVVheXdGOXpXX0lHbnJTQkNWZFZLakJIcTB4akpnWTBBOExlLWRicEFuY3REQzBsN1FrTGFCal9oY2w3T0h3bFYtUVZXMGU4UmNaWkVSXzdzcFRwUnoxa0pvZWptNWZYaXBsbWpTSzR5QmxHTG5hVGdyNjUwWllUclhGOWlxVUdQNjNnN05lN0JRV1lSWlRJRkFONHRsemc0Tw?oc=5
-· BTC Bitcoin Weakens as Macro Headwinds Compound Security Concerns (Bloomberg) https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5
-· NVDA Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say (CNBC) https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5
-· BTC Why Is Bitcoin Below $45,000 Again? Start With the Liquidation Data (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1hJeFdsNUFfSkV5UHVHdEZYMGpwS050bERza2RYQTVGaU1FR1RERlhUejV1Nk5wNjdTN0t3LVQ1V0hQVmZTT19yWTBfbUF0Y0dqVFdKUlBCcEp6VjBrMk50QmNlaWpid2o1dkdDem4xOFpHSVN0bGlKODNhWEw0akRIeTZBeGJiZHNVOFFBOG1ZU00?oc=5
-· BTC Bitcoin Could Be Headed For Another Selloff: 3 Warning Signs From Glassnode And Mike McGlone (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa3dVNUIxMHJ2aWlBNXhDUGFlZjBmZkVOVzh0VTBrMVdKb0dObTF2cEFkVVVoNjVyMkRJcVpoNElESlluZVd4TUhkeHZ5WWFvR1FUVXpzYVpSN2hYYl9menNhSGRHZmR1aWgwdlR3d2Vubm1yNTd0dWRCaE1WYXpYZkh6enhYRmx1VjJ0alM1WGtMTndiNWpuZS1lcFU1ZW9NVXJaaWlFMUxjVkJlVWJOb2pjNkcycENJQlFiQUs2M2pNVDVVeC1DZnZDS1JJXzVZbXh6VHhjY3VhZHZyLVozRXhHaVRtamM?oc=5
+· (+12 manchetes; lista completa em eventos/noticias.json)
