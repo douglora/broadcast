@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 11/12/2026 (sexta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros). A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-13T03:14:49Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-15T00:52:24Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -13,8 +13,8 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: taxa abriu.** RIS424 (Aguas do Rio 4 Spe, debênture incentivada): a taxa indicativa da ANBIMA abriu 50,1 pb de 10/12 para 11/12, para IPCA+ 14,98%; na B3, negócios de 11/12 a IPCA+ 14,49% em R$ 16,1 mi. _(ANBIMA, taxa indicativa de debêntures, 11/12)_
 - **Crédito: taxa abriu.** RISP24 (Aguas do Rio 1 Spe, debênture incentivada): a taxa indicativa da ANBIMA abriu 48,3 pb de 10/12 para 11/12, para IPCA+ 15,02%; na B3, negócios de 11/12 a IPCA+ 14,54% em R$ 23,9 mi. _(ANBIMA, taxa indicativa de debêntures, 11/12)_
 - **Crédito: taxa abriu.** RIS412 (Aguas do Rio 4 Spe, debênture incentivada): a taxa indicativa da ANBIMA abriu 41,5 pb de 10/12 para 11/12, para IPCA+ 15,87%; na B3, negócios de 11/12 a IPCA+ 15,57% em R$ 26,5 mi. _(ANBIMA, taxa indicativa de debêntures, 11/12)_
-- **Crédito: taxa abriu.** 24E1462380 (Travessia Securitizadora, CRI): taxa média dos negócios da B3 abriu 68 pb contra 14/10, para IPCA+ 10,09%, em R$ 18,5 mi. _(B3, Trade + InstrumentRegistration (preliminar), 11/12)_
-- **Crédito: taxa abriu.** 26I4928070 (Companhia Provincia de Securitizacao, CRI): taxa média dos negócios da B3 abriu 37 pb contra 09/12, para CDI+ 2,49%, em R$ 41,6 mi. _(B3, Trade + InstrumentRegistration (preliminar), 11/12)_
+- **Crédito: taxa abriu.** 24E1462380 (Travessia Securitizadora, CRI): taxa média dos negócios da B3 abriu 68 pb contra 14/10, para IPCA+ 10,09%, em R$ 18,5 mi. _(B3, Trade + InstrumentRegistration, 11/12)_
+- **Crédito: taxa abriu.** 26I4928070 (Companhia Provincia de Securitizacao, CRI): taxa média dos negócios da B3 abriu 37 pb contra 09/12, para CDI+ 2,49%, em R$ 41,6 mi. _(B3, Trade + InstrumentRegistration, 11/12)_
 - **Crédito: prêmio alto.** RIS412 (Aguas do Rio 4 Spe, debênture incentivada): taxa indicativa da ANBIMA de 11/12 a IPCA+ 15,87%, 850 pb acima do juro real de mercado na duration de 3,5 anos; na B3, negócios de 11/12 a IPCA+ 15,57% em R$ 26,5 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 11/12)_
 - **Crédito: prêmio alto.** RISP12 (Aguas do Rio 1 Spe, debênture incentivada): taxa indicativa da ANBIMA de 11/12 a IPCA+ 15,55%, 818 pb acima do juro real de mercado na duration de 3,5 anos; na B3, negócios de 11/12 a IPCA+ 15,48% em R$ 27,3 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 11/12)_
 - **Crédito: prêmio alto.** RISP24 (Aguas do Rio 1 Spe, debênture incentivada): taxa indicativa da ANBIMA de 11/12 a IPCA+ 15,02%, 753 pb acima do juro real de mercado na duration de 6,7 anos; na B3, negócios de 11/12 a IPCA+ 14,54% em R$ 23,9 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 11/12)_
@@ -73,16 +73,16 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,654% | +0,1 pb | - |
-| DI1F28 | 13,688% | -5,7 pb | - |
-| DI1F29 | 13,750% | -8,0 pb | - |
-| DI1F30 | 13,960% | -6,6 pb | - |
-| DI1F32 | 14,201% | -6,7 pb | - |
-| DI1F35 | 14,343% | -6,7 pb | - |
-| DAPQ28 | 6,965% | -5,5 pb | - |
-| DAPK31 | 7,470% | -4,0 pb | - |
-| DOLF27 | 5.765,25 | -0,43% | - |
-| INDZ26 | 165.352,00 | -0,23% | - |
+| DI1F27 | 13,654% | +0,1 pb | 8.899.908 |
+| DI1F28 | 13,688% | -5,7 pb | 5.173.393 |
+| DI1F29 | 13,750% | -8,0 pb | 3.961.852 |
+| DI1F30 | 13,960% | -6,6 pb | 1.979.120 |
+| DI1F32 | 14,201% | -6,7 pb | 1.403.082 |
+| DI1F35 | 14,343% | -6,7 pb | 813.964 |
+| DAPQ28 | 6,965% | -5,5 pb | 538.135 |
+| DAPK31 | 7,470% | -4,0 pb | 174.705 |
+| DOLF27 | 5.765,25 | -0,43% | 863.755 |
+| INDZ26 | 165.352,00 | -0,23% | 207.350 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
 
@@ -193,15 +193,13 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 
 ## Renda fixa: debêntures incentivadas, CRI e CRA
 
-**Preliminar:** a B3 ajusta os negócios de balcão no dia seguinte; volumes e taxas dos negócios deste pregão ainda podem mudar.
-
 **De onde vem cada taxa:** debêntures pela taxa indicativa da ANBIMA de 11/12 (1.250 papéis), com os negócios da B3 de 11/12 ao lado; CRI e CRA só pelos negócios da B3.
 
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
-| Debêntures incentivadas | R$ 2,0 bi | IPCA+ 8,14% | +78 pb |
-| CRI | R$ 861,7 mi | IPCA+ 9,44% e CDI+ 1,34% | +208 pb |
-| CRA | R$ 240,2 mi | IPCA+ 12,07% e CDI+ 3,21% | +417 pb |
+| Debêntures incentivadas | R$ 1,9 bi | IPCA+ 8,14% | +79 pb |
+| CRI | R$ 853,5 mi | IPCA+ 9,44% e CDI+ 1,34% | +208 pb |
+| CRA | R$ 237,8 mi | IPCA+ 12,07% e CDI+ 3,21% | +417 pb |
 
 Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 11/12) foi IPCA+ 8,11%.
 
@@ -209,7 +207,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 11/12) foi I
 
 | Papel | Taxa de referência | B3 negócios de 11/12 | Sobre o juro real |
 |---|---:|---:|---:|
-| CGOS16 | IPCA+ 8,58% (ANBIMA indicativa de 11/12) | IPCA+ 8,51%, R$ 262,6 mil | +107 pb na duration |
+| CGOS16 | IPCA+ 8,58% (ANBIMA indicativa de 11/12) | IPCA+ 8,50%, R$ 220,9 mil | +107 pb na duration |
 | CGOS28 | IPCA+ 8,54% (ANBIMA indicativa de 11/12) | IPCA+ 8,17%, R$ 565,3 mil | +103 pb na duration |
 | 22B0006022 (MRV (CRI em IPCA, única série)) | IPCA+ 22,12% (B3 negócios de 11/12) | R$ 870,4 mil | +1.505 pb no vencimento |
 | CRA025003UZ (Cooxupé (% do CDI, única série)) | 123,7% do CDI (B3 negócios de 11/12) | R$ 178,5 mil | - |
@@ -222,7 +220,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 11/12) foi I
 | CRA0220073P (Minerva (IPCA, série a confirmar)) | IPCA+ 15,67% (B3 negócios de 11/12) | R$ 2,1 mi | +850 pb no vencimento |
 | CRA025002S3 (Minerva (prefixado, série a confirmar)) | 19,79% pré (B3 negócios de 11/12) | R$ 3,0 mi | - |
 | CRA02300G7D (Marfrig (prefixado, série a confirmar)) | 18,65% pré (B3 negócios de 11/12) | R$ 809,2 mil | - |
-| ERDVB4 (Ecorodovias Concessões (IPCA, série a confirmar)) | IPCA+ 9,54% (ANBIMA indicativa de 11/12) | IPCA+ 9,58%, R$ 21,0 mi | +204 pb na duration |
+| ERDVB4 (Ecorodovias Concessões (IPCA, série a confirmar)) | IPCA+ 9,54% (ANBIMA indicativa de 11/12) | IPCA+ 9,58%, R$ 20,6 mi | +204 pb na duration |
 
 - CGOS16, ANBIMA de 11/12: compra 8,76% e venda 8,35%; PU R$ 994,41 (88,7% do par); duration de 6,1 anos; indicativa -4,4 pb contra 10/12.
 - CGOS28, ANBIMA de 11/12: compra 8,75% e venda 8,35%; PU R$ 1.005,85 (89,5% do par); duration de 6,2 anos; indicativa -2,4 pb contra 10/12.
@@ -233,20 +231,20 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 11/12) foi I
 
 | Papel | Taxa de referência | B3 negócios de 11/12 | Sobre o juro real |
 |---|---:|---:|---:|
-| HVSP11 (Helio Valgas Solar Participa) | IPCA+ 9,91% (ANBIMA indicativa de 11/12) | IPCA+ 9,91%, R$ 88,1 mi | +244 pb na duration |
-| CART13 (Concessionaria Auto Raposo T) | IPCA+ 9,15% (ANBIMA indicativa de 11/12) | IPCA+ 9,04%, R$ 82,8 mi | +176 pb na duration |
-| CPLDA1 (Copel  Distribuicao S/A) | IPCA+ 8,15% (ANBIMA indicativa de 11/12) | IPCA+ 8,15%, R$ 71,7 mi | +65 pb na duration |
-| BCPSA7 (Claro S/A) | IPCA+ 7,77% (ANBIMA indicativa de 11/12) | IPCA+ 7,78%, R$ 61,1 mi | +25 pb na duration |
+| HVSP11 (Helio Valgas Solar Participa) | IPCA+ 9,91% (ANBIMA indicativa de 11/12) | IPCA+ 9,91%, R$ 83,2 mi | +244 pb na duration |
+| CPLDA1 (Copel  Distribuicao S/A) | IPCA+ 8,15% (ANBIMA indicativa de 11/12) | IPCA+ 8,16%, R$ 66,6 mi | +65 pb na duration |
+| CART13 (Concessionaria Auto Raposo T) | IPCA+ 9,15% (ANBIMA indicativa de 11/12) | IPCA+ 9,04%, R$ 62,7 mi | +176 pb na duration |
 | AURP13 (Auren Operacoes S.A.) | IPCA+ 8,72% (ANBIMA indicativa de 11/12) | IPCA+ 8,78%, R$ 49,4 mi | +124 pb na duration |
-| PEJA11 (Prio Forte S.A.) | IPCA+ 8,16% (ANBIMA indicativa de 11/12) | IPCA+ 8,21%, R$ 47,8 mi | +97 pb na duration |
 | CEEBB6 (Cia. De Eletric. Do Est. Da ) | IPCA+ 7,79% (ANBIMA indicativa de 11/12) | IPCA+ 7,76%, R$ 40,7 mi | +57 pb na duration |
 | CESE32 (Eneva S.A.) | IPCA+ 8,03% (ANBIMA indicativa de 11/12) | IPCA+ 7,97%, R$ 38,3 mi | +81 pb na duration |
+| PEJA11 (Prio Forte S.A.) | IPCA+ 8,16% (ANBIMA indicativa de 11/12) | IPCA+ 8,21%, R$ 37,8 mi | +97 pb na duration |
+| CGASB4 (Companhia De Gas De Sao Paul) | IPCA+ 7,94% (ANBIMA indicativa de 11/12) | IPCA+ 7,97%, R$ 33,4 mi | +52 pb na duration |
 
-**Abriram taxa pela indicativa da ANBIMA:** RISP14 +67,7 pb contra 10/12, para IPCA+ 16,31% (R$ 4,8 mi); RIS424 +50,1 pb contra 10/12, para IPCA+ 14,98% (R$ 16,1 mi); RISP24 +48,3 pb contra 10/12, para IPCA+ 15,02% (R$ 23,9 mi); RIS412 +41,5 pb contra 10/12, para IPCA+ 15,87% (R$ 26,5 mi); RIS414 +40 pb contra 10/12, para IPCA+ 15,82% (R$ 4,6 mi).
-**Fecharam taxa pela indicativa da ANBIMA:** CCROB4 -26,2 pb contra 10/12, para IPCA+ 6,48% (R$ 3,0 mi); PLSB1A -14,4 pb contra 10/12, para IPCA+ 9,65% (R$ 14,9 mi); PETR26 -13,5 pb contra 10/12, para IPCA+ 6,80% (R$ 3,7 mi); RPTA14 -11,1 pb contra 10/12, para IPCA+ 9,55% (R$ 21,5 mi); CESE32 -10,3 pb contra 10/12, para IPCA+ 8,03% (R$ 38,3 mi).
+**Abriram taxa pela indicativa da ANBIMA:** RISP14 +67,7 pb contra 10/12, para IPCA+ 16,31% (R$ 4,7 mi); RIS424 +50,1 pb contra 10/12, para IPCA+ 14,98% (R$ 16,1 mi); RISP24 +48,3 pb contra 10/12, para IPCA+ 15,02% (R$ 23,9 mi); RIS412 +41,5 pb contra 10/12, para IPCA+ 15,87% (R$ 26,5 mi); RIS414 +40 pb contra 10/12, para IPCA+ 15,82% (R$ 4,6 mi).
+**Fecharam taxa pela indicativa da ANBIMA:** CCROB4 -26,2 pb contra 10/12, para IPCA+ 6,48% (R$ 3,0 mi); PLSB1A -14,4 pb contra 10/12, para IPCA+ 9,65% (R$ 14,9 mi); PETR26 -13,5 pb contra 10/12, para IPCA+ 6,80% (R$ 3,4 mi); RPTA14 -11,1 pb contra 10/12, para IPCA+ 9,55% (R$ 19,0 mi); CESE32 -10,3 pb contra 10/12, para IPCA+ 8,03% (R$ 38,3 mi).
 **Abriram taxa pelos negócios da B3:** 24E1462380 +68 pb contra 14/10, para IPCA+ 10,09% (R$ 18,5 mi); AINR11 +59 pb contra 10/12, para IPCA+ 6,97% (R$ 4,3 mi); CRA021000RX +50 pb contra 10/12, para IPCA+ 16,97% (R$ 3,4 mi); 21I0278118 +44 pb contra 18/11, para IPCA+ 9,95% (R$ 4,4 mi); 26I4928070 +37 pb contra 09/12, para CDI+ 2,49% (R$ 41,6 mi).
 **Fecharam taxa pelos negócios da B3:** CRA020002H1 -66 pb contra 10/12, para IPCA+ 14,18% (R$ 3,5 mi); CESE11 -28 pb contra 10/12, para IPCA+ 8,19% (R$ 5,1 mi); CRA022006N5 -23 pb contra 10/12, para IPCA+ 8,30% (R$ 7,1 mi); CRA019003JY -15 pb contra 10/12, para IPCA+ 7,46% (R$ 3,4 mi); CRA02300HWK -14 pb contra 10/12, para 13,83% pré (R$ 3,7 mi).
-**Prêmio alto:** CRA021000RX a IPCA+ 16,97% (B3 negócios de 11/12), +1.018 pb no vencimento, R$ 3,4 mi; RISP14 a IPCA+ 16,31% (ANBIMA indicativa de 11/12), +888 pb na duration, R$ 4,8 mi; RIS412 a IPCA+ 15,87% (ANBIMA indicativa de 11/12), +850 pb na duration, R$ 26,5 mi; RIS414 a IPCA+ 15,82% (ANBIMA indicativa de 11/12), +839 pb na duration, R$ 4,6 mi; RISP12 a IPCA+ 15,55% (ANBIMA indicativa de 11/12), +818 pb na duration, R$ 27,3 mi.
+**Prêmio alto:** CRA021000RX a IPCA+ 16,97% (B3 negócios de 11/12), +1.018 pb no vencimento, R$ 3,4 mi; RISP14 a IPCA+ 16,31% (ANBIMA indicativa de 11/12), +888 pb na duration, R$ 4,7 mi; RIS412 a IPCA+ 15,87% (ANBIMA indicativa de 11/12), +850 pb na duration, R$ 26,5 mi; RIS414 a IPCA+ 15,82% (ANBIMA indicativa de 11/12), +839 pb na duration, R$ 4,6 mi; RISP12 a IPCA+ 15,55% (ANBIMA indicativa de 11/12), +818 pb na duration, R$ 27,3 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
 
@@ -274,13 +272,11 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 ## Lacunas e pendências
 
 - aluguel por corretora: ignorado
-- posições em aberto (opções e futuros): aguardando
-- Forward: aguardando
 - cadastro de instrumentos: aguardando
-- OptionsPurshase: aguardando
-- OptionsSelling: aguardando
-- RepurchaseDealings: aguardando
+- RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 11/12 de MELI nas séries do livro.
+
+Boletim completo em PDF (B3): https://arquivos.b3.com.br/bdi/download/bdi/2026-12-11/BDI_00_20261211.pdf

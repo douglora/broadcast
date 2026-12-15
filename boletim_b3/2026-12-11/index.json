@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-11",
- "coletado_em": "2026-12-13T03:14:26Z",
+ "coletado_em": "2026-12-15T00:51:36Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-12T10:52:31.567",
+   "atualizado_em": "2026-12-14T15:55:14.04",
    "sla": "8:00:00",
    "linhas": 442,
    "truncada": false
@@ -124,40 +124,40 @@
   },
   "InCash": {
    "titulo": "Ações mais negociadas - à vista",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-11T19:01:52.66",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-14T15:54:24.263",
    "sla": "8:00:00",
    "linhas": 5,
    "truncada": false
   },
   "Forward": {
    "titulo": "Ações mais negociadas - a termo",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-14T15:55:12.953",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "OptionsPurshase": {
    "titulo": "Ações mais negociadas - opções de compra",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-14T15:55:08.273",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "OptionsSelling": {
    "titulo": "Ações mais negociadas - opções de venda",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-14T15:55:08.36",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 5,
    "truncada": false
   },
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T22:40:20.997",
+   "atualizado_em": "2026-12-14T15:54:27.027",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -165,7 +165,7 @@
   "DerivativesOperation2": {
    "titulo": "Derivativos - resumo das operações",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T22:41:01.95",
+   "atualizado_em": "2026-12-14T15:55:13.847",
    "sla": "8:00:00",
    "linhas": 106,
    "truncada": false
@@ -316,8 +316,8 @@
   },
   "RepurchaseDealings": {
    "titulo": "Negociações compromissadas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-11T00:00:38.01",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-14T08:05:39.01",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
@@ -365,9 +365,9 @@
   "Trade": {
    "titulo": "Negócio a negócio",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-11T21:59:00.887",
+   "atualizado_em": "2026-12-14T12:11:23.953",
    "sla": "18:00:00",
-   "linhas": 27645,
+   "linhas": 27686,
    "truncada": false
   },
   "BTBTrade": {
@@ -391,14 +391,19 @@
    "bytes": 3658,
    "linhas": 54,
    "estado": "Final"
+  },
+  "DerivativesOpenPosition": {
+   "arquivo": "DerivativesOpenPositionFile_20261211_1",
+   "bytes": 3141438,
+   "linhas": 39255,
+   "estado": null
   }
  },
  "falhas": {
-  "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
-  "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
+  "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
-  "papeis_no_dia": 1536,
+  "papeis_no_dia": 1534,
   "consultados": 0,
   "achados": 0,
   "sem_cadastro": 0,
