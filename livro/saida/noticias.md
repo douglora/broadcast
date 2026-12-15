@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 12h05
+NOTÍCIAS E FATOS · 15/12 12h21
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 462 veículo fora da lista, 22 sem ativo, 6 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 495 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -80,7 +80,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 15/12 10h04
-id: E05-BTC-495fb069fe-2026-12-15 · status: pendente
+id: E05-BTC-495fb069fe-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
 Yahoo Finance · 15/12 08h17 · fonte única · licença: resumo
@@ -96,7 +96,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 15/12 08h17
-id: E05-BTC-f56a1fcb2d-2026-12-15 · status: pendente
+id: E05-BTC-f56a1fcb2d-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?
 TradingView (Reuters) · 15/12 09h07 · fonte única · licença: manchete
@@ -160,8 +160,14 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (87)
+## OUTRAS NOTÍCIAS (só manchete) (93)
 
+· GOOGL Alphabet Has a Google Search Problem—and a $278 Billion Cloud Answer (Barron's) https://www.barrons.com/articles/alphabet-stock-google-search-ai-cloud-8397d66e
+· NVDA Nvidia stopping shipments of approved AI chips to China: Report (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html
+· BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/15/3421817/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
+· ITUB4 O sinal vermelho do Itaú BBA para a Natura (NATU3) que fez a ação cair mais de 7% e entrar em leilão (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/sinal-vermelho-itau-bba-rebaixa-natura-natu3-para-venda-e-acoes-caem-ate-7-lmrs/
+· GOOGL Ingram Micro expands partnership with Google Cloud to increase SMB AI adoption (Seeking Alpha) https://seekingalpha.com/news/4682587-ingram-micro-expands-partnership-with-google-cloud-to-increase-smb-ai-adoption
+· SBSP3 Tarcísio pede paciência com resultados da privatização da Sabesp e diz que melhora vai demorar (UOL Economia) https://www.uol.com.br/flash/?c=6b21380117267a0c5349a150
 · UST U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4
 · BAC Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/warren-buffett-first-bought-bank-143823762.html
 · BTC Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-michael-saylor-says-bitcoin-142400119.html
@@ -216,10 +222,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · NVDA Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA) (Seeking Alpha) https://seekingalpha.com/news/4682420-alibaba-executives-firm-was-a-customer-of-alleged-nvidia-smuggler-report
 · DI Ata do Copom no Brasil e preços ao produtor nos EUA movem mercado hoje (UOL Economia) https://economia.uol.com.br/colunas/por-dentro-da-bolsa/2026/12/15/ata-do-copom-precos-ao-produtor-nos-eua-e-jantar-de-trump-com-xi-movem-o-mercado-na-terca.htm
 · BTC Bitcoin cai à mínima em uma semana com apostas em novas altas dos juros nos EUA (Estadao) https://www.estadao.com.br/einvestidor/cripto/bitcoin-cai-a-minima-em-uma-semana-com-apostas-em-novas-altas-dos-juros-nos-eua/
-· NVDA Nvidia Halts China Shipments of US Export-Compliant AI Chips in Sharp Policy Reversal, Suspends RTX Pro 5500 Trial Deliveries: Report (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:113eb71f9094b:0-nvidia-halts-china-shipments-of-us-export-compliant-ai-chips-in-sharp-policy-reversal-suspends-rtx-pro-5500-trial-deliveries-report/
-· NVDA Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters (CNBC) https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5
-· LITE Lumentum Holdings Inc. (LITE) Stock Price, News, Quote & History (Yahoo Finance) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mc3NSdHNtTkNyek14bm5iVWdJLWVZMnFYa0tTYVBySF9kLTBVYzN2YVUxeUgydU14MUV0WTBQWnFuQlE2WjhKUm5OU2ZTclRtUkViSmUxZjNYRVRBRTVpQjdn?oc=5
-· NVDA Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows (CoinDesk) https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows
-· NVDA Nvidia Won’t Be Hurt Much by This Year’s Chip-Export Restrictions. Next Year Congress Could Get Tougher. (Barron's) https://www.barrons.com/articles/congress-restrict-foreign-chip-sales-nvidia-80ca92ad
-· BTC Bitcoin Weakens as Macro Headwinds Compound Security Concerns (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns
-· (+27 manchetes; lista completa em eventos/noticias.json)
+· (+33 manchetes; lista completa em eventos/noticias.json)
