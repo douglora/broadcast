@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-11",
+ "pregao": "2026-12-14",
  "nome": "IbovespaStockBiggestLow",
  "titulo": "Ações do IBOVESPA - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA que apresentaram as maiores quedas de preços em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-11T23:30:07.293",
+ "atualizado_em": "2026-12-14T23:30:26.067",
  "truncada": false,
  "linhas": [
-  ["HAPV3", "ON      NM", 5.95, -10.39],
-  ["PRIO3", "ON      NM", 55.07, -6.5],
-  ["PETR3", "ON  ED  N2", 45, -4.09],
-  ["PETR4", "PN  ED  N2", 39.79, -3.93],
-  ["BRAV3", "ON      NM", 10.83, -3.13],
-  ["GOAU4", "PN      N1", 10.89, -2.5],
-  ["NATU3", "ON      NM", 4.17, -2.34],
-  ["CSNA3", "ON", 2.83, -2.07],
-  ["BBAS3", "ON      NM", 15.3, -2.04],
-  ["SANB11", "UNT", 26.63, -1.51]
+  ["HAPV3", "ON      NM", 5.42, -8.9],
+  ["BRAV3", "ON      NM", 10.28, -5.07],
+  ["CSNA3", "ON", 2.7, -4.59],
+  ["BRAP4", "PN      N1", 15.04, -4.5],
+  ["VALE3", "ON      NM", 55.48, -4.32],
+  ["VAMO3", "ON      NM", 2.64, -4],
+  ["GGBR4", "PN      N1", 23.6, -3.08],
+  ["VBBR3", "ON      NM", 31.4, -3.08],
+  ["KLBN11", "UNT     N2", 13.84, -2.8],
+  ["TEND3", "ON      NM", 14.48, -2.55]
  ]
 }

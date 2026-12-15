@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-14",
  "nome": "OptionsSelling",
  "titulo": "Ações mais negociadas - opções de venda",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Apresenta as opções de venda mais ativas, refletindo as ações que atraem maior volume de negociação."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-10T21:43:17.017",
+ "atualizado_em": "2026-12-14T23:20:34.767",
  "truncada": false,
  "linhas": [
-  ["BOVVX182W2", "2026-12-11T20:59:59", 182, 99630, 8.740245987986473],
-  ["VALEM691", "2027-01-15T20:59:59", 67.39, 39405.451, 3.4569239687598867],
-  ["BOVVM173W1", "2027-01-08T20:59:59", 173, 37980, 3.3318733576606063],
-  ["BOVVX180W2", "2026-12-11T20:59:59", 180, 36560, 3.207300946710684],
-  ["IBOVO178", "2027-03-17T20:59:59", 178000, 33479.7, 2.937075314704313]
+  ["IBOVX500", "2026-12-16T20:59:59", 500000, 1460594.042, 36.33629909712392],
+  ["IBOVP500", "2027-04-14T20:59:59", 500000, 1376565.111, 34.24584803281129],
+  ["PETRM457", "2027-01-15T20:59:59", 42.73, 68497.257, 1.7040579011786527],
+  ["CMIGM127", "2027-01-15T20:59:59", 12.55, 41521.15, 1.032952950561568],
+  ["BBASM211", "2027-01-15T20:59:59", 19.7, 30945.776, 0.7698613989886446]
  ]
 }

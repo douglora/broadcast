@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-14",
  "nome": "OptionsPurshase",
  "titulo": "Ações mais negociadas - opções de compra",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Mostra as opções de compra mais negociadas, indicando as ações com maior interesse dos investidores."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-10T21:43:03.153",
+ "atualizado_em": "2026-12-14T23:20:27.613",
  "truncada": false,
  "linhas": [
-  ["BOVVA173W1", "2027-01-08T20:59:59", 173, 32760, 2.8739381568446936],
-  ["BOVVA171W1", "2027-01-08T20:59:59", 171, 18120, 1.5896141453609847],
-  ["PETRF458", "2027-06-18T20:59:59", 43.46, 7918, 0.6946227816207657],
-  ["ENGIC525", "2027-03-19T20:59:59", 52, 7188, 0.6305820351465098],
-  ["PETRF29", "2027-06-18T20:59:59", 43.71, 6870, 0.6026848332577243]
+  ["PETRA457", "2027-01-15T20:59:59", 42.73, 10947.012, 0.27233707026979964],
+  ["PETRA439", "2027-01-15T20:59:59", 40.98, 10931.73, 0.27195688843498816],
+  ["CMIGL900W4", "2026-12-23T20:59:59", 9, 10100, 0.25126531419943415],
+  ["BOVAI177", "2027-09-17T20:59:59", 177, 8000, 0.19902203104905677],
+  ["ABEVL145", "2026-12-18T20:59:59", 14.44, 7552.851, 0.18789796827886246]
  ]
 }

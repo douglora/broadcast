@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-10",
+ "pregao": "2026-12-14",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-10T21:42:48.073",
+ "situacao": "republicado",
+ "atualizado_em": "2026-12-15T03:12:21.987",
  "truncada": false,
  "linhas": [
-  ["INVESTOUTIL CI", "CI", 36, 119.18, 50000, 5959, 0.7242547708110263],
-  ["PETROBRAS   PN  ED  N2", "PN  ED  N2", 32, 41.54, 70000, 2907.8, 1.013956679135437],
-  ["SAO MARTINHOON      NM", "ON      NM", 62, 15.9, 188200, 2992.38, 2.726094957332703],
-  ["ASSAI       ON      NM", "ON      NM", 90, 10.12, 500000, 5060, 7.242547708110264],
-  ["RAIZEN      PNA P   N2", "PNA P   N2", 62, 20.04, 2000000, 40080, 28.97019083244105]
+  ["INVESTOUTIL CI", "CI", 45, 120.74, 30000, 3622.2, 0.6830095678256961],
+  ["INVESTOUTIL CI", "CI", 30, 119.79, 52000, 6229.08, 1.1838832508978732],
+  ["FII TRX REALCI", "CI", 60, 51.25, 124800, 6396, 2.841319802154895],
+  ["AXIA ENERGIAON      NM", "ON      NM", 91, 48.97, 745500, 36507.135, 16.972787760468545],
+  ["NU HOLDINGS DRN", "DRN", 16, 12.24, 822300, 10064.952, 18.721292254102327]
  ]
 }
