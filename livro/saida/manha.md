@@ -1,13 +1,21 @@
 BLOCO A
 ```
-MANHÃ DO LIVRO · ter 15/12 · 05h40 BRT (curvas D-1)
-Relógios: Yahoo 05h40 · DI ajuste 14/12 · Tesouro
+MANHÃ DO LIVRO · ter 15/12 · 08h20 BRT (curvas D-1)
+Relógios: Yahoo 08h20 · DI ajuste 14/12 · Tesouro
   base 14/12 · UST CMT 14/12 · PTAX 11/12
 
-ALERTAS DO DIA (31 · 1 crítico)
+ALERTAS DO DIA (33 · 1 crítico)
 [CRÍTICO] T08 BAC entrou em queda de -30% do pico:
           -32% do pico de 52s (US$ 64,81 em 12/08) a
           US$ 44,26
+[ATENÇÃO] E05 DI · Bom dia ADVFN – Oracle divulga
+          balanço e supera projeção, inflação ao
+          produtor (PPI) nos EUA, Ata do Copom e
+          mais
+[ATENÇÃO] E05 USDBRL · Bolsa busca recuperação com
+          investidores de olho na ata do Copom;
+          Ibovespa em dólar sobe nesta terça-feira
+          (15)
 [ATENÇÃO] C05 Pre 2032 FECHA 16 bps (PU +0,8%) (base
           14/12)
 [ATENÇÃO] C06 Inflação implícita: implícita 2029
@@ -21,21 +29,21 @@ ALERTAS DO DIA (31 · 1 crítico)
 [ATENÇÃO] E05 KO · Coca-Cola vs. McDonald's: Which
           Is the Better Dividend Stock to Own in
           2027?
-[ATENÇÃO] E05 PETR4 · Petrobras aprova ampliação de
-          investimento no Programa Autonomia e Renda
-          para R$ 500 milhões
-[ATENÇÃO] E05 UST · U.S. Treasury Yield Spread
-          Narrows to Two-Year Low on Prospect of
-          More Fed Hikes
-(+23 em alertas.md)
+(+25 em alertas.md)
 
-ALTAS  TSLA +3,8% · USDBRL +0,4% · DXY +0,4% · AMZN
-       +0,4% · SBSP3 +0,3%
-BAIXAS ETH -5,9% · INTC -5,1% · VALE3 -4,1% · META
+ALTAS  TSLA +3,8% · SAPR4 +1,9% · ALUP4 +0,8% ·
+       USDBRL +0,4% · DXY +0,4%
+BAIXAS ETH -5,9% · INTC -5,1% · VALE3 -4,3% · META
        -4,0% · BTC -4,0%
 
-NOTÍCIAS E FATOS (17 com materialidade ·
+NOTÍCIAS E FATOS (19 com materialidade ·
   noticias.md)
+· DI Bom dia ADVFN – Oracle divulga balanço e supera
+  projeção, inflação ao produtor (PPI) nos EUA, Ata
+  do Copom e mais (ADVFN)
+· USDBRL Bolsa busca recuperação com investidores de
+  olho na ata do Copom; Ibovespa em dólar sobe nesta
+  terça-feira (15) (Money Times)
 · MACRO Agenda: Ata do Copom hoje às 08:00 (15/12)
   (agenda)
 · KO 8-K: 5.02 entrada ou saida de diretor ou
@@ -45,26 +53,20 @@ NOTÍCIAS E FATOS (17 com materialidade ·
 · PETR4 Petrobras aprova ampliação de investimento
   no Programa Autonomia e Renda para R$ 500 milhões
   (UOL Economia)
-· UST U.S. Treasury Yield Spread Narrows to Two-Year
-  Low on Prospect of More Fed Hikes (The Wall Street
-  Journal)
-· PETR4 Petrobras retoma produção em Albacora e
-  prevê investir US$400 mi em plataformas Por
-  Reuters (Investing.com)
-  (+11)
+  (+13)
 
 CURVAS · taxa (Δ bps)
 DI (ajuste 14/12, Δ dia·sem bps) F28 13,61 (-8·-16)
     F29 13,63 (-12·-20) F30 13,82 (-14·-21) F32
     14,05 (-15·-24) F35 14,19 (-15·-20)
     FECHOU; F35-F28 +58 bps (-7)
-TD (base 14/12, site do TD 18h00, Δ desde 11/12) Pre
-    2029 13,70 (-13) · Pre 2031 14,23 (-5) · Pre
-    2032 14,20 (-16) · IPCA+ 2032 7,53 (0) · IPCA+
-    2035 7,46 (-2) · IPCA+ 2040 7,14 (-2) · IPCA+
-    2050 7,18 (+4) · IPCA+ 2029 7,15 (0)
-    Implícita 2029 6,11% · 2032 6,20% · 2031/32
-    (descasado) 6,23% vs Focus IPCA 2027 5,32%
+TD (base 14/12, Δ desde 11/12) Pre 2029 13,83 (0) ·
+    Pre 2031 14,19 (-4) · Pre 2032 14,32 (-4) ·
+    IPCA+ 2032 7,54 (+1) · IPCA+ 2035 7,49 (+3) ·
+    IPCA+ 2040 7,16 (0) · IPCA+ 2050 7,15 (+1) ·
+    IPCA+ 2029 7,14 (-1)
+    Implícita 2029 6,24% · 2032 6,30% · 2031/32
+    (descasado) 6,18% vs Focus IPCA 2027 5,32%
 UST (CMT 14/12) 2y 4,72 (-2) · 10y 4,86 (-2) · 30y
     5,24 (-2) · 2s10s +14 (0)
 Regime: VIX 24,6 (+5,8%) · score risco 1 de 5 ·
@@ -93,29 +95,9 @@ ter 22/12 ex-dividendo GFS US$ 0,12 (último
 ter 22/12 ex-dividendo PETR4 R$ 1,19 (último
     provento, Yahoo)
 
-LACUNAS: SAPR4: barra de 14/12 não bate com a
-  cotação do Yahoo às 18:04 (6,5100 contra 6,4900,
-  -0.31%); variação do dia a confirmar; KLBN4: barra
-  de 14/12 não bate com a cotação do Yahoo às 18:05
-  (2,7700 contra 2,7500, -0.72%); variação do dia a
-  confirmar; ALUP4: barra de 14/12 não bate com a
-  cotação do Yahoo às 17:54 (10,7000 contra 10,6100,
-  -0.84%); variação do dia a confirmar; BBDC4: barra
-  de 14/12 não bate com a cotação do Yahoo às 18:05
-  (13,6700 contra 13,6100, -0.44%); variação do dia
-  a confirmar; PETR4: barra de 14/12 não bate com a
-  cotação do Yahoo às 18:05 (39,67 contra 39,55,
-  -0.30%); variação do dia a confirmar; MELI34:
-  barra de 14/12 não bate com a cotação do Yahoo às
-  18:07 (68,66 contra 68,88, +0.32%); variação do
-  dia a confirmar; BBAS3: barra de 14/12 não bate
-  com a cotação do Yahoo às 18:05 (15,1400 contra
-  15,0700, -0.46%); variação do dia a confirmar;
-  RARA11: barra de 14/12 não bate com a cotação do
-  Yahoo às 18:15 (11,4700 contra 11,3800, -0.78%);
-  variação do dia a confirmar.
-Fontes: Yahoo Finance · B3 Boletim Diário · site do
-  Tesouro Direto · Treasury.gov CMT · BCB
+LACUNAS: nenhuma perna falhou.
+Fontes: Yahoo Finance · B3 Boletim Diário · Tesouro
+  Transparente · Treasury.gov CMT · BCB
 ```
 
 BLOCO B
@@ -176,25 +158,25 @@ Hipótese (ETF país, a confirmar)
 EWY    Coreia   139,47 -2,1 -3,2 -2,3  -34  +54  +43
 MCHI   China     46,82 -1,3 -0,4 -5,5  -15  -22  -22
 BR (R$)
-EQTL3  Equatr    34,83  0,0 -3,3 +2,1 -8,8  -12 -9,0
-SAPR4* Sanepar       -    -    -    -    -    -    -
-KLBN4* Klabin        -    -    -    -    -    -    -
-ALUP4* Alupar        -    -    -    -    -    -    -
-ITUB4  Itau      38,36 -1,1 -3,6 -9,2 -3,9 +1,6  0,0
-BBDC4* Bradesc       -    -    -    -    -    -    -
-PETR4* Petro         -    -    -    -    -    -    -
-VALE3  Vale      55,60 -4,1 -4,6  -12  -30  -17  -21
-MELI3* MeLi          -    -    -    -    -    -    -
-UGPA3  Ultra     30,57 -1,1 -1,0 -3,7  +35  +51  +56
-AXIA3  Axia      47,49 -0,3 -0,8 -1,9  -10  -26 -6,2
-ITSA4  Itausa    12,65 -1,2 -3,5 -7,2 +0,3  +12  +11
-BBAS3* BB            -    -    -    -    -    -    -
-SBSP3  Sabesp    27,82 +0,3 -3,1 +2,2 +2,6  +11 +8,0
-SMAL11 SmallC    98,24 -0,1 -4,2 -1,3 -8,9  -14  -13
-RARA1* TerrasR       -    -    -    -    -    -    -
-DIRR3  Direc      8,58 -1,9 -1,9  -10  -37  -46  -39
-MRVE3  MRV        5,08 -1,7 -5,8 +0,8 -1,9  -39  -35
-CURY3  Cury      24,83 -1,3 -2,6  -12  -22  -22  -17
+EQTL3  Equatr    34,77 -0,2 -3,5 +1,9 -8,9  -12 -9,1
+SAPR4  Sanepar    6,49 +1,9 -3,1 +3,3  -12  -10  -16
+KLBN4  Klabin     2,75 -3,8  -11  -21  -20  -23  -27
+ALUP4  Alupar    10,61 +0,8 -3,0 +1,8 +4,4 +7,4 +7,2
+ITUB4  Itau      38,34 -1,2 -3,6 -9,3 -4,0 +1,6 -0,1
+BBDC4  Bradesc   13,61 -1,2 -3,1 -6,2  -20  -21  -20
+PETR4  Petro     39,55 -0,6 -3,5  -10 +7,5  +41  +41
+VALE3  Vale      55,48 -4,3 -4,9  -13  -30  -17  -21
+MELI34 MeLi      68,88 -1,4 -0,7 -1,4 -0,3  -24  -25
+UGPA3  Ultra     30,50 -1,3 -1,3 -3,9  +35  +51  +55
+AXIA3  Axia      47,55 -0,2 -0,7 -1,8  -10  -26 -6,0
+ITSA4  Itausa    12,63 -1,4 -3,7 -7,3 +0,2  +12  +11
+BBAS3  BB        15,07 -1,5 +0,2 -0,2  -22  -29  -30
+SBSP3  Sabesp    27,74  0,0 -3,3 +1,9 +2,3  +10 +7,7
+SMAL11 SmallC    98,15 -0,2 -4,3 -1,4 -9,0  -14  -13
+RARA11 TerrasR   11,38 +0,2 -1,0 -9,8    -    -    -
+DIRR3  Direc      8,60 -1,7 -1,7 -9,8  -36  -46  -39
+MRVE3  MRV        5,07 -1,9 -5,9 +0,6 -2,1  -39  -35
+CURY3  Cury      24,76 -1,6 -2,9  -12  -22  -23  -17
 Macro
 USDBRL USD/BRL  5,7727 +0,4 +1,4 +2,1  +14 +6,8 +5,4
 DXY    DXY      105,92 +0,4 +1,2 +2,4 +6,3 +7,6 +7,8

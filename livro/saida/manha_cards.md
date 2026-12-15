@@ -1,4 +1,4 @@
-## Manhã do livro · ter 15/12 · 05h40 BRT
+## Manhã do livro · ter 15/12 · 08h20 BRT
 
 ---
 
@@ -24,8 +24,8 @@
 
 ### Destaques do dia
 
-**Altas** TSLA +3,8% · USDBRL +0,4% · DXY +0,4% (máxima de 52 semanas) · AMZN +0,4% · SBSP3 +0,3% (vol 0,4x)
-**Baixas** ETH -5,9% · INTC -5,1% (fechou na mínima) · VALE3 -4,1% · META -4,0% (fechou na mínima) · BTC -4,0%
+**Altas** TSLA +3,8% · SAPR4 +1,9% · ALUP4 +0,8% (vol 1,4x) · USDBRL +0,4% · DXY +0,4% (máxima de 52 semanas)
+**Baixas** ETH -5,9% · INTC -5,1% (fechou na mínima) · VALE3 -4,3% (fechou na mínima) · META -4,0% (fechou na mínima) · BTC -4,0%
 
 ---
 
@@ -34,13 +34,13 @@
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
 | **INTC** | -5,1% | descolou do setor (semicondutores (eua) -2,6% (mediana), SOX -3,1%; -2,5 p.p. da mediana); investigar antes de comentar | sem causa no dado |
-| **VALE3** | -4,1% | notícia a conferir (Money Times): Vale (VALE3) cai 4% e puxa Ibovespa para o negativo; o que está por trás da queda? | notícia (conferir) |
+| **VALE3** | -4,3% | notícia a conferir (Money Times): Vale (VALE3) cai 4% e puxa Ibovespa para o negativo; o que está por trás da queda? | notícia (conferir) |
 | **META** | -4,0% | investigar antes de comentar | sem causa no dado |
+| **KLBN4** | -3,8% | investigar antes de comentar | sem causa no dado |
 | **TSLA** | +3,8% | investigar antes de comentar | sem causa no dado |
 | **SOXX** | -3,3% | investigar antes de comentar | sem causa no dado |
 | **GFS** | -3,1% | andou com o setor: semicondutores (eua) -2,6% (mediana), SOX -3,1% | setorial |
 | **NVDA** | -3,1% | andou com o setor: semicondutores (eua) -2,6% (mediana), SOX -3,1%; notícia a conferir (Yahoo Finance): Nvidia: Evercore cuts price target on rising neocloud financing risks | setorial |
-| **JPM** | -2,9% | notícia a conferir (TradingView (Reuters)): Weekly Recap: JPMorgan names CFO successor and raises 2027 expense outlook | notícia (conferir) |
 
 *Grau: setorial = andou com a cesta; driver = acompanhou a commodity do par; documento = fato relevante ou 8-K do dia; sem causa no dado = investigar antes de comentar.*
 
@@ -50,8 +50,9 @@
 
 | Setor | mediana | subiram/caíram | quem destoou |
 |---|---:|---:|---|
-| Construtoras de baixa renda · DI F30 -14 bps | -1,8% | 0/4 | PLPL3 -3,0% |
-| Energia e saneamento · DI F35 -15 bps | 0,0% | 1/2 | ninguém (todos a menos de 1 p.p.) |
+| Construtoras de baixa renda · DI F30 -14 bps | -1,9% | 0/5 | PLPL3 -3,0% |
+| Bancos · DI F28 -8 bps | -1,3% | 0/4 | ninguém (todos a menos de 1 p.p.) |
+| Energia e saneamento · DI F35 -15 bps | 0,0% | 2/2 | SAPR4 +1,9% |
 | Semicondutores (EUA) · SOX -3,1% | -2,6% | 0/8 | INTC -5,1% |
 
 ---
@@ -166,25 +167,25 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **EQTL3** Equatorial Energia ON | 34,83 | **0,0** | -3,3 | +2,1 | -11 | -8,8 | -12 | -9,0 | +68 |
-| **SAPR4** Sanepar PN _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **KLBN4** Klabin PN _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **ALUP4** Alupar PN _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **ITUB4** Itau Unibanco PN | 38,36 | **-1,1** | -3,6 | -9,2 | -9,3 | -3,9 | +1,6 | 0,0 | +175 |
-| **BBDC4** Bradesco PN _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **PETR4** Petrobras PN _(dado a confirmar)_ · data-com 22/12 | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **VALE3** Vale ON | 55,60 | **-4,1** | -4,6 | -12 | -26 | -30 | -17 | -21 | +6,2 |
-| **MELI34** Mercado Livre BDR _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **UGPA3** Ultrapar ON | 30,57 | **-1,1** | -1,0 | -3,7 | -18 | +35 | +51 | +56 | +156 |
-| **AXIA3** Axia Energia ON | 47,49 | **-0,3** | -0,8 | -1,9 | -14 | -10 | -26 | -6,2 | +64 |
-| **ITSA4** Itausa PN | 12,65 | **-1,2** | -3,5 | -7,2 | -9,8 | +0,3 | +12 | +11 | +155 |
-| **BBAS3** Banco do Brasil ON _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **SBSP3** Sabesp ON | 27,82 | **+0,3** | -3,1 | +2,2 | +6,6 | +2,6 | +11 | +8,0 | +318 |
-| **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice | 98,24 | **-0,1** | -4,2 | -1,3 | -11 | -8,9 | -14 | -13 | -14 |
-| **RARA11** Investo Terras Raras e Metais Estrategicos _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **DIRR3** Direcional Engenharia ON | 8,58 | **-1,9** | -1,9 | -10 | -15 | -37 | -46 | -39 | +205 |
-| **MRVE3** MRV ON | 5,08 | **-1,7** | -5,8 | +0,8 | -8,5 | -1,9 | -39 | -35 | -55 |
-| **CURY3** Cury Construtora e Incorporadora ON | 24,83 | **-1,3** | -2,6 | -12 | -18 | -22 | -22 | -17 | +446 |
+| **EQTL3** Equatorial Energia ON | 34,77 | **-0,2** | -3,5 | +1,9 | -11 | -8,9 | -12 | -9,1 | +67 |
+| **SAPR4** Sanepar PN | 6,49 | **+1,9** | -3,1 | +3,3 | -4,8 | -12 | -10 | -16 | +123 |
+| **KLBN4** Klabin PN · mínima de 52 semanas | 2,75 | **-3,8** | -11 | -21 | -28 | -20 | -23 | -27 | -18 |
+| **ALUP4** Alupar PN | 10,61 | **+0,8** | -3,0 | +1,8 | -1,1 | +4,4 | +7,4 | +7,2 | +79 |
+| **ITUB4** Itau Unibanco PN | 38,34 | **-1,2** | -3,6 | -9,3 | -9,4 | -4,0 | +1,6 | -0,1 | +175 |
+| **BBDC4** Bradesco PN | 13,61 | **-1,2** | -3,1 | -6,2 | -24 | -20 | -21 | -20 | +11 |
+| **PETR4** Petrobras PN · data-com 22/12 | 39,55 | **-0,6** | -3,5 | -10 | -17 | +7,5 | +41 | +41 | +323 |
+| **VALE3** Vale ON | 55,48 | **-4,3** | -4,9 | -13 | -26 | -30 | -17 | -21 | +6,0 |
+| **MELI34** Mercado Livre BDR | 68,88 | **-1,4** | -0,7 | -1,4 | -15 | -0,3 | -24 | -25 | +22 |
+| **UGPA3** Ultrapar ON | 30,50 | **-1,3** | -1,3 | -3,9 | -18 | +35 | +51 | +55 | +156 |
+| **AXIA3** Axia Energia ON | 47,55 | **-0,2** | -0,7 | -1,8 | -14 | -10 | -26 | -6,0 | +64 |
+| **ITSA4** Itausa PN | 12,63 | **-1,4** | -3,7 | -7,3 | -10 | +0,2 | +12 | +11 | +155 |
+| **BBAS3** Banco do Brasil ON | 15,07 | **-1,5** | +0,2 | -0,2 | -32 | -22 | -29 | -30 | +41 |
+| **SBSP3** Sabesp ON | 27,74 | **0,0** | -3,3 | +1,9 | +6,3 | +2,3 | +10 | +7,7 | +317 |
+| **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice | 98,15 | **-0,2** | -4,3 | -1,4 | -11 | -9,0 | -14 | -13 | -14 |
+| **RARA11** Investo Terras Raras e Metais Estrategicos | 11,38 | **+0,2** | -1,0 | -9,8 | -28 | - | - | - | - |
+| **DIRR3** Direcional Engenharia ON | 8,60 | **-1,7** | -1,7 | -9,8 | -15 | -36 | -46 | -39 | +205 |
+| **MRVE3** MRV ON | 5,07 | **-1,9** | -5,9 | +0,6 | -8,6 | -2,1 | -39 | -35 | -55 |
+| **CURY3** Cury Construtora e Incorporadora ON | 24,76 | **-1,6** | -2,9 | -12 | -18 | -22 | -23 | -17 | +445 |
 
 ---
 
@@ -207,11 +208,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 602 | -0,8 | +0,7 | -2,2 | 15/12 |
-| **Minerio de ferro Dalian** | 82 | -0,4 | -3,5 | -6,4 | 15/12 |
+| **Celulose fibra longa** | 603 | -0,6 | +0,8 | -2,1 | 15/12 |
+| **Minerio de ferro Dalian** | 82 | -0,3 | -3,3 | -6,3 | 15/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.554 a USD/CNY 6,70 = US$ 680/t com IVA
-- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 622 a USD/CNY 6,70 = US$ 93/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.554 a USD/CNY 6,69 = US$ 681/t com IVA
+- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 622 a USD/CNY 6,69 = US$ 93/t com IVA
 
 ---
 
@@ -229,16 +230,16 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Tesouro Direto · base 14/12 | taxa | Δ 11/12→14/12 |
 |---|---:|---:|
-| Pre 2029 | 13,70% | -13 bps |
-| Pre 2031 | 14,23% | -5 bps |
-| Pre 2032 | 14,20% | -16 bps |
-| IPCA+ 2029 | 7,15% | 0 bps |
-| IPCA+ 2032 | 7,53% | 0 bps |
-| IPCA+ 2035 | 7,46% | -2 bps |
-| IPCA+ 2040 | 7,14% | -2 bps |
-| IPCA+ 2050 | 7,18% | +4 bps |
+| Pre 2029 | 13,83% | 0 bps |
+| Pre 2031 | 14,19% | -4 bps |
+| Pre 2032 | 14,32% | -4 bps |
+| IPCA+ 2029 | 7,14% | -1 bps |
+| IPCA+ 2032 | 7,54% | +1 bps |
+| IPCA+ 2035 | 7,49% | +3 bps |
+| IPCA+ 2040 | 7,16% | 0 bps |
+| IPCA+ 2050 | 7,15% | +1 bps |
 
-Inflação implícita 2029 6,11% · 2032 6,20% · 2031/32 (descasado) 6,23% · Focus IPCA 2027 5,32%
+Inflação implícita 2029 6,24% · 2032 6,30% · 2031/32 (descasado) 6,18% · Focus IPCA 2027 5,32%
 
 | Treasury (EUA) · CMT 14/12 | taxa | Δ dia |
 |---|---:|---:|
@@ -252,8 +253,12 @@ Inflação implícita 2029 6,11% · 2032 6,20% · 2031/32 (descasado) 6,23% · F
 
 ---
 
-### Notícias e fatos · 17
+### Notícias e fatos · 19
 
+- **DI** Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos EUA, Ata do Copom e mais (ADVFN · 15/12) [abrir a fonte](https://br.advfn.com/jornal/2026/12/bom-dia-advfn-oracle-divulga-balanco-e-supera-projecao-inflacao-ao-produtor-ppi-nos-eua-ata-do-copom-e-mais)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
+- **USDBRL** Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15) (Money Times · 15/12) [abrir a fonte](https://www.moneytimes.com.br/bolsa-busca-recuperacao-com-investidores-de-olho-na-ata-do-copom-ibovespa-em-dolar-sobe-nesta-terca-feira-15-jcav/)
+  *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
 - **MACRO** Agenda: Ata do Copom hoje às 08:00 (15/12) (agenda · 15/12)
   *Por que importa:* evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
 - **KO** 8-K: 5.02 entrada ou saida de diretor ou conselheiro (SEC · 14/12) [abrir a fonte](https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm)
@@ -312,11 +317,11 @@ Inflação implícita 2029 6,11% · 2032 6,20% · 2031/32 (descasado) 6,23% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 05h40 · DI ajuste 14/12 · Tesouro base 14/12 · UST CMT 14/12 · PTAX 11/12
-**Lacunas:** SAPR4: barra de 14/12 não bate com a cotação do Yahoo às 18:04 (6,5100 contra 6,4900, -0.31%); variação do dia a confirmar; KLBN4: barra de 14/12 não bate com a cotação do Yahoo às 18:05 (2,7700 contra 2,7500, -0.72%); variação do dia a confirmar; ALUP4: barra de 14/12 não bate com a cotação do Yahoo às 17:54 (10,7000 contra 10,6100, -0.84%); variação do dia a confirmar; BBDC4: barra de 14/12 não bate com a cotação do Yahoo às 18:05 (13,6700 contra 13,6100, -0.44%); variação do dia a confirmar; PETR4: barra de 14/12 não bate com a cotação do Yahoo às 18:05 (39,67 contra 39,55, -0.30%); variação do dia a confirmar; MELI34: barra de 14/12 não bate com a cotação do Yahoo às 18:07 (68,66 contra 68,88, +0.32%); variação do dia a confirmar; BBAS3: barra de 14/12 não bate com a cotação do Yahoo às 18:05 (15,1400 contra 15,0700, -0.46%); variação do dia a confirmar; RARA11: barra de 14/12 não bate com a cotação do Yahoo às 18:15 (11,4700 contra 11,3800, -0.78%); variação do dia a confirmar.
+**Relógios:** Yahoo 08h20 · DI ajuste 14/12 · Tesouro base 14/12 · UST CMT 14/12 · PTAX 11/12
+**Lacunas:** nenhuma perna falhou.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
 Minério: proxy Dalian 622 CNY/t (2026-12-15).
 Celulose: proxy SHFE SP (fibra longa) 4.554 CNY/t; BHKP sem série diária.
-**Fontes:** Yahoo Finance · B3 Boletim Diário · site do Tesouro Direto · Treasury.gov CMT · BCB.
+**Fontes:** Yahoo Finance · B3 Boletim Diário · Tesouro Transparente · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*

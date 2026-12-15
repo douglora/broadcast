@@ -1,22 +1,4 @@
-ALERTAS · eventos
-
-(pendente de slot anterior) [CRÍTICO] T08 · BAC entrou em queda de -30% do pico: -32% do pico de 52s (US$ 64,81 em 12/08) a US$ 44,26
-1m -13% · 6m -20% · 12m -18%
-S&P 500: 1m -7,6% · 6m -7,5%: a queda é do ativo, não do mercado
-Por que importa: -30% do pico é o limiar que a indústria chama de queda de -30% do pico; recuperar o pico exige +46%
-Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
-Anula/Confirma: rearma acima de -25% do pico
-Fonte: Yahoo Finance fech. 14/12
-ids: T08-BAC--30-2026-12-14
-
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras retoma produção em Albacora e prevê investir US$400 mi em plataformas Por Reuters
-Investing.com · 14/12 11h31 · fonte única · licença: manchete
-Link: https://br.investing.com/news/commodities-news/petrobras-retoma-producao-no-campo-de-albacora-e-preve-adicionar-ao-menos-30-mil-bpd-2153360
-Por que importa: evento operacional afeta producao e custo no trimestre corrente
-Ativos: PETR4
-Como falar: 'saiu no Investing.com: Petrobras retoma produção em Albacora e prevê investir US$400 mi em plataformas Por Reute…; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 14/12 11h31
-ids: E05-PETR4-b7f1080b1a-2026-12-14
+ALERTAS · Manhã 08h30
 
 (pendente de slot anterior) [ATENÇÃO] CURVA · C05 Pre 2032 FECHA 16 bps (PU +0,8%) (base 14/12) / C06 Inflação implícita: implícita 2029 +223 bps acima do Focus · implícita 2032 -25 bps na semana · implícita 2031/32 (descasado) +231 bps acima do Focus
 TD Pre 2029 13,70 (-13) · IPCA+ 2032 7,53 (0) · IPCA+ 2040 7,14 (-2) · IPCA+ 2050 7,18 (+4) PU -0,8% · Pre 2032 14,20 (-16) PU +0,8%
@@ -29,7 +11,7 @@ Fonte: Tesouro Transparente base 14/12; BCB Focus · Tesouro Transparente, base 
 ids: C05-TESOURO-fechou-2026-12-14, C06-TESOURO-implicita-2026-12-14
 
 (pendente de slot anterior) [ATENÇÃO] M01 · Agenda: Ata do Copom hoje às 08:00 (15/12)
-O que está no preço: F28 13,61% · F35 14,19% · Focus IPCA 2027 5,32%
+O que está no preço: F28 13,61% · F35 14,19% · implícita 2029 6,24% · Focus IPCA 2027 5,32%
 Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
 Ativos: DI · Tesouro · USD/BRL
 Como falar: 'Ata do Copom sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
@@ -79,28 +61,82 @@ Como falar: 'saiu no The Wall Street Journal: U.S. Treasury Yield Spread Narrows
 Fonte: The Wall Street Journal 14/12 18h02
 ids: E05-UST-c24474eb8f-2026-12-14
 
+[ATENÇÃO] E05 · DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos EUA, Ata do Copom e mais
+ADVFN · 15/12 07h51 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/bom-dia-advfn-oracle-divulga-balanco-e-supera-projecao-inflacao-ao-produtor-ppi-nos-eua-ata-do-copom-e-mais
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI
+Como falar: 'saiu no ADVFN: Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos…; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 15/12 07h51
+Push: Manhã 08h30: 2 alertas de atenção — E05 DI, E05 USDBRL · detalhe na sessão
+ids: E05-DI-9fe706e9ed-2026-12-15
+
+[ATENÇÃO] E05 · USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15)
+Money Times · 15/12 07h43 · fonte única · licença: integral
+Do texto:
+  – Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe nesta terça-feira (15) A taxa de juros no Brasil vai continuar em 13,75% ao ano por algum tempo.
+  – É a sinalização de uma resposta a essa pergunta que os investidores procuram hoje (15) na ata da última reunião do Comitê de Política Monetária (Copom) do Banco Central (BC).
+  – A expectativa é de que o documento esclareça até que ponto uma desaceleração mais acentuada da economia será capaz de reduzir os riscos inflacionários e abrir espaço para um novo ciclo de corte da taxa Selic em 2027.
+  – Eles também repercutem a inflação ao produtor nos Estados Unidos e monitoram o andamento da reunião de cúpula do G20.
+  – Mercado brasileiro O Ibovespa encerrou o pregão desta segunda-feira (14) no vermelho, pressionado pela queda das ações da Vale (VALE3) e dos grandes bancos, em meio à deterioração das expectativas econômicas no Brasil.
+  – O principal índice da B3 fechou a sessão com recuo de 0,98%, aos 163.550,43 pontos.
+Link: https://www.moneytimes.com.br/bolsa-busca-recuperacao-com-investidores-de-olho-na-ata-do-copom-ibovespa-em-dolar-sobe-nesta-terca-feira-15-jcav/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: USDBRL · DI
+Como falar: 'saiu no Money Times: Bolsa busca recuperação com investidores de olho na ata do Copom; Ibovespa em dólar sobe…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 15/12 07h43
+ids: E05-USDBRL-c9669711e6-2026-12-15
+
 Info (só linha no Fechamento):
-· E05 NVDA · Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows
-· E05 NVDA · Nvidia Won’t Be Hurt Much by This Year’s Chip-Export Restrictions. Next Year Congress Could Get Tougher.
-· E05 BTC · Bitcoin Weakens as Macro Headwinds Compound Security Concerns
-· E05 PETR4 · Como a BW Energy quer tirar do papel um campo que Petrobras e Chevron tentaram desenvolver
-· E05 DI · Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom
-· E05 AVGO · Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion
-· E05 DI · Ata do Copom, inflação nos EUA e outros destaques desta terça-feira
-· E05 DI · Tempo real: Ibovespa reage à ata do Copom
-· E05 JPM · JPMorgan Chase & Co. (JPM) stock price, news, quote and history
-· E05 BTC · Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year
-· E05 BTC · Bitcoin Falls Below $44,000 as Dollar Rally and China Data Trigger Sell-Off
-· E05 VALE3 · Dólar ganha força no exterior e Vale pesa sobre a bolsa local
-· E05 NVDA · Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products
-· E05 NVDA · Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus
-· E05 COHR · Piper Sandler initiates Coherent stock at Overweight, sets $330 target By Investing.com
+· E05 DI · Economia esfria, mas inflação não da trégua: o recado do Copom sobre a Selic
+· E05 DI · Copom defende firmeza para conter inflação e necessidade de juro restritivo
+· E05 DI · Ata do Copom cita desaceleração econômica insuficiente para corte de juros
+· E05 ETH · Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch
+· E05 DI · BC divulga Ata da 283ª reunião do Copom
+· E05 DI · BC divulga ata do Copom que explica manutenção da Selic em 13,75% pela 2ª vez seguida
+· E05 DI · Aceita que dói menos: Ibovespa busca recuperação nos sinais da ata do Copom
+· E05 DI · Agenda do dia: Ata do Copom e PPI nos EUA são destaque
+· E05 MU · Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17
+· E05 NVDA · Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report (BABA)
+· E05 DI · Ata do Copom no Brasil e preços ao produtor nos EUA movem mercado hoje
+· E05 BTC · Bitcoin cai à mínima em uma semana com apostas em novas altas dos juros nos EUA
+· E05 NVDA · Nvidia Halts China Shipments of US Export-Compliant AI Chips in Sharp Policy Reversal, Suspends RTX Pro 5500 Trial Deliveries: Report
+· E05 NVDA · Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters
+· E05 LITE · Lumentum Holdings Inc. (LITE) Stock Price, News, Quote & History
 
 
 Alertas do dia (todos, com status):
-· pendente  M01 MACRO — Agenda: Ata do Copom hoje às 08:00 (15/12)
-· pendente  E04 KO — KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
-· pendente  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
-· pendente  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
-· pendente  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
-· (+32 notícias só manchete, em noticias.md)
+· expirado  T08 BAC — BAC entrou em queda de -30% do pico: -32% do pico de 52s (US$ 64,81 em 12/08) a 
+· pendente  E05 DI — DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produ
+· pendente  E05 USDBRL — USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibove
+· expirado  C05 TESOURO — Pre 2032 FECHA 16 bps (PU +0,8%) (base 14/12)
+· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +223 bps acima do Focus · implícita 2032 -25 
+· expirado  M01 MACRO — Agenda: Ata do Copom hoje às 08:00 (15/12)
+· expirado  E04 KO — KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
+· expirado  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
+· expirado  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
+· expirado  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
+· linha     C01 DI — A curva FECHOU: F29 4 pregões seguidos (-32 bps) · F30 4 pregões seguidos (-35 b
+· linha     T01 VHYA — VHYA (Vanguard FTSE All-World High Dividend Yield UCITS ETF USD Accumulating) fe
+· linha     T03 MRVL — MRVL formou death cross: MM50 US$ 188,79 cruzou abaixo da MM200 US$ 193,56 pela 
+· linha     T04 BAC — BAC fechou na mínima de 52 semanas: US$ 44,26, -13% em 1m e -18% em 12m
+· linha     T06 KLBN4 — KLBN4 -10% em 5 sessões a R$ 2,77: movimento de 2,9 desvios para a vol de 20 dia
+· expirado  E05 PETR4 — PETR4 · Petrobras retoma produção em Albacora e prevê investir US$400 mi em plat
+· expirado  E05 BABA — BABA · INVESTOR NOTICE: Alibaba Group Holding Limited Investors with Substantial
+· expirado  E05 BAC — BAC · Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?
+· expirado  E05 PETR4 — PETR4 · Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões e
+· expirado  E05 MRVL — MRVL · The Lumentum Merger Creates “$10 Billion in Operating Income”, Says Marve
+· expirado  E05 BTC — BTC · Bitcoin falls below $47,000 as traders price in more Fed rate hikes
+· expirado  E05 CURY3 — CURY3 · Cury Construtora (CURY3) paga dividendos nesta segunda-feira
+· expirado  E05 AVGO — AVGO · Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI 
+· expirado  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI outlook to $125B and analysts reset pric
+· expirado  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 SBSP3 — SBSP3 · Sabesp (SBSP3) prepara emissão de R$ 5 bilhões em debêntures; veja os de
+· expirado  E05 UST — UST · U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of M
+· expirado  E05 PETR4 — PETR4 · Após acordo de R$ 2,8 bilhões na Neomille, Petrobras avalia nova aquisiç
+· expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
+· linha     T01 WUTI — WUTI (State Street SPDR MSCI World Utilities UCITS ETF (USD)) fechou abaixo da m
+· linha     T01 IUAA — IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)) retomou a média de 200 dias
+· linha     T07 BAC — BAC entrou em sobrevendido: RSI14 23 a US$ 44,26
+· linha     T10 JPM — JPM no mínimo de força relativa em 63 sessões contra SPX: -15% vs -7,6% em 20 se
+· (+181 notícias só manchete, em noticias.md)
