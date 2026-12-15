@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 11h05
+NOTÍCIAS E FATOS · 15/12 12h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 470 veículo fora da lista, 28 sem ativo, 1 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 462 veículo fora da lista, 22 sem ativo, 6 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,39 @@ Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (10)
+
+[ATENÇÃO] E05 · DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%
+InfoMoney · 15/12 11h05 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade Os títulos públicos negociados no Tesouro Direto operam em leve alta nesta terça-feira (15), dia em que o Banco Central divulgou a ata da última reunião do Copom.
+  – Às 10h17, a maior parte dos títulos subia de 2 a 4 pontos-base em relação ao fechamento de segunda-feira (14).
+  – O Tesouro Prefixado 2029 pagava 13,74% ao ano, ante 13,70% na véspera.
+  – Já o Prefixado 2032 seguia estável, em 14,20%.
+  – Entre os títulos atrelados à inflação, o Tesouro IPCA+ 2040 passou de IPCA + 7,14% para IPCA + 7,18%.
+  – O IPCA+ 2032 tinha a maior taxa real, de IPCA + 7,55%.
+Link: https://www.infomoney.com.br/onde-investir/taxas-do-tesouro-direto-tem-leve-alta-apos-ata-do-copom-prefixado-2029-sobe-a-1374/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI · TESOURO
+Como falar: 'saiu no InfoMoney: Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 15/12 11h05
+id: E05-DI-58907eacf9-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
+Yahoo Finance · 15/12 08h17 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – 5 low, slipping back to around $44,000 in early Tuesday trading.
+  – At Bitcoin Well Inc., a Canadian Bitcoin services company, a lender sold about 164 Bitcoin pledged as collateral after falling prices breached loan thresholds.
+  – Britain's Smarter Web Co. sold another 805 tokens to repay a Coinbase credit facility and eliminate the risk of forced liquidation.
+  – At Tether, the exposure takes a different form: Paper losses on Bitcoin and gold can erode the financial cushion behind a digital currency designed to be worth $1.
+  – "This state of affairs represents a version of wrong-way risk," said Yesha Yadav, a professor of law and associate dean at Vanderbilt Law School.
+  – Tether said in a statement that its excess reserves exceed $6 billion and could be increased further if needed.
+Link: https://uk.finance.yahoo.com/news/tether-27-billion-gold-bitcoin-111731243.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 08h17
+id: E05-BTC-5985b72806-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · BTC · The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Rate Hikes
 Yahoo Finance · 15/12 10h04 · fonte única · licença: resumo
@@ -73,7 +105,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 15/12 09h07
-id: E05-BTC-7dac015c8f-2026-12-15 · status: pendente
+id: E05-BTC-7dac015c8f-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produtor (PPI) nos EUA, Ata do Copom e mais
 ADVFN · 15/12 07h51 · fonte única · licença: manchete
@@ -128,8 +160,23 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (72)
+## OUTRAS NOTÍCIAS (só manchete) (87)
 
+· UST U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4
+· BAC Warren Buffett First Bought Bank of America Stock in 2007. $5,000 Invested Then Is Now Worth This Much. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/warren-buffett-first-bought-bank-143823762.html
+· BTC Strategy’s Michael Saylor Says ‘Bitcoin Is On Sale’ (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-michael-saylor-says-bitcoin-142400119.html
+· DI Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado (InfoMoney) https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027/
+· BAC What Baird Sees in Broadcom (AVGO) That BofA Is Cautious On (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/baird-sees-broadcom-avgo-bofa-141543354.html
+· KO What Morgan Stanley Sees in Coca-Cola (KO) for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-coca-cola-141536187.html
+· DI Tesouro Direto hoje: juros dos prefixados sobem a 14,32% ao ano após ata do Copom (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-juros-dos-prefixados-sobem-a-1432-ao-ano-apos-ata-do-copom/
+· GOOGL Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/ingram-micro-expands-partnership-google-140000370.html
+· GOOGL Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/arrow-electronics-announces-global-agreement-140000112.html
+· BTC US PPI Cools to 5.7% on Biggest Goods Drop Since June, Bitcoin and Gold React First (Yahoo Finance) https://finance.yahoo.com/economy/policy/articles/us-ppi-cools-5-7-134353132.html
+· UST Treasury yields edge up as hot core producer prices offset softer annual inflation (Investing.com) https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825
+· TSM TSMC Is Up Just 11% in a Year as November Sales Jumped 63.5%. Time to Load Up? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html
+· JPM Microsoft rises as JPMorgan adds to Analyst Focus List (MSFT) (Seeking Alpha) https://seekingalpha.com/news/4682513-microsoft-rises-as-jpmorgan-adds-to-analyst-focus-list
+· JPM Comcast upgraded at JPMorgan ahead of NBCU separation (CMCSA) (Seeking Alpha) https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmVFZkRCUEd0dXNKNlNEd0NNcXI3cnR3d0hpRkVIWmZHY3BPZWFOYXVHVmExQ3Foa1RmUjNKWTJDd2M2VjgtMU40MDRuc180VUVOeFJDNllGTHdnc2c3cFJDaElvbWllLTRndkdmVVhXdWxDZEJvMUQtVHBLVklqM1pnNTFaZm0xQVdRWmZFR0hXS1g3U2c?oc=5
+· MINERIO Rio Tinto Is Preparing For Life Beyond Iron Ore (Rating Upgrade) (RIO) (Seeking Alpha) https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnVhTHJGdkJoa3J6aExLNE1UdGJjWkFpWThNOWZSSXVEM083UnBQVnFvRU9Vc3BFVWVva25CRzZ5M0FwcEFMbFBDUE9jTDJISEliNXNCdzU1akxZZGhzd01QU3BZYm1zYzRzLURXWm1ZWk1BN1Zjcmdld19jZEhjYmxxNHdITU9XcVdNM3V0azFQWmhLcWI0NWQ5UEU?oc=5
 · GOOGL Pax8 Expands Google Cloud Partnership to Provide More AI (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/15/3421643/0/en/pax8-expands-google-cloud-partnership-to-provide-more-ai-solutions-to-partners-and-smbs-across-north-america-and-emea.html
 · NVDA AMD: Everything Wrong With Nvidia, But Worse (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4977777-amd-everything-wrong-with-nvidia-but-worse
 · BTC Strategy: Bitcoin Not Current Priority (MSTR) (Seeking Alpha) https://seekingalpha.com/article/4977936-strategy-bitcoin-not-current-priority
@@ -175,19 +222,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · NVDA Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows (CoinDesk) https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows
 · NVDA Nvidia Won’t Be Hurt Much by This Year’s Chip-Export Restrictions. Next Year Congress Could Get Tougher. (Barron's) https://www.barrons.com/articles/congress-restrict-foreign-chip-sales-nvidia-80ca92ad
 · BTC Bitcoin Weakens as Macro Headwinds Compound Security Concerns (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns
-· PETR4 Como a BW Energy quer tirar do papel um campo que Petrobras e Chevron tentaram desenvolver (Exame) https://exame.com/insight/como-a-bw-energy-quer-tirar-do-papel-um-campo-que-petrobras-e-chevron-tentaram-desenvolver/p/
-· DI Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom (InfoMoney) https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-15122026/
-· AVGO Broadcom: Up 2.5% YoY While AI Revenue Surges 245%, A Clear Path Beyond $2 Trillion (Seeking Alpha) https://seekingalpha.com/article/4977870-broadcom-up-2-5-percent-yoy-while-ai-revenue-surges-245-percent-a-clear-path-beyond-2-trillion
-· DI Ata do Copom, inflação nos EUA e outros destaques desta terça-feira (InfoMoney) https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/
-· DI Tempo real: Ibovespa reage à ata do Copom (Money Times) https://www.moneytimes.com.br/tempo-real-15-12-26-lils-davs/
-· JPM JPMorgan Chase & Co. (JPM) stock price, news, quote and history (Yahoo Finance) https://sg.finance.yahoo.com/quote/JPM/
-· BTC Peter Schiff Warns Bitcoin Could Fall Another 35% Toward $30K — Says 2027 May Bring Third Straight Losing Year (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/peter-schiff-warns-bitcoin-could-083109017.html
-· BTC Bitcoin Falls Below $44,000 as Dollar Rally and China Data Trigger Sell-Off (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:3a5d00210094b:0-bitcoin-falls-below-44-000-as-dollar-rally-and-china-data-trigger-sell-off/
-· VALE3 Dólar ganha força no exterior e Vale pesa sobre a bolsa local (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/15/dolar-ganha-forca-no-exterior-e-vale-pesa-sobre-a-bolsa-local.ghtml
-· NVDA Key facts: NVIDIA disclosed probes; 71%–72% margin forecast; China shipments halted for four products (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:67968aec4f4ba:0-key-facts-nvidia-disclosed-probes-71-72-margin-forecast-china-shipments-halted-for-four-products/
-· NVDA Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus (The Wall Street Journal) https://www.wsj.com/cfo-journal/nvidia-files-its-delayed-10-q-awards-cfo-15-million-retention-bonus-0227c324
-· COHR Piper Sandler initiates Coherent stock at Overweight, sets $330 target By Investing.com (Investing.com) https://ng.investing.com/news/stock-market-news/piper-sandler-initiates-coherent-stock-at-overweight-sets-330-target-93CH-2860791
-· AVGO Broadcom: VMware Works Without Private AI, And That Cuts Both Ways (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREt1MGlGeS1aMDdDT3lzNnFPam9HdktUc1RJMnN4ejlCR3dQM0NnU1Y5Qi1nd1JEUnMxUGlSNEFwMGEyWTFWSFRnbE90N09scFVxU29MZ2N5SDlwNWNJcVJZcERYOWhlLWs4alBVSlVWTFhMTi1zZHZZTE8wVTdKZUFBakJCUTE3bl8zbG11c29LWV82VUZRV1Zwd1QyMDhTUi1yN2N4QTRGeGVzMW5TQXhkd2RXYTU2WE52THFOZUxBN29MdU9YMUVabmMyREZf?oc=5
-· BTC Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting (The Block) https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzhMZXk4S3JmQklHM1puaUwtS0NHMmxCXzN0b2dHaGpTbXNqRm8tRnVtZFVqUGQ2YjJIN0FxZGNmc09WQzdiYjNGcEtGTWVuYTFfcG1PbFFBZUt1Y3ZuMEU2NFRHaEdFTlJkVGd2cnBXbDBINDdDVHd3VEhpUjZsN2RycVJaUXFmekNxcURSQV9HUQ?oc=5
-· DI Ibovespa hoje acompanha ata do Copom, inflação nos EUA e dados da China nesta terça, 15 (Exame) https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUUgwNjBFNDh6SUg2cHo5cEV4ZDg1SENFLWVBU3VFLURWa1ZhZ1BTVUpqbEFUZHlDZWJaZWtXRHI5c1JBMHFZOEQzTV9CM3g5UnVnT1NzT0RIQUZ1emk1d3Z1ZEFxWWttVElB?oc=5
-· (+12 manchetes; lista completa em eventos/noticias.json)
+· (+27 manchetes; lista completa em eventos/noticias.json)
