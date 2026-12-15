@@ -1,38 +1,6 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%
-InfoMoney · 15/12 11h05 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Publicidade Os títulos públicos negociados no Tesouro Direto operam em leve alta nesta terça-feira (15), dia em que o Banco Central divulgou a ata da última reunião do Copom.
-  – Às 10h17, a maior parte dos títulos subia de 2 a 4 pontos-base em relação ao fechamento de segunda-feira (14).
-  – O Tesouro Prefixado 2029 pagava 13,74% ao ano, ante 13,70% na véspera.
-  – Já o Prefixado 2032 seguia estável, em 14,20%.
-  – Entre os títulos atrelados à inflação, o Tesouro IPCA+ 2040 passou de IPCA + 7,14% para IPCA + 7,18%.
-  – O IPCA+ 2032 tinha a maior taxa real, de IPCA + 7,55%.
-Link: https://www.infomoney.com.br/onde-investir/taxas-do-tesouro-direto-tem-leve-alta-apos-ata-do-copom-prefixado-2029-sobe-a-1374/
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: DI · TESOURO
-Como falar: 'saiu no InfoMoney: Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sobe a 13,74%; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 15/12 11h05
-ids: E05-DI-58907eacf9-2026-12-15
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
-Yahoo Finance · 15/12 08h17 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – 5 low, slipping back to around $44,000 in early Tuesday trading.
-  – At Bitcoin Well Inc., a Canadian Bitcoin services company, a lender sold about 164 Bitcoin pledged as collateral after falling prices breached loan thresholds.
-  – Britain's Smarter Web Co. sold another 805 tokens to repay a Coinbase credit facility and eliminate the risk of forced liquidation.
-  – At Tether, the exposure takes a different form: Paper losses on Bitcoin and gold can erode the financial cushion behind a digital currency designed to be worth $1.
-  – "This state of affairs represents a version of wrong-way risk," said Yesha Yadav, a professor of law and associate dean at Vanderbilt Law School.
-  – Tether said in a statement that its excess reserves exceed $6 billion and could be increased further if needed.
-Link: https://uk.finance.yahoo.com/news/tether-27-billion-gold-bitcoin-111731243.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no Yahoo Finance: Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 15/12 08h17
-ids: E05-BTC-5985b72806-2026-12-15
-
-[ATENÇÃO] E05 · ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?
+(pendente de slot anterior) [ATENÇÃO] E05 · ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?
 Seu Dinheiro · 15/12 12h45 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos.
@@ -46,10 +14,9 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4
 Como falar: 'saiu no Seu Dinheiro: Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendo…; confirmar o número no texto antes de repassar'
 Fonte: Seu Dinheiro 15/12 12h45
-Push: intradia: 2 alertas de atenção — E05 ITUB4, E05 JPM · detalhe na sessão
 ids: E05-ITUB4-31ab2a9f37-2026-12-15
 
-[ATENÇÃO] E05 · JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
+(pendente de slot anterior) [ATENÇÃO] E05 · JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
 TradingView (Reuters) · 15/12 12h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/seekingalpha:e69e42ab4094b:0-jpmorgan-dividend-leaders-etf-declares-quarterly-distribution-of-0-2659/
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
@@ -58,24 +25,34 @@ Como falar: 'saiu no TradingView (Reuters): JPMorgan Dividend Leaders ETF declar
 Fonte: TradingView (Reuters) 15/12 12h00
 ids: E05-JPM-b1115a95d6-2026-12-15
 
+[ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
+Reuters · 15/12 13h20 · fonte única · licença: manchete
+Link: https://www.reuters.com/legal/litigation/amazon-owes-278-million-lawsuit-over-dietary-supplements-us-jury-says-2026-12-15/
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: AMZN
+Como falar: 'saiu no Reuters: Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
+Fonte: Reuters 15/12 13h20
+Push: [ATENÇÃO] AMZN · Amazon owes $27.8 million in lawsuit over dietary sup · detalhe na sessão
+ids: E05-AMZN-08b96ce8ae-2026-12-15
+
 Info (só linha no Fechamento):
-· F03 Brent cai a US$ 83,18 (-8,3% em 5 sessões) (parcial, intradia)
-· E05 TSLA · Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock
-· E05 NVDA · Nvidia reportedly pauses AI chip shipments to China
-· E05 DI · Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosa
-· E05 NVDA · Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First
-· E05 GOOGL · Arrow Electronics partners with Google Cloud to expand AI for SMBs
-· E05 PETR4 · PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina
-· E05 GOOGL · Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally
-· E05 TSLA · SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane (NASDAQ:SPCX)
-· E05 NVDA · Neocloud Deals Reach $32B: Can Partners Fund NVIDIA's AI Growth?
-· E05 BABA · Investors Heavily Search Alibaba Group Holding Limited (BABA): Here is What You Need to Know
-· E05 USDBRL · Ibovespa ronda estabilidade na abertura com ata do BC em foco; dólar sobe
-· E05 USDBRL · Dólar tem oscilações limitadas ante o real com ata do Copom e exterior no radar
-· E05 NOK · Nokia Is Down 57% From Its June High. Jim Cramer Calls It “a Buy Right Here.” Is He Right?
+· E05 TSLA · Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky
+· E05 TSLA · GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape
+· E05 BBDC4 · Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos
+· E05 TSLA · Tesla Shares Gain 2.5% as EU Backs Assisted Driving Rollout
+· E05 AVGO · Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO)
+· E05 DI · Ata do Copom diz que inflação está acelerando e cita cautela com juros
+· E05 KO · Coca-Cola Stock Is Up 35% in 2026. Here's Why It Can Still Beat the Market in 2027.
+· E05 NVDA · Opinion: Nvidia Has “Less of an Impact on the Stock Market,” per Schwab’s Liz Ann Sonders. Index Holders Can Breathe
+· E05 AVGO · Why Is Broadcom Stock Gaining Tuesday?
+· E05 BTC · Scaramucci Reveals Key to Surviving Bitcoin Crashes
+· E05 MU · Samsung Reportedly Moves HBM4E for Nvidia’s Rubin Ultra Up Three Months, to March. Micron’s HBM Share Faces a Faster Rival
+· E05 JPM · Less AI Capex Means “Less Wholesale Loan Growth,” Says JPMorgan’s CFO. Jamie Dimon’s Bank Isn’t Insulated After All
+· E05 PLTR · Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
 · pendente  E05 ITUB4 — ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda prome
 · pendente  E05 JPM — JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
 · expirado  E05 DI — DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sob
@@ -90,5 +67,5 @@ Alertas do dia (todos, com status):
 · expirado  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
 · expirado  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
 · expirado  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
-· linha     F03 BRENT — Brent cai a US$ 83,18 (-8,3% em 5 sessões) (parcial, intradia)
-· (+108 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent cai a US$ 82,91 (-8,6% em 5 sessões) (parcial, intradia)
+· (+121 notícias só manchete, em noticias.md)

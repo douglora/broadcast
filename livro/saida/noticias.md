@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 13h05
+NOTÍCIAS E FATOS · 15/12 14h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 487 veículo fora da lista, 32 sem ativo, 5 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 488 veículo fora da lista, 33 sem ativo, 5 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -33,7 +33,16 @@ Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
+Reuters · 15/12 13h20 · fonte única · licença: manchete
+Link: https://www.reuters.com/legal/litigation/amazon-owes-278-million-lawsuit-over-dietary-supplements-us-jury-says-2026-12-15/
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: AMZN
+Como falar: 'saiu no Reuters: Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
+Fonte: Reuters 15/12 13h20
+id: E05-AMZN-08b96ce8ae-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda promete bons dividendos. Vale a pena ficar com a ação?
 Seu Dinheiro · 15/12 12h45 · fonte única · licença: resumo
@@ -185,8 +194,21 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (106)
+## OUTRAS NOTÍCIAS (só manchete) (119)
 
+· TSLA Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/buying-tesla-ve-cut-earnings-164133692.html
+· TSLA GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape (The Wall Street Journal) https://www.wsj.com/business/autos/gm-names-mark-reuss-as-vice-chair-sterling-anderson-as-president-89233ceb
+· BBDC4 Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/esta-nas-maos-de-lula-projeto-que-eleva-imposto-dos-bancos-pode-render-presente-inesperado-a-banco-do-brasil-bbas3-e-bradesco-bbdc4-miql/
+· TSLA Tesla Shares Gain 2.5% as EU Backs Assisted Driving Rollout (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:14862a7e0094b:0-tesla-shares-gain-2-5-as-eu-backs-assisted-driving-rollout/
+· AVGO Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977997-broadcom-the-50-billion-footnote-and-the-47-4-percent-cash-flow-hurdle
+· DI Ata do Copom diz que inflação está acelerando e cita cautela com juros (Agencia Brasil) https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ata-do-copom-diz-que-inflacao-esta-acelerando-e-cita-cautela-com-juros
+· KO Coca-Cola Stock Is Up 35% in 2026. Here's Why It Can Still Beat the Market in 2027. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-stock-35-2026-153502173.html
+· NVDA Opinion: Nvidia Has “Less of an Impact on the Stock Market,” per Schwab’s Liz Ann Sonders. Index Holders Can Breathe (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-less-impact-stock-150654602.html
+· AVGO Why Is Broadcom Stock Gaining Tuesday? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:d71d2dffe094b:0-why-is-broadcom-stock-gaining-tuesday/
+· BTC Scaramucci Reveals Key to Surviving Bitcoin Crashes (TradingView (Reuters)) https://www.tradingview.com/news/u_today:f581c5f72094b:0-scaramucci-reveals-key-to-surviving-bitcoin-crashes/
+· MU Samsung Reportedly Moves HBM4E for Nvidia’s Rubin Ultra Up Three Months, to March. Micron’s HBM Share Faces a Faster Rival (Yahoo Finance) https://finance.yahoo.com/technology/articles/samsung-reportedly-moves-hbm4e-nvidia-135235366.html
+· JPM Less AI Capex Means “Less Wholesale Loan Growth,” Says JPMorgan’s CFO. Jamie Dimon’s Bank Isn’t Insulated After All (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzN0cE9BZUZ3a2Y4dEQtRjU2SjNhOG02V2tvd0FjU3lRdG9YMFpUTV9JVklwX2FzTk5ETThwRTBmcHNOUFBxTmxic2pLNXh2ZTlpTWVmOTFsdW5XVENTMDIxUWJWNTR3Zk45M2JVd2FOSTl0NXdCcVNLd3IyQXcyVnRlWXZFYl9fYWgxckRPbUpBTWM?oc=5
+· PLTR Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDJac3d5Zm5TcU4xbDJ0X0V1MDM4elJHMWd2R2ZHUi1hN2VhMVplLWdQdnVReUdnTTNRaWtSOTV2ZzV2RUo2X1JUTnpnbkVCdUtId2dJa0MzYk9lX0xFMzhTUnFyTjh6b0hGQTJtQ0pkanIzdllrT0dJSzJQR1FYV1FlVE1CV3czcnVGNXZIaXVTblYtVHMtWEJHamdvbjJBYWhmVzF2RllhVW1hRnlwTTRKR2JKQQ?oc=5
 · TSLA Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock (Barron's) https://www.barrons.com/articles/tesla-stock-price-self-driving-europe-approval-5c87b4e1
 · NVDA Nvidia reportedly pauses AI chip shipments to China (TechCrunch) https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
 · DI Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosa (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/ata-do-copom-reforca-necessidade-de-politicas-fiscal-e-monetaria-harmoniosas/
@@ -234,17 +256,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · NVDA The US Must Give Nvidia a Hand in Tracking Chips (Bloomberg) https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmtBMGVPT3BGNzhabllxcDRGS241aWNsaUFLUFJuaDVtQ1pXb0RPRHRTNFNJY0JQamR2N2RtZUJxME5uNHFsWXNCVko4WEFtYXhOOFFkdUlJSXhZakRxMzhxcndPdmtyNldHZjNmcHc5WHM0dVRnQm5abTVqenNLTGw1cG5VMFRyQktWUFNVVVJmbzdyWDRtOVprOTZmT3VOQ3NLYg?oc=5
 · UST 10-year Treasury yield ticks higher after November core producer prices was higher than expected (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
 · GOOGL 12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey (PR Newswire) https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html
-· DI Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027 (Seu Dinheiro) https://www.seudinheiro.com/2026/financas-pessoais/juros-altos-e-inflacao-fora-da-meta-os-recados-da-ata-copom-do-bc-para-o-seu-bolso-e-onde-deixar-o-dinheiro-em-2027-rmjk/
-· MU Micron Stock’s New Resilience Defies Memory Warning (Barron's) https://www.barrons.com/articles/micron-stock-price-memory-chips-59007bee
-· NVDA Nvidia Could Get Micronized at This Rate. Here’s Why (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-could-micronized-rate-why-124334059.html
-· NVDA Nvidia Reportedly Reverses China Playbook, Suspends Shipments Of Multiple AI Chips Amid Bipartisan Scrutiny (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0acfa65df094b:0-nvidia-reportedly-reverses-china-playbook-suspends-shipments-of-multiple-ai-chips-amid-bipartisan-scrutiny/
-· USDBRL Dólar oscila com atenção à ata do Copom e incertezas sobre IA no exterior (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-15-dezembro-2026/
-· MINERIO Rio Tinto Is Preparing For Life Beyond Iron Ore (Upgrade) (RIO) (Seeking Alpha) https://seekingalpha.com/article/4977897-rio-tinto-is-preparing-for-life-beyond-iron-ore-upgrade
-· DI Taxas de juros rondam ajustes após ata do Copom, com viés de alta (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/taxas-de-juros-rondam-ajustes-apos-ata-do-copom-com-vies-de-alta.htm
-· USDBRL Após abrir em queda, dólar sobe com ata do Copom indicando juro restritivo (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/15/dolar-e-bolsa-abertura-15-de-dezembro-de-2026.ghtm
-· MU Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4977910-microns-stock-may-be-heading-for-another-post-earnings-plunge
-· USDBRL Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-15122026/
-· VALE3 Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair? (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-minerio-ferro-minima-analise-tecnica/
-· DI Ibovespa futuro recua após ata do Copom e dúvidas sobre IA no exterior (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-apos-ata-do-copom-e-duvidas-sobre-ia-no-exterior/
-· DI Incerteza com relação ao cenário externo segue em níveis elevados, diz ata do Copom (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/incerteza-com-relacao-ao-cenario-externo-segue-em-niveis-elevados-diz-ata-do-copom.htm
-· (+46 manchetes; lista completa em eventos/noticias.json)
+· (+59 manchetes; lista completa em eventos/noticias.json)
