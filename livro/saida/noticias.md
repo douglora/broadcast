@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 15/12 21h57
+NOTÍCIAS E FATOS · 16/12 02h02
 
-Pernas: noticias ok 19 novas (18 consultas; descartadas: 505 veículo fora da lista, 29 sem ativo, 29 teto) · cvm ok 2 novos de 3 (3 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 506 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -67,7 +67,16 @@ Fonte: SEC EDGAR 2026-12-15
 id: E04-JPM-26497514-2026-12-15 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (20)
+## NOTÍCIAS COM MATERIALIDADE (21)
+
+[ATENÇÃO] E05 · UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
+TradingView (Reuters) · 16/12 00h55 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/binance_news:b647a322e094b:0-16-million-options-bet-targets-10-year-treasury-yield-below-4-7/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: UST
+Como falar: 'saiu no TradingView (Reuters): $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 00h55
+id: E05-UST-c978923edf-2026-12-16 · status: pendente
 
 [ATENÇÃO] E05 · USDBRL · Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe
 Money Times · 15/12 18h53 · fonte única · licença: integral
@@ -326,8 +335,20 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (173)
+## OUTRAS NOTÍCIAS (só manchete) (185)
 
+· NVDA Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. (Barron's) https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8
+· BTC Bitcoin pinned below $45k amid little relief from rate hike jitters (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-45k-amid-040400689.html
+· BTC Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk) https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks
+· ETH Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-stakers-face-26-day-022649933.html
+· BTC Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-keep-50-billion-011319732.html
+· BABA Bragar Eagel & Squire, P.C Urges Alibaba Group Holding (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/16/3422300/0/en/bragar-eagel-squire-p-c-urges-alibaba-group-holding-limited-investors-to-contact-the-firm-regarding-their-rights-before-the-january-19th-deadline.html
+· BTC Bitcoin Price Prediction: How High Can BTC Go in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-high-btc-002322067.html
+· GOOGL What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html
+· EWY ASIA NIGHT SESSION | Nikkei Futures Drop 620 Points, KOSPI 200 Night Futures Fall 1.59% as AI and Rate Worries Weigh (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:167147248094b:0-asia-night-session-nikkei-futures-drop-620-points-kospi-200-night-futures-fall-1-59-as-ai-and-rate-worries-weigh/
+· BTC Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-falling-again-time-211518610.html
+· AVGO Prediction: This Will Be Broadcom's Stock Price at the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-broadcoms-stock-price-end-202502842.html
+· NVDA Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits (Yahoo Finance) https://sg.finance.yahoo.com/news/alibaba-stock-tencent-shares-china-090957868.html
 · USDBRL Ibovespa fecha na mínima do dia e dólar encerra estável após perder força (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47Q1F8:0/
 · NVDA Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sweetens-payment-financing-234810939.html
 · UST Stocks fall with energy shares, US Treasury yields dip (Yahoo Finance) https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html
@@ -376,16 +397,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · AVGO Why Cantor Fitzgerald Says Broadcom (AVGO) “Told Us a Completely Opposite Story” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-cantor-fitzgerald-says-broadcom-172100337.html
 · BAC Advanced Micro Devices (AMD): Why BofA Kept Its Buy After a Cut (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-why-172041953.html
 · TSM Is Taiwan Semiconductor Manufacturing (TSM) Undervalued After Record November Revenue? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-undervalued-171005765.html
-· MU Micron: Earnings Are A Given, The Stock Is Not (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4978013-micron-earnings-are-a-given-the-stock-is-not
-· JPM Microsoft Stocks Move Higher After JPMorgan Adds Shares to Focus List (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:6458c38e4094b:0-microsoft-stocks-move-higher-after-jpmorgan-adds-shares-to-focus-list/
-· MU Micron Stock Faces a Wave of Price Target Cuts Just Days Before Earnings (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2b4598f39094b:0-micron-stock-faces-a-wave-of-price-target-cuts-just-days-before-earnings/
-· PLTR Palantir CEO Alex Karp Calls Anthropic’s Dario Amodei ‘Absolute Titan’, But Warns Against One AI Giant Ruling Them All (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/palantir-ceo-alex-karp-calls-163005956.html
-· USDBRL Dólar toca R$ 5,80, mas reduz alta com ata do Copom e exterior no radar (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNIbVk3UUV1LURsdEczNmlIZ3RYaUtJN0phTGZuNXBqeWkxakYtb2V1S3pIOW81MXJEVnRxaC0tTnc4dmV0XzdzNEpoSVJKdnhtVExnN3ljS0RVSVdrSDZnWVJLS2xTaDVFUERnRnRqZWx5anpZMnFXRE1waDRsemx2Wkh5ellXWDduaTVRQm9neTNFSmkxM1VHYS3SAaIBQVVfeXFMUDBzam5heVQ0U1RMcURNM2dFSkt6OTVIT2NxeENCYkNaUzVIaFo3ejhLNVFySGQxSTVrYVdOcjN6ZnNnR1ZEaDFWU2wyWi15Y19fYURieEJ3bmtWLVN3aFFkRnFIUzZqc3BCSjdyeU5uUUhfZlVGSkpXdHJfYS1jY042bGFndzlHWkJDczgwQlJaTEszbmRXTlQ3Rnl1ZTU4TVVR?oc=5
-· MU Is Micron (MU) a 'Buy' Ahead of Earnings? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2x3UW5jbVdtVG53RDdLTVVmQlhWUDlHM1haRW93UHYwS0ExNzFnUFBJdG5fYUNWZDdOZGx5d3dyQkhaeFIxSTRlNTVDLWFsRTEzcEpwdTNVOURIMmJnMy1tc2QzQ1gwYm1jazB1Tm80VDI0WmQ1M3NlcTdwMm9FdDl4MHp3UWxQcWdLZWJ4ZndfS2duOUJ3?oc=5
-· TSLA Buying Tesla “Would’ve Cut Their Earnings per Share Next Year by 60%,” per Jim Chanos. SpaceX Holders Got Lucky (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/buying-tesla-ve-cut-earnings-164133692.html
-· TSLA GM Elevates Ex-Tesla Exec as CEO Succession Plans Take Shape (The Wall Street Journal) https://www.wsj.com/business/autos/gm-names-mark-reuss-as-vice-chair-sterling-anderson-as-president-89233ceb
-· BBDC4 Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/esta-nas-maos-de-lula-projeto-que-eleva-imposto-dos-bancos-pode-render-presente-inesperado-a-banco-do-brasil-bbas3-e-bradesco-bbdc4-miql/
-· TSLA Tesla Shares Gain 2.5% as EU Backs Assisted Driving Rollout (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:14862a7e0094b:0-tesla-shares-gain-2-5-as-eu-backs-assisted-driving-rollout/
-· AVGO Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977997-broadcom-the-50-billion-footnote-and-the-47-4-percent-cash-flow-hurdle
-· DI Ata do Copom diz que inflação está acelerando e cita cautela com juros (Agencia Brasil) https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ata-do-copom-diz-que-inflacao-esta-acelerando-e-cita-cautela-com-juros
-· (+113 manchetes; lista completa em eventos/noticias.json)
+· (+125 manchetes; lista completa em eventos/noticias.json)
