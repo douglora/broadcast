@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 10h05
+NOTÍCIAS E FATOS · 16/12 11h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 497 veículo fora da lista, 28 sem ativo, 9 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 407 veículo fora da lista, 26 sem ativo, 0 teto); 3 falhas · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -25,7 +25,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MU
 Como falar: 'saiu no TradingView (Reuters): Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher pri…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 16/12 05h00
-id: E05-MU-b985687dcf-2026-12-16 · status: pendente
+id: E05-MU-b985687dcf-2026-12-16 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 73%
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
@@ -34,7 +34,7 @@ Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multipl
 Ativos: AVGO
 Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 7…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 16/12 05h00
-id: E05-AVGO-e1b6009875-2026-12-16 · status: pendente
+id: E05-AVGO-e1b6009875-2026-12-16 · status: expirado
 
 [ATENÇÃO] E05 · AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
@@ -89,8 +89,21 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (59)
+## OUTRAS NOTÍCIAS (só manchete) (72)
 
+· MU Why I Wouldn't Own Micron Into The Print Again - Earnings Preview (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4978258-why-i-wouldnt-own-micron-into-the-print-again-earnings-preview
+· CVX Chevron signs term sheets for Iraq's West Qurna 2, Nasiriyah oilfields (CVX:NYSE) (Seeking Alpha) https://seekingalpha.com/news/4683300-chevron-signs-term-sheets-for-iraqs-west-qurna-2-nasiriyah-oilfields
+· BBAS3 Banco do Brasil (BBAS3): Goldman mantém venda e vê recuperação difícil em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/
+· AMZN STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:095ddc213094b:0-stmicroelectronics-wins-multibillion-dollar-amazon-ai-chip-deal/
+· MU Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html
+· BTC Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:4d801e6c3094b:0-spot-bitcoin-etfs-shed-86-000-btc-in-30-days-cryptoquant-data-shows/
+· PETR4 Tempo real: Ibovespa firma alta com Petrobras (PETR4) e exterior positivo; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-16-12-26-lils/
+· UST Bond Traders Bet Big on December Rally Slashing 10-Year Yields (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields
+· UST US Treasury Yields: What the 10Y & 20Y Are Telling Traders for TVC:US10Y by EmpressBTC (TradingView (Reuters)) https://www.tradingview.com/chart/US10Y/8G6AJ7dB-US-Treasury-Yields-What-the-10Y-20Y-Are-Telling-Traders/
+· NVDA Nvidia stock halves from October peak: More pain ahead? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:14d5e5d12094b:0-nvidia-stock-halves-from-october-peak-more-pain-ahead/?mobileapp_new=true
+· PETR4 Ibovespa sobe com Vale e Petrobras em alta; dólar tem leve queda (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/
+· BRENT Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:8f79ed90f094b:0-midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/
+· DI Ibovespa cai pela quarta sessão consecutiva. Ata do Copom mantém pressão sobre ações (ADVFN) https://br.advfn.com/noticias/PAPERBR/2026/artigo/99907891
 · MU Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html
 · USDBRL Dólar à vista opera estável, mesmo com valorização global da moeda americana | Finanças (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/16/dolar-a-vista-opera-estavel-mesmo-com-valorizacao-global-da-moeda-americana.ghtml
 · MRVL Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4978203-marvell-technology-a-strong-buy-as-ai-growth-outpaces-valuation-fears
@@ -138,15 +151,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · PETR4 Ao vivo: STF julga ação da Petrobras contra cobrança de R$ 492,8 milhões (Poder360) https://www.poder360.com.br/poder-justica/ao-vivo-stf-julga-acao-da-petrobras-contra-cobranca-de-r-4928-milhoes/
 · NVDA NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-earnings-aren-t-problem-142000960.html
 · NVDA Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. (Barron's) https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8
-· BTC Bitcoin pinned below $45k amid little relief from rate hike jitters (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-45k-amid-040400689.html
-· BTC Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (CoinDesk) https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks
-· ETH Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-stakers-face-26-day-022649933.html
-· BTC Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-keep-50-billion-011319732.html
-· BABA Bragar Eagel & Squire, P.C Urges Alibaba Group Holding (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/16/3422300/0/en/bragar-eagel-squire-p-c-urges-alibaba-group-holding-limited-investors-to-contact-the-firm-regarding-their-rights-before-the-january-19th-deadline.html
-· BTC Bitcoin Price Prediction: How High Can BTC Go in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-high-btc-002322067.html
-· GOOGL What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html
-· EWY ASIA NIGHT SESSION | Nikkei Futures Drop 620 Points, KOSPI 200 Night Futures Fall 1.59% as AI and Rate Worries Weigh (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:167147248094b:0-asia-night-session-nikkei-futures-drop-620-points-kospi-200-night-futures-fall-1-59-as-ai-and-rate-worries-weigh/
-· BTC Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-falling-again-time-211518610.html
-· AVGO Prediction: This Will Be Broadcom's Stock Price at the End of 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-broadcoms-stock-price-end-202502842.html
-· NVDA Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits (Yahoo Finance) https://sg.finance.yahoo.com/news/alibaba-stock-tencent-shares-china-090957868.html
-· USDBRL Ibovespa fecha na mínima do dia e dólar encerra estável após perder força (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47Q1F8:0/
+· (+12 manchetes; lista completa em eventos/noticias.json)
