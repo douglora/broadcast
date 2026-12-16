@@ -1,43 +1,41 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher prices for much of 2027 HBM output; analysts cut targets
-TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:4f82865db7b5e:0-key-facts-micron-analysts-forecast-revenue-and-eps-above-guidance-negotiated-higher-prices-for-much-of-2027-hbm-output-analysts-cut-targets/
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MU
-Como falar: 'saiu no TradingView (Reuters): Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher pri…; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 16/12 05h00
-ids: E05-MU-b985687dcf-2026-12-16
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 73%
-TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:3aa56364a094a:0-key-facts-broadcom-lifts-ai-outlook-to-125b-backs-anthropic-deal-margin-falls-below-73/
-Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
-Ativos: AVGO
-Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 7…; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 16/12 05h00
-ids: E05-AVGO-e1b6009875-2026-12-16
+[ATENÇÃO] E05 · GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.
+Yahoo Finance · 15/12 12h20 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – In the third quarter, Amazon (NASDAQ:AMZN), Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), and Meta Platforms (NASDAQ:META) spent a combined $163.6 billion on capital expenditures (capex), more than double what they spent a yea…
+  – Amazon alone expects to spend $220 billion in 2026.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
+  – Alphabet's free cash flow (FCF) was negative $9.1 billion in the quarter, and Meta's was negative $2.1 billion.
+  – Amazon's trailing-12-month FCF swung to an outflow of $42.4 billion.
+Link: https://finance.yahoo.com/technology/ai/articles/amazon-alphabet-meta-platforms-spent-152002285.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: GOOGL · AMZN · META
+Como falar: 'saiu no Yahoo Finance: Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Dep…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 12h20
+Push: [ATENÇÃO] GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Bill · detalhe na sessão
+ids: E05-GOOGL-1f20f6ce48-2026-12-15
 
 Info (só linha no Fechamento):
-· E05 MU · Why I Wouldn't Own Micron Into The Print Again - Earnings Preview (NASDAQ:MU)
-· E05 CVX · Chevron signs term sheets for Iraq's West Qurna 2, Nasiriyah oilfields (CVX:NYSE)
-· E05 BBAS3 · Banco do Brasil (BBAS3): Goldman mantém venda e vê recuperação difícil em 2027
-· E05 AMZN · STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal
-· E05 MU · Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day
-· E05 BTC · Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows
-· E05 PETR4 · Tempo real: Ibovespa firma alta com Petrobras (PETR4) e exterior positivo; dólar cai
-· E05 UST · Bond Traders Bet Big on December Rally Slashing 10-Year Yields
-· E05 UST · US Treasury Yields: What the 10Y & 20Y Are Telling Traders for TVC:US10Y by EmpressBTC
-· E05 NVDA · Nvidia stock halves from October peak: More pain ahead?
-· E05 PETR4 · Ibovespa sobe com Vale e Petrobras em alta; dólar tem leve queda
-· E05 BRENT · Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies
-· E05 DI · Ibovespa cai pela quarta sessão consecutiva. Ata do Copom mantém pressão sobre ações
-· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
+· E05 SBSP3 · Tarcísio defende privatização da Sabesp e destaca entregas em balanço de 4 anos de governo
+· E05 MU · Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple
+· E05 ETH · Tether Overtakes Ethereum To Become Second Biggest Crypto
+· E05 BTC · Gemini Warns It May Sell Bitcoin To Meet Redemption Request
+· E05 USDBRL · Dólar hoje segue nas máximas de quase 2 anos no exterior com apostas em altas de juros pelo Fed
+· E05 GOOGL · Google Strengthens European Cloud Presence With German Deal
+· E05 BTC · Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next
+· E05 AMD · AMD Is Up 100% in a Year on Gigawatt GPU Deals. Take Profits, or Buy More?
+· E05 NVDA · NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge?
+· E05 JPM · JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027
+· E05 NVDA · UBS delivers telling verdict to Nvidia stock investors
+· E05 ETH · Current price of Ethereum for December 16, 2026
+· E05 UST · Bond Traders Bet on December Rally Slashing 10-Year Yields
 
-Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-16 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· pendente  E05 GOOGL — GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltar
 · expirado  E05 MU — MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotia
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; marg
 · expirado  E05 AMZN — AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans t
@@ -47,4 +45,4 @@ Alertas do dia (todos, com status):
 · expirado  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
 · expirado  E01 MU — MU: resultado sai na próxima sessão (17/12)
 · expirado  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
-· (+75 notícias só manchete, em noticias.md)
+· (+88 notícias só manchete, em noticias.md)

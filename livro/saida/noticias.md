@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 11h05
+NOTÍCIAS E FATOS · 16/12 12h05
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 407 veículo fora da lista, 26 sem ativo, 0 teto); 3 falhas · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 448 veículo fora da lista, 26 sem ativo, 3 teto); 2 falhas · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -16,7 +16,23 @@ Fonte: SEC EDGAR 2026-12-16
 id: E04-TSM-26000876-2026-12-16 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.
+Yahoo Finance · 15/12 12h20 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – In the third quarter, Amazon (NASDAQ:AMZN), Alphabet (NASDAQ:GOOGL) (NASDAQ:GOOG), and Meta Platforms (NASDAQ:META) spent a combined $163.6 billion on capital expenditures (capex), more than double what they spent a yea…
+  – Amazon alone expects to spend $220 billion in 2026.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
+  – Alphabet's free cash flow (FCF) was negative $9.1 billion in the quarter, and Meta's was negative $2.1 billion.
+  – Amazon's trailing-12-month FCF swung to an outflow of $42.4 billion.
+Link: https://finance.yahoo.com/technology/ai/articles/amazon-alphabet-meta-platforms-spent-152002285.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: GOOGL · AMZN · META
+Como falar: 'saiu no Yahoo Finance: Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Dep…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 12h20
+id: E05-GOOGL-1f20f6ce48-2026-12-15 · status: pendente
 
 [ATENÇÃO] E05 · MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher prices for much of 2027 HBM output; analysts cut targets
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
@@ -89,8 +105,21 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (72)
+## OUTRAS NOTÍCIAS (só manchete) (85)
 
+· SBSP3 Tarcísio defende privatização da Sabesp e destaca entregas em balanço de 4 anos de governo (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/tarcisio-defende-privatizacao-da-sabesp-e-destaca-entregas-em-balanco-de-4-anos-de-governo.ghtml
+· MU Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple (MarketWatch) https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a
+· ETH Tether Overtakes Ethereum To Become Second Biggest Crypto (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/tether-overtakes-ethereum-become-second-142200073.html
+· BTC Gemini Warns It May Sell Bitcoin To Meet Redemption Request (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/gemini-warns-may-sell-bitcoin-141900576.html
+· USDBRL Dólar hoje segue nas máximas de quase 2 anos no exterior com apostas em altas de juros pelo Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/16/dolar-hoje-segue-nas-maximas-de-quase-2-anos-no-exterior-com-apostas-em-altas-de-juros-pelo-fed.ghtml
+· GOOGL Google Strengthens European Cloud Presence With German Deal (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8471de992094b:0-google-strengthens-european-cloud-presence-with-german-deal/
+· BTC Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-hold-40-000-133035442.html
+· AMD AMD Is Up 100% in a Year on Gigawatt GPU Deals. Take Profits, or Buy More? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-100-gigawatt-gpu-deals-122026870.html
+· NVDA NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-vs-broadcom-ai-semiconductor-121700972.html
+· JPM JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-now-wall-street-lowest-120720453.html
+· NVDA UBS delivers telling verdict to Nvidia stock investors (Yahoo Finance) https://sg.finance.yahoo.com/news/ubs-delivers-telling-verdict-nvidia-120300693.html
+· ETH Current price of Ethereum for December 16, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTE53R2hUaHlXSW9fV3Q2Q0U4VnhueEZ3bnRWN295UVdaYlk3X0MwelhmSkF1dmo0TDJpUzJmSUNRMktlaU81R3N2ZXlmb080a01yRXh3X3Fvd05kLU1zd1d2UEV2eGVPajFN?oc=5
+· UST Bond Traders Bet on December Rally Slashing 10-Year Yields (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5
 · MU Why I Wouldn't Own Micron Into The Print Again - Earnings Preview (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4978258-why-i-wouldnt-own-micron-into-the-print-again-earnings-preview
 · CVX Chevron signs term sheets for Iraq's West Qurna 2, Nasiriyah oilfields (CVX:NYSE) (Seeking Alpha) https://seekingalpha.com/news/4683300-chevron-signs-term-sheets-for-iraqs-west-qurna-2-nasiriyah-oilfields
 · BBAS3 Banco do Brasil (BBAS3): Goldman mantém venda e vê recuperação difícil em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/
@@ -138,17 +167,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · NVDA Key facts: NVIDIA reports $115.8B Q3 revenue; discloses probes; New York AG subpoenas (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:a4d494598ab1e:0-key-facts-nvidia-reports-115-8b-q3-revenue-discloses-probes-new-york-ag-subpoenas/
 · UST Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand (CNBC) https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html
 · UST U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail (The Wall Street Journal) https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de
-· NVDA Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-huang-faces-fresh-scrutiny-072721837.html
-· NOK What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/does-nokia-hlse-nokia-winning-061255462.html
-· MU MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’ (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/mu-skhy-sndk-rise-overnight-055647848.html
-· BTC Strategy’s Bitcoin floor price risks and what could trigger forced selling (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/strategy-bitcoin-floor-price-risks-050510661.html
-· PLTR The Win-Win Income Trade On Palantir Stock (Yahoo Finance) https://finance.yahoo.com/markets/options/articles/win-win-income-trade-palantir-111536547.html
-· ETH Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:e47912317094b:0-ethereum-futures-buying-on-binance-plunges-50-to-a-four-month-low/
-· MU Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-results-analysts-cut-price-053737294.html
-· BTC Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:08a142234094b:0-bitcoin-price-drops-below-45k-binance-sees-14-600-btc-in-loss-linked-inflows/
-· NVDA Bank of America aggressively revamps Nvidia stock target for 2027 (Yahoo Finance) https://au.finance.yahoo.com/news/bank-america-aggressively-revamps-nvidia-050300147.html
-· BTC Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bloomberg-says-longtime-bitcoin-believers-050323085.html
-· PETR4 Ao vivo: STF julga ação da Petrobras contra cobrança de R$ 492,8 milhões (Poder360) https://www.poder360.com.br/poder-justica/ao-vivo-stf-julga-acao-da-petrobras-contra-cobranca-de-r-4928-milhoes/
-· NVDA NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-earnings-aren-t-problem-142000960.html
-· NVDA Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100. (Barron's) https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8
-· (+12 manchetes; lista completa em eventos/noticias.json)
+· (+25 manchetes; lista completa em eventos/noticias.json)
