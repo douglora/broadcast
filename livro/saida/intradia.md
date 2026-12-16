@@ -1,79 +1,84 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
-TradingView (Reuters) · 15/12 13h14 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q0XN:0-amazon-owes-27-8-million-in-lawsuit-over-dietary-supplements-us-jury-says/
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+(pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 25: 25,4 (+3,2% no dia)
+VIX 25,4 (+3,2%)
+Por que importa: VIX acima de 20 é o mercado pagando por proteção; acima de 30 as correlações vão a 1 e o que manda é o tamanho da posição
+Como falar: 'dia de aversão a risco: não é hora de decidir pelo preço de tela'
+Fonte: Cboe via Yahoo, fech. 15/12
+ids: T13-VIX-vix25-2026-12-15
+
+(pendente de slot anterior) [ATENÇÃO] E05 · AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:a295acb12f82c:0-key-facts-amazon-signs-aws-deal-expects-about-220b-cash-capex-plans-to-contest-verdict/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
 Ativos: AMZN
-Como falar: 'saiu no TradingView (Reuters): Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 15/12 13h14
-ids: E05-AMZN-bd6446cfa7-2026-12-15
+Como falar: 'saiu no TradingView (Reuters): Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+ids: E05-AMZN-71a8b2b82d-2026-12-16
 
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia Por Reuters
-Investing.com · 15/12 15h23 · fonte única · licença: manchete
-Link: https://br.investing.com/news/commodities-news/petrobras-bate-novo-recorde-de-producao-em-buzios-com-13-mi-de-barris-por-dia-2154609
-Por que importa: evento operacional afeta producao e custo no trimestre corrente
-Ativos: PETR4
-Como falar: 'saiu no Investing.com: Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia Por Reute…; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 15/12 15h23
-ids: E05-PETR4-cc466328ef-2026-12-15
+(pendente de slot anterior) [ATENÇÃO] E05 · NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finland job cuts
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:774a6a4c14abd:0-key-facts-nokia-outlook-positive-bt-pact-extended-plans-about-205-finland-job-cuts/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NOK
+Como falar: 'saiu no TradingView (Reuters): Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finland job cuts; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+ids: E05-NOK-68bf847f71-2026-12-16
 
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance
-Yahoo Finance · 15/12 15h09 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – For the quarter ended November 1, 2026, Broadcom reported sales of US$35.44b, compared with US$18.02b a year earlier.
-  – Net income was US$15.72b, with basic earnings per share from continuing operations of US$3.29 and diluted EPS of US$3.22.
-  – Across the full fiscal year, the semiconductor and software group recorded US$106.53b in revenue and US$45.47b in net profit.
-  – Basic EPS from continuing operations reached US$9.56, while diluted EPS came in at US$9.31.
-  – It still trades near US$348.12 after a 12.22% 7 day share price gain and a modest 2.61% 90 day share price return.
-  – The 3 year total shareholder return above 200% shows how strong the longer run has been even as shorter term momentum has only recently picked back up.
-Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-could-43-undervalued-180923575.html
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time high
+South China Morning Post · 16/12 04h53 · fonte única · licença: manchete
+Link: https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no South China Morning Post: Investors reassess Nvidia valuation after shares tumble 50% from all-time high; confirmar o número no texto antes de repassar'
+Fonte: South China Morning Post 16/12 04h53
+ids: E05-NVDA-eeda0fe5de-2026-12-16
+
+(pendente de slot anterior) [ATENÇÃO] E05 · MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher prices for much of 2027 HBM output; analysts cut targets
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:4f82865db7b5e:0-key-facts-micron-analysts-forecast-revenue-and-eps-above-guidance-negotiated-higher-prices-for-much-of-2027-hbm-output-analysts-cut-targets/
 Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no TradingView (Reuters): Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher pri…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+ids: E05-MU-b985687dcf-2026-12-16
+
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 73%
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:3aa56364a094a:0-key-facts-broadcom-lifts-ai-outlook-to-125b-backs-anthropic-deal-margin-falls-below-73/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
 Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 15/12 15h09
-ids: E05-AVGO-42cb2c22f0-2026-12-15
+Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 7…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+ids: E05-AVGO-e1b6009875-2026-12-16
 
 Info (só linha no Fechamento):
-· E05 DI · Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries
-· E05 USDBRL · Ouro sobe com recuo do dólar no exterior e dos rendimentos dos Treasuries
-· E05 USDBRL · Ouro sobe mais de 1% em recuperação e ignora valorização do dólar
-· E05 JPM · JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List
-· E05 GOOGL · Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value
-· E05 AMD · AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?
-· E05 JPM · JPMorgan Says Microsoft Investors Miss the Bigger Story
-· E05 BTC · Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'
-· E05 AMD · AMD Stocks Move Lower After Bank of America Cuts Target to $550
-· E05 NVDA · NVIDIA (NVDA): Quarterly Revenue Doubles as Insatiable AI Computing Demand Endures
-· E05 TSLA · Tesla Is “Increasingly Cash Flow Negative” as Capex Climbs, per George Noble. Can Optimus and Cybercab Pay for It?
-· E05 GFS · GLOBALFOUNDRIES Inc. (GFS) stock price, news, quote and history
-· E05 GOOGL · Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption
-· E05 UST · 10-year Treasury yield slides as traders once again seek safety from equity sell-off
-· T13 VIX cruzou 25: 25,2 (+2,4% no dia)
+· E05 MU · Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?
+· E05 USDBRL · Dólar à vista opera estável, mesmo com valorização global da moeda americana | Finanças
+· E05 MRVL · Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears (NASDAQ:MRVL)
+· E05 NVDA · Why Is Nvidia Walking Away From Legal Chip Sales in China?
+· E05 TSLA · What a Democratic Congress Means for Tesla and SpaceX Stock
+· E05 USDBRL · Dólar sobe ante real sob influência do exterior Por Reuters
+· E05 VALE3 · Vale (VALE3): por que o JPMorgan vê potencial de alta de mais de 100% para a ação?
+· E05 USDBRL · Dólar sobe com aval do exterior em dia de transição para escala 5x2
+· E05 USDBRL · Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior
+· E05 USDBRL · Dólar abre a R$ 5,79 com pressão no exterior e poucas negociações
+· E05 BBAS3 · Banco do Brasil (BBAS3) em queda livre: por que as ações despencaram e o que esperar de 2027
+· E05 USDBRL · Dólar abre em alta, de olho em dados econômicos
+· E05 ETH · Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions
+· E05 USDBRL · Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed
+· E05 NVDA · Morning Bid: Nvidia halved
 
-Suprimidos pelo teto (viram linha do Fechamento): T13-VIX-vix25-2026-12-15 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  E05 PETR4 — PETR4 · Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris 
-· pendente  E05 AVGO — AVGO · Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidanc
-· linha     T13 VIX — VIX cruzou 25: 25,2 (+2,4% no dia)
-· expirado  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
-· expirado  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
-· expirado  E05 ITUB4 — ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda prome
-· expirado  E05 JPM — JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
-· expirado  E05 DI — DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sob
-· expirado  E05 BTC — BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
-· expirado  E05 BTC — BTC · The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Ra
-· expirado  E05 BTC — BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 BTC — BTC · Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?
-· expirado  E05 DI — DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produ
-· expirado  E05 USDBRL — USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibove
-· expirado  M01 MACRO — Agenda: Ata do Copom hoje às 08:00 (15/12)
-· expirado  E04 KO — KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
-· expirado  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
-· expirado  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
-· expirado  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
-· linha     F03 BRENT — Brent cai a US$ 83,15 (-8,4% em 5 sessões) (parcial, intradia)
-· (+160 notícias só manchete, em noticias.md)
+· pendente  E05 MU — MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotia
+· pendente  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; marg
+· expirado  E05 AMZN — AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans t
+· expirado  E05 NOK — NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finla
+· expirado  E05 NVDA — NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time
+· expirado  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
+· expirado  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
+· expirado  E01 MU — MU: resultado sai na próxima sessão (17/12)
+· expirado  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
+· (+62 notícias só manchete, em noticias.md)
 
