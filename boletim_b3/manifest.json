@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T11:51:28Z",
+ "gerado_em": "2026-12-16T11:55:14Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -59,7 +59,7 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 65
+   "segundos": 23
   },
   "2026-12-15": {
    "completo": false,
@@ -97,7 +97,7 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 93
+   "segundos": 31
   }
  },
  "falhas": [],

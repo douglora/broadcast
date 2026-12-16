@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-15",
- "coletado_em": "2026-12-16T11:52:33Z",
+ "coletado_em": "2026-12-16T11:55:37Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-16T08:42:44.22",
+   "atualizado_em": "2026-12-16T08:53:04.5",
    "sla": "8:00:00",
    "linhas": 441,
    "truncada": false
@@ -133,7 +133,7 @@
   "Forward": {
    "titulo": "Ações mais negociadas - a termo",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-16T08:43:28.703",
+   "atualizado_em": "2026-12-16T08:53:42.873",
    "sla": "8:00:00",
    "linhas": 5,
    "truncada": false
