@@ -1,4 +1,4 @@
-ALERTAS · Manhã 08h30
+ALERTAS · eventos
 
 (pendente de slot anterior) [CRÍTICO] T05 · EWY -14% no dia a US$ 119,32: movimento de 3,5 desvios para uma vol de 20 dias de 71% a.a.
 1m -16% · 6m -42% · YTD +23%
@@ -64,15 +64,14 @@ Como falar: 'saiu no Yahoo Finance: Bernstein Names Broadcom Its Top Chip Pick a
 Fonte: Yahoo Finance 15/12 13h08
 ids: E05-AVGO-89a7b9d6c9-2026-12-15
 
-[ATENÇÃO] T13 · VIX cruzou 25: 25,4 (+3,2% no dia)
+(pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 25: 25,4 (+3,2% no dia)
 VIX 25,4 (+3,2%)
 Por que importa: VIX acima de 20 é o mercado pagando por proteção; acima de 30 as correlações vão a 1 e o que manda é o tamanho da posição
 Como falar: 'dia de aversão a risco: não é hora de decidir pelo preço de tela'
 Fonte: Cboe via Yahoo, fech. 16/12
-Push: Manhã 08h30: 3 alertas de atenção — regime VIX, E01 MU, E05 UST · detalhe na sessão
 ids: T13-VIX-vix25-2026-12-16
 
-[ATENÇÃO] E01 · MU: resultado sai na próxima sessão (17/12)
+(pendente de slot anterior) [ATENÇÃO] E01 · MU: resultado sai na próxima sessão (17/12)
 qui 17/12 · horário não confirmado · estimado (Yahoo)
 Vol de 20 dias +121% a.a. ⇒ movimento típico de 1 dia ±7,6%
 Chega ao resultado com 1m -4,5% · 6m -27% · YTD +161%
@@ -82,7 +81,7 @@ Como falar: 'o resultado sai amanhã; o movimento típico do papel num dia é o 
 Fonte: Yahoo
 ids: E01-MU-D-1-2026-12-16
 
-[ATENÇÃO] E05 · UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
+(pendente de slot anterior) [ATENÇÃO] E05 · UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
 TradingView (Reuters) · 16/12 00h55 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/binance_news:b647a322e094b:0-16-million-options-bet-targets-10-year-treasury-yield-below-4-7/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -91,67 +90,36 @@ Como falar: 'saiu no TradingView (Reuters): $16 Million Options Bet Targets 10-Y
 Fonte: TradingView (Reuters) 16/12 00h55
 ids: E05-UST-c978923edf-2026-12-16
 
+[ATENÇÃO] E05 · NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 2028
+Yahoo Finance · 15/12 23h20 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The kitchen is real, because Vera Rubin generated nearly $20 billion in its first quarter of shipments, and management expects fiscal 2028 revenue to grow about 75%.
+  – The shares, though, closed at $127.53 on Dec.
+  – 11, roughly 47% below the $239.24 record close on Oct.
+  – That's a bear market, and it would take an 88% rebound to break even.
+  – I predict Nvidia gets all the way back by June 30, 2028, but only after it earns every box on my checklist.
+  – CEO Invests $2.6 Billion In One Stock.
+Link: https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-recover-october-022002399.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Prediction: Nvidia Stock Will Recover Its October Record High by June 2028; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 23h20
+Push: [ATENÇÃO] NVDA · Prediction · detalhe na sessão
+ids: E05-NVDA-1d2151fe91-2026-12-16
+
 Info (só linha no Fechamento):
-· M01 Agenda: Vencimento de opcoes sobre indice e futuros de Ibovespa (B3) hoje (16/12)
-· M01 Agenda: Relatorio de Politica Monetaria 4T26 (BCB) amanhã às 09:00 (17/12)
-· E05 NVDA · Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.
-· E05 BTC · Bitcoin pinned below $45k amid little relief from rate hike jitters
-· E05 BTC · Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks
-· E05 ETH · Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time
-· E05 BTC · Bitcoin ETFs Keep $50 Billion in Net Inflows Despite 65% Crash
-· E05 BABA · Bragar Eagel & Squire, P.C Urges Alibaba Group Holding
-· E05 BTC · Bitcoin Price Prediction: How High Can BTC Go in 2027?
-· E05 GOOGL · What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?
-· E05 EWY · ASIA NIGHT SESSION | Nikkei Futures Drop 620 Points, KOSPI 200 Night Futures Fall 1.59% as AI and Rate Worries Weigh
-· E05 BTC · Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem
-· E05 AVGO · Prediction: This Will Be Broadcom's Stock Price at the End of 2027
-· E05 NVDA · Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits
+· E05 ETH · Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low
+· E05 MU · Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test
+· E05 BTC · Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows
+· E05 NVDA · Bank of America aggressively revamps Nvidia stock target for 2027
+· E05 BTC · Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough
+· E05 PETR4 · Ao vivo: STF julga ação da Petrobras contra cobrança de R$ 492,8 milhões
+· E05 NVDA · NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust
 
 
 Alertas do dia (todos, com status):
-· pendente  T05 EWY — EWY -14% no dia a US$ 119,32: movimento de 3,5 desvios para uma vol de 20 dias d
-· pendente  T08 EWY — EWY entrou em queda de -40% do pico: -46% do pico de 52s (US$ 219,20 em 18/06) a
+· pendente  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
 · pendente  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
 · pendente  E01 MU — MU: resultado sai na próxima sessão (17/12)
 · pendente  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
-· linha     C01 DI — A curva FECHOU: F29 5 pregões seguidos (-36 bps) · F30 -41 bps em 5 pregões · F3
-· linha     C05 TESOURO — Pre 2032 FECHA 18 bps (PU +0,8%) (base 15/12)
-· linha     C02 DI — Inclinação da curva DI: F30-F28 -21 bps em 5 pregões
-· linha     C06 TESOURO — Inflação implícita: implícita 2029 +224 bps acima do Focus · implícita 2032 -32 
-· linha     T01 CVX — CVX fechou abaixo da média de 200 dias pela 1ª sessão: US$ 191,42 vs MM200 US$ 1
-· linha     T03 CNDX — CNDX (iShares NASDAQ 100 UCITS ETF USD (Acc)) formou death cross: MM50 US$ 1.613
-· linha     T04 NVDA — NVDA fechou na mínima de 52 semanas: US$ 119,22, -27% em 1m e -32% em 12m
-· linha     T04 KLBN4 — KLBN4 fechou na mínima de 52 semanas: R$ 2,74, -21% em 1m e -24% em 12m
-· linha     T06 CVX — CVX -9,9% em 5 sessões a US$ 191,42: movimento de 2,7 desvios para a vol de 20 d
-· linha     T10 COHR — COHR no máximo de força relativa em 63 sessões contra SOX: +23% vs -8,0% em 20 s
-· linha     T12 BAC — BAC: 8 quedas seguidas (-8,6% acumulado) a US$ 44,21
-· pendente  E05 USDBRL — USDBRL · Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe
-· pendente  E05 PETR4 — PETR4 · Petrobras anuncia novo recorde de produção no Campo de Búzios
-· pendente  E05 AVGO — AVGO · Bernstein Names Broadcom Its Top Chip Pick as OpenAI and Anthropic Drive 
-· expirado  E05 PETR4 — PETR4 · Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris 
-· expirado  E05 AVGO — AVGO · Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidanc
-· linha     T13 VIX — VIX cruzou 25: 25,2 (+2,4% no dia)
-· expirado  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
-· expirado  E05 AMZN — AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury sa
-· expirado  E05 ITUB4 — ITUB4 · Fleury (FLRY3) perde recomendação de compra do Itaú BBA, mas ainda prome
-· expirado  E05 JPM — JPM · JPMorgan Dividend Leaders ETF declares quarterly distribution of $0.2659
-· expirado  E05 DI — DI · Taxas do Tesouro Direto têm leve alta após ata do Copom; prefixado 2029 sob
-· expirado  E05 BTC — BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
-· expirado  E05 BTC — BTC · The Contrarian Case for Investing in Bitcoin, Regardless of Further Fed Ra
-· expirado  E05 BTC — BTC · Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 BTC — BTC · Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?
-· expirado  E05 DI — DI · Bom dia ADVFN – Oracle divulga balanço e supera projeção, inflação ao produ
-· expirado  E05 USDBRL — USDBRL · Bolsa busca recuperação com investidores de olho na ata do Copom; Ibove
-· expirado  M01 MACRO — Agenda: Ata do Copom hoje às 08:00 (15/12)
-· expirado  E04 KO — KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
-· expirado  E05 KO — KO · Coca-Cola vs. McDonald's: Which Is the Better Dividend Stock to Own in 2027
-· expirado  E05 PETR4 — PETR4 · Petrobras aprova ampliação de investimento no Programa Autonomia e Renda
-· expirado  E05 UST — UST · U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed
-· linha     T07 JPM — JPM entrou em sobrevendido: RSI14 24 a US$ 290,41
-· linha     T07 CVX — CVX entrou em sobrevendido: RSI14 25 a US$ 191,42
-· linha     T10 EWY — EWY no mínimo de força relativa em 63 sessões contra KOSPI: -13% vs +0,8% em 20 
-· linha     T12 WUTI — WUTI (State Street SPDR MSCI World Utilities UCITS ETF (USD)): 6 quedas seguidas
-· linha     T12 GOOGL — GOOGL: 6 quedas seguidas (-8,8% acumulado) a US$ 262,57
-· linha     F03 BRENT — Brent cai a US$ 83,15 (-8,4% em 5 sessões) (parcial, intradia)
-· (+193 notícias só manchete, em noticias.md)
+· (+22 notícias só manchete, em noticias.md)
