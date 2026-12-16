@@ -1,69 +1,79 @@
 BLOCO A
 ```
-MANHÃ DO LIVRO · qua 16/12 · 02h02 BRT (curvas D-1)
-Relógios: Yahoo 02h02 · DI ajuste 15/12 · Tesouro
+MANHÃ DO LIVRO · qua 16/12 · 08h20 BRT (curvas D-1)
+Relógios: Yahoo 08h20 · DI ajuste 15/12 · Tesouro
   base 15/12 · UST CMT 15/12 · PTAX 15/12
 
-ALERTAS DO DIA (45 · 2 críticos)
+ALERTAS DO DIA (53 · 2 críticos)
 [CRÍTICO] T05 EWY -14% no dia a US$ 119,32:
           movimento de 3,5 desvios para uma vol de
           20 dias de 71% a.a.
 [CRÍTICO] T08 EWY entrou em queda de -40% do pico:
           -46% do pico de 52s (US$ 219,20 em 18/06)
           a US$ 119,32
-[ATENÇÃO] T13 VIX cruzou 25: 25,4 (+3,2% no dia)
-[ATENÇÃO] E01 MU: resultado sai na próxima sessão
-          (17/12)
-[ATENÇÃO] E05 UST · $16 Million Options Bet Targets
-          10-Year Treasury Yield Below 4.7%
-[ATENÇÃO] C01 A curva FECHOU: F29 5 pregões seguidos
-          (-36 bps) · F30 -41 bps em 5 pregões · F30
-          5 pregões seguidos (-41 bps) (ajuste B3
-          15/12)
-[ATENÇÃO] C05 Pre 2032 FECHA 18 bps (PU +0,8%) (base
-          15/12)
-[ATENÇÃO] C02 Inclinação da curva DI: F30-F28 -21
-          bps em 5 pregões
-(+37 em alertas.md)
+[ATENÇÃO] E05 MU · Key facts: Micron analysts
+          forecast revenue and EPS above guidance;
+          negotiated higher prices for much of 2027
+          HBM output; analysts cut targets
+[ATENÇÃO] E05 AVGO · Key facts: Broadcom lifts AI
+          outlook to $125B; backs Anthropic deal;
+          margin falls below 73%
+[ATENÇÃO] E05 AMZN · Key facts: Amazon signs AWS
+          deal; expects about $220B cash capex;
+          plans to contest verdict
+[ATENÇÃO] E05 NOK · Key facts: Nokia outlook
+          positive; BT pact extended; plans about
+          205 Finland job cuts
+[ATENÇÃO] E05 NVDA · Investors reassess Nvidia
+          valuation after shares tumble 50% from
+          all-time high
+[ATENÇÃO] E05 NVDA · Prediction: Nvidia Stock Will
+          Recover Its October Record High by June
+          2028
+(+45 em alertas.md)
 
-ALTAS  AMD +1,8% · LITE +1,8% · ETH +1,7% · SAPR4
-       +1,5% · AXIA3 +1,3%
-BAIXAS EWY -14% · NVDA -3,6% · BABA -2,9% · CVX
-       -2,8% · MELI34 -2,1%
+ALTAS  AMD +1,8% · LITE +1,8% · SAPR4 +1,5% · AXIA3
+       +1,3% · PLTR +1,2%
+BAIXAS EWY -14% · NVDA -3,6% · BTC -3,2% · BABA
+       -2,9% · CVX -2,8%
 
-NOTÍCIAS E FATOS (23 com materialidade ·
+NOTÍCIAS E FATOS (29 com materialidade ·
   noticias.md)
-· MU MU: resultado sai na próxima sessão (17/12)
-  (agenda)
-· UST $16 Million Options Bet Targets 10-Year
-  Treasury Yield Below 4.7% (TradingView (Reuters))
-· USDBRL Ibovespa cai 0,66% com ata do Copom e
-  pressão de NY; dólar sobe (Money Times)
-· PETR4 Petrobras anuncia novo recorde de produção
-  no Campo de Búzios (CNN Brasil)
-· AVGO Bernstein Names Broadcom Its Top Chip Pick as
-  OpenAI and Anthropic Drive 75% of Its AI Revenue
-  Outlook (Yahoo Finance)
-· PETR4 Petrobras bate novo recorde de produção em
-  Búzios, com 1,3 mi de barris por dia Por Reuters
-  (Investing.com)
-  (+17)
+· MU Key facts: Micron analysts forecast revenue and
+  EPS above guidance; negotiated higher prices for
+  much of 2027 HBM output; analysts cut targets
+  (TradingView (Reuters))
+· AVGO Key facts: Broadcom lifts AI outlook to
+  $125B; backs Anthropic deal; margin falls below
+  73% (TradingView (Reuters))
+· AMZN Key facts: Amazon signs AWS deal; expects
+  about $220B cash capex; plans to contest verdict
+  (TradingView (Reuters))
+· NOK Key facts: Nokia outlook positive; BT pact
+  extended; plans about 205 Finland job cuts
+  (TradingView (Reuters))
+· NVDA Investors reassess Nvidia valuation after
+  shares tumble 50% from all-time high (South China
+  Morning Post)
+· NVDA Prediction: Nvidia Stock Will Recover Its
+  October Record High by June 2028 (Yahoo Finance)
+  (+23)
 
 CURVAS · taxa (Δ bps)
 DI (ajuste 15/12, Δ dia·sem bps) F28 13,59 (-1·-20)
     F29 13,60 (-3·-36) F30 13,76 (-6·-41) F32 13,99
     (-6·-41) F35 14,14 (-5·-39)
     FECHOU; F35-F28 +55 bps (-3)
-TD (base 15/12, site do TD 18h00, Δ desde 14/12) Pre
-    2029 13,70 (-13) · Pre 2031 14,19 (-4) · Pre
-    2032 14,14 (-18) · IPCA+ 2032 7,51 (-3) · IPCA+
-    2035 7,49 (+3) · IPCA+ 2040 7,15 (-1) · IPCA+
-    2050 7,16 (+1) · IPCA+ 2029 7,14 (-1)
-    Implícita 2029 6,12% · 2032 6,17% · 2031/32
-    (descasado) 6,21% vs Focus IPCA 2027 5,32%
+TD (base 15/12, Δ desde 14/12) Pre 2029 13,74 (-9) ·
+    Pre 2031 14,07 (-12) · Pre 2032 14,20 (-12) ·
+    IPCA+ 2032 7,55 (+1) · IPCA+ 2035 7,51 (+2) ·
+    IPCA+ 2040 7,18 (+2) · IPCA+ 2050 7,17 (+2) ·
+    IPCA+ 2029 7,12 (-2)
+    Implícita 2029 6,18% · 2032 6,18% · 2031/32
+    (descasado) 6,06% vs Focus IPCA 2027 5,32%
 UST (CMT 15/12) 2y 4,67 (-5) · 10y 4,84 (-2) · 30y
     5,24 (0) · 2s10s +17 (+3)
-Regime: VIX 25,4 (+3,2%) · score risco 1 de 4 ·
+Regime: VIX 25,4 (+3,2%) · score risco 1 de 5 ·
     regime de vol LIGADO
 
 LEITURA DA MESA
@@ -89,14 +99,9 @@ ter 22/12 ex-dividendo GFS US$ 0,12 (último
 ter 22/12 ex-dividendo PETR4 R$ 1,19 (último
     provento, Yahoo)
 
-LACUNAS: DXY: barra de 15/12 é o início da sessão
-  seguinte (última cotação 23:53 de Nova York);
-  barra descartada, fica a de 14/12; BRENT: barra de
-  15/12 é o início da sessão seguinte (última
-  cotação 23:52 de Nova York); barra descartada,
-  fica a de 14/12.
-Fontes: Yahoo Finance · B3 Boletim Diário · site do
-  Tesouro Direto · Treasury.gov CMT · BCB
+LACUNAS: nenhuma perna falhou.
+Fontes: Yahoo Finance · B3 Boletim Diário · Tesouro
+  Transparente · Treasury.gov CMT · BCB
 ```
 
 BLOCO B
@@ -178,10 +183,10 @@ MRVE3  MRV        5,05 -0,4 -1,0 +0,2 -4,7  -39  -35
 CURY3  Cury      25,00 +1,0 +3,1  -11  -20  -22  -17
 Macro
 USDBRL USD/BRL  5,7723  0,0 +0,8 +2,1  +14 +6,5 +5,4
-DXY*   DXY      105,92 +0,4 +1,2 +2,4 +6,3 +7,6 +7,8
-BRENT* Brent     84,78  0,0 -5,7  -12 +1,9  +39  +39
-BTC    BTC      45.408 -0,6 -4,0  -30  -31  -47  -48
-ETH    ETH       1.408 +1,7 -1,5  -23  -21  -53  -53
+DXY    DXY      105,74 -0,2 +0,9 +2,2 +6,2 +7,7 +7,6
+BRENT  Brent     83,17 -1,9 -8,4  -13 +5,3  +37  +37
+BTC    BTC      44.234 -3,2 -6,5  -32  -33  -49  -49
+ETH    ETH       1.380 -0,3 -3,4  -25  -23  -53  -54
 MINER* Minerio   89,83 +0,1 -1,2 -1,8  -12  -15  -16
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
@@ -198,6 +203,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 630 CNY/t (2026-12-16).
-Celulose: proxy SHFE SP (fibra longa) 4.536 CNY/t;
+Minério: proxy Dalian 624 CNY/t (2026-12-16).
+Celulose: proxy SHFE SP (fibra longa) 4.520 CNY/t;
 BHKP sem série diária.

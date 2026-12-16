@@ -1,33 +1,11 @@
-ALERTAS · Fechamento 18h
+ALERTAS · Manhã 08h30
 
-(pendente de slot anterior) [ATENÇÃO] T13 · 2 ativos: VIX, VIX
-· VIX cruzou 25: 25,4 (+3,2% no dia)
-  VIX 25,4 (+3,2%)
-· VIX cruzou 25: 25,4 (+3,2% no dia)
-  VIX 25,4 (+3,2%)
+(pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 25: 25,4 (+3,2% no dia)
+VIX 25,4 (+3,2%)
 Por que importa: VIX acima de 20 é o mercado pagando por proteção; acima de 30 as correlações vão a 1 e o que manda é o tamanho da posição
 Como falar: 'dia de aversão a risco: não é hora de decidir pelo preço de tela'
-Fonte: Cboe via Yahoo, fech. 15/12 · Cboe via Yahoo, fech. 16/12
-ids: T13-VIX-vix25-2026-12-16, T13-VIX-vix25-2026-12-15
-
-(pendente de slot anterior) [ATENÇÃO] E01 · MU: resultado sai na próxima sessão (17/12)
-qui 17/12 · horário não confirmado · estimado (Yahoo)
-Vol de 20 dias +121% a.a. ⇒ movimento típico de 1 dia ±7,6%
-Chega ao resultado com 1m -4,5% · 6m -27% · YTD +161%
-Consenso: não disponível (sem fonte licenciada); usar o release e o guidance anterior
-Por que importa: resultado é o evento que mais move o papel em um dia; a vol implícita e o posicionamento sobem antes e caem depois
-Como falar: 'o resultado sai amanhã; o movimento típico do papel num dia é o da vol acima, e o mercado costuma exagerar na abertura'
-Fonte: Yahoo
-ids: E01-MU-D-1-2026-12-16
-
-(pendente de slot anterior) [ATENÇÃO] E05 · UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
-TradingView (Reuters) · 16/12 00h55 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/binance_news:b647a322e094b:0-16-million-options-bet-targets-10-year-treasury-yield-below-4-7/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: UST
-Como falar: 'saiu no TradingView (Reuters): $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 16/12 00h55
-ids: E05-UST-c978923edf-2026-12-16
+Fonte: Cboe via Yahoo, fech. 15/12
+ids: T13-VIX-vix25-2026-12-15
 
 (pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 2028
 Yahoo Finance · 15/12 23h20 · fonte única · licença: resumo
@@ -45,17 +23,16 @@ Como falar: 'saiu no Yahoo Finance: Prediction: Nvidia Stock Will Recover Its Oc
 Fonte: Yahoo Finance 15/12 23h20
 ids: E05-NVDA-1d2151fe91-2026-12-16
 
-[ATENÇÃO] E05 · AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict
+(pendente de slot anterior) [ATENÇÃO] E05 · AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:a295acb12f82c:0-key-facts-amazon-signs-aws-deal-expects-about-220b-cash-capex-plans-to-contest-verdict/
 Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
 Ativos: AMZN
 Como falar: 'saiu no TradingView (Reuters): Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 16/12 05h00
-Push: Fechamento 18h: 3 alertas de atenção — E05 AMZN, E05 NOK, E05 NVDA · detalhe na sessão
 ids: E05-AMZN-71a8b2b82d-2026-12-16
 
-[ATENÇÃO] E05 · NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finland job cuts
+(pendente de slot anterior) [ATENÇÃO] E05 · NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finland job cuts
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:774a6a4c14abd:0-key-facts-nokia-outlook-positive-bt-pact-extended-plans-about-205-finland-job-cuts/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -64,7 +41,7 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Nokia outlook positive; B
 Fonte: TradingView (Reuters) 16/12 05h00
 ids: E05-NOK-68bf847f71-2026-12-16
 
-[ATENÇÃO] E05 · NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time high
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time high
 South China Morning Post · 16/12 04h53 · fonte única · licença: manchete
 Link: https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -73,40 +50,52 @@ Como falar: 'saiu no South China Morning Post: Investors reassess Nvidia valuati
 Fonte: South China Morning Post 16/12 04h53
 ids: E05-NVDA-eeda0fe5de-2026-12-16
 
-Info (só linha no Fechamento):
-· T10 ETH no máximo de força relativa em 63 sessões contra BTC: -18% vs -27% em 20 sessões (+11% relativo)
-· F06 BTC cai a US$ 44.234 (cruzou US$ 45.000)
-· E05 NOK · Nokia Oyj (HLSE:NOKIA) Extends BT Network Deal, Is The Stock Undervalued?
-· E05 PLTR · ‘Sick and tired of being treated like a criminal’: USDA workers learn Palantir is tracking them
-· E05 NVDA · Key facts: NVIDIA reports $115.8B Q3 revenue; discloses probes; New York AG subpoenas
-· E05 UST · Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand
-· E05 UST · U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail
-· E05 NVDA · Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls
-· E05 NOK · What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?
-· E05 MU · MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’
-· E05 BTC · Strategy’s Bitcoin floor price risks and what could trigger forced selling
-· E05 PLTR · The Win-Win Income Trade On Palantir Stock
-· C01 A curva FECHOU: F29 5 pregões seguidos (-36 bps) · F30 -41 bps em 5 pregões · F30 5 pregões seguidos (-41 bps) (ajuste B3 15/12)
-· C05 Pre 2032 FECHA 18 bps (PU +0,8%) (base 15/12)
-· C02 Inclinação da curva DI: F30-F28 -21 bps em 5 pregões
-· C06 Inflação implícita: implícita 2029 +224 bps acima do Focus · implícita 2032 -32 bps na semana · implícita 2031/32 (descasado) +226 bps acima do Focus
-· T01 CVX fechou abaixo da média de 200 dias pela 1ª sessão: US$ 191,42 vs MM200 US$ 195,69 (-2,2%)
-· T03 CNDX (iShares NASDAQ 100 UCITS ETF USD (Acc)) formou death cross: MM50 US$ 1.613 cruzou abaixo da MM200 US$ 1.624 pela 2ª sessão; preço US$ 1.497, -7,8% da MM200, +3,6% em 12m
-· T04 NVDA fechou na mínima de 52 semanas: US$ 119,22, -27% em 1m e -32% em 12m
-· T04 KLBN4 fechou na mínima de 52 semanas: R$ 2,74, -21% em 1m e -24% em 12m
-· T06 CVX -9,9% em 5 sessões a US$ 191,42: movimento de 2,7 desvios para a vol de 20 dias
-· T10 COHR no máximo de força relativa em 63 sessões contra SOX: +23% vs -8,0% em 20 sessões (+34% relativo)
-· T12 BAC: 8 quedas seguidas (-8,6% acumulado) a US$ 44,21
+[ATENÇÃO] E05 · MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher prices for much of 2027 HBM output; analysts cut targets
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:4f82865db7b5e:0-key-facts-micron-analysts-forecast-revenue-and-eps-above-guidance-negotiated-higher-prices-for-much-of-2027-hbm-output-analysts-cut-targets/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no TradingView (Reuters): Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher pri…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+Push: Manhã 08h30: 2 alertas de atenção — E05 MU, E05 AVGO · detalhe na sessão
+ids: E05-MU-b985687dcf-2026-12-16
 
-Suprimidos pelo teto (viram linha do Fechamento): C01-DI-fechou-2026-12-15 (teto de atenção), C05-TESOURO-fechou-2026-12-15 (teto de atenção), C02-DI-inclinacao-2026-12-15 (teto de atenção), C06-TESOURO-implicita-2026-12-15 (teto de atenção), T01-CVX-perda-2026-12-15 (teto de atenção), T03-CNDX-death-2026-12-15 (teto de atenção), T04-NVDA-minima-2026-12-15 (teto de atenção), T04-KLBN4-minima-2026-12-15 (teto de atenção), T06-CVX-queda-2026-12-15 (teto de atenção), T10-COHR-máximo-2026-12-15 (teto de atenção), T12-BAC-quedas_8-2026-12-15 (teto de atenção)
+[ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 73%
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:3aa56364a094a:0-key-facts-broadcom-lifts-ai-outlook-to-125b-backs-anthropic-deal-margin-falls-below-73/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 7…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+ids: E05-AVGO-e1b6009875-2026-12-16
+
+Info (só linha no Fechamento):
+· E04 TSM · 6-K: 6-K
+· E05 DI · NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro "refém" da Selic
+· E05 USDBRL · Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)
+· E05 BTC · Strategy admits STRC overissuance, eyes cash for Bitcoin downturns
+· E05 BTC · Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain
+· E05 AVGO · Why Broadcom Is a Top AI Stock for 2027
+· E05 ITUB4 · Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA
+· E05 BTC · 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record
+· E05 BTC · Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
+· E05 AMZN · STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips
+· E05 NVDA · Nvidia shares down 50% from peak as reports of further Huang affairs emerge
+· E05 NVDA · NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027
+· E05 NVDA · The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips
+· E05 GOOGL · What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?
+· E05 GFS · GLOBALFOUNDRIES Inc. (GFS) latest stock news and headlines – Yahoo Finance
+
 
 Alertas do dia (todos, com status):
 · expirado  T05 EWY — EWY -14% no dia a US$ 119,32: movimento de 3,5 desvios para uma vol de 20 dias d
 · expirado  T08 EWY — EWY entrou em queda de -40% do pico: -46% do pico de 52s (US$ 219,20 em 18/06) a
+· pendente  E05 MU — MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotia
+· pendente  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; marg
 · pendente  E05 AMZN — AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans t
 · pendente  E05 NOK — NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finla
 · pendente  E05 NVDA — NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time
-· pendente  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
+· expirado  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
 · expirado  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
 · expirado  E01 MU — MU: resultado sai na próxima sessão (17/12)
 · expirado  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
@@ -152,4 +141,4 @@ Alertas do dia (todos, com status):
 · linha     T12 WUTI — WUTI (State Street SPDR MSCI World Utilities UCITS ETF (USD)): 6 quedas seguidas
 · linha     T12 GOOGL — GOOGL: 6 quedas seguidas (-8,8% acumulado) a US$ 262,57
 · linha     F03 BRENT — Brent cai a US$ 83,17 (-8,4% em 5 sessões)
-· (+210 notícias só manchete, em noticias.md)
+· (+225 notícias só manchete, em noticias.md)

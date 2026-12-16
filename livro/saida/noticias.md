@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 06h28
+NOTÍCIAS E FATOS · 16/12 08h20
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 284 veículo fora da lista, 15 sem ativo, 0 teto); 7 falhas · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 497 veículo fora da lista, 26 sem ativo, 3 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 1 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
 
@@ -32,7 +32,7 @@ Fonte: CVM 14/12
 id: E03-PETR4-1600768-2026-12-14 · status: linha
 
 
-## SEC (8-K, 6-K, 10-Q, 10-K) (2)
+## SEC (8-K, 6-K, 10-Q, 10-K) (3)
 
 [ATENÇÃO] E04 · KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
 SEC EDGAR · aceito 14/12 18h38 · 8-K
@@ -49,6 +49,17 @@ Ativos: KO
 Como falar: 'a KO protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou conselheiro)'
 Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
+
+[INFO] E04 · TSM · 6-K: 6-K
+SEC EDGAR · aceito 16/12 08h08 · 6-K
+Do documento:
+  – 6-K  1  tsmcazagm20261216.htm  6-K  1934 Act Registration No. 1-14700   UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
+Link: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm
+Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
+Ativos: TSM
+Como falar: 'a TSM protocolou 6-K na SEC (6-K)'
+Fonte: SEC EDGAR 2026-12-16
+id: E04-TSM-26000876-2026-12-16 · status: linha · íntegra disponível
 
 [INFO] E04 · JPM · 8-K: 8.01 outros eventos
 SEC EDGAR · aceito 15/12 18h15 · 8-K
@@ -67,7 +78,25 @@ Fonte: SEC EDGAR 2026-12-15
 id: E04-JPM-26497514-2026-12-15 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (25)
+## NOTÍCIAS COM MATERIALIDADE (27)
+
+[ATENÇÃO] E05 · MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher prices for much of 2027 HBM output; analysts cut targets
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:4f82865db7b5e:0-key-facts-micron-analysts-forecast-revenue-and-eps-above-guidance-negotiated-higher-prices-for-much-of-2027-hbm-output-analysts-cut-targets/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no TradingView (Reuters): Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher pri…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+id: E05-MU-b985687dcf-2026-12-16 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 73%
+TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:3aa56364a094a:0-key-facts-broadcom-lifts-ai-outlook-to-125b-backs-anthropic-deal-margin-falls-below-73/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; margin falls below 7…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 05h00
+id: E05-AVGO-e1b6009875-2026-12-16 · status: pendente
 
 [ATENÇÃO] E05 · AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
@@ -110,7 +139,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Prediction: Nvidia Stock Will Recover Its October Record High by June 2028; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 15/12 23h20
-id: E05-NVDA-1d2151fe91-2026-12-16 · status: pendente
+id: E05-NVDA-1d2151fe91-2026-12-16 · status: expirado
 
 [ATENÇÃO] E05 · UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
 TradingView (Reuters) · 16/12 00h55 · fonte única · licença: manchete
@@ -378,8 +407,22 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (202)
+## OUTRAS NOTÍCIAS (só manchete) (216)
 
+· DI NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro "refém" da Selic (NeoFeed) https://neofeed.com.br/wealth-management/ntn-b-supera-volatilidade-do-ibovespa-perde-espaco-nos-fundos-de-pensao-e-deixa-tesouro-refem-da-selic/
+· USDBRL Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16) (Money Times) https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/
+· BTC Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:ff0ebab5c094b:0-strategy-admits-strc-overissuance-eyes-cash-for-bitcoin-downturns/
+· BTC Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:9ebb6ae99094b:0-most-bitcoin-buyers-are-in-loss-as-cryptoquant-ceo-warns-of-more-pain/
+· AVGO Why Broadcom Is a Top AI Stock for 2027 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/why-broadcom-top-ai-stock-092601987.html
+· ITUB4 Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA (InfoMoney) https://www.infomoney.com.br/mercados/queda-da-selic-garante-alta-da-bolsa-itau-bba-aponta-o-que-realmente-move-o-ibovespa/
+· BTC 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/15-old-bitcoin-moving-10x-090000617.html
+· BTC Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:98a1eb9e2094b:0-bitcoin-could-bottom-at-40k-or-sink-to-30k-cryptoquant-ceo-says/
+· AMZN STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips (Reuters) https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/
+· NVDA Nvidia shares down 50% from peak as reports of further Huang affairs emerge (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-shares-down-50-peak-080636103.html
+· NVDA NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:367f02cc9094b:0-nvda-avgo-mu-amd-jump-overnight-china-reportedly-says-trump-is-open-to-more-chip-exports-nvidia-misses-bofa-s-top-5-for-2027/
+· NVDA The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips (The Wall Street Journal) https://news.google.com/rss/articles/CBMid0FVX3lxTE1fdUwxdTVVVkpESGtoTUR5M01tUldDWGZfR1d2bkwzaDc1THBJd3R5YkdwRDN3ZHRqSG5oQXpFa1JIRmQyRW1XZU5jZ0ViVUJTRHpzcndaeE1aQ2h6SmhpTEtlWHBIVnNKYnFKVDNVWUhtZW5xLW0w?oc=5
+· GOOGL What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships? (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzVwenI0VnRjQjIwMFRQQmkydTlDckhOdGtNVFZ2WGFCRUd0bmFaVXdsclhENWhodTZueVZOLXVZdlFZMHc3SW9TSV95ejdTZzJtWFhqSUZMWlE1bUpCazJzTnJtZlM1eHBWUVR4MzJ4ZEhhbW5fdHFUZktXZHQ4QlhNWHRYenk1a3l5R0NfV1RCd2lNbXc?oc=5
+· GFS GLOBALFOUNDRIES Inc. (GFS) latest stock news and headlines – Yahoo Finance (Yahoo Finance) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tN0sxNS1XYThLZ3kzZ2ZqZXg1OUhJMVd4Y1AtUllabkwzZGRGVDJPZndFdEctVXI5elVDVGZGdmRsQThVN1lBTF9yeFRXeWJKTDk2QWdkdw?oc=5
 · NOK Nokia Oyj (HLSE:NOKIA) Extends BT Network Deal, Is The Stock Undervalued? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nokia-oyj-hlse-nokia-extends-080811701.html
 · PLTR ‘Sick and tired of being treated like a criminal’: USDA workers learn Palantir is tracking them (Fortune) https://fortune.com/2026/12/16/usda-palantir-roots-return-to-office-employee-tracking/
 · NVDA Key facts: NVIDIA reports $115.8B Q3 revenue; discloses probes; New York AG subpoenas (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:a4d494598ab1e:0-key-facts-nvidia-reports-115-8b-q3-revenue-discloses-probes-new-york-ag-subpoenas/
@@ -426,18 +469,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · DI Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa (Valor Economico) https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYVIwVG1Ya1kxdUVlNkZRNWFlTHpPeVZOWXFlX3J1aWx3LWFwdkk4d0luMkxKZzE0TERyWjhhZWtVVU5DWmkyZlpoZktiTWNfdzhhNWlUY0dBcXB5X2lQSTlxRHhPd0tIN1J4X3BWd0dacEpNQWR4QVF6di02U0pFLW5BVmZPV2QtZkpQTE40Zlg0RXgxRURUTkFRc0hKTkVDbGhZWEQ2Sjg4b1pocVFTMG04eGFoQ1RRbmJGdWRFdTMyXzNJTlNzVXJjMHFEdWtqZ0tWZNIB4wFBVV95cUxNMGpOMDRCdTlnLVFsVEx1ekdIV3cwOXo4RGt5VmhNSmVXTTFPS1pCa2lWTWxvNlpONGFpTXAzWEN0WUwxYjJzZEt5RktwR2RiMm5ZcWlPTVQ2NU9YX1U3cEd4bWp1Qy1GMFJTajA5VkpKUEl3VE5NcllrRm5RVnV1TUNHNUR3ZXZsRGU2QU1mendZMVVnYmpfVU14WFVPNV9PeVk3eEdsS2NnRGF6b1RxVE14NHZVSlhZWDByYkgxa1F4X2YxTFRlaFdEOThuNmlkeU1Nd0FFZ3EtTllFUFF5WTZDaw?oc=5
 · DI Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/15/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries.htm
 · USDBRL Ouro sobe com recuo do dólar no exterior e dos rendimentos dos Treasuries (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/15/ouro-sobe-com-recuo-do-dolar-no-exterior-e-dos-rendimentos-dos-treasuries.ghtml
-· USDBRL Ouro sobe mais de 1% em recuperação e ignora valorização do dólar (Money Times) https://www.moneytimes.com.br/ouro-15-12-26-lils/
-· JPM JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:440f5954a094b:0-jpmorgan-sets-wall-street-s-lowest-2027-s-p-500-target-adds-microsoft-to-top-stock-list/
-· GOOGL Salesforce (CRM) Ties Up With Google Cloud As Its AI Narrative Tests Value (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ties-google-cloud-191019171.html
-· AMD AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-97-tumbled-21-past-190225234.html
-· JPM JPMorgan Says Microsoft Investors Miss the Bigger Story (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:87306f5c2094b:0-jpmorgan-says-microsoft-investors-miss-the-bigger-story/
-· BTC Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk' (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:3811d8632094b:0-bitcoin-buyers-stack-over-250m-in-orders-near-40k-glassnode-warns-a-retest-of-crypto-crash-low-is-a-real-risk/
-· AMD AMD Stocks Move Lower After Bank of America Cuts Target to $550 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:645d79755094b:0-amd-stocks-move-lower-after-bank-of-america-cuts-target-to-550/
-· NVDA NVIDIA (NVDA): Quarterly Revenue Doubles as Insatiable AI Computing Demand Endures (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-nvda-quarterly-revenue-doubles-165654771.html
-· TSLA Tesla Is “Increasingly Cash Flow Negative” as Capex Climbs, per George Noble. Can Optimus and Cybercab Pay for It? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-increasingly-cash-flow-negative-165235476.html
-· GFS GLOBALFOUNDRIES Inc. (GFS) stock price, news, quote and history (Yahoo Finance) https://au.finance.yahoo.com/quote/GFS/
-· GOOGL Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_TUAC3PVPH:0-arrow-electronics-announces-global-agreement-with-google-cloud-to-support-broader-ai-adoption/
-· UST 10-year Treasury yield slides as traders once again seek safety from equity sell-off (CNBC) https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5
-· USDBRL Ouro fecha em alta, mas tem recuperação limitada por dólar valorizado (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/15/ouro-fecha-em-alta-mas-tem-recuperacao-limitada-por-dolar-valorizado.htm
-· USDBRL Dólar canadense sobe levemente com queda do dólar após dados de inflação (Investing.com) https://br.investing.com/news/forex-news/dolar-canadense-sobe-levemente-com-queda-do-dolar-americano-apos-dados-de-inflacao-2154618
-· (+142 manchetes; lista completa em eventos/noticias.json)
+· (+156 manchetes; lista completa em eventos/noticias.json)
