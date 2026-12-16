@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 14h47
+NOTÍCIAS E FATOS · 16/12 15h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 510 veículo fora da lista, 30 sem ativo, 14 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 9 novas (18 consultas; descartadas: 510 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -130,8 +130,17 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (112)
+## OUTRAS NOTÍCIAS (só manchete) (121)
 
+· MU SA Asks: What should investors look for in Micron's earnings report? (MU) (Seeking Alpha) https://seekingalpha.com/news/4683471-sa-asks-what-should-investors-look-for-in-microns-earnings-report
+· MU Broadcom, Micron and 3 Other Chip Stocks Make BofA's Top 2027 Picks (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a0c6a2abe094b:0-broadcom-micron-and-3-other-chip-stocks-make-bofa-s-top-2027-picks/
+· AMZN STMicro Takes On Coherent and Lumentum With Amazon Laser Deal (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0e9d9378f094b:0-stmicro-takes-on-coherent-and-lumentum-with-amazon-laser-deal/
+· NVDA Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-68-170026685.html
+· GOOGL Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents (TradingView (Reuters)) https://www.tradingview.com/news/prnewswire:3b0ae1cb74014:0-cognizant-collaborates-with-google-cloud-to-bring-industry-specific-intelligence-to-customer-experience-ai-agents/
+· AMZN Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/AMZN/
+· GOOGL US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC) https://www.bbc.com/news/articles/c3pw4glkp202o
+· UST Treasury Yield 30 Years (^TYX) Charts, Data & News - Yahoo Finance (Yahoo Finance) https://ca.finance.yahoo.com/quote/%255ETYX/
+· PLTR Palantir: Why Smarter AI Models Could Eventually Erode Its Biggest Moat (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4978153-palantir-why-smarter-ai-models-could-eventually-erode-its-biggest-moat-downgrade
 · SBSP3 Tarcísio diz que fundo para conter reajustes da Sabesp é sustentável sem novos aportes públicos (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/tarcisio-diz-que-fundo-para-conter-reajustes-da-sabesp-e-sustentavel-sem-novos-aportes-publicos.htm
 · NVDA Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:3c5caba28094b:0-nvidia-stocks-rise-1-68-after-beijing-says-trump-is-willing-to-export-more-chips/
 · GOOGL Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents (Yahoo Finance) https://sg.finance.yahoo.com/news/cognizant-collaborates-google-cloud-bring-170000993.html
@@ -183,13 +192,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · UST US Treasury Yields: What the 10Y & 20Y Are Telling Traders for TVC:US10Y by EmpressBTC (TradingView (Reuters)) https://www.tradingview.com/chart/US10Y/8G6AJ7dB-US-Treasury-Yields-What-the-10Y-20Y-Are-Telling-Traders/
 · NVDA Nvidia stock halves from October peak: More pain ahead? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:14d5e5d12094b:0-nvidia-stock-halves-from-october-peak-more-pain-ahead/?mobileapp_new=true
 · PETR4 Ibovespa sobe com Vale e Petrobras em alta; dólar tem leve queda (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/
-· BRENT Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low, Analyst Price Targets On Top Companies (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:8f79ed90f094b:0-midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies/
-· DI Ibovespa cai pela quarta sessão consecutiva. Ata do Copom mantém pressão sobre ações (ADVFN) https://br.advfn.com/noticias/PAPERBR/2026/artigo/99907891
-· MU Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html
-· USDBRL Dólar à vista opera estável, mesmo com valorização global da moeda americana | Finanças (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/16/dolar-a-vista-opera-estavel-mesmo-com-valorizacao-global-da-moeda-americana.ghtml
-· MRVL Marvell Technology: A Strong Buy As AI Growth Outpaces Valuation Fears (NASDAQ:MRVL) (Seeking Alpha) https://seekingalpha.com/article/4978203-marvell-technology-a-strong-buy-as-ai-growth-outpaces-valuation-fears
-· NVDA Why Is Nvidia Walking Away From Legal Chip Sales in China? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/why-nvidia-walking-away-legal-123217354.html
-· TSLA What a Democratic Congress Means for Tesla and SpaceX Stock (Barron's) https://www.barrons.com/articles/tesla-stock-price-elon-musk-congress-d92e531b
-· USDBRL Dólar sobe ante real sob influência do exterior Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-real-sob-influencia-do-exterior-2155282
-· VALE3 Vale (VALE3): por que o JPMorgan vê potencial de alta de mais de 100% para a ação? (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/
-· (+52 manchetes; lista completa em eventos/noticias.json)
+· (+61 manchetes; lista completa em eventos/noticias.json)
