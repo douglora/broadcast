@@ -76,11 +76,11 @@ MRVE3  MRV      5,05 -0,4 -1,0 +0,2  -35
 CURY3  Cury    25,00 +1,0 +3,1  -11  -17
 Macro
 USDBRL USD/BR 5,7723  0,0 +0,8 +2,1 +5,4
-DXY*   DXY    105,92 +0,4 +1,2 +2,4 +7,8
-BRENT* Brent   84,78  0,0 -5,7  -12  +39
-BTC    BTC    45.408 -0,6 -4,0  -30  -48
-ETH    ETH     1.408 +1,7 -1,5  -23  -53
-MINER* Mineri  89,71 -0,8 -1,5 -1,9  -16
+DXY    DXY    105,74 -0,2 +0,9 +2,2 +7,6
+BRENT  Brent   83,17 -1,9 -8,4  -13  +37
+BTC    BTC    44.234 -3,2 -6,5  -32  -49
+ETH    ETH     1.380 -0,3 -3,4  -25  -54
+MINER* Mineri  89,83 +0,1 -1,2 -1,8  -16
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P

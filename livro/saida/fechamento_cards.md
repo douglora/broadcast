@@ -1,4 +1,13 @@
-## Fechamento do livro · ter 15/12 · 21h57 BRT
+## Fechamento do livro · ter 15/12 · 06h28 de 16/12 BRT
+
+---
+
+### Correção do que já foi enviado
+
+- **CORREÇÃO tabela · ETH 15/12: saiu +1,7% a 1.408; o certo é -0,3% a 1.380 (sinal invertido)**
+- **CORREÇÃO tabela · BTC 15/12: saiu -0,6% a 45.408; o certo é -3,2% a 44.234**
+
+*O número entregue saiu de barra errada do Yahoo (contrato misturado, pregão faltando ou barra parcial); o certo vem da série já corrigida.*
 
 ---
 
@@ -6,7 +15,7 @@
 
 ---
 
-### Alertas do dia · 2 (2 críticos)
+### Alertas do dia · 4 (2 críticos)
 
 > **CRÍTICO · T05 · EWY** — EWY -14% no dia a US$ 119,32: movimento de 3,5 desvios para uma vol de 20 dias de 71% a.a.
 > 1m -16% · 6m -42% · YTD +23%
@@ -17,15 +26,17 @@
 > Kospi: 1m -5,3% · 6m -43%: o mercado caiu junto
 > *Por que importa:* -40% do pico é o limiar que a indústria chama de queda de -40% do pico; recuperar o pico exige +84%
 
+- **T13 · VIX** VIX cruzou 25: 25,4 (+3,2% no dia)
+- **T13 · VIX** VIX cruzou 25: 25,4 (+3,2% no dia)
 
-*Mais 19 sinais de baixa prioridade em `alertas.md`.*
+*Mais 20 sinais de baixa prioridade em `alertas.md`.*
 
 ---
 
 ### Destaques do dia
 
-**Altas** AMD +1,8% · LITE +1,8% (fechou na mínima) · ETH +1,7% · SAPR4 +1,5% · AXIA3 +1,3%
-**Baixas** EWY -14% (vol 1,4x) · NVDA -3,6% (fechou na mínima · mínima de 52 semanas) · BABA -2,9% (fechou na mínima) · CVX -2,8% (fechou na mínima) · MELI34 -2,1% (fechou na mínima)
+**Altas** AMD +1,8% · LITE +1,8% (fechou na mínima) · SAPR4 +1,5% · AXIA3 +1,3% · PLTR +1,2%
+**Baixas** EWY -14% (vol 1,4x) · NVDA -3,6% (fechou na mínima · mínima de 52 semanas) · BTC -3,2% · BABA -2,9% (fechou na mínima) · CVX -2,8% (fechou na mínima)
 
 ---
 
@@ -34,9 +45,9 @@
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
 | **EWY** | -14% | investigar antes de comentar | sem causa no dado |
-| **NVDA** | -3,6% | descolou do setor (semicondutores (eua) +0,5% (mediana), SOX -0,5%; -4,1 p.p. da mediana); notícia a conferir (Yahoo Finance): Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Ex | notícia (conferir) |
+| **NVDA** | -3,6% | descolou do setor (semicondutores (eua) +0,5% (mediana), SOX -0,5%; -4,1 p.p. da mediana); notícia a conferir (Yahoo Finance): NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust | notícia (conferir) |
 | **BABA** | -2,9% | notícia a conferir (Yahoo Finance): Investors Heavily Search Alibaba Group Holding Limited (BABA): Here is What You Need to Kn | notícia (conferir) |
-| **CVX** | -2,8% | investigar antes de comentar | sem causa no dado |
+| **CVX** | -2,8% | acompanhou o Brent (-1,9%) | driver |
 | **MELI34** | -2,1% | investigar antes de comentar | sem causa no dado |
 
 *Grau: setorial = andou com a cesta; driver = acompanhou a commodity do par; documento = fato relevante ou 8-K do dia; sem causa no dado = investigar antes de comentar.*
@@ -191,13 +202,13 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **USDBRL** Dolar/Real | 5,7723 | **0,0** | +0,8 | +2,1 | +12 | +14 | +6,5 | +5,4 | +1,4 |
-| **DXY** Indice Dolar DXY _(dia 14/12)_ | 105,92 | **+0,4** | +1,2 | +2,4 | +6,5 | +6,3 | +7,6 | +7,8 | +9,7 |
-| **BRENT** Petroleo Brent _(dia 14/12)_ | 84,78 | **0,0** | -5,7 | -12 | -20 | +1,9 | +39 | +39 | +15 |
-| **BTC** Bitcoin | 45.408 | **-0,6** | -4,0 | -30 | -40 | -31 | -47 | -48 | -2,8 |
-| **ETH** Ethereum | 1.408 | **+1,7** | -1,5 | -23 | -41 | -21 | -53 | -53 | -64 |
-| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 14/12)_ · mínima de 52 semanas | 89,71 | **-0,8** | -1,5 | -1,9 | -8,0 | -12 | -15 | -16 | -20 |
+| **DXY** Indice Dolar DXY | 105,74 | **-0,2** | +0,9 | +2,2 | +6,1 | +6,2 | +7,7 | +7,6 | +9,5 |
+| **BRENT** Petroleo Brent | 83,17 | **-1,9** | -8,4 | -13 | -24 | +5,3 | +37 | +37 | +13 |
+| **BTC** Bitcoin | 44.234 | **-3,2** | -6,5 | -32 | -41 | -33 | -49 | -49 | -5,3 |
+| **ETH** Ethereum | 1.380 | **-0,3** | -3,4 | -25 | -42 | -23 | -53 | -54 | -65 |
+| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 15/12)_ | 89,83 | **+0,1** | -1,2 | -1,8 | -7,8 | -12 | -15 | -16 | -20 |
 
-**Brent em reais:** a confirmar (Brent sem fechamento confirmado).
+**Brent em reais:** R$ 480,08 por barril (15/12) · dia -1,9% · 1 mês -11% · no ano +44% (Brent do 1º vencimento × dólar).
 
 ---
 
@@ -205,11 +216,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 601 | -0,5 | +0,9 | -2,0 | 16/12 |
-| **Minerio de ferro Dalian** | 83 | -0,2 | -3,2 | -6,1 | 16/12 |
+| **Celulose fibra longa** | 596 | -0,5 | +0,9 | -2,0 | 16/12 |
+| **Minerio de ferro Dalian** | 82 | -0,2 | -3,2 | -6,1 | 16/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.538 a USD/CNY 6,68 = US$ 680/t com IVA
-- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 629 a USD/CNY 6,68 = US$ 94/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.520 a USD/CNY 6,71 = US$ 673/t com IVA
+- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 624 a USD/CNY 6,71 = US$ 93/t com IVA
 
 ---
 
@@ -246,12 +257,24 @@ Inflação implícita 2029 6,12% · 2032 6,17% · 2031/32 (descasado) 6,21% · F
 
 2s10s +17 bps (+3 no dia)
 
-**Regime** VIX 25,4 (+3,2%) · score de risco 1 de 5 · **regime de vol LIGADO**
+**Regime** VIX 25,4 (+3,2%) · score de risco 1 de 6 · **regime de vol LIGADO**
 
 ---
 
-### Notícias e fatos · 21
+### Notícias e fatos · 27
 
+- **AMZN** Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans to contest verdict (TradingView (Reuters) · 16/12) [abrir a fonte](https://www.tradingview.com/news/tradingview:a295acb12f82c:0-key-facts-amazon-signs-aws-deal-expects-about-220b-cash-capex-plans-to-contest-verdict/)
+  *Por que importa:* aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+- **NOK** Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finland job cuts (TradingView (Reuters) · 16/12) [abrir a fonte](https://www.tradingview.com/news/tradingview:774a6a4c14abd:0-key-facts-nokia-outlook-positive-bt-pact-extended-plans-about-205-finland-job-cuts/)
+  *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
+- **NVDA** Investors reassess Nvidia valuation after shares tumble 50% from all-time high (South China Morning Post · 16/12) [abrir a fonte](https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high)
+  *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
+- **NVDA** Prediction: Nvidia Stock Will Recover Its October Record High by June 2028 (Yahoo Finance · 16/12) [abrir a fonte](https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-recover-october-022002399.html)
+  *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
+- **MU** MU: resultado sai na próxima sessão (17/12) (agenda · 16/12)
+  *Por que importa:* resultado é o evento que mais move o papel em um dia; a vol implícita e o posicionamento sobem antes e caem depois
+- **UST** $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7% (TradingView (Reuters) · 16/12) [abrir a fonte](https://www.tradingview.com/news/binance_news:b647a322e094b:0-16-million-options-bet-targets-10-year-treasury-yield-below-4-7/)
+  *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
 - **USDBRL** Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe (Money Times · 15/12) [abrir a fonte](https://www.moneytimes.com.br/ibovespa-15-12-26-lils/)
   *Por que importa:* decisao de politica monetaria reprecifica toda a curva e o cambio
 - **PETR4** Petrobras anuncia novo recorde de produção no Campo de Búzios (CNN Brasil · 15/12) [abrir a fonte](https://www.cnnbrasil.com.br/infra/petrobras-anuncia-novo-recorde-de-producao-no-campo-de-buzios/)
@@ -317,11 +340,11 @@ Inflação implícita 2029 6,12% · 2032 6,17% · 2031/32 (descasado) 6,21% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 21h57 · DI ajuste D0 · Tesouro base 15/12 · UST CMT D0 · PTAX 15/12
-**Lacunas:** DXY sem barra de 15/12 (última 14/12); BRENT sem barra de 15/12 (última 14/12); DXY: barra de 15/12 é o início da sessão seguinte (última cotação 19:47 de Nova York); barra descartada, fica a de 14/12; BRENT: barra de 15/12 é o início da sessão seguinte (última cotação 19:37 de Nova York); barra descartada, fica a de 14/12.
+**Relógios:** Yahoo 06h28 · DI ajuste D0 · Tesouro base 15/12 · UST CMT D0 · PTAX 15/12
+**Lacunas:** nenhuma perna falhou.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
-Minério: proxy Dalian 629 CNY/t (2026-12-16).
-Celulose: proxy SHFE SP (fibra longa) 4.538 CNY/t; BHKP sem série diária.
+Minério: proxy Dalian 624 CNY/t (2026-12-16).
+Celulose: proxy SHFE SP (fibra longa) 4.520 CNY/t; BHKP sem série diária.
 **Fontes:** Yahoo Finance · B3 Boletim Diário · site do Tesouro Direto · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*

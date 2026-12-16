@@ -1,61 +1,56 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · ter 15/12 · 21h57 BRT
-Relógios: Yahoo 21h57 · DI ajuste D0 · Tesouro base
+FECHAMENTO DO LIVRO · ter 15/12 · 06h28 de 16/12 BRT
+Relógios: Yahoo 06h28 · DI ajuste D0 · Tesouro base
   15/12 · UST CMT D0 · PTAX 15/12
 
-ALERTAS DO DIA (42 · 2 críticos)
+ALERTAS DO DIA (51 · 2 críticos)
 [CRÍTICO] T05 EWY -14% no dia a US$ 119,32:
           movimento de 3,5 desvios para uma vol de
           20 dias de 71% a.a.
 [CRÍTICO] T08 EWY entrou em queda de -40% do pico:
           -46% do pico de 52s (US$ 219,20 em 18/06)
           a US$ 119,32
-[ATENÇÃO] C01 A curva FECHOU: F29 5 pregões seguidos
-          (-36 bps) · F30 -41 bps em 5 pregões · F30
-          5 pregões seguidos (-41 bps) (ajuste B3
-          15/12)
-[ATENÇÃO] C05 Pre 2032 FECHA 18 bps (PU +0,8%) (base
-          15/12)
-[ATENÇÃO] C02 Inclinação da curva DI: F30-F28 -21
-          bps em 5 pregões
-[ATENÇÃO] C06 Inflação implícita: implícita 2029
-          +224 bps acima do Focus · implícita 2032
-          -32 bps na semana · implícita 2031/32
-          (descasado) +226 bps acima do Focus
-[ATENÇÃO] T01 CVX fechou abaixo da média de 200 dias
-          pela 1ª sessão: US$ 191,42 vs MM200 US$
-          195,69 (-2,2%)
-[ATENÇÃO] T03 CNDX (iShares NASDAQ 100 UCITS ETF USD
-          (Acc)) formou death cross: MM50 US$ 1.613
-          cruzou abaixo da MM200 US$ 1.624 pela 2ª
-          sessão; preço US$ 1.497, -7,8% da MM200,
-          +3,6% em 12m
-(+34 em alertas.md)
+[ATENÇÃO] E05 AMZN · Key facts: Amazon signs AWS
+          deal; expects about $220B cash capex;
+          plans to contest verdict
+[ATENÇÃO] E05 NOK · Key facts: Nokia outlook
+          positive; BT pact extended; plans about
+          205 Finland job cuts
+[ATENÇÃO] E05 NVDA · Investors reassess Nvidia
+          valuation after shares tumble 50% from
+          all-time high
+[ATENÇÃO] E05 NVDA · Prediction: Nvidia Stock Will
+          Recover Its October Record High by June
+          2028
+[ATENÇÃO] T13 VIX cruzou 25: 25,4 (+3,2% no dia)
+[ATENÇÃO] E01 MU: resultado sai na próxima sessão
+          (17/12)
+(+43 em alertas.md)
 
-ALTAS  AMD +1,8% · LITE +1,8% · ETH +1,7% · SAPR4
-       +1,5% · AXIA3 +1,3%
-BAIXAS EWY -14% · NVDA -3,6% · BABA -2,9% · CVX
-       -2,8% · MELI34 -2,1%
+ALTAS  AMD +1,8% · LITE +1,8% · SAPR4 +1,5% · AXIA3
+       +1,3% · PLTR +1,2%
+BAIXAS EWY -14% · NVDA -3,6% · BTC -3,2% · BABA
+       -2,9% · CVX -2,8%
 
-NOTÍCIAS E FATOS (21 com materialidade ·
+NOTÍCIAS E FATOS (27 com materialidade ·
   noticias.md)
-· USDBRL Ibovespa cai 0,66% com ata do Copom e
-  pressão de NY; dólar sobe (Money Times)
-· PETR4 Petrobras anuncia novo recorde de produção
-  no Campo de Búzios (CNN Brasil)
-· AVGO Bernstein Names Broadcom Its Top Chip Pick as
-  OpenAI and Anthropic Drive 75% of Its AI Revenue
-  Outlook (Yahoo Finance)
-· PETR4 Petrobras bate novo recorde de produção em
-  Búzios, com 1,3 mi de barris por dia Por Reuters
-  (Investing.com)
-· AVGO Broadcom (AVGO) Could Be 43% Undervalued
-  After Fresh Earnings And Guidance (Yahoo Finance)
-· AMZN Amazon owes $27.8 million in lawsuit over
-  dietary supplements, US jury says (TradingView
-  (Reuters))
-  (+15)
+· AMZN Key facts: Amazon signs AWS deal; expects
+  about $220B cash capex; plans to contest verdict
+  (TradingView (Reuters))
+· NOK Key facts: Nokia outlook positive; BT pact
+  extended; plans about 205 Finland job cuts
+  (TradingView (Reuters))
+· NVDA Investors reassess Nvidia valuation after
+  shares tumble 50% from all-time high (South China
+  Morning Post)
+· NVDA Prediction: Nvidia Stock Will Recover Its
+  October Record High by June 2028 (Yahoo Finance)
+· MU MU: resultado sai na próxima sessão (17/12)
+  (agenda)
+· UST $16 Million Options Bet Targets 10-Year
+  Treasury Yield Below 4.7% (TradingView (Reuters))
+  (+21)
 
 CURVAS · taxa (Δ bps)
 DI (D0, Δ dia·sem bps) F28 13,59 (-1·-20) F29 13,60
@@ -71,7 +66,7 @@ TD (base 15/12, site do TD 18h00, Δ desde 14/12) Pre
     (descasado) 6,21% vs Focus IPCA 2027 5,32%
 UST (D0) 2y 4,67 (-5) · 10y 4,84 (-2) · 30y 5,24 (0)
     · 2s10s +17 (+3)
-Regime: VIX 25,4 (+3,2%) · score risco 1 de 5 ·
+Regime: VIX 25,4 (+3,2%) · score risco 1 de 6 ·
     regime de vol LIGADO
 
 LEITURA DA MESA
@@ -96,14 +91,7 @@ ter 22/12 ex-dividendo GFS US$ 0,12 (último
 ter 22/12 ex-dividendo PETR4 R$ 1,19 (último
     provento, Yahoo)
 
-LACUNAS: DXY sem barra de 15/12 (última 14/12);
-  BRENT sem barra de 15/12 (última 14/12); DXY:
-  barra de 15/12 é o início da sessão seguinte
-  (última cotação 19:47 de Nova York); barra
-  descartada, fica a de 14/12; BRENT: barra de 15/12
-  é o início da sessão seguinte (última cotação
-  19:37 de Nova York); barra descartada, fica a de
-  14/12.
+LACUNAS: nenhuma perna falhou.
 Fontes: Yahoo Finance · B3 Boletim Diário · site do
   Tesouro Direto · Treasury.gov CMT · BCB
 ```
@@ -187,11 +175,11 @@ MRVE3  MRV        5,05 -0,4 -1,0 +0,2 -4,7  -39  -35
 CURY3  Cury      25,00 +1,0 +3,1  -11  -20  -22  -17
 Macro
 USDBRL USD/BRL  5,7723  0,0 +0,8 +2,1  +14 +6,5 +5,4
-DXY*   DXY      105,92 +0,4 +1,2 +2,4 +6,3 +7,6 +7,8
-BRENT* Brent     84,78  0,0 -5,7  -12 +1,9  +39  +39
-BTC    BTC      45.408 -0,6 -4,0  -30  -31  -47  -48
-ETH    ETH       1.408 +1,7 -1,5  -23  -21  -53  -53
-MINER* Minerio   89,71 -0,8 -1,5 -1,9  -12  -15  -16
+DXY    DXY      105,74 -0,2 +0,9 +2,2 +6,2 +7,7 +7,6
+BRENT  Brent     83,17 -1,9 -8,4  -13 +5,3  +37  +37
+BTC    BTC      44.234 -3,2 -6,5  -32  -33  -49  -49
+ETH    ETH       1.380 -0,3 -3,4  -25  -23  -53  -54
+MINER* Minerio   89,83 +0,1 -1,2 -1,8  -12  -15  -16
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P
@@ -207,6 +195,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 629 CNY/t (2026-12-16).
-Celulose: proxy SHFE SP (fibra longa) 4.538 CNY/t;
+Minério: proxy Dalian 624 CNY/t (2026-12-16).
+Celulose: proxy SHFE SP (fibra longa) 4.520 CNY/t;
 BHKP sem série diária.
