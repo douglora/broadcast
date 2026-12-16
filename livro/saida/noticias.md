@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 12h05
+NOTÍCIAS E FATOS · 16/12 13h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 448 veículo fora da lista, 26 sem ativo, 3 teto); 2 falhas · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 505 veículo fora da lista, 31 sem ativo, 5 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -105,8 +105,22 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (85)
+## OUTRAS NOTÍCIAS (só manchete) (99)
 
+· PLTR Palantir: Elite Growth Still Justifies A Premium Valuation (PLTR) (Seeking Alpha) https://seekingalpha.com/article/4978327-palantir-elite-growth-still-justifies-a-premium-valuation
+· PLTR Palantir CEO Alex Karp says hires ‘unusually jagged’ talent that oftentimes get fired elsewhere (Fortune) https://fortune.com/2026/12/16/palantir-ceo-alex-karp-hiring-unusually-jagged-candidates-high-talent-bar-multi-billion-dollar-growth/
+· AVGO Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4978309-broadcom-the-hidden-2027-growth-engine
+· BTC Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:245250722094b:0-glassnode-says-bitcoin-loss-selling-has-lasted-eight-months-shorter-than-past-bear-markets/
+· BABA ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/16/3422843/0/en/alibaba-group-holding-limited-baba-shareholder-alert-bernstein-liebhard-llp-reminds-alibaba-group-holding-limited-investors-of-upcoming-deadline.html
+· BBDC4 O plano do Bradesco para educar sobre consórcios e ampliar o mercado no País (Brazil Journal) https://braziljournal.com/bem-planejado/o-plano-do-bradesco-para-educar-sobre-consorcios-e-ampliar-o-mercado-no-pais
+· BTC Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:39cec7bd6094b:0-bitcoin-falls-below-realized-price-and-cryptoquant-data-shows-past-bear-lows-sat-24-to-42-lower/
+· AMD AMD climbs after Trump considers expanding chip exports to China (Seeking Alpha) https://seekingalpha.com/news/4683333-amd-climbs-after-trump-considers-expanding-chip-exports-to-china
+· BABA Why Alibaba Group Bears Were Right Before The Drop (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-alibaba-group-bears-were-151017478.html
+· SBSP3 Tarcísio diz que há quem queira “machucar a reputação” da Sabesp (Poder360) https://www.poder360.com.br/poder-infra/tarcisio-diz-que-ha-quem-queira-machucar-a-reputacao-da-sabesp/
+· DI Tesouro Direto hoje: taxas voltam a subir enquanto mercado digere os sinais do Copom para 2027 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-taxas-voltam-a-subir-enquanto-mercado-digere-os-sinais-do-copom-para-2027/
+· INTC Bechtel to Complete Intel's Arizona Chipmaking Facility (Yahoo Finance) https://uk.finance.yahoo.com/news/bechtel-complete-intels-arizona-chipmaking-150000491.html
+· MU Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/seagate-soars-8-ai-chip-145845010.html
+· USDBRL Dólar cai ante real na contramão do exterior, apesar de pressão fiscal (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxOelgtZ1ZuaUc3MWJvN2hpTEF5Uy1VVUpQNUd6M0o4eFQ0UUk2S3lZbkJMdllselVScmNHYV9hS29QZ3FBTkxlUFh4UU5aR2k1TnhoMHY1c3hiQVgzb3pncmpUeXFxMlpJZzdhV2FNZC1LQlozd0VaZy1GMHZDcE5JekRGVGxJWnJBQmlVZmwzTi02QU9GOHJVWXdveXLSAaIBQVVfeXFMTk9EX3ZZVkJYWW1nay1VVmV4ZzB6SGdiNkpLOUJ3SG5jQUFBNGpCT3hlYmVUTHgzOFBuVWlKdDFnWWlyTE9iUExqdGJqcWZxVXFvZGFIbXhISzgwdHZ3SHN2MGdrX0FmT3pfdU02ZVYyZnNrR2FJS2Q3bTZ5RlQ2bjFRY1BKT0hreDBxLS1vUXRJbkJEQm56VkdNLVJlb2N4UE53?oc=5
 · SBSP3 Tarcísio defende privatização da Sabesp e destaca entregas em balanço de 4 anos de governo (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/tarcisio-defende-privatizacao-da-sabesp-e-destaca-entregas-em-balanco-de-4-anos-de-governo.ghtml
 · MU Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple (MarketWatch) https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a
 · ETH Tether Overtakes Ethereum To Become Second Biggest Crypto (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/tether-overtakes-ethereum-become-second-142200073.html
@@ -153,18 +167,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · BTC Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:ff0ebab5c094b:0-strategy-admits-strc-overissuance-eyes-cash-for-bitcoin-downturns/
 · BTC Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:9ebb6ae99094b:0-most-bitcoin-buyers-are-in-loss-as-cryptoquant-ceo-warns-of-more-pain/
 · AVGO Why Broadcom Is a Top AI Stock for 2027 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/why-broadcom-top-ai-stock-092601987.html
-· ITUB4 Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA (InfoMoney) https://www.infomoney.com.br/mercados/queda-da-selic-garante-alta-da-bolsa-itau-bba-aponta-o-que-realmente-move-o-ibovespa/
-· BTC 15-Year-Old Bitcoin Is Moving at 10x the Previous Monthly Record (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/15-old-bitcoin-moving-10x-090000617.html
-· BTC Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:98a1eb9e2094b:0-bitcoin-could-bottom-at-40k-or-sink-to-30k-cryptoquant-ceo-says/
-· AMZN STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips (Reuters) https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/
-· NVDA Nvidia shares down 50% from peak as reports of further Huang affairs emerge (Yahoo Finance) https://uk.finance.yahoo.com/news/nvidia-shares-down-50-peak-080636103.html
-· NVDA NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:367f02cc9094b:0-nvda-avgo-mu-amd-jump-overnight-china-reportedly-says-trump-is-open-to-more-chip-exports-nvidia-misses-bofa-s-top-5-for-2027/
-· NVDA The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips (The Wall Street Journal) https://news.google.com/rss/articles/CBMid0FVX3lxTE1fdUwxdTVVVkpESGtoTUR5M01tUldDWGZfR1d2bkwzaDc1THBJd3R5YkdwRDN3ZHRqSG5oQXpFa1JIRmQyRW1XZU5jZ0ViVUJTRHpzcndaeE1aQ2h6SmhpTEtlWHBIVnNKYnFKVDNVWUhtZW5xLW0w?oc=5
-· GOOGL What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships? (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzVwenI0VnRjQjIwMFRQQmkydTlDckhOdGtNVFZ2WGFCRUd0bmFaVXdsclhENWhodTZueVZOLXVZdlFZMHc3SW9TSV95ejdTZzJtWFhqSUZMWlE1bUpCazJzTnJtZlM1eHBWUVR4MzJ4ZEhhbW5fdHFUZktXZHQ4QlhNWHRYenk1a3l5R0NfV1RCd2lNbXc?oc=5
-· GFS GLOBALFOUNDRIES Inc. (GFS) latest stock news and headlines – Yahoo Finance (Yahoo Finance) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tN0sxNS1XYThLZ3kzZ2ZqZXg1OUhJMVd4Y1AtUllabkwzZGRGVDJPZndFdEctVXI5elVDVGZGdmRsQThVN1lBTF9yeFRXeWJKTDk2QWdkdw?oc=5
-· NOK Nokia Oyj (HLSE:NOKIA) Extends BT Network Deal, Is The Stock Undervalued? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nokia-oyj-hlse-nokia-extends-080811701.html
-· PLTR ‘Sick and tired of being treated like a criminal’: USDA workers learn Palantir is tracking them (Fortune) https://fortune.com/2026/12/16/usda-palantir-roots-return-to-office-employee-tracking/
-· NVDA Key facts: NVIDIA reports $115.8B Q3 revenue; discloses probes; New York AG subpoenas (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:a4d494598ab1e:0-key-facts-nvidia-reports-115-8b-q3-revenue-discloses-probes-new-york-ag-subpoenas/
-· UST Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand (CNBC) https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html
-· UST U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail (The Wall Street Journal) https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de
-· (+25 manchetes; lista completa em eventos/noticias.json)
+· (+39 manchetes; lista completa em eventos/noticias.json)
