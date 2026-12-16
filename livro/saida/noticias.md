@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 16h05
+NOTÍCIAS E FATOS · 16/12 17h18
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 505 veículo fora da lista, 33 sem ativo, 6 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 507 veículo fora da lista, 36 sem ativo, 4 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -16,7 +16,23 @@ Fonte: SEC EDGAR 2026-12-16
 id: E04-TSM-26000876-2026-12-16 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.
+Yahoo Finance · 16/12 16h05 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – However, I think this round of good news could kick-start a major rally to end 2026 and extend into 2027, making it an excellent stock to buy now.
+  – Companywide, Broadcom's revenue rose 97% year over year to $35.4 billion in its fiscal 2026's fourth quarter (ended Nov.
+  – However, its AI semiconductor division saw revenue of $22.3 billion, growing at an impressive 245% year-over-year pace.
+  – That is expected to continue for the foreseeable future, as they expect $26 billion in AI semiconductor revenue in Q1 of fiscal 2027.
+  – Investors knew all about the impressive growth Broadcom was expected to put up, as they told investors last quarter they expected their AI semiconductor revenue to double in fiscal 2027 to $115 billion.
+Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-just-raised-2027-guidance-190502646.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 16/12 16h05
+id: E05-AVGO-fb91861aba-2026-12-16 · status: pendente
 
 [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo
 Money Times · 16/12 15h21 · fonte única · licença: integral
@@ -146,8 +162,22 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (134)
+## OUTRAS NOTÍCIAS (só manchete) (148)
 
+· USDBRL Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-007-a-r57773-na-venda-2155813
+· LITE Lumentum climbs 7% alongside broad technology-sector rally (LITE) (Seeking Alpha) https://seekingalpha.com/news/4683500-lumentum-climbs-7-percent-alongside-broad-technology-sector-rally
+· USDBRL Ouro fecha em queda de 2% com dólar forte e perspectiva de alta dos juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-2-com-dolar-forte-e-perspectiva-de-alta-dos-juros-nos-eua-davs/
+· VALE3 Vale (VALE3) já caiu 22%, mas analistas veem chance de ações mais que dobrarem de valor (Suno Noticias) https://www.suno.com.br/noticias/vale-vale3-alta-114-analistas-jpmorgan/
+· AMZN What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal? (Yahoo Finance) https://sg.finance.yahoo.com/news/does-amazon-com-amzn-gain-191219003.html
+· BTC Bitcoin adds 333,700 new addresses while price slips toward $42,800, Santiment data shows (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:6418d42de094b:0-bitcoin-adds-333-700-new-addresses-while-price-slips-toward-42-800-santiment-data-shows/
+· BBAS3 Ele foi de menor aprendiz no Banco do Brasil a CEO da Irani: 'O cargo tem uma certa solidão' (Exame) https://exame.com/carreira/ele-foi-de-menor-aprendiz-no-banco-do-brasil-a-ceo-da-irani-o-cargo-tem-uma-certa-solidao/
+· MRVL Marvell Technology climbs 6% amid broad chip-stock rally (MRVL) (Seeking Alpha) https://seekingalpha.com/news/4683495-marvell-technology-climbs-6-percent-amid-broad-chip-stock-rally
+· MU Micron Stock at a Crossroads: Massive Rally or Brutal Sell-Off Ahead? (Yahoo Finance) https://au.finance.yahoo.com/news/micron-stock-crossroads-massive-rally-190000083.html
+· MU Is Micron the Best High-Growth Memory Chip Stock as Q1 Earnings Approach? (Yahoo Finance) https://au.finance.yahoo.com/news/micron-best-high-growth-memory-185000144.html
+· MU Micron Technology climbs 6% alongside expanded Apple memory deal (MU) (Seeking Alpha) https://seekingalpha.com/news/4683484-micron-technology-climbs-6-percent-alongside-expanded-apple-memory-deal
+· NVDA Nvidia: The CUDA Moat Leaks, The Price Assumes A Rupture (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4978363-nvidia-the-cuda-moat-leaks-the-price-assumes-a-rupture
+· GOOGL Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents (PR Newswire) https://www.prnewswire.com/news-releases/cognizant-collaborates-with-google-cloud-to-bring-industry-specific-intelligence-to-customer-experience-ai-agents-302969101.html
+· UST U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall (The Wall Street Journal) https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5
 · JPM JPMorgan, BofA to lend to NY semiconductor plants covered under U.S.-Japan deal - Nikkei (JPM) (Seeking Alpha) https://seekingalpha.com/news/4683488-jpmorgan-bofa-to-lend-to-ny-semiconductor-plants-covered-under-us-japan-deal---nikkei
 · USDBRL Ouro fecha em queda de 2% com dólar forte e perspectiva de juros mais altos pelo Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/ouro-fecha-em-queda-de-2-com-dolar-forte-e-perspectiva-de-juros-mais-altos-pelo-fed.htm
 · BAC Broadcom Stocks Climb 2.9% as Bernstein and BofA Name It Top Chip Pick (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:15ccd795b094b:0-broadcom-stocks-climb-2-9-as-bernstein-and-bofa-name-it-top-chip-pick/
@@ -194,18 +224,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · BABA Why Alibaba Group Bears Were Right Before The Drop (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-alibaba-group-bears-were-151017478.html
 · SBSP3 Tarcísio diz que há quem queira “machucar a reputação” da Sabesp (Poder360) https://www.poder360.com.br/poder-infra/tarcisio-diz-que-ha-quem-queira-machucar-a-reputacao-da-sabesp/
 · DI Tesouro Direto hoje: taxas voltam a subir enquanto mercado digere os sinais do Copom para 2027 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-taxas-voltam-a-subir-enquanto-mercado-digere-os-sinais-do-copom-para-2027/
-· INTC Bechtel to Complete Intel's Arizona Chipmaking Facility (Yahoo Finance) https://uk.finance.yahoo.com/news/bechtel-complete-intels-arizona-chipmaking-150000491.html
-· MU Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/seagate-soars-8-ai-chip-145845010.html
-· USDBRL Dólar cai ante real na contramão do exterior, apesar de pressão fiscal (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxOelgtZ1ZuaUc3MWJvN2hpTEF5Uy1VVUpQNUd6M0o4eFQ0UUk2S3lZbkJMdllselVScmNHYV9hS29QZ3FBTkxlUFh4UU5aR2k1TnhoMHY1c3hiQVgzb3pncmpUeXFxMlpJZzdhV2FNZC1LQlozd0VaZy1GMHZDcE5JekRGVGxJWnJBQmlVZmwzTi02QU9GOHJVWXdveXLSAaIBQVVfeXFMTk9EX3ZZVkJYWW1nay1VVmV4ZzB6SGdiNkpLOUJ3SG5jQUFBNGpCT3hlYmVUTHgzOFBuVWlKdDFnWWlyTE9iUExqdGJqcWZxVXFvZGFIbXhISzgwdHZ3SHN2MGdrX0FmT3pfdU02ZVYyZnNrR2FJS2Q3bTZ5RlQ2bjFRY1BKT0hreDBxLS1vUXRJbkJEQm56VkdNLVJlb2N4UE53?oc=5
-· SBSP3 Tarcísio defende privatização da Sabesp e destaca entregas em balanço de 4 anos de governo (g1) https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/tarcisio-defende-privatizacao-da-sabesp-e-destaca-entregas-em-balanco-de-4-anos-de-governo.ghtml
-· MU Micron’s stock zooms higher as the company reveals an $8.5 billion chip deal with Apple (MarketWatch) https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a
-· ETH Tether Overtakes Ethereum To Become Second Biggest Crypto (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/tether-overtakes-ethereum-become-second-142200073.html
-· BTC Gemini Warns It May Sell Bitcoin To Meet Redemption Request (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/gemini-warns-may-sell-bitcoin-141900576.html
-· USDBRL Dólar hoje segue nas máximas de quase 2 anos no exterior com apostas em altas de juros pelo Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/16/dolar-hoje-segue-nas-maximas-de-quase-2-anos-no-exterior-com-apostas-em-altas-de-juros-pelo-fed.ghtml
-· GOOGL Google Strengthens European Cloud Presence With German Deal (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:8471de992094b:0-google-strengthens-european-cloud-presence-with-german-deal/
-· BTC Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-hold-40-000-133035442.html
-· AMD AMD Is Up 100% in a Year on Gigawatt GPU Deals. Take Profits, or Buy More? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-100-gigawatt-gpu-deals-122026870.html
-· NVDA NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-vs-broadcom-ai-semiconductor-121700972.html
-· JPM JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-now-wall-street-lowest-120720453.html
-· NVDA UBS delivers telling verdict to Nvidia stock investors (Yahoo Finance) https://sg.finance.yahoo.com/news/ubs-delivers-telling-verdict-nvidia-120300693.html
-· (+74 manchetes; lista completa em eventos/noticias.json)
+· (+88 manchetes; lista completa em eventos/noticias.json)
