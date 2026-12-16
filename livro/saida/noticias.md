@@ -1,6 +1,51 @@
-NOTÍCIAS E FATOS · 16/12 17h18
+NOTÍCIAS E FATOS · 16/12 18h37
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 507 veículo fora da lista, 36 sem ativo, 4 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 512 veículo fora da lista, 34 sem ativo, 3 teto) · cvm ok 4 novos de 7 (6 cias casadas) · sec ok 0 novos em 3 dias
+
+## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
+
+[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco ou Sociedade) comunica aos seus acionistas e ao mercado em geral que o Conselho d…
+CVM · entregue 16/12/2026 18:31
+Do documento:
+  – Serão beneficiados os acionistas que estiverem inscritos nos registros da Sociedade em  28.12.2026 (data-base de direito), e as ações passarão a ser negociadas “ex-juros sobre  o capital próprio complementares” a partir…
+  – Os juros sobre o capital próprio relativos às ações custodiadas na B3 serão repassados  aos seus titulares pelos respectivos agentes de custódia.
+  – Cidade de Deus, Osasco, SP, 16 de dezembro de 2026      Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601458
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: BBDC4
+Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco o…'
+Fonte: CVM 16/12
+id: E03-BBDC4-1601458-2026-12-16 · status: pendente · íntegra disponível
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 16/12/2026 18:22 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601451
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 16/12
+id: E03-AXIA3-1601451-2026-12-16 · status: linha
+
+[INFO] E03 · AXIA3 · Aviso aos Acionistas: Outros avisos
+CVM · entregue 16/12/2026 18:18 · Outros avisos
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601448
+Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou aviso aos acionistas sobre Outros avisos'
+Fonte: CVM 16/12
+id: E03-AXIA3-1601448-2026-12-16 · status: linha
+
+[INFO] E03 · DIRR3 · Participação relevante: SPX Gestão de Recursos Ltda. passou a ter 10,39%
+CVM · entregue 16/12/2026 18:11 · Aquisição/Alienação de Participação Acionária Relevante / Declaração de Aquisição de Participação Acionária Relevante
+Do documento:
+  – Belo Horizonte, December 16, 2026    Paulo Henrique Martins de Sousa  CFO and IR Officer                                                  TEXT - 52579528v1 6947.34
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601436
+Por que importa: quem cruza 5% de uma companhia tem de avisar (Resolução CVM 44, art. 12); o fluxo de compra ou venda já aconteceu, não no dia do aviso
+Ativos: DIRR3
+Como falar: 'SPX Gestão de Recursos Ltda. passou a ter 10,39% na Direcional Engenharia; é aviso de participação, não fato relevante'
+Fonte: CVM 16/12
+id: E03-DIRR3-1601436-2026-12-16 · status: linha · íntegra disponível
+
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -48,7 +93,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KLBN4 · USDBRL
 Como falar: 'saiu no Money Times: Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode muda…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 16/12 15h21
-id: E05-KLBN4-f4d28c5676-2026-12-16 · status: pendente · íntegra disponível
+id: E05-KLBN4-f4d28c5676-2026-12-16 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · BTC · Bitcoin sinks below $43K as investors pull $780M from ETFs
 TradingView (Reuters) · 16/12 13h24 · fonte única · licença: manchete
@@ -162,8 +207,20 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (148)
+## OUTRAS NOTÍCIAS (só manchete) (160)
 
+· GOOGL Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html
+· MU Options Action: Micron reports earnings tomorrow (CNBC) https://www.cnbc.com/video/2026/12/16/options-action-micron-reports-earnings-tomorrow.html
+· BTC Bitcoin High Income ETF declares monthly distribution of $0.3878 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:bc9a72823094b:0-bitcoin-high-income-etf-declares-monthly-distribution-of-0-3878/
+· USDBRL Dólar sobe a R$ 5,776 e Bolsa avança puxada por ações de bancos (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-a-r-5776-e-bolsa-avanca-puxada-por-acoes-de-bancos/
+· USDBRL Dólar fecha estável com cautela fiscal no Brasil e incertezas sobre inteligência artificial no exterior (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-estavel-com-cautela-fiscal-no-brasil-e-incertezas-sobre-inteligencia-artificial-no-exterior
+· USDBRL Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-leve-alta-de-009-com-avanco-global-da-moeda-e-expectativa-de-aperto-monetario-nos-eua-davs/
+· USDBRL Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/16/dolar-a-vista-fecha-em-alta-de-007-a-r57773-na-venda.htm
+· PETR4 Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/
+· CVX Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE) (Seeking Alpha) https://seekingalpha.com/news/4683473-chevron-wins-approval-from-texas-regulator-for-microsoft-data-center-power-plant
+· NVDA New York attorney general investigating Nvidia over affairs, Megaspeed relationship (Yahoo Finance) https://finance.yahoo.com/technology/ai/article/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html
+· AMD Why are Intel and AMD stocks rising on Wednesday? (TradingView (Reuters)) https://www.tradingview.com/news/invezz:f35f81241094b:0-why-are-intel-and-amd-stocks-rising-on-wednesday/
+· JPM JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown
 · USDBRL Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-007-a-r57773-na-venda-2155813
 · LITE Lumentum climbs 7% alongside broad technology-sector rally (LITE) (Seeking Alpha) https://seekingalpha.com/news/4683500-lumentum-climbs-7-percent-alongside-broad-technology-sector-rally
 · USDBRL Ouro fecha em queda de 2% com dólar forte e perspectiva de alta dos juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-2-com-dolar-forte-e-perspectiva-de-alta-dos-juros-nos-eua-davs/
@@ -212,16 +269,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · MU Micron’s memory pricing power faces next test as Q1 earnings approach (MU) (Seeking Alpha) https://seekingalpha.com/news/4683365-micron-s-memory-pricing-power-faces-next-test-as-q1-earnings-approach
 · BTC Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html
 · AMZN Amazon.com, Inc. (AMZN) stock price, news, quote and history (Yahoo Finance) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
-· NVDA Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs (Barron's) https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5
-· PLTR Palantir: Elite Growth Still Justifies A Premium Valuation (PLTR) (Seeking Alpha) https://seekingalpha.com/article/4978327-palantir-elite-growth-still-justifies-a-premium-valuation
-· PLTR Palantir CEO Alex Karp says hires ‘unusually jagged’ talent that oftentimes get fired elsewhere (Fortune) https://fortune.com/2026/12/16/palantir-ceo-alex-karp-hiring-unusually-jagged-candidates-high-talent-bar-multi-billion-dollar-growth/
-· AVGO Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4978309-broadcom-the-hidden-2027-growth-engine
-· BTC Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:245250722094b:0-glassnode-says-bitcoin-loss-selling-has-lasted-eight-months-shorter-than-past-bear-markets/
-· BABA ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/16/3422843/0/en/alibaba-group-holding-limited-baba-shareholder-alert-bernstein-liebhard-llp-reminds-alibaba-group-holding-limited-investors-of-upcoming-deadline.html
-· BBDC4 O plano do Bradesco para educar sobre consórcios e ampliar o mercado no País (Brazil Journal) https://braziljournal.com/bem-planejado/o-plano-do-bradesco-para-educar-sobre-consorcios-e-ampliar-o-mercado-no-pais
-· BTC Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:39cec7bd6094b:0-bitcoin-falls-below-realized-price-and-cryptoquant-data-shows-past-bear-lows-sat-24-to-42-lower/
-· AMD AMD climbs after Trump considers expanding chip exports to China (Seeking Alpha) https://seekingalpha.com/news/4683333-amd-climbs-after-trump-considers-expanding-chip-exports-to-china
-· BABA Why Alibaba Group Bears Were Right Before The Drop (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-alibaba-group-bears-were-151017478.html
-· SBSP3 Tarcísio diz que há quem queira “machucar a reputação” da Sabesp (Poder360) https://www.poder360.com.br/poder-infra/tarcisio-diz-que-ha-quem-queira-machucar-a-reputacao-da-sabesp/
-· DI Tesouro Direto hoje: taxas voltam a subir enquanto mercado digere os sinais do Copom para 2027 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-taxas-voltam-a-subir-enquanto-mercado-digere-os-sinais-do-copom-para-2027/
-· (+88 manchetes; lista completa em eventos/noticias.json)
+· (+100 manchetes; lista completa em eventos/noticias.json)

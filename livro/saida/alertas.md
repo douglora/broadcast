@@ -1,4 +1,4 @@
-ALERTAS · intradia
+ALERTAS · eventos
 
 (pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo
 Money Times · 16/12 15h21 · fonte única · licença: integral
@@ -16,7 +16,7 @@ Como falar: 'saiu no Money Times: Klabin (KLBN11): Após queda de 24% no ano, Ge
 Fonte: Money Times 16/12 15h21
 ids: E05-KLBN4-f4d28c5676-2026-12-16
 
-[ATENÇÃO] E05 · AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.
 Yahoo Finance · 16/12 16h05 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
@@ -30,29 +30,44 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 16/12 16h05
-Push: [ATENÇÃO] AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This C · detalhe na sessão
 ids: E05-AVGO-fb91861aba-2026-12-16
 
+[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco ou Sociedade) comunica aos seus acionistas e ao mercado em geral que o Conselho d…
+CVM · entregue 16/12/2026 18:31
+Do documento:
+  – Serão beneficiados os acionistas que estiverem inscritos nos registros da Sociedade em  28.12.2026 (data-base de direito), e as ações passarão a ser negociadas “ex-juros sobre  o capital próprio complementares” a partir…
+  – Os juros sobre o capital próprio relativos às ações custodiadas na B3 serão repassados  aos seus titulares pelos respectivos agentes de custódia.
+  – Cidade de Deus, Osasco, SP, 16 de dezembro de 2026      Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601458
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: BBDC4
+Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco o…'
+Fonte: CVM 16/12
+Push: [ATENÇÃO] BBDC4 · Fato Relevante · detalhe na sessão
+ids: E03-BBDC4-1601458-2026-12-16
+
 Info (só linha no Fechamento):
-· E05 USDBRL · Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda Por Reuters
-· E05 LITE · Lumentum climbs 7% alongside broad technology-sector rally (LITE)
-· E05 USDBRL · Ouro fecha em queda de 2% com dólar forte e perspectiva de alta dos juros nos EUA
-· E05 VALE3 · Vale (VALE3) já caiu 22%, mas analistas veem chance de ações mais que dobrarem de valor
-· E05 AMZN · What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?
-· E05 BTC · Bitcoin adds 333,700 new addresses while price slips toward $42,800, Santiment data shows
-· E05 BBAS3 · Ele foi de menor aprendiz no Banco do Brasil a CEO da Irani: 'O cargo tem uma certa solidão'
-· E05 MRVL · Marvell Technology climbs 6% amid broad chip-stock rally (MRVL)
-· E05 MU · Micron Stock at a Crossroads: Massive Rally or Brutal Sell-Off Ahead?
-· E05 MU · Is Micron the Best High-Growth Memory Chip Stock as Q1 Earnings Approach?
-· E05 MU · Micron Technology climbs 6% alongside expanded Apple memory deal (MU)
-· E05 NVDA · Nvidia: The CUDA Moat Leaks, The Price Assumes A Rupture (NASDAQ:NVDA)
-· E05 GOOGL · Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents
-· E05 UST · U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall
+· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E03 AXIA3 · Aviso aos Acionistas: Outros avisos
+· E03 DIRR3 · Participação relevante: SPX Gestão de Recursos Ltda. passou a ter 10,39%
+· E05 GOOGL · Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400
+· E05 MU · Options Action: Micron reports earnings tomorrow
+· E05 BTC · Bitcoin High Income ETF declares monthly distribution of $0.3878
+· E05 USDBRL · Dólar sobe a R$ 5,776 e Bolsa avança puxada por ações de bancos
+· E05 USDBRL · Dólar fecha estável com cautela fiscal no Brasil e incertezas sobre inteligência artificial no exterior
+· E05 USDBRL · Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA
+· E05 USDBRL · Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda
+· E05 PETR4 · Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos
+· E05 CVX · Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)
+· E05 NVDA · New York attorney general investigating Nvidia over affairs, Megaspeed relationship
+· E05 AMD · Why are Intel and AMD stocks rising on Wednesday?
+· E05 JPM · JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown
 
 
 Alertas do dia (todos, com status):
+· pendente  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A
 · pendente  E05 AVGO — AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Mon
-· pendente  E05 KLBN4 — KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, ma
+· expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, ma
 · expirado  E05 BTC — BTC · Bitcoin sinks below $43K as investors pull $780M from ETFs
 · expirado  E05 BABA — BABA · Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of Jan
 · expirado  E05 GOOGL — GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1
@@ -69,4 +84,4 @@ Alertas do dia (todos, com status):
 · linha     F03 BRENT — Brent sobe a US$ 86,63 (+4,2% no dia) (parcial, intradia)
 · linha     F02 DXY — DXY sobe a 106,60 (+0,8% no dia) (parcial, intradia)
 · linha     F06 BTC — BTC cai a US$ 42.698 (-15% em 7 dias) (parcial, intradia)
-· (+151 notícias só manchete, em noticias.md)
+· (+166 notícias só manchete, em noticias.md)

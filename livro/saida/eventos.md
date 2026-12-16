@@ -1,126 +1,88 @@
 ALERTAS · eventos
 
-(pendente de slot anterior) [CRÍTICO] T05 · EWY -14% no dia a US$ 119,32: movimento de 3,5 desvios para uma vol de 20 dias de 71% a.a.
-1m -16% · 6m -42% · YTD +23%
-Por que importa: acima de 3 desvios o movimento sai do ruído e costuma vir de fato novo ou fluxo forçado
-Como falar: 'o movimento de hoje é atípico para este papel; antes de mexer, saber o motivo'
-Fonte: Yahoo Finance fech. 15/12
-ids: T05-EWY-queda-2026-12-15
-
-(pendente de slot anterior) [CRÍTICO] T08 · EWY entrou em queda de -40% do pico: -46% do pico de 52s (US$ 219,20 em 18/06) a US$ 119,32
-1m -16% · 6m -42% · 12m +32%
-Kospi: 1m -5,3% · 6m -43%: o mercado caiu junto
-Por que importa: -40% do pico é o limiar que a indústria chama de queda de -40% do pico; recuperar o pico exige +84%
-Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
-Anula/Confirma: rearma acima de -35% do pico
-Fonte: Yahoo Finance fech. 15/12
-ids: T08-EWY--40-2026-12-15
-
-(pendente de slot anterior) [ATENÇÃO] E05 · USDBRL · Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe
-Money Times · 15/12 18h53 · fonte única · licença: integral
+(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo
+Money Times · 16/12 15h21 · fonte única · licença: integral
 Do texto:
-  – Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe Em mais um pregão negativo, o Ibovespa (IBOV) foi pressionado pela expectativa de política monetária ainda restritiva no início de 2027 e por Wall Street.
-  – Nesta terça-feira (15), o principal índice da bolsa brasileira terminou as negociações com queda de 0,66%, aos 162.465,66 pontos, na mínima intradia.
-  – Já o dólar à vista encerrou o dia a R$ 5,7724, em leve queda de 0,03%.
-  – Por aqui, os investidores reagiram à ata da última decisão do Comitê de Política Monetária (Copom), que manteve a Selic em 13,75% ao ano pela segunda vez consecutiva.
-  – “A comunicação [do Copom] reduz as perspectivas de início de um ciclo de cortes nos juros nos primeiros meses de 2027”, afirma Rafael Dadoorian, head de mesa de renda fixa da Convexa Investimentos.
-  – Altas e quedas do Ibovespa A ponta positiva do Ibovespa foi liderada por Yduqs (YDUQ3), que terminou o pregão com alta de 5,83% (R$ 10,90).
-Link: https://www.moneytimes.com.br/ibovespa-15-12-26-lils/
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: USDBRL · DI
-Como falar: 'saiu no Money Times: Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe; confirmar o número no texto antes de repassar'
-Fonte: Money Times 15/12 18h53
-ids: E05-USDBRL-0d2c01d957-2026-12-15
+  – Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo A queda de 24% das ações da Klabin (KLBN11) em 2026 abriu uma janela de oportunidade para os investidores, segundo a Genial…
+  – Em relatório, a corretora elevou a recomendação dos papéis de neutra para compra, mesmo após reduzir seu preço-alvo de R$ 20 para R$ 18,75.
+  – Considerando a cotação de R$ 14,25, registrada em 11 de dezembro, o novo preço-alvo representa um potencial de valorização de 31,6% em 12 meses.
+  – Incluindo os dividendos projetados, o retorno total esperado chega a 38%.
+  – A mudança de recomendação ocorre em meio à pressão sobre as ações da fabricante de papel e celulose, que acumulam desvalorização de aproximadamente 23% em 12 meses e são negociadas próximas das mínimas de 52 semanas.
+  – Enquanto os papéis recuaram 24% no ano, o preço-alvo da Genial foi reduzido em aproximadamente 6%.
+Link: https://www.moneytimes.com.br/klabin-klbn11-apos-queda-de-24-no-ano-genial-eleva-recomendacao-mas-dolar-pode-mudar-tudo/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: KLBN4 · USDBRL
+Como falar: 'saiu no Money Times: Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode muda…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 16/12 15h21
+ids: E05-KLBN4-f4d28c5676-2026-12-16
 
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras anuncia novo recorde de produção no Campo de Búzios
-CNN Brasil · 15/12 17h26 · fonte única · licença: resumo
+(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.
+Yahoo Finance · 16/12 16h05 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – A Petrobras anunciou nesta terça-feira (15) um novo recorde de produção no campo de Búzios, que superou a produção média diária de 1 milhão e 300 mil barris por dia.
-  – Ao todo, a plataforma P-78 atingiu a marca de 212 mil barris de petróleo diários, acima da capacidade nominal da unidade, que é de 180 mil barris.
-  – O recorde anterior era da P-43, quando a plataforma produziu 188,9 mil barris em um dia, em 2006.
-  – "A P-79 começou a produzir com três meses de antecedência em relação ao que estava previsto no Plano de Negócios 2026-2030 e está em processo de desenvolvimento da produção (ramp up), para alcance da capacidade máxima d…
-  – O destaque é o Almirante Tamandaré, que mantém produção de 270 mil barris por dia, e a P-75, que retomou seu recorde após quase oito anos, alcançando 169 mil barris diários.
-  – Ao todo, o campo terá 12 unidades no total.
-Link: https://www.cnnbrasil.com.br/infra/petrobras-anuncia-novo-recorde-de-producao-no-campo-de-buzios/
-Por que importa: evento operacional afeta producao e custo no trimestre corrente
-Ativos: PETR4
-Como falar: 'saiu no CNN Brasil: Petrobras anuncia novo recorde de produção no Campo de Búzios; confirmar o número no texto antes de repassar'
-Fonte: CNN Brasil 15/12 17h26
-ids: E05-PETR4-35ca8fc964-2026-12-15
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Bernstein Names Broadcom Its Top Chip Pick as OpenAI and Anthropic Drive 75% of Its AI Revenue Outlook
-Yahoo Finance · 15/12 13h08 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Bernstein's semiconductor team has named Broadcom (AVGO) its top chip pick, effectively making a leveraged bet that OpenAI and Anthropic, which are expected to account for roughly three-quarters of Broadcom's AI revenue…
-  – The call comes as the sector is under heavy pressure, with the PHLX Semiconductor Index ($SOX) still up roughly 25% for the year but down about 39% from its June peak.
-  – More News from Barchart - 1 Analyst Sees Micron at $760.
-  – Why December 17 Will Be a Make-or-Break Day for MU Stock.
-  – AVGO "is a levered bet on the labs," asserted Rasgon in his note.
-  – That kind of customer concentration would normally raise red flags, but the analyst argues the labs' commitment to spending is more durable than the market assumes: "They appear ready to spend until they either go bankr…
-Link: https://finance.yahoo.com/technology/ai/articles/bernstein-names-broadcom-top-chip-160815415.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – However, I think this round of good news could kick-start a major rally to end 2026 and extend into 2027, making it an excellent stock to buy now.
+  – Companywide, Broadcom's revenue rose 97% year over year to $35.4 billion in its fiscal 2026's fourth quarter (ended Nov.
+  – However, its AI semiconductor division saw revenue of $22.3 billion, growing at an impressive 245% year-over-year pace.
+  – That is expected to continue for the foreseeable future, as they expect $26 billion in AI semiconductor revenue in Q1 of fiscal 2027.
+  – Investors knew all about the impressive growth Broadcom was expected to put up, as they told investors last quarter they expected their AI semiconductor revenue to double in fiscal 2027 to $115 billion.
+Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-just-raised-2027-guidance-190502646.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Bernstein Names Broadcom Its Top Chip Pick as OpenAI and Anthropic Drive 75% of Its AI Re…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 15/12 13h08
-ids: E05-AVGO-89a7b9d6c9-2026-12-15
+Como falar: 'saiu no Yahoo Finance: Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 16/12 16h05
+ids: E05-AVGO-fb91861aba-2026-12-16
 
-(pendente de slot anterior) [ATENÇÃO] T13 · VIX cruzou 25: 25,4 (+3,2% no dia)
-VIX 25,4 (+3,2%)
-Por que importa: VIX acima de 20 é o mercado pagando por proteção; acima de 30 as correlações vão a 1 e o que manda é o tamanho da posição
-Como falar: 'dia de aversão a risco: não é hora de decidir pelo preço de tela'
-Fonte: Cboe via Yahoo, fech. 16/12
-ids: T13-VIX-vix25-2026-12-16
-
-(pendente de slot anterior) [ATENÇÃO] E01 · MU: resultado sai na próxima sessão (17/12)
-qui 17/12 · horário não confirmado · estimado (Yahoo)
-Vol de 20 dias +121% a.a. ⇒ movimento típico de 1 dia ±7,6%
-Chega ao resultado com 1m -4,5% · 6m -27% · YTD +161%
-Consenso: não disponível (sem fonte licenciada); usar o release e o guidance anterior
-Por que importa: resultado é o evento que mais move o papel em um dia; a vol implícita e o posicionamento sobem antes e caem depois
-Como falar: 'o resultado sai amanhã; o movimento típico do papel num dia é o da vol acima, e o mercado costuma exagerar na abertura'
-Fonte: Yahoo
-ids: E01-MU-D-1-2026-12-16
-
-(pendente de slot anterior) [ATENÇÃO] E05 · UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
-TradingView (Reuters) · 16/12 00h55 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/binance_news:b647a322e094b:0-16-million-options-bet-targets-10-year-treasury-yield-below-4-7/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: UST
-Como falar: 'saiu no TradingView (Reuters): $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 16/12 00h55
-ids: E05-UST-c978923edf-2026-12-16
-
-[ATENÇÃO] E05 · NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 2028
-Yahoo Finance · 15/12 23h20 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – The kitchen is real, because Vera Rubin generated nearly $20 billion in its first quarter of shipments, and management expects fiscal 2028 revenue to grow about 75%.
-  – The shares, though, closed at $127.53 on Dec.
-  – 11, roughly 47% below the $239.24 record close on Oct.
-  – That's a bear market, and it would take an 88% rebound to break even.
-  – I predict Nvidia gets all the way back by June 30, 2028, but only after it earns every box on my checklist.
-  – CEO Invests $2.6 Billion In One Stock.
-Link: https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-recover-october-022002399.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA
-Como falar: 'saiu no Yahoo Finance: Prediction: Nvidia Stock Will Recover Its October Record High by June 2028; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 15/12 23h20
-Push: [ATENÇÃO] NVDA · Prediction · detalhe na sessão
-ids: E05-NVDA-1d2151fe91-2026-12-16
+[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco ou Sociedade) comunica aos seus acionistas e ao mercado em geral que o Conselho d…
+CVM · entregue 16/12/2026 18:31
+Do documento:
+  – Serão beneficiados os acionistas que estiverem inscritos nos registros da Sociedade em  28.12.2026 (data-base de direito), e as ações passarão a ser negociadas “ex-juros sobre  o capital próprio complementares” a partir…
+  – Os juros sobre o capital próprio relativos às ações custodiadas na B3 serão repassados  aos seus titulares pelos respectivos agentes de custódia.
+  – Cidade de Deus, Osasco, SP, 16 de dezembro de 2026      Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601458
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: BBDC4
+Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco o…'
+Fonte: CVM 16/12
+Push: [ATENÇÃO] BBDC4 · Fato Relevante · detalhe na sessão
+ids: E03-BBDC4-1601458-2026-12-16
 
 Info (só linha no Fechamento):
-· E05 ETH · Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low
-· E05 MU · Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test
-· E05 BTC · Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows
-· E05 NVDA · Bank of America aggressively revamps Nvidia stock target for 2027
-· E05 BTC · Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough
-· E05 PETR4 · Ao vivo: STF julga ação da Petrobras contra cobrança de R$ 492,8 milhões
-· E05 NVDA · NVIDIA’s Earnings Aren’t the Problem—It’s the Growing Cost of Lost Trust
+· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E03 AXIA3 · Aviso aos Acionistas: Outros avisos
+· E03 DIRR3 · Participação relevante: SPX Gestão de Recursos Ltda. passou a ter 10,39%
+· E05 GOOGL · Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400
+· E05 MU · Options Action: Micron reports earnings tomorrow
+· E05 BTC · Bitcoin High Income ETF declares monthly distribution of $0.3878
+· E05 USDBRL · Dólar sobe a R$ 5,776 e Bolsa avança puxada por ações de bancos
+· E05 USDBRL · Dólar fecha estável com cautela fiscal no Brasil e incertezas sobre inteligência artificial no exterior
+· E05 USDBRL · Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA
+· E05 USDBRL · Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda
+· E05 PETR4 · Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos
+· E05 CVX · Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)
+· E05 NVDA · New York attorney general investigating Nvidia over affairs, Megaspeed relationship
+· E05 AMD · Why are Intel and AMD stocks rising on Wednesday?
+· E05 JPM · JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown
 
 
 Alertas do dia (todos, com status):
-· pendente  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
-· pendente  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
-· pendente  E01 MU — MU: resultado sai na próxima sessão (17/12)
-· pendente  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
-· (+22 notícias só manchete, em noticias.md)
+· pendente  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A
+· pendente  E05 AVGO — AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Mon
+· expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, ma
+· expirado  E05 BTC — BTC · Bitcoin sinks below $43K as investors pull $780M from ETFs
+· expirado  E05 BABA — BABA · Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of Jan
+· expirado  E05 GOOGL — GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 MU — MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotia
+· expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; marg
+· expirado  E05 AMZN — AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans t
+· expirado  E05 NOK — NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finla
+· expirado  E05 NVDA — NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time
+· expirado  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
+· expirado  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
+· expirado  E01 MU — MU: resultado sai na próxima sessão (17/12)
+· expirado  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
+· linha     F03 BRENT — Brent sobe a US$ 86,63 (+4,2% no dia) (parcial, intradia)
+· linha     F02 DXY — DXY sobe a 106,60 (+0,8% no dia) (parcial, intradia)
+· linha     F06 BTC — BTC cai a US$ 42.698 (-15% em 7 dias) (parcial, intradia)
+· (+166 notícias só manchete, em noticias.md)
 
