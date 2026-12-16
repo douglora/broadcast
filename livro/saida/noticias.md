@@ -1,8 +1,26 @@
-NOTÍCIAS E FATOS · 15/12 17h05
+NOTÍCIAS E FATOS · 15/12 21h57
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 499 veículo fora da lista, 30 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 505 veículo fora da lista, 29 sem ativo, 29 teto) · cvm ok 2 novos de 3 (3 cias casadas) · sec ok 1 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+
+[INFO] E03 · ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 15/12/2026 19:45 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601204
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: ALUP4
+Como falar: 'a Alupar publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 15/12
+id: E03-ALUP4-1601204-2026-12-15 · status: linha
+
+[INFO] E03 · KLBN4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 15/12/2026 18:07 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601022
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: KLBN4
+Como falar: 'a Klabin publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 15/12
+id: E03-KLBN4-1601022-2026-12-15 · status: linha
 
 [INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 14/12/2026 22:23 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -14,7 +32,7 @@ Fonte: CVM 14/12
 id: E03-PETR4-1600768-2026-12-14 · status: linha
 
 
-## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+## SEC (8-K, 6-K, 10-Q, 10-K) (2)
 
 [ATENÇÃO] E04 · KO · 8-K: 5.02 entrada ou saida de diretor ou conselheiro
 SEC EDGAR · aceito 14/12 18h38 · 8-K
@@ -32,8 +50,88 @@ Como falar: 'a KO protocolou 8-K na SEC (5.02 entrada ou saida de diretor ou con
 Fonte: SEC EDGAR 2026-12-14
 id: E04-KO-26000573-2026-12-14 · status: expirado · íntegra disponível
 
+[INFO] E04 · JPM · 8-K: 8.01 outros eventos
+SEC EDGAR · aceito 15/12 18h15 · 8-K
+Do documento:
+  – ☐  *   Any Issuer Notice to JPMorgan Chase & Co. under SEC Release No. 34-106402 should be delivered to the above principal executive offices with a copy to TSV.Notice@jpmchase.com.
+  – On December 15, 2026, JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037 (the “Subordinated Notes”).
+  – The offering of the Subordinated Notes was registered under the Securities Act of 1933, as amended, pursuant to a registration statement on Form S-3 (File No. 333-285537), as amended.
+  – In connection with this offering, the legal opinion as to the legality of the Subordinated Notes is being filed as Exhibit 5.1 to this report.
+  – (d) Exhibits   5.1   Opinion of Simpson Thacher & Bartlett LLP as to the legality of the Subordinated Notes.
+  – 23.1   Consent of Simpson Thacher & Bartlett LLP (included as part of Exhibit 5.1).
+Link: https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm
+Por que importa: documento da companhia na SEC
+Ativos: JPM
+Como falar: 'a JPM protocolou 8-K na SEC (8.01 outros eventos)'
+Fonte: SEC EDGAR 2026-12-15
+id: E04-JPM-26497514-2026-12-15 · status: linha · íntegra disponível
 
-## NOTÍCIAS COM MATERIALIDADE (16)
+
+## NOTÍCIAS COM MATERIALIDADE (20)
+
+[ATENÇÃO] E05 · USDBRL · Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe
+Money Times · 15/12 18h53 · fonte única · licença: integral
+Do texto:
+  – Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe Em mais um pregão negativo, o Ibovespa (IBOV) foi pressionado pela expectativa de política monetária ainda restritiva no início de 2027 e por Wall Street.
+  – Nesta terça-feira (15), o principal índice da bolsa brasileira terminou as negociações com queda de 0,66%, aos 162.465,66 pontos, na mínima intradia.
+  – Já o dólar à vista encerrou o dia a R$ 5,7724, em leve queda de 0,03%.
+  – Por aqui, os investidores reagiram à ata da última decisão do Comitê de Política Monetária (Copom), que manteve a Selic em 13,75% ao ano pela segunda vez consecutiva.
+  – “A comunicação [do Copom] reduz as perspectivas de início de um ciclo de cortes nos juros nos primeiros meses de 2027”, afirma Rafael Dadoorian, head de mesa de renda fixa da Convexa Investimentos.
+  – Altas e quedas do Ibovespa A ponta positiva do Ibovespa foi liderada por Yduqs (YDUQ3), que terminou o pregão com alta de 5,83% (R$ 10,90).
+Link: https://www.moneytimes.com.br/ibovespa-15-12-26-lils/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: USDBRL · DI
+Como falar: 'saiu no Money Times: Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe; confirmar o número no texto antes de repassar'
+Fonte: Money Times 15/12 18h53
+id: E05-USDBRL-0d2c01d957-2026-12-15 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E05 · PETR4 · Petrobras anuncia novo recorde de produção no Campo de Búzios
+CNN Brasil · 15/12 17h26 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A Petrobras anunciou nesta terça-feira (15) um novo recorde de produção no campo de Búzios, que superou a produção média diária de 1 milhão e 300 mil barris por dia.
+  – Ao todo, a plataforma P-78 atingiu a marca de 212 mil barris de petróleo diários, acima da capacidade nominal da unidade, que é de 180 mil barris.
+  – O recorde anterior era da P-43, quando a plataforma produziu 188,9 mil barris em um dia, em 2006.
+  – "A P-79 começou a produzir com três meses de antecedência em relação ao que estava previsto no Plano de Negócios 2026-2030 e está em processo de desenvolvimento da produção (ramp up), para alcance da capacidade máxima d…
+  – O destaque é o Almirante Tamandaré, que mantém produção de 270 mil barris por dia, e a P-75, que retomou seu recorde após quase oito anos, alcançando 169 mil barris diários.
+  – Ao todo, o campo terá 12 unidades no total.
+Link: https://www.cnnbrasil.com.br/infra/petrobras-anuncia-novo-recorde-de-producao-no-campo-de-buzios/
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: PETR4
+Como falar: 'saiu no CNN Brasil: Petrobras anuncia novo recorde de produção no Campo de Búzios; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 15/12 17h26
+id: E05-PETR4-35ca8fc964-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · AVGO · Bernstein Names Broadcom Its Top Chip Pick as OpenAI and Anthropic Drive 75% of Its AI Revenue Outlook
+Yahoo Finance · 15/12 13h08 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Bernstein's semiconductor team has named Broadcom (AVGO) its top chip pick, effectively making a leveraged bet that OpenAI and Anthropic, which are expected to account for roughly three-quarters of Broadcom's AI revenue…
+  – The call comes as the sector is under heavy pressure, with the PHLX Semiconductor Index ($SOX) still up roughly 25% for the year but down about 39% from its June peak.
+  – More News from Barchart - 1 Analyst Sees Micron at $760.
+  – Why December 17 Will Be a Make-or-Break Day for MU Stock.
+  – AVGO "is a levered bet on the labs," asserted Rasgon in his note.
+  – That kind of customer concentration would normally raise red flags, but the analyst argues the labs' commitment to spending is more durable than the market assumes: "They appear ready to spend until they either go bankr…
+Link: https://finance.yahoo.com/technology/ai/articles/bernstein-names-broadcom-top-chip-160815415.html
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Bernstein Names Broadcom Its Top Chip Pick as OpenAI and Anthropic Drive 75% of Its AI Re…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 13h08
+id: E05-AVGO-89a7b9d6c9-2026-12-15 · status: pendente
+
+[ATENÇÃO] E05 · MU · Unveiling Micron (MU) Q1 Outlook: Wall Street Estimates for Key Metrics
+Yahoo Finance · 15/12 10h15 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Wall Street analysts expect Micron (MU) to post quarterly earnings of $38.47 per share in its upcoming report, which indicates a year-over-year increase of 704.8%.
+  – Revenues are expected to be $62.13 billion, up 355.4% from the year-ago quarter.
+  – The current level reflects an upward revision of 0.1% in the consensus EPS estimate for the quarter over the past 30 days.
+  – Analysts expect 'Revenue by Technology- DRAM' to come in at $45.18 billion.
+  – The estimate suggests a change of +317.9% year over year.
+  – According to the collective judgment of analysts, 'Revenue by Technology- Other (primarily NOR)' should come in at $384.40 million.
+Link: https://uk.finance.yahoo.com/news/unveiling-micron-mu-q1-outlook-131530785.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: MU
+Como falar: 'saiu no Yahoo Finance: Unveiling Micron (MU) Q1 Outlook: Wall Street Estimates for Key Metrics; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 15/12 10h15
+id: E05-MU-4da2538b77-2026-12-15 · status: linha
 
 [ATENÇÃO] E05 · PETR4 · Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia Por Reuters
 Investing.com · 15/12 15h23 · fonte única · licença: manchete
@@ -42,7 +140,7 @@ Por que importa: evento operacional afeta producao e custo no trimestre corrente
 Ativos: PETR4
 Como falar: 'saiu no Investing.com: Petrobras bate novo recorde de produção em Búzios, com 1,3 mi de barris por dia Por Reute…; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 15/12 15h23
-id: E05-PETR4-cc466328ef-2026-12-15 · status: pendente
+id: E05-PETR4-cc466328ef-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance
 Yahoo Finance · 15/12 15h09 · fonte única · licença: resumo
@@ -58,7 +156,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Could Be 43% Undervalued After Fresh Earnings And Guidance; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 15/12 15h09
-id: E05-AVGO-42cb2c22f0-2026-12-15 · status: pendente
+id: E05-AVGO-42cb2c22f0-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · AMZN · Amazon owes $27.8 million in lawsuit over dietary supplements, US jury says
 TradingView (Reuters) · 15/12 13h14 · fonte única · licença: manchete
@@ -228,8 +326,23 @@ Fonte: The Wall Street Journal 14/12 18h02
 id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (158)
+## OUTRAS NOTÍCIAS (só manchete) (173)
 
+· USDBRL Ibovespa fecha na mínima do dia e dólar encerra estável após perder força (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47Q1F8:0/
+· NVDA Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sweetens-payment-financing-234810939.html
+· UST Stocks fall with energy shares, US Treasury yields dip (Yahoo Finance) https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html
+· NVDA Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity
+· MU Micron Technology, Inc. expected to post earnings of $38.30 a share - Earnings Preview (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q2GI:0-micron-technology-inc-expected-to-post-earnings-of-38-30-a-share-earnings-preview/
+· NVDA Nvidia Suspends China Shipments of Four Chips Still Cleared for Export (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html
+· USDBRL Ibovespa cai à mínima desde janeiro; dólar chega a superar R$ 5,80, mas fecha estável (Exame) https://exame.com/invest/mercados/ibovespa-hoje-15-12-2026/
+· AMD AMD: Buy Before 2027 (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4978101-amd-buy-before-2027
+· AMD AMD Stock: Why You Should Consider Put Options (Rating Downgrade) (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4978092-amd-stock-why-you-should-consider-put-options-rating-downgrade
+· PETR4 Ibovespa hoje cai ao menor nível desde janeiro com PETR4; dólar fica em R$ 5,77 (Investing.com) https://br.investing.com/news/stock-market-news/ibovespa-hoje-cai-ao-menor-nivel-desde-janeiro-com-petr4-dolar-fica-em-r-577-2154749
+· DI Tesouro Direto hoje: rendimentos oscilam após ata do Copom, com queda dos prefixados longos (Estadao) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1M3cHVlTjNaVno0aVB0OHdPbllKdWtsM0ROazRESmNTdVhTNFU0bDl1Vm1vaDdFUEpvZ1c0emxsOEMwdGxLTVRVUXFDbjBlQnF4RHpEa21tdnpmbmtnUWticDB1NE9NNHZvZ1EtYk5acjF3R2RmNlBZY3lqNWwtWjRzNFRQTHM5SVZjQzZrQ1JRdkN6NS1PejRYNmg1TjF2UENPUVFwemtjUEYwN2FUbU8tSG9hMllWWEx4SHBfNzQzNGQ1c0lxUkVQVzRmUVN6UTZ30gHYAUFVX3lxTE14aWFmaFl0bnRiaXY4bXg1M0h5VC1tTmh5QUNIbXA3S0xXNXZEbWhLUlpKcld4LUYtUTZkWjFjMHNPTl9lWVViNFNLRWh6S0o3bUh1RzQ0Z01hTjBwNDM3ODBMVlBYNzJsZFRFSldLRkN1SGZETlVWSHhGbEJIREx1WndUa3FDU0NfbHdtbXUwdlY3UUdmLURMSWx1R3kwMm9qS3E2UDN4cGlxM1RqRTVUY2pIbEpDVUkzOWE1cTU3NUhxOTJJNGVwd2tPU1pZcEdKMTJZQVBDeg?oc=5
+· UST Bond Traders Bet Big on December Rally Slashing 10-Year Yields (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5
+· DI Taxas encerram pregão de liquidez baixa em leve queda, digerindo ata do Copom (UOL Economia) https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXNxOU1nd0lFdU5jRmxJcV91Y284U2tjMTlPRkFwMUhmeUJ4WXpyNC1SaHAxQ1Q4RmJraWxvWmNxdFpyMFVPWnpsYkxSb1g3TWVhRGhwN3dHeDRHdVJud0FkZlVZdVJTRGlaQktuejJFMUgtRm1IZ0VOTHZncmpDeXJvUlp1NnBqVW5GR1BvVGc5eUZLNl9SSXl6SDlfY0dGU2pQV2VaT3FSWDN4SE9ybEdXZk1iaFZfQ3JsRm8zTE1DdlZ4UVJJbWxNcXdRSmYxdmlSUkp0OGVEbll6SXc?oc=5
+· USDBRL Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado (InfoMoney) https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5
+· DI Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa (Valor Economico) https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYVIwVG1Ya1kxdUVlNkZRNWFlTHpPeVZOWXFlX3J1aWx3LWFwdkk4d0luMkxKZzE0TERyWjhhZWtVVU5DWmkyZlpoZktiTWNfdzhhNWlUY0dBcXB5X2lQSTlxRHhPd0tIN1J4X3BWd0dacEpNQWR4QVF6di02U0pFLW5BVmZPV2QtZkpQTE40Zlg0RXgxRURUTkFRc0hKTkVDbGhZWEQ2Sjg4b1pocVFTMG04eGFoQ1RRbmJGdWRFdTMyXzNJTlNzVXJjMHFEdWtqZ0tWZNIB4wFBVV95cUxNMGpOMDRCdTlnLVFsVEx1ekdIV3cwOXo4RGt5VmhNSmVXTTFPS1pCa2lWTWxvNlpONGFpTXAzWEN0WUwxYjJzZEt5RktwR2RiMm5ZcWlPTVQ2NU9YX1U3cEd4bWp1Qy1GMFJTajA5VkpKUEl3VE5NcllrRm5RVnV1TUNHNUR3ZXZsRGU2QU1mendZMVVnYmpfVU14WFVPNV9PeVk3eEdsS2NnRGF6b1RxVE14NHZVSlhZWDByYkgxa1F4X2YxTFRlaFdEOThuNmlkeU1Nd0FFZ3EtTllFUFF5WTZDaw?oc=5
 · DI Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/15/taxas-dos-dis-caem-em-dia-de-ata-do-copom-e-recuo-dos-rendimentos-dos-treasuries.htm
 · USDBRL Ouro sobe com recuo do dólar no exterior e dos rendimentos dos Treasuries (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/15/ouro-sobe-com-recuo-do-dolar-no-exterior-e-dos-rendimentos-dos-treasuries.ghtml
 · USDBRL Ouro sobe mais de 1% em recuperação e ignora valorização do dólar (Money Times) https://www.moneytimes.com.br/ouro-15-12-26-lils/
@@ -275,19 +388,4 @@ id: E05-UST-c24474eb8f-2026-12-14 · status: expirado
 · TSLA Tesla Shares Gain 2.5% as EU Backs Assisted Driving Rollout (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:14862a7e0094b:0-tesla-shares-gain-2-5-as-eu-backs-assisted-driving-rollout/
 · AVGO Broadcom: The $50 Billion Footnote And The 47.4% Cash Flow Hurdle (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4977997-broadcom-the-50-billion-footnote-and-the-47-4-percent-cash-flow-hurdle
 · DI Ata do Copom diz que inflação está acelerando e cita cautela com juros (Agencia Brasil) https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ata-do-copom-diz-que-inflacao-esta-acelerando-e-cita-cautela-com-juros
-· KO Coca-Cola Stock Is Up 35% in 2026. Here's Why It Can Still Beat the Market in 2027. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-stock-35-2026-153502173.html
-· NVDA Opinion: Nvidia Has “Less of an Impact on the Stock Market,” per Schwab’s Liz Ann Sonders. Index Holders Can Breathe (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-less-impact-stock-150654602.html
-· AVGO Why Is Broadcom Stock Gaining Tuesday? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:d71d2dffe094b:0-why-is-broadcom-stock-gaining-tuesday/
-· BTC Scaramucci Reveals Key to Surviving Bitcoin Crashes (TradingView (Reuters)) https://www.tradingview.com/news/u_today:f581c5f72094b:0-scaramucci-reveals-key-to-surviving-bitcoin-crashes/
-· MU Samsung Reportedly Moves HBM4E for Nvidia’s Rubin Ultra Up Three Months, to March. Micron’s HBM Share Faces a Faster Rival (Yahoo Finance) https://finance.yahoo.com/technology/articles/samsung-reportedly-moves-hbm4e-nvidia-135235366.html
-· JPM Less AI Capex Means “Less Wholesale Loan Growth,” Says JPMorgan’s CFO. Jamie Dimon’s Bank Isn’t Insulated After All (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzN0cE9BZUZ3a2Y4dEQtRjU2SjNhOG02V2tvd0FjU3lRdG9YMFpUTV9JVklwX2FzTk5ETThwRTBmcHNOUFBxTmxic2pLNXh2ZTlpTWVmOTFsdW5XVENTMDIxUWJWNTR3Zk45M2JVd2FOSTl0NXdCcVNLd3IyQXcyVnRlWXZFYl9fYWgxckRPbUpBTWM?oc=5
-· PLTR Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDJac3d5Zm5TcU4xbDJ0X0V1MDM4elJHMWd2R2ZHUi1hN2VhMVplLWdQdnVReUdnTTNRaWtSOTV2ZzV2RUo2X1JUTnpnbkVCdUtId2dJa0MzYk9lX0xFMzhTUnFyTjh6b0hGQTJtQ0pkanIzdllrT0dJSzJQR1FYV1FlVE1CV3czcnVGNXZIaXVTblYtVHMtWEJHamdvbjJBYWhmVzF2RllhVW1hRnlwTTRKR2JKQQ?oc=5
-· TSLA Tesla’s Self-Driving Win in Europe Is a Big Win for the Stock (Barron's) https://www.barrons.com/articles/tesla-stock-price-self-driving-europe-approval-5c87b4e1
-· NVDA Nvidia reportedly pauses AI chip shipments to China (TechCrunch) https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
-· DI Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosa (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/ata-do-copom-reforca-necessidade-de-politicas-fiscal-e-monetaria-harmoniosas/
-· NVDA Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First (Yahoo Finance) https://finance.yahoo.com/technology/articles/data-center-build-outs-really-150403946.html
-· GOOGL Arrow Electronics partners with Google Cloud to expand AI for SMBs (Investing.com) https://www.investing.com/news/company-news/arrow-electronics-partners-with-google-cloud-to-expand-ai-for-smbs-93CH-5087634
-· PETR4 PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-recebe-parcela-subvencao-diesel-gasolina/
-· GOOGL Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption Globally (Business Wire) https://www.businesswire.com/news/home/20261215537646/en/Ingram-Micro-Expands-Partnership-with-Google-Cloud-to-Accelerate-AI-Adoption-Globally
-· TSLA SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane (NASDAQ:SPCX) (Seeking Alpha) https://seekingalpha.com/article/4977931-spacex-thinking-of-getting-tesla-on-the-cheap-is-insane
-· (+98 manchetes; lista completa em eventos/noticias.json)
+· (+113 manchetes; lista completa em eventos/noticias.json)
