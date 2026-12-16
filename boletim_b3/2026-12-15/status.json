@@ -2,7 +2,7 @@
  "pregao": "2026-12-15",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-15T21:50:35.21",
+ "atualizado_em": "2026-12-16T02:05:38.097",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -14,7 +14,7 @@
    "pai": null,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-15T20:50:58.753",
+   "atualizado_em": "2026-12-16T00:53:02.877",
    "arquivo": "",
    "pdf": ""
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-15T21:45:38.013",
+   "atualizado_em": "2026-12-16T02:05:38.097",
    "arquivo": "BDI_02_20261215.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-15/BDI_02_20261215.pdf"
   },
@@ -52,19 +52,19 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-15T21:50:35.21",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-16T02:05:38.097",
+   "arquivo": "BDI_02-3_20261215.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-15/BDI_02-3_20261215.pdf"
   },
   {
    "id": 31,
    "nome": "Resumo",
    "pai": 3,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-15T19:45:38.05",
+   "atualizado_em": "2026-12-16T00:00:46.273",
    "arquivo": "BDI_03-1_20261215.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-15/BDI_03-1_20261215.pdf"
   },
@@ -74,7 +74,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-15T00:00:38.017",
+   "atualizado_em": "2026-12-15T21:50:48.74",
    "arquivo": "",
    "pdf": ""
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-15T20:22:31.84",
+   "atualizado_em": "2026-12-16T00:13:14.927",
    "arquivo": "",
    "pdf": ""
   },

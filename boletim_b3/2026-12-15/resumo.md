@@ -1,11 +1,11 @@
 # Boletim da B3: pregão de 15/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-16T00:52:45Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-16T05:12:47Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (8)
+## Sinais do dia (9)
 
 **Novos hoje**
 
@@ -14,12 +14,13 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: taxa abriu.** 23F2455004 (Opea Securitizadora, CRI): taxa média dos negócios da B3 abriu 165 pb contra 14/12, para Pré 17,88%, em R$ 5,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 15/12)_
 - **Crédito: prêmio alto.** CRA0240093V (Eco Securitizadora de Direitos Credit…, CRA): negociada a CDI+ 5,00%, em R$ 22,0 mi. _(B3, Trade + InstrumentRegistration (preliminar), 15/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 2.386 mi líquidos em 11/12; no mês, até 11/12, saldo de -R$ 12.775 mi. _(B3, SharesInvesVolum, 11/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), AXIA3 (5º); calls mais negociadas: PETRA447 (1º), PETRA299 (3º), PETRL335 (5º); puts mais negociadas: PETRM447 (3º), BBDCM204 (5º). _(B3, tabelas de maiores oscilacoes, 15/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: AXIA3 (2º); maiores baixas do Ibovespa: ITUB4 (8º); mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), AXIA3 (5º); calls mais negociadas: PETRA447 (1º), PETRA299 (3º), PETRL335 (5º); puts mais negociadas: PETRM447 (3º), BBDCM204 (5º). _(B3, tabelas de maiores oscilacoes, 15/12)_
 
 **Já vinham de pregões anteriores**
 
 - **Crédito: taxa abriu.** RIS424 (Aguas do Rio 4 Spe, debênture incentivada): a taxa indicativa da ANBIMA abriu 57,3 pb de 14/12 para 15/12, para IPCA+ 16,74%; na B3, negócios de 15/12 a IPCA+ 17,38% em R$ 52,7 mi. _(ANBIMA, taxa indicativa de debêntures, 15/12 · 3º pregão seguido)_
 - **Crédito: taxa abriu.** RISP22 (Aguas do Rio 1 Spe, debênture incentivada): a taxa indicativa da ANBIMA abriu 43,4 pb de 14/12 para 15/12, para IPCA+ 16,41%; na B3, negócios de 15/12 a IPCA+ 17,26% em R$ 8,3 mi. _(ANBIMA, taxa indicativa de debêntures, 15/12 · 2º pregão seguido)_
+- **Prévia de índice.** 1ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 15/12 · 11º pregão seguido)_
 
 ## Índices
 
@@ -118,7 +119,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 98,45 | +0,14% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 -0,43% contra REMX em reais +0,53% (lá fora +0,11%, câmbio +0,42%); desvio de -0,96%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 -0,43% contra REMX em reais +0,04% (lá fora -0,41%, câmbio +0,44%); desvio de -0,47%. Fechamentos em horários diferentes: é aproximação.
 
 ## Renda fixa: debêntures incentivadas, CRI e CRA
 
@@ -191,6 +192,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (15/12): LEILÃO DE VENDA DE AÇÕES ORDINÁRIAS DA   FRASLE MOBILITY S.A.
 - Comunicado (15/12): RET - LEILÃO DE VENDA DE AÇÕES ORDINÁRIAS DA   FRASLE MOBILITY S.A.
 - Comunicado (30/11): Edital da OPA Voluntária da Kepler Weber
+- 1ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (84 papéis, R$ 233,4 mi)
 
@@ -208,18 +210,14 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - quadro de posições em aberto: aguardando
 - saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
+- aluguel por corretora: ignorado
 - Custody: aguardando
-- DIover: aguardando
 - posições em aberto (opções e futuros): aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
 - cadastro de instrumentos: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 14/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 15/12 de MELI nas séries do livro.
