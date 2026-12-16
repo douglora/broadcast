@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-14",
+ "pregao": "2026-12-15",
  "nome": "InCashMarketBiggestHighs",
  "titulo": "Mercado à vista - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores valorizações de ativos no mercado à vista, destacando as melhores performances."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-14T18:50:26.583",
+ "atualizado_em": "2026-12-15T19:24:03.94",
  "truncada": false,
  "linhas": [
-  ["A1LB34", "DRN", 20.71, 9.69],
-  ["SK1D34", "DRN", 44.96, 11.17],
-  ["SMIN39", "DRE", 51.72, 11.22],
-  ["EDEN39", "DRE", 43, 14.6],
-  ["NEWU11", "CI", 114.97, 14.97],
-  ["K1YS34", "DRN", 68.95, 15.03],
-  ["KFEN11", "CI", 1000, 17.64],
-  ["L1YV34", "DRN", 224.41, 27.18],
-  ["CINF34", "DRN", 511.91, 27.97],
-  ["C1AB34", "DRN", 23.52, 34.86]
+  ["N2ET34", "DRN", 110.26, 10.27],
+  ["BALM4", "PN  EJ", 16, 10.34],
+  ["A1GI34", "DRN", 100.05, 11.92],
+  ["L2SC34", "DRN", 116.27, 16.15],
+  ["HYPL11", "CI", 11.41, 16.3],
+  ["AZEV4", "PN", 0.87, 22.53],
+  ["B2YN34", "DRN", 56.96, 23.82],
+  ["RCFA11", "CI", 0.51, 24.39],
+  ["CHDC34", "DRN", 634.24, 30.39],
+  ["GFSA12", "BNS ORD NM", 0.07, 40]
  ]
 }

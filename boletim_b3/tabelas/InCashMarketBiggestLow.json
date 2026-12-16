@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-14",
+ "pregao": "2026-12-15",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-14T18:50:29.46",
+ "atualizado_em": "2026-12-15T19:24:03.553",
  "truncada": false,
  "linhas": [
-  ["GFSA12", "BNS ORD NM", 0.05, -28.57],
-  ["F1IS34", "DRN", 139.16, -18.42],
-  ["PMAM3", "ON      NM", 0.11, -15.38],
-  ["L1YB34", "DRN", 135, -14.94],
-  ["NUTR3", "ON      MP", 2.49, -14.72],
-  ["CARE11", "CI", 6, -13.29],
-  ["VVRI11", "CI", 6.51, -13.2],
-  ["PRSV11", "CI", 25.06, -12.03],
-  ["LKFT34", "DRN", 9.27, -11.88],
-  ["AGXY3", "ON      NM", 0.15, -11.76]
+  ["BCOM39", "DRE ED", 45.81, -25.55],
+  ["C1AB34", "DRN", 18.5, -21.34],
+  ["N1WL34", "DRN", 29.1, -18.07],
+  ["HRDF11", "CI", 2.29, -17.92],
+  ["CXRI11", "CI", 54.06, -15.37],
+  ["BEWY39", "DRE ED", 85.99, -14.61],
+  ["PDGR3", "ON      NM", 0.12, -14.28],
+  ["J1KH34", "DRN ED", 211.42, -13.75],
+  ["RZDL11", "CI", 75.1, -13.65],
+  ["RAIZ55", "PNA P   N2", 14.4, -12.72]
  ]
 }

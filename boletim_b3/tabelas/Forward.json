@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-14",
+ "pregao": "2026-12-15",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "republicado",
- "atualizado_em": "2026-12-15T03:12:21.987",
+ "atualizado_em": "2026-12-15T21:41:37.733",
  "truncada": false,
  "linhas": [
-  ["INVESTOUTIL CI", "CI", 45, 120.74, 30000, 3622.2, 0.6830095678256961],
-  ["INVESTOUTIL CI", "CI", 30, 119.79, 52000, 6229.08, 1.1838832508978732],
-  ["FII TRX REALCI", "CI", 60, 51.25, 124800, 6396, 2.841319802154895],
-  ["AXIA ENERGIAON      NM", "ON      NM", 91, 48.97, 745500, 36507.135, 16.972787760468545],
-  ["NU HOLDINGS DRN", "DRN", 16, 12.24, 822300, 10064.952, 18.721292254102327]
+  ["FII TRX REALCI", "CI", 62, 50.57, 30000, 1517.1, 0.7593550645565708],
+  ["INVESTOUTIL CI", "CI", 30, 121.26, 60000, 7275.6, 1.5187101291131413],
+  ["XPETFUSTECH CI", "CI", 45, 28.09, 138476, 3889.7908399999997, 3.50508173065119],
+  ["ENERGISA    UNT     N2", "UNT     N2", 90, 51.09, 1210700, 61854.66300000001, 30.645039221954672],
+  ["ENERGISA    UNT     N2", "UNT     N2", 120, 51.64, 1413000, 72967.32, 35.76562354061449]
  ]
 }
