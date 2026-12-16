@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 13h05
+NOTÍCIAS E FATOS · 16/12 14h47
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 505 veículo fora da lista, 31 sem ativo, 5 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 510 veículo fora da lista, 30 sem ativo, 14 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -16,7 +16,32 @@ Fonte: SEC EDGAR 2026-12-16
 id: E04-TSM-26000876-2026-12-16 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (10)
+
+[ATENÇÃO] E05 · BTC · Bitcoin sinks below $43K as investors pull $780M from ETFs
+TradingView (Reuters) · 16/12 13h24 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/cointelegraph:9709e2376094b:0-bitcoin-sinks-below-43k-as-investors-pull-780m-from-etfs/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): Bitcoin sinks below $43K as investors pull $780M from ETFs; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 16/12 13h24
+id: E05-BTC-581a8818b8-2026-12-16 · status: pendente
+
+[ATENÇÃO] E05 · BABA · Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in ALIBABA GROUP HOLDING LIMITED Lawsuit - BABA
+PR Newswire · 16/12 12h09 · fonte única · licença: integral
+Do texto:
+  – 16, 2026 /PRNewswire/ -- Levi & Korsinsky, LLP reminds purchasers of Alibaba Group Holding Limited (NYSE: BABA) securities of a pending securities class action covering acquisitions between May 23, 2024 and November 11,…
+  – Investors have until January 19, 2027 to seek lead plaintiff status.
+  – - April 2025: Nvidia disclosed that the U.S.
+  – - September 2025: The Cyberspace Administration of China asked Chinese technology companies to halt purchases of certain chips.
+  – - May 20, 2026: Alibaba's fiscal 2026 annual report stated that its supply chain "has been and may be further disrupted" and that business partner relationships "have been affected" by the belief it would be added to re…
+  – Alibaba's fiscal 2026 report acknowledged that measures against it could include addition to the Commerce Department's Entity List, restrictions the report said could be more severe than the CMC List.
+Link: https://www.prnewswire.com/news-releases/levi--korsinsky-reminds-shareholders-of-a-lead-plaintiff-deadline-of-january-19-2027-in-alibaba-group-holding-limited-lawsuit---baba-302968882.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no PR Newswire: Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in…; confirmar o número no texto antes de repassar'
+Fonte: PR Newswire 16/12 12h09
+id: E05-BABA-3d2910c7f9-2026-12-16 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.
 Yahoo Finance · 15/12 12h20 · fonte única · licença: resumo
@@ -32,7 +57,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: GOOGL · AMZN · META
 Como falar: 'saiu no Yahoo Finance: Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Dep…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 15/12 12h20
-id: E05-GOOGL-1f20f6ce48-2026-12-15 · status: pendente
+id: E05-GOOGL-1f20f6ce48-2026-12-15 · status: expirado
 
 [ATENÇÃO] E05 · MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotiated higher prices for much of 2027 HBM output; analysts cut targets
 TradingView (Reuters) · 16/12 05h00 · fonte única · licença: manchete
@@ -105,8 +130,21 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (99)
+## OUTRAS NOTÍCIAS (só manchete) (112)
 
+· SBSP3 Tarcísio diz que fundo para conter reajustes da Sabesp é sustentável sem novos aportes públicos (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/tarcisio-diz-que-fundo-para-conter-reajustes-da-sabesp-e-sustentavel-sem-novos-aportes-publicos.htm
+· NVDA Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:3c5caba28094b:0-nvidia-stocks-rise-1-68-after-beijing-says-trump-is-willing-to-export-more-chips/
+· GOOGL Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents (Yahoo Finance) https://sg.finance.yahoo.com/news/cognizant-collaborates-google-cloud-bring-170000993.html
+· INTC Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:87d145fcf094b:0-intel-stocks-climb-3-52-with-chip-rally-though-export-readout-changes-little-for-it/
+· AMD AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f4b014855094b:0-amd-stocks-climb-4-99-as-china-readout-lifts-hopes-for-wider-chip-exports/
+· VALE3 Mineração pode atingir 15% do PIB se potencial for aproveitado, afirma presidente da Vale (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/16/mineracao-pode-atingir-15percent-do-pib-se-potencial-for-aproveitado-afirma-presidente-da-vale.ghtml
+· BRENT OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus
+· NVDA Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-just-164201419.html
+· VALE3 Vale: JPMorgan vê potencial de alta de 114% para as ações e mantém recomendação de compra (ADVFN) https://br.advfn.com/jornal/2026/12/vale-jpmorgan-ve-potencial-de-alta-de-114-para-as-acoes-e-mantem-recomendacao-de-compra
+· MU Micron’s memory pricing power faces next test as Q1 earnings approach (MU) (Seeking Alpha) https://seekingalpha.com/news/4683365-micron-s-memory-pricing-power-faces-next-test-as-q1-earnings-approach
+· BTC Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html
+· AMZN Amazon.com, Inc. (AMZN) stock price, news, quote and history (Yahoo Finance) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
+· NVDA Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs (Barron's) https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5
 · PLTR Palantir: Elite Growth Still Justifies A Premium Valuation (PLTR) (Seeking Alpha) https://seekingalpha.com/article/4978327-palantir-elite-growth-still-justifies-a-premium-valuation
 · PLTR Palantir CEO Alex Karp says hires ‘unusually jagged’ talent that oftentimes get fired elsewhere (Fortune) https://fortune.com/2026/12/16/palantir-ceo-alex-karp-hiring-unusually-jagged-candidates-high-talent-bar-multi-billion-dollar-growth/
 · AVGO Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4978309-broadcom-the-hidden-2027-growth-engine
@@ -154,17 +192,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · TSLA What a Democratic Congress Means for Tesla and SpaceX Stock (Barron's) https://www.barrons.com/articles/tesla-stock-price-elon-musk-congress-d92e531b
 · USDBRL Dólar sobe ante real sob influência do exterior Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-real-sob-influencia-do-exterior-2155282
 · VALE3 Vale (VALE3): por que o JPMorgan vê potencial de alta de mais de 100% para a ação? (InfoMoney) https://www.infomoney.com.br/mercados/vale-vale3-por-que-o-jpmorgan-ve-potencial-de-alta-de-mais-de-100-para-a-acao/
-· USDBRL Dólar sobe com aval do exterior em dia de transição para escala 5x2 (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-16-dezembro-2026/
-· USDBRL Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/
-· USDBRL Dólar abre a R$ 5,79 com pressão no exterior e poucas negociações (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/16/dolar-e-bolsa-abertura-16-de-dezembro-de-2026.ghtm
-· BBAS3 Banco do Brasil (BBAS3) em queda livre: por que as ações despencaram e o que esperar de 2027 (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-em-queda-livre-por-que-as-acoes-despencaram-e-o-que-esperar-de-2027/
-· USDBRL Dólar abre em alta, de olho em dados econômicos (g1) https://g1.globo.com/economia/noticia/2026/12/16/dolar-ibovespa.ghtml
-· ETH Binance, 3iQ and Ethereum Institutional add momentum to Abu Dhabi’s digital finance ambitions (Fortune) https://fortune.com/2026/12/16/binance-3iq-and-ethereum-institutional-add-momentum-to-abu-dhabis-digital-finance-ambitions/
-· USDBRL Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/16/ouro-cai-mais-de-1-pontos-percentuais-com-dlar-forte-e-apostas-em-aumento-de-juros-pelo-fed.ghtml
-· NVDA Morning Bid: Nvidia halved (Yahoo Finance) https://news.google.com/rss/articles/CBMif0FVX3lxTE1kZlYxOHctaGY1dWdkYzVNM184Q3NuOUMxUGJaVmJjZmNPUHdqbHMwRmkzbk11YXJqNU1udmw1cWtYT1VHWHdnNS12b0JGN0lXS3RtdHRYLUFMRm9seVNnM1FpRFVpV2daYnBGV3RFY2xYWlBBbG5MdDUtQW8tSkU?oc=5
-· DI NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro "refém" da Selic (NeoFeed) https://neofeed.com.br/wealth-management/ntn-b-supera-volatilidade-do-ibovespa-perde-espaco-nos-fundos-de-pensao-e-deixa-tesouro-refem-da-selic/
-· USDBRL Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16) (Money Times) https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/
-· BTC Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:ff0ebab5c094b:0-strategy-admits-strc-overissuance-eyes-cash-for-bitcoin-downturns/
-· BTC Most Bitcoin Buyers Are in Loss as CryptoQuant CEO Warns of More Pain (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:9ebb6ae99094b:0-most-bitcoin-buyers-are-in-loss-as-cryptoquant-ceo-warns-of-more-pain/
-· AVGO Why Broadcom Is a Top AI Stock for 2027 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/why-broadcom-top-ai-stock-092601987.html
-· (+39 manchetes; lista completa em eventos/noticias.json)
+· (+52 manchetes; lista completa em eventos/noticias.json)
