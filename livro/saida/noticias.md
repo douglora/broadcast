@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 16/12 15h05
+NOTÍCIAS E FATOS · 16/12 16h05
 
-Pernas: noticias ok 9 novas (18 consultas; descartadas: 510 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 505 veículo fora da lista, 33 sem ativo, 6 teto) · cvm ok 0 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -16,7 +16,23 @@ Fonte: SEC EDGAR 2026-12-16
 id: E04-TSM-26000876-2026-12-16 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo
+Money Times · 16/12 15h21 · fonte única · licença: integral
+Do texto:
+  – Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo A queda de 24% das ações da Klabin (KLBN11) em 2026 abriu uma janela de oportunidade para os investidores, segundo a Genial…
+  – Em relatório, a corretora elevou a recomendação dos papéis de neutra para compra, mesmo após reduzir seu preço-alvo de R$ 20 para R$ 18,75.
+  – Considerando a cotação de R$ 14,25, registrada em 11 de dezembro, o novo preço-alvo representa um potencial de valorização de 31,6% em 12 meses.
+  – Incluindo os dividendos projetados, o retorno total esperado chega a 38%.
+  – A mudança de recomendação ocorre em meio à pressão sobre as ações da fabricante de papel e celulose, que acumulam desvalorização de aproximadamente 23% em 12 meses e são negociadas próximas das mínimas de 52 semanas.
+  – Enquanto os papéis recuaram 24% no ano, o preço-alvo da Genial foi reduzido em aproximadamente 6%.
+Link: https://www.moneytimes.com.br/klabin-klbn11-apos-queda-de-24-no-ano-genial-eleva-recomendacao-mas-dolar-pode-mudar-tudo/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: KLBN4 · USDBRL
+Como falar: 'saiu no Money Times: Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode muda…; confirmar o número no texto antes de repassar'
+Fonte: Money Times 16/12 15h21
+id: E05-KLBN4-f4d28c5676-2026-12-16 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · BTC · Bitcoin sinks below $43K as investors pull $780M from ETFs
 TradingView (Reuters) · 16/12 13h24 · fonte única · licença: manchete
@@ -25,7 +41,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): Bitcoin sinks below $43K as investors pull $780M from ETFs; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 16/12 13h24
-id: E05-BTC-581a8818b8-2026-12-16 · status: pendente
+id: E05-BTC-581a8818b8-2026-12-16 · status: expirado
 
 [ATENÇÃO] E05 · BABA · Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in ALIBABA GROUP HOLDING LIMITED Lawsuit - BABA
 PR Newswire · 16/12 12h09 · fonte única · licença: integral
@@ -41,7 +57,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 16/12 12h09
-id: E05-BABA-3d2910c7f9-2026-12-16 · status: pendente · íntegra disponível
+id: E05-BABA-3d2910c7f9-2026-12-16 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving.
 Yahoo Finance · 15/12 12h20 · fonte única · licença: resumo
@@ -130,8 +146,21 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (121)
+## OUTRAS NOTÍCIAS (só manchete) (134)
 
+· JPM JPMorgan, BofA to lend to NY semiconductor plants covered under U.S.-Japan deal - Nikkei (JPM) (Seeking Alpha) https://seekingalpha.com/news/4683488-jpmorgan-bofa-to-lend-to-ny-semiconductor-plants-covered-under-us-japan-deal---nikkei
+· USDBRL Ouro fecha em queda de 2% com dólar forte e perspectiva de juros mais altos pelo Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/ouro-fecha-em-queda-de-2-com-dolar-forte-e-perspectiva-de-juros-mais-altos-pelo-fed.htm
+· BAC Broadcom Stocks Climb 2.9% as Bernstein and BofA Name It Top Chip Pick (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:15ccd795b094b:0-broadcom-stocks-climb-2-9-as-bernstein-and-bofa-name-it-top-chip-pick/
+· BTC For the first time in three years, bitcoin is falling harder than other coins (CoinDesk) https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins
+· BTC Is bitcoin’s slump an AI-driven existential threat or just normal market noise? (MarketWatch) https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf
+· BTC Why Bitcoin Is Down Again (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-down-again-181102302.html
+· MU SA Asks: What should investors look for in Micron's earnings report? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:a46893b87094b:0-sa-asks-what-should-investors-look-for-in-micron-s-earnings-report/
+· NVDA Nvidia Shares Fall 40% as Export Rules and Federal Probes Mount (Yahoo Finance) https://finance.yahoo.com/technology/articles/nvidia-shares-fall-40-export-180352410.html
+· NVDA Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:146e6dc8b094b:0-nvidia-and-amd-stocks-rise-as-trump-xi-talks-raise-china-chip-hopes/
+· MU Morgan Stanley Just Trimmed Its Micron Target—Yet 1 Bullish Detail Buried in the Note Keeps Me Buying (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-just-trimmed-micron-174549739.html
+· MINERIO Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027 (Yahoo Finance) https://finance.yahoo.com/markets/commodities/articles/iron-ore-hits-four-low-173000066.html
+· SBSP3 Tarcísio diz que há quem queira difamar a Sabesp após denúncias de contaminação (Estadao) https://www.estadao.com.br/sao-paulo/tarcisio-diz-que-ha-quem-queira-difamar-a-sabesp-apos-denuncias-de-contaminacao/
+· JPM BAC, JPM & C: Could Litigation Costs Weigh on Bank Earnings? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMisAFBVV95cUxPbWlsNml2bnhVbWg0LWZocC1rOFhmbGFJZXVUSksxTk1Scmh2bHZWVHFLbGhuN1VwcDdvVWJHTUljbUFNUVA4UlJ1MGFSVU1Uc05RYlZWVFBMTzlJMERGcmVCcTNaMTVCZU1PVmIzYXJZY2F0bi1fNnJaU0NoSk5kY3UzZFRUVVJlckgxX0V3S2RUUmZQN083cm5zWDNNMm9Ob3RKdm1XTnNDS2hMNm5ScA?oc=5
 · MU SA Asks: What should investors look for in Micron's earnings report? (MU) (Seeking Alpha) https://seekingalpha.com/news/4683471-sa-asks-what-should-investors-look-for-in-microns-earnings-report
 · MU Broadcom, Micron and 3 Other Chip Stocks Make BofA's Top 2027 Picks (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a0c6a2abe094b:0-broadcom-micron-and-3-other-chip-stocks-make-bofa-s-top-2027-picks/
 · AMZN STMicro Takes On Coherent and Lumentum With Amazon Laser Deal (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0e9d9378f094b:0-stmicro-takes-on-coherent-and-lumentum-with-amazon-laser-deal/
@@ -179,17 +208,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · NVDA NVIDIA vs. Broadcom: Which AI Semiconductor Powerhouse Has the Edge? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-vs-broadcom-ai-semiconductor-121700972.html
 · JPM JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-now-wall-street-lowest-120720453.html
 · NVDA UBS delivers telling verdict to Nvidia stock investors (Yahoo Finance) https://sg.finance.yahoo.com/news/ubs-delivers-telling-verdict-nvidia-120300693.html
-· ETH Current price of Ethereum for December 16, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTE53R2hUaHlXSW9fV3Q2Q0U4VnhueEZ3bnRWN295UVdaYlk3X0MwelhmSkF1dmo0TDJpUzJmSUNRMktlaU81R3N2ZXlmb080a01yRXh3X3Fvd05kLU1zd1d2UEV2eGVPajFN?oc=5
-· UST Bond Traders Bet on December Rally Slashing 10-Year Yields (Bloomberg) https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5
-· MU Why I Wouldn't Own Micron Into The Print Again - Earnings Preview (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4978258-why-i-wouldnt-own-micron-into-the-print-again-earnings-preview
-· CVX Chevron signs term sheets for Iraq's West Qurna 2, Nasiriyah oilfields (CVX:NYSE) (Seeking Alpha) https://seekingalpha.com/news/4683300-chevron-signs-term-sheets-for-iraqs-west-qurna-2-nasiriyah-oilfields
-· BBAS3 Banco do Brasil (BBAS3): Goldman mantém venda e vê recuperação difícil em 2027 (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-goldman-mantem-venda-e-ve-recuperacao-dificil-em-2027/
-· AMZN STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:095ddc213094b:0-stmicroelectronics-wins-multibillion-dollar-amazon-ai-chip-deal/
-· MU Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html
-· BTC Spot Bitcoin ETFs shed 86,000 BTC in 30 days, CryptoQuant data shows (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:4d801e6c3094b:0-spot-bitcoin-etfs-shed-86-000-btc-in-30-days-cryptoquant-data-shows/
-· PETR4 Tempo real: Ibovespa firma alta com Petrobras (PETR4) e exterior positivo; dólar cai (Money Times) https://www.moneytimes.com.br/tempo-real-16-12-26-lils/
-· UST Bond Traders Bet Big on December Rally Slashing 10-Year Yields (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-15/bond-traders-bet-big-on-december-rally-slashing-10-year-yields
-· UST US Treasury Yields: What the 10Y & 20Y Are Telling Traders for TVC:US10Y by EmpressBTC (TradingView (Reuters)) https://www.tradingview.com/chart/US10Y/8G6AJ7dB-US-Treasury-Yields-What-the-10Y-20Y-Are-Telling-Traders/
-· NVDA Nvidia stock halves from October peak: More pain ahead? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:14d5e5d12094b:0-nvidia-stock-halves-from-october-peak-more-pain-ahead/?mobileapp_new=true
-· PETR4 Ibovespa sobe com Vale e Petrobras em alta; dólar tem leve queda (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/ibovespa-busca-folego-para-subir-mas-pode-esbarrar-em-novo-obstaculo-nos-eua/
-· (+61 manchetes; lista completa em eventos/noticias.json)
+· (+74 manchetes; lista completa em eventos/noticias.json)
