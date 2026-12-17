@@ -1,48 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] T06 · DXY +1,9% em 5 sessões a US$ 106,62: movimento de 2,6 desvios para a vol de 20 dias
-1m +3,0% · 6m +6,5% · YTD +8,5%
-Por que importa: o movimento acumulado da semana saiu do ruído mesmo sem um dia isolado extremo: costuma refletir reprecificação, não fluxo de um dia
-Como falar: 'o papel andou muito na semana; antes de comentar, achar o motivo (resultado, notícia, setor)'
-Fonte: Yahoo Finance fech. 16/12
-ids: T06-DXY-alta-2026-12-16
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP; prazo para ter direito ao pagamento termina em 11 dias
-Estadao · 17/12 09h02 · fonte única · licença: manchete
-Link: https://www.estadao.com.br/einvestidor/onde-investir/bradesco-vai-distribuir-r-39-bilhoes-em-jcp-confira-quem-tem-direito-ao-pagamento/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: BBDC4
-Como falar: 'saiu no Estadao: Bradesco anuncia R$ 3,9 bilhões em JCP; prazo para ter direito ao pagamento termina em 11…; confirmar o número no texto antes de repassar'
-Fonte: Estadao 17/12 09h02
-ids: E05-BBDC4-76fd48fed8-2026-12-17
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback
-Barron's · 17/12 08h15 · fonte única · licença: manchete
-Link: https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MU
-Como falar: 'saiu no Barron's: Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback; confirmar o número no texto antes de repassar'
-Fonte: Barron's 17/12 08h15
-ids: E05-MU-d16f9845d1-2026-12-17
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook; SpaceX chip claim disputed; five target 2029 chips
-TradingView (Reuters) · 17/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:f7317a123c5a9:0-key-facts-broadcom-lifts-ai-outlook-spacex-chip-claim-disputed-five-target-2029-chips/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook; SpaceX chip claim disputed; five target 2029 chips; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 17/12 05h00
-ids: E05-AVGO-df7f675b76-2026-12-17
-
-(pendente de slot anterior) [ATENÇÃO] S01 · 2 ativos: SISTEMA, SISTEMA
-· coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram ptax_venda, selic_meta, ipca_mes, ipca_12m, cdi_dia)
-  O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
-· coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
-  O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
-Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
-Fonte: manifest do runner
-ids: S01-SISTEMA-manha-2026-12-17, S01-SISTEMA-intradia-2026-12-17
-
 (pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · Bradesco aprova R$3,9 bi em JCP
 UOL Economia · 16/12 18h41 · fonte única · licença: manchete
 Link: https://www.bol.uol.com.br/economia/2026/12/16/bradesco-aprova-r39-bi-em-jcp.amp.htm
@@ -52,7 +9,7 @@ Como falar: 'saiu no UOL Economia: Bradesco aprova R$3,9 bi em JCP; confirmar o 
 Fonte: UOL Economia 16/12 18h41
 ids: E05-BBDC4-ae01f59696-2026-12-16
 
-[ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra
+(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra
 InfoMoney · 17/12 10h44 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Publicidade O Itaú BBA elevou a recomendação das units da Klabin (KLBN11) de neutra para compra, sob a avaliação de que os preços atuais já refletem boa parte das dificuldades enfrentadas pela companhia.
@@ -66,10 +23,9 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KLBN4
 Como falar: 'saiu no InfoMoney: Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 17/12 10h44
-Push: intradia: 2 alertas de atenção — E05 KLBN4, E05 BBDC4 · detalhe na sessão
 ids: E05-KLBN4-7e7b6bf9cf-2026-12-17
 
-[ATENÇÃO] E05 · BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP complementares; veja quem tem direito ao pagamento
+(pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP complementares; veja quem tem direito ao pagamento
 ADVFN · 17/12 08h58 · + Estadao · licença: manchete
 Link: https://br.advfn.com/jornal/2026/12/bradesco-anuncia-r-3-9-bilhoes-em-jcp-complementares-veja-quem-tem-direito-ao-pagamento
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
@@ -78,33 +34,66 @@ Como falar: 'saiu no ADVFN: Bradesco anuncia R$ 3,9 bilhões em JCP complementar
 Fonte: ADVFN 17/12 08h58
 ids: E05-BBDC4-1870e0c9a3-2026-12-17
 
+[ATENÇÃO] E05 · BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
+Suno Noticias · 17/12 12h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O montante corresponde a R$ 0,332685438 por ação ordinária e R$ 0,365953982 por ação preferencial.
+  – Serão beneficiados os acionistas que estiverem inscritos nos registros da Sociedade em 28 de dezembro de 2026, data-base de direito ao recebimento.
+  – A partir de 29 de dezembro de 2026, as ações passarão a ser negociadas ex-juros sobre o capital próprio complementares.
+  – Quer investir em 2027 com as carteiras recomendadas da Suno?
+  – Garanta sua assinatura Eu Invisto 2027.
+  – Pagamento da BBDC4 e prazo para crédito O pagamento será efetuado até 30 de julho de 2027, pelo valor líquido de R$ 0,274465486 por ação ordinária e R$ 0,301912035 por ação preferencial, já deduzido o Imposto de Renda n…
+Link: https://www.suno.com.br/noticias/bbdc4-bradesco-aprova-jcp-complementar-39-bi/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBDC4
+Como falar: 'saiu no Suno Noticias: BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 17/12 12h00
+Push: intradia: 2 alertas de atenção — E05 BBDC4, E05 GOOGL · detalhe na sessão
+ids: E05-BBDC4-20a0b21a5e-2026-12-17
+
+[ATENÇÃO] E05 · GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
+Yahoo Finance · 17/12 10h14 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Alphabet's share price has gained 94.3% over the past three years, which puts a lot of weight on whether its current earnings can support that kind of re-rating.
+  – The issue now is whether Alphabet's current share price near US$266 is justified by the earnings power investors are paying for today.
+  – If you want to stress test whether Alphabet's recent gains and earnings multiple stack up against other AI focused players, it helps to look across 53 AI infrastructure stocks.
+  – On this metric, Alphabet trades on about 13.9x earnings, compared with roughly 11.4x for the wider Interactive Media and Services group.
+  – Despite the Federal Reserve's tighter stance weighing on tech sentiment this year, that 13.9x multiple still sits below where a more tailored fair P/E would be expected for Alphabet's mix of scale, cash generation and A…
+Link: https://uk.finance.yahoo.com/news/alphabet-googl-stock-could-undervalued-131412242.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: GOOGL
+Como falar: 'saiu no Yahoo Finance: Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 17/12 10h14
+ids: E05-GOOGL-00bbbde12a-2026-12-17
+
 Info (só linha no Fechamento):
-· E05 AMD · Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer
-· E05 KLBN4 · Klabin (KLBN11): Itaú BBA vê motivos para comprar mesmo sem melhora dos resultados no curto prazo
-· E05 DI · AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027
-· E05 ITUB4 · Klabin volta aos preços do início da pandemia e Itaú BBA enxerga oportunidade
-· E05 MU · Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings
-· E05 ETH · Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says
-· E05 BTC · Onramp Releases The Repricing, a Year-End Report on Bitcoin and Where It Goes From Here
-· E05 AVGO · Broadcom: The Dependable, Disciplined, No Drama AI Company Lands SpaceX
-· E05 USDBRL · Dólar abre em queda e chega a recuar 1%, com cenário externo favorável
-· E05 BTC · Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%
-· E05 MU · Micron's options prices in 6.8% post-earnings swing; Wells Fargo cuts target (MU)
-· E05 BAC · Bank of America's Brutal Sell-Off Has Created an Intriguing Setup for 2027
-· E05 AVGO · Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales
-· E05 CVX · Has Chevron Stock Become A Different Bet?
-· E05 GOOGL · Arctera Expands AI Converge with Google Gemini Connectivity
+· F06 ETH sobe a US$ 1.480 (+8,9% em 24h) (parcial, intradia)
+· E05 NVDA · Sen. Warren alleges Nvidia helped shape US chip export rules
+· E05 NVDA · Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling
+· E05 MU · Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings
+· E05 BTC · Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument
+· E05 DI · Galípolo ou Copom? XP mede o que mais movimenta os juros futuros
+· E05 UST · Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions
+· E05 BTC · Bitcoin’s Fear Gauge Hits All-Time High
+· E05 USDBRL · Ibovespa sobe pela 2ª sessão seguida e dólar cai: veja o que move os mercados
+· E05 NVDA · Lutnick testifies to Senate amid Nvidia export scrutiny
+· E05 NVDA · Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick’s Senate Grilling
+· E05 NVDA · The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.
+· E05 INTC · Intel Is Up 45% in 2026 but 62% Below Its June High. Time to Buy Before January’s Report?
+· E05 DI · Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 BBDC4 — BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
+· pendente  E05 GOOGL — GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlem
 · pendente  E05 KLBN4 — KLBN4 · Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação par
 · pendente  E05 BBDC4 — BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP complementares; veja quem tem dir
-· pendente  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· pendente  E05 BBDC4 — BBDC4 · Bradesco aprova R$3,9 bi em JCP
+· expirado  E05 BBDC4 — BBDC4 · Bradesco aprova R$3,9 bi em JCP
 · expirado  E05 BBDC4 — BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP; prazo para ter direito ao pagame
 · expirado  E05 MU — MU · Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; SpaceX chip claim disputed; five ta
 · expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
-· linha     F06 BTC — BTC sobe a US$ 45.556 (cruzou US$ 45.000) (parcial, intradia)
-· (+52 notícias só manchete, em noticias.md)
+· linha     F06 ETH — ETH sobe a US$ 1.480 (+8,9% em 24h) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 45.827 (cruzou US$ 45.000) (parcial, intradia)
+· (+65 notícias só manchete, em noticias.md)
 

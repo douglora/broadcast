@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 11h05
+NOTÍCIAS E FATOS · 17/12 12h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 489 veículo fora da lista, 33 sem ativo, 8 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 477 veículo fora da lista, 36 sem ativo, 8 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -21,7 +21,38 @@ Fonte: SEC EDGAR 2026-12-17
 id: E04-TSM-26000878-2026-12-17 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (10)
+
+[ATENÇÃO] E05 · BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
+Suno Noticias · 17/12 12h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O montante corresponde a R$ 0,332685438 por ação ordinária e R$ 0,365953982 por ação preferencial.
+  – Serão beneficiados os acionistas que estiverem inscritos nos registros da Sociedade em 28 de dezembro de 2026, data-base de direito ao recebimento.
+  – A partir de 29 de dezembro de 2026, as ações passarão a ser negociadas ex-juros sobre o capital próprio complementares.
+  – Quer investir em 2027 com as carteiras recomendadas da Suno?
+  – Garanta sua assinatura Eu Invisto 2027.
+  – Pagamento da BBDC4 e prazo para crédito O pagamento será efetuado até 30 de julho de 2027, pelo valor líquido de R$ 0,274465486 por ação ordinária e R$ 0,301912035 por ação preferencial, já deduzido o Imposto de Renda n…
+Link: https://www.suno.com.br/noticias/bbdc4-bradesco-aprova-jcp-complementar-39-bi/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBDC4
+Como falar: 'saiu no Suno Noticias: BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 17/12 12h00
+id: E05-BBDC4-20a0b21a5e-2026-12-17 · status: pendente
+
+[ATENÇÃO] E05 · GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
+Yahoo Finance · 17/12 10h14 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Alphabet's share price has gained 94.3% over the past three years, which puts a lot of weight on whether its current earnings can support that kind of re-rating.
+  – The issue now is whether Alphabet's current share price near US$266 is justified by the earnings power investors are paying for today.
+  – If you want to stress test whether Alphabet's recent gains and earnings multiple stack up against other AI focused players, it helps to look across 53 AI infrastructure stocks.
+  – On this metric, Alphabet trades on about 13.9x earnings, compared with roughly 11.4x for the wider Interactive Media and Services group.
+  – Despite the Federal Reserve's tighter stance weighing on tech sentiment this year, that 13.9x multiple still sits below where a more tailored fair P/E would be expected for Alphabet's mix of scale, cash generation and A…
+Link: https://uk.finance.yahoo.com/news/alphabet-googl-stock-could-undervalued-131412242.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: GOOGL
+Como falar: 'saiu no Yahoo Finance: Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 17/12 10h14
+id: E05-GOOGL-00bbbde12a-2026-12-17 · status: pendente
 
 [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra
 InfoMoney · 17/12 10h44 · fonte única · licença: resumo
@@ -55,7 +86,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBDC4
 Como falar: 'saiu no UOL Economia: Bradesco aprova R$3,9 bi em JCP; confirmar o número no texto antes de repassar'
 Fonte: UOL Economia 16/12 18h41
-id: E05-BBDC4-ae01f59696-2026-12-16 · status: pendente
+id: E05-BBDC4-ae01f59696-2026-12-16 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP; prazo para ter direito ao pagamento termina em 11 dias
 Estadao · 17/12 09h02 · fonte única · licença: manchete
@@ -103,8 +134,21 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (46)
+## OUTRAS NOTÍCIAS (só manchete) (59)
 
+· NVDA Sen. Warren alleges Nvidia helped shape US chip export rules (Yahoo Finance) https://finance.yahoo.com/video/sen-warren-alleges-nvidia-helped-shape-us-chip-export-rules-150217352.html
+· NVDA Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling (Reuters) https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/
+· MU Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html
+· BTC Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-fall-below-10-144212544.html
+· DI Galípolo ou Copom? XP mede o que mais movimenta os juros futuros (InfoMoney) https://www.infomoney.com.br/onde-investir/galipolo-ou-copom-xp-mede-o-que-mais-movimenta-os-juros-futuros/
+· UST Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49
+· BTC Bitcoin’s Fear Gauge Hits All-Time High (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-fear-gauge-hits-time-142300354.html
+· USDBRL Ibovespa sobe pela 2ª sessão seguida e dólar cai: veja o que move os mercados (Exame) https://exame.com/invest/mercados/ibovespa-hoje-17-12-2026/
+· NVDA Lutnick testifies to Senate amid Nvidia export scrutiny (Yahoo Finance) https://finance.yahoo.com/video/lutnick-testifies-to-senate-amid-nvidia-export-scrutiny-140158947.html
+· NVDA Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick’s Senate Grilling (Barron's) https://www.barrons.com/articles/nvidia-stock-price-lutnick-hearing-64bcc9f1
+· NVDA The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters. (MarketWatch) https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92
+· INTC Intel Is Up 45% in 2026 but 62% Below Its June High. Time to Buy Before January’s Report? (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnpTc2xrY2xHdk5JdDRPOVRBVmZqM1JIUFlicWNIMG91MjFybWRaOGdET1lHb21xUFFSR1RnNGpOLXF3LWNJN1RrNzVZSmRJTTVLSUVEb2lZWE90UW03TGVGMi1PVkNYNXp3RjNPLWljdVVGVW9zSmRFVDZFS2I3NnFVZFNYdTk0ZEg0dWI3ME4?oc=5
+· DI Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa (Estadao) https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW9QQVVFLVZuRThwV2h3ZzNVY01uUjhtODZZaENYZUFadEJnRmZLX25TODZFU09NMFMwSVVJRzdTUVpmWGkwLW9oZW42SUNJeTZlaFFxNGhYYjk5N1hFcXVVbUNpWkZhcUtWRlBaSXg2bGFaRjZ3aEtnTGlrT1lRaXFqaEY4eDVYX3k3WWM3ck5Ccnl6UjV3M1JOTDRIQmxHeVlNTXNvY0lFZmVGN19hZzNfVUVPQ3pybFdidE81TWU2NGdES253TFpkLWlsY2xfdVBR0gHYAUFVX3lxTE5PZnBGcHRmcGdkWnloaXhnUVpvZll1aXgyTG1rQTlrS0hodUZGV2dxeXJBQXd6ZjBPYktlNGFkOUVSM2YxNU9yMkV0bE9GVWMyYVBINnBrTHI0S2s0RmhUVFBpb2pOVFh0VHU3UTVmVHJac0ZXZVREdTJodlVuMlNzNjBCSW8xLXQ1RklnUGNmVktiQTV3anBOdG93Y0h6Ti05ZUNScmlzOWZHRk10ZmxTRXAwTk1zbHlzYkV2X25OQjd5M0xrMmNjdUU4SS1FMXpEeGdaZVJ4SA?oc=5
 · AMD Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer (Business Wire) https://www.businesswire.com/news/home/20261217766001/en/Former-AMD-and-Intel-Data-Center-Leader-Joins-EnCharge-AI-as-Chief-Business-Officer
 · KLBN4 Klabin (KLBN11): Itaú BBA vê motivos para comprar mesmo sem melhora dos resultados no curto prazo (Money Times) https://www.moneytimes.com.br/klabin-klbn11-itau-bba-ve-motivos-para-comprar-mesmo-sem-melhora-dos-resultados-no-curto-prazo-lmrs/
 · DI AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027 (Suno Noticias) https://www.suno.com.br/noticias/azquest-cortes-selic-segundo-trimestre-2027-fs/
