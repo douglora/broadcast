@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 17/12 18h05
+NOTÍCIAS E FATOS · 17/12 19h42
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 468 veículo fora da lista, 41 sem ativo, 1 teto); 1 falhas · cvm ok 1 novos de 10 (7 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 498 veículo fora da lista, 38 sem ativo, 13 teto) · cvm ok 1 novos de 11 (7 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[INFO] E03 · SAPR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 17/12/2026 18:27 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602082
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: SAPR4
+Como falar: 'a Sanepar publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 17/12
+id: E03-SAPR4-1602082-2026-12-17 · status: linha
 
 [INFO] E03 · SAPR4 · Aviso aos Acionistas: Outros avisos
 CVM · entregue 17/12/2026 18:08 · Outros avisos
@@ -48,7 +57,16 @@ Fonte: SEC EDGAR 2026-12-17
 id: E04-TSM-26000878-2026-12-17 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
+The Wall Street Journal · 17/12 18h34 · fonte única · licença: manchete
+Link: https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no The Wall Street Journal: Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion; confirmar o número no texto antes de repassar'
+Fonte: The Wall Street Journal 17/12 18h34
+id: E05-MU-749fa4e608-2026-12-17 · status: pendente
 
 [ATENÇÃO] E05 · AXIA3 · Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos
 InfoMoney · 17/12 14h00 · fonte única · licença: resumo
@@ -192,8 +210,19 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (146)
+## OUTRAS NOTÍCIAS (só manchete) (157)
 
+· BBAS3 Banco do Brasil (BBSA3) ganha 'ticket dourado': por que aumento de impostos é bom para banco? (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbsa3-ganha-ticket-dourado-por-que-aumento-de-impostos-e-bom-para-banco/
+· MU Micron warns of demand pressures even as it forecasts revenue above estimates (Reuters) https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/
+· USDBRL Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-17-dezembro-alta-yduqs-dolar/
+· USDBRL Bitcoin sobe com maior apetite por risco e alívio no dólar (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/
+· BTC Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security (Investing.com) https://www.investing.com/analysis/ethereums-outperformance-of-bitcoin-hinges-on-etf-flows-and-quantum-security-200693808
+· MU Micron earnings: What they reveal about the AI boom (Yahoo Finance) https://finance.yahoo.com/video/micron-earnings-what-they-reveal-about-the-ai-boom-213443400.html
+· MU Micron Q1 revenue surges 366%, while margins strengthen (Seeking Alpha) https://seekingalpha.com/news/4684082-micron-q1-revenue-surges-366-while-margins-strengthen
+· USDBRL Dólar cai 1,72% e Bolsa sobe com falas de Galípolo e forte recuperação de Wall Street (O Globo) https://oglobo.globo.com/economia/financas/noticia/2026/12/17/dolar-cai-172percent-e-bolsa-sobe-com-falas-de-galipolo-e-forte-recuperacao-de-wall-street.ghtml
+· UST Buy The 10-Year U.S. Treasury Now, Thank Me Later (SP500) (Seeking Alpha) https://seekingalpha.com/article/4978769-buy-10-year-us-treasury-now-thank-me-later
+· INTC Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVNfcWk1TUhRaW54bGctR1AzNkNfaUVTbjRMaW5ZNHRqMmxOSTBoTVl4VXBvU1BkelVVbWhyX1NDQWwxYlVxSEtfRE82Z1Bsd0xOSGp5UHpQNk5EQUtvd0NfZm9xT2JQRHlKbUdLTXZIelB2Z1NjenRWYkJCeHZQM2xNQ29MUkZHS0EtT2wwQlQ5eHE3?oc=5
+· MU Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally (Bloomberg) https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5
 · USDBRL Ouro sobe 2,63% com enfraquecimento do dólar, mas juros limitam ganhos (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-da-persistencia-de-incertezas-sobre-fed/
 · USDBRL Dólar cai 1,72% a R$ 5,677 e Bolsa sobe com otimismo externo (Poder360) https://www.poder360.com.br/poder-economia/dolar-cai-172-a-r-5677-e-bolsa-sobe-com-otimismo-externo/
 · AXIA3 Painel S.A.: Axia, ex-Eletrobras, é alvo de ação de R$ 56 milhões por queda de torre com mortes (Folha de S.Paulo) https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-e-alvo-de-acao-de-r-56-milhoes-por-queda-de-torre-com-mortes.shtml
@@ -243,15 +272,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · JPM JPMorgan's list of 33 top value stocks to buy for 2027 (VTV) (Seeking Alpha) https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027
 · JPM JPMorgan's list of top growth stock picks for 2027 looks well beyond AI (VUG) (Seeking Alpha) https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai
 · BTC Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness (Yahoo Finance) https://finance.yahoo.com/video/onramp-2026-repricing-reveals-drove-164047057.html
-· NVDA NVIDIA Stocks Jump 9.09% as Lutnick Defends Chip Export Record in Senate (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:370adc7d1094b:0-nvidia-stocks-jump-9-09-as-lutnick-defends-chip-export-record-in-senate/
-· TSLA EXCLUSIVE: Forget Tesla Optimus — This CEO Sees a Bigger Near-Term Opportunity in Robot Arms (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:4d7654b11094b:0-exclusive-forget-tesla-optimus-this-ceo-sees-a-bigger-near-term-opportunity-in-robot-arms/
-· NVDA Nvidia (NVDA) Down 18.3% Since Last Earnings Report: Can It Rebound? (Yahoo Finance) https://au.finance.yahoo.com/news/nvidia-nvda-down-18-3-153004207.html
-· TSLA TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:ffc16b73d094b:0-tsla-vs-gm-which-auto-stock-offers-better-value-going-into-2027/
-· BTC Bitcoin Cycle Explorer: indicador de BattleReady (TradingView (Reuters)) https://es.tradingview.com/script/YF17dBTr-Bitcoin-Cycle-Explorer/
-· AMZN US appeals court overturns $525 million patent verdict against Amazon (Reuters) https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/
-· TSLA Tesla: This Could Get Ugly (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4978617-tesla-this-could-get-ugly
-· NVDA Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-could-worth-much-162501793.html
-· UST SCHP: A Lesson For Investing In Treasury Inflation-Protected Securities (NYSEARCA:SCHP) (Seeking Alpha) https://seekingalpha.com/article/4978669-schp-a-lesson-for-investing-in-treasury-inflation-protected-securities-tips
-· PETR4 Enquanto não me expulsarem (da empresa), eu estou por aqui, diz presidente da Petrobras (eixos) https://eixos.com.br/empresas/enquanto-nao-me-expulsarem-da-empresa-eu-estou-por-aqui-diz-presidente-da-petrobras/
-· TSLA Musk: China’s Solar Output Will “Exceed Coal in 3 or 4 Years.” Can Tesla’s 100GW Solar Plan Keep Up? (Yahoo Finance) https://finance.yahoo.com/energy/articles/musk-china-solar-output-exceed-142524762.html
-· (+86 manchetes; lista completa em eventos/noticias.json)
+· (+97 manchetes; lista completa em eventos/noticias.json)

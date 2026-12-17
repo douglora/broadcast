@@ -1,88 +1,91 @@
 ALERTAS · eventos
 
-(pendente de slot anterior) [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo
-Money Times · 16/12 15h21 · fonte única · licença: integral
-Do texto:
-  – Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo A queda de 24% das ações da Klabin (KLBN11) em 2026 abriu uma janela de oportunidade para os investidores, segundo a Genial…
-  – Em relatório, a corretora elevou a recomendação dos papéis de neutra para compra, mesmo após reduzir seu preço-alvo de R$ 20 para R$ 18,75.
-  – Considerando a cotação de R$ 14,25, registrada em 11 de dezembro, o novo preço-alvo representa um potencial de valorização de 31,6% em 12 meses.
-  – Incluindo os dividendos projetados, o retorno total esperado chega a 38%.
-  – A mudança de recomendação ocorre em meio à pressão sobre as ações da fabricante de papel e celulose, que acumulam desvalorização de aproximadamente 23% em 12 meses e são negociadas próximas das mínimas de 52 semanas.
-  – Enquanto os papéis recuaram 24% no ano, o preço-alvo da Genial foi reduzido em aproximadamente 6%.
-Link: https://www.moneytimes.com.br/klabin-klbn11-apos-queda-de-24-no-ano-genial-eleva-recomendacao-mas-dolar-pode-mudar-tudo/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: KLBN4 · USDBRL
-Como falar: 'saiu no Money Times: Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode muda…; confirmar o número no texto antes de repassar'
-Fonte: Money Times 16/12 15h21
-ids: E05-KLBN4-f4d28c5676-2026-12-16
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.
-Yahoo Finance · 16/12 16h05 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
-  – However, I think this round of good news could kick-start a major rally to end 2026 and extend into 2027, making it an excellent stock to buy now.
-  – Companywide, Broadcom's revenue rose 97% year over year to $35.4 billion in its fiscal 2026's fourth quarter (ended Nov.
-  – However, its AI semiconductor division saw revenue of $22.3 billion, growing at an impressive 245% year-over-year pace.
-  – That is expected to continue for the foreseeable future, as they expect $26 billion in AI semiconductor revenue in Q1 of fiscal 2027.
-  – Investors knew all about the impressive growth Broadcom was expected to put up, as they told investors last quarter they expected their AI semiconductor revenue to double in fiscal 2027 to $115 billion.
-Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-just-raised-2027-guidance-190502646.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 16/12 16h05
-ids: E05-AVGO-fb91861aba-2026-12-16
-
-[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco ou Sociedade) comunica aos seus acionistas e ao mercado em geral que o Conselho d…
-CVM · entregue 16/12/2026 18:31
+(pendente de slot anterior) [ATENÇÃO] E04 · MU · 8-K: 2.02 resultado do trimestre
+SEC EDGAR · aceito 17/12 18h02 · 8-K
 Do documento:
-  – Serão beneficiados os acionistas que estiverem inscritos nos registros da Sociedade em  28.12.2026 (data-base de direito), e as ações passarão a ser negociadas “ex-juros sobre  o capital próprio complementares” a partir…
-  – Os juros sobre o capital próprio relativos às ações custodiadas na B3 serão repassados  aos seus titulares pelos respectivos agentes de custódia.
-  – Cidade de Deus, Osasco, SP, 16 de dezembro de 2026      Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601458
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: BBDC4
-Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco o…'
-Fonte: CVM 16/12
-Push: [ATENÇÃO] BBDC4 · Fato Relevante · detalhe na sessão
-ids: E03-BBDC4-1601458-2026-12-16
+  – 0000723125 FALSE 0000723125 2026-12-17 2026-12-17   UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
+  – 20549   FORM 8-K   CURRENT REPORT   Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934   December 17, 2026   Date of Report (date of earliest event reported)   MICRON TECHNOLOGY, INC.
+  – On December 17, 2026 , Micron Technology, Inc. (the "Company", "we" or "our") announced the financial results for our first quarter of fiscal 2027 ended December 3, 2026.
+  – The full text of the press release issued in connection with the announcement is attached as Exhibit 99.1 to this Current Report on Form 8-K.
+  – Date: December 17, 2026 By: /s/ Mark Murphy   Name: Mark Murphy   Title: Executive Vice President and Chief Financial Officer
+Link: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm
+Por que importa: resultado do trimestre reprecifica lucro, guidance e multiplo; comparar com o consenso
+Ativos: MU
+Como falar: 'a MU protocolou 8-K na SEC (2.02 resultado do trimestre)'
+Fonte: SEC EDGAR 2026-12-17
+ids: E04-MU-26000042-2026-12-17
+
+(pendente de slot anterior) [ATENÇÃO] S01 · coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram ptax_venda, selic_meta, ipca_mes, ipca_12m, cdi_dia)
+O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
+Fonte: manifest do runner
+ids: S01-SISTEMA-fechamento-2026-12-17
+
+[ATENÇÃO] E05 · MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
+The Wall Street Journal · 17/12 18h34 · fonte única · licença: manchete
+Link: https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: MU
+Como falar: 'saiu no The Wall Street Journal: Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion; confirmar o número no texto antes de repassar'
+Fonte: The Wall Street Journal 17/12 18h34
+Push: [ATENÇÃO] MU · Micron Revenue Growth Soars, Buyback Authorization Boos · detalhe na sessão
+ids: E05-MU-749fa4e608-2026-12-17
 
 Info (só linha no Fechamento):
-· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E03 AXIA3 · Aviso aos Acionistas: Outros avisos
-· E03 DIRR3 · Participação relevante: SPX Gestão de Recursos Ltda. passou a ter 10,39%
-· E05 GOOGL · Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400
-· E05 MU · Options Action: Micron reports earnings tomorrow
-· E05 BTC · Bitcoin High Income ETF declares monthly distribution of $0.3878
-· E05 USDBRL · Dólar sobe a R$ 5,776 e Bolsa avança puxada por ações de bancos
-· E05 USDBRL · Dólar fecha estável com cautela fiscal no Brasil e incertezas sobre inteligência artificial no exterior
-· E05 USDBRL · Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA
-· E05 USDBRL · Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda
-· E05 PETR4 · Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos
-· E05 CVX · Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)
-· E05 NVDA · New York attorney general investigating Nvidia over affairs, Megaspeed relationship
-· E05 AMD · Why are Intel and AMD stocks rising on Wednesday?
-· E05 JPM · JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown
+· E03 SAPR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E05 BBAS3 · Banco do Brasil (BBSA3) ganha 'ticket dourado': por que aumento de impostos é bom para banco?
+· E05 MU · Micron warns of demand pressures even as it forecasts revenue above estimates
+· E05 USDBRL · Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba
+· E05 USDBRL · Bitcoin sobe com maior apetite por risco e alívio no dólar
+· E05 BTC · Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security
+· E05 MU · Micron earnings: What they reveal about the AI boom
+· E05 MU · Micron Q1 revenue surges 366%, while margins strengthen
+· E05 USDBRL · Dólar cai 1,72% e Bolsa sobe com falas de Galípolo e forte recuperação de Wall Street
+· E05 UST · Buy The 10-Year U.S. Treasury Now, Thank Me Later (SP500)
+· E05 INTC · Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk
+· E05 MU · Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally
+· C01 A curva FECHOU: F29 6 pregões seguidos (-46 bps) · F30 6 pregões seguidos (-52 bps) · F32 -41 bps em 5 pregões (ajuste B3 17/12)
+· C07 UST ABRIU: 2y +10 bps (17/12)
+· C02 Inclinação da curva DI: F35-F28 -23 bps em 5 pregões
+· C06 Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -33 bps na semana · implícita 2031/32 (descasado) -32 bps na semana
+· T03 RBOT (iShares Automation & Robotics UCITS ETF USD (Acc)) formou death cross: MM50 US$ 19,63 cruzou abaixo da MM200 US$ 19,80 pela 2ª sessão; preço US$ 18,39, -7,1% da MM200, +16% em 12m
+· T03 XLK formou death cross: MM50 US$ 171,94 cruzou abaixo da MM200 US$ 172,79 pela 2ª sessão; preço US$ 165,48, -4,2% da MM200, +19% em 12m
+· T10 PLTR no máximo de força relativa em 63 sessões contra SPX: +24% vs -1,7% em 20 sessões (+27% relativo)
 
+Suprimidos pelo teto (viram linha do Fechamento): C01-DI-fechou-2026-12-17 (teto de atenção), C07-UST-abriu-2026-12-17 (teto de atenção), C02-DI-inclinacao-2026-12-17 (teto de atenção), C06-TESOURO-implicita-2026-12-17 (teto de atenção), T03-RBOT-death-2026-12-17 (teto de atenção), T03-XLK-death-2026-12-17 (teto de atenção), T10-PLTR-máximo-2026-12-17 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A
-· pendente  E05 AVGO — AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Mon
-· expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, ma
-· expirado  E05 BTC — BTC · Bitcoin sinks below $43K as investors pull $780M from ETFs
-· expirado  E05 BABA — BABA · Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of Jan
-· expirado  E05 GOOGL — GOOGL · Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 MU — MU · Key facts: Micron analysts forecast revenue and EPS above guidance; negotia
-· expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook to $125B; backs Anthropic deal; marg
-· expirado  E05 AMZN — AMZN · Key facts: Amazon signs AWS deal; expects about $220B cash capex; plans t
-· expirado  E05 NOK — NOK · Key facts: Nokia outlook positive; BT pact extended; plans about 205 Finla
-· expirado  E05 NVDA — NVDA · Investors reassess Nvidia valuation after shares tumble 50% from all-time
-· expirado  E05 NVDA — NVDA · Prediction: Nvidia Stock Will Recover Its October Record High by June 202
-· expirado  T13 VIX — VIX cruzou 25: 25,4 (+3,2% no dia)
-· expirado  E01 MU — MU: resultado sai na próxima sessão (17/12)
-· expirado  E05 UST — UST · $16 Million Options Bet Targets 10-Year Treasury Yield Below 4.7%
-· linha     F03 BRENT — Brent sobe a US$ 86,63 (+4,2% no dia) (parcial, intradia)
-· linha     F02 DXY — DXY sobe a 106,60 (+0,8% no dia) (parcial, intradia)
-· linha     F06 BTC — BTC cai a US$ 42.698 (-15% em 7 dias) (parcial, intradia)
-· (+166 notícias só manchete, em noticias.md)
+· pendente  E05 MU — MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
+· linha     C01 DI — A curva FECHOU: F29 6 pregões seguidos (-46 bps) · F30 6 pregões seguidos (-52 b
+· linha     C07 UST — UST ABRIU: 2y +10 bps (17/12)
+· linha     C02 DI — Inclinação da curva DI: F35-F28 -23 bps em 5 pregões
+· linha     C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -33 
+· linha     T03 RBOT — RBOT (iShares Automation & Robotics UCITS ETF USD (Acc)) formou death cross: MM5
+· linha     T03 XLK — XLK formou death cross: MM50 US$ 171,94 cruzou abaixo da MM200 US$ 172,79 pela 2
+· linha     T10 PLTR — PLTR no máximo de força relativa em 63 sessões contra SPX: +24% vs -1,7% em 20 s
+· pendente  E04 MU — MU · 8-K: 2.02 resultado do trimestre
+· pendente  S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 0 de 5 séries (falt
+· expirado  E05 AXIA3 — AXIA3 · Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próxim
+· expirado  E05 GOOGL — GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlem
+· expirado  E05 BBDC4 — BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
+· expirado  E05 GOOGL — GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlem
+· expirado  E05 KLBN4 — KLBN4 · Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação par
+· expirado  E05 BBDC4 — BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP complementares; veja quem tem dir
+· expirado  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 BBDC4 — BBDC4 · Bradesco aprova R$3,9 bi em JCP
+· expirado  E05 BBDC4 — BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP; prazo para ter direito ao pagame
+· expirado  E05 MU — MU · Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback
+· expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; SpaceX chip claim disputed; five ta
+· expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
+· linha     T01 AMD — AMD retomou a média de 200 dias pela 2ª sessão: US$ 507,18 vs MM200 US$ 450,78 (
+· linha     T01 AVGO — AVGO retomou a média de 200 dias pela 1ª sessão: US$ 389,05 vs MM200 US$ 367,21 
+· linha     T01 MU — MU retomou a média de 200 dias pela 1ª sessão: US$ 859,81 vs MM200 US$ 800,22 (+
+· linha     T01 AMZN — AMZN retomou a média de 200 dias pela 1ª sessão: US$ 259,43 vs MM200 US$ 249,48 
+· linha     T01 ALUP4 — ALUP4 retomou a média de 200 dias pela 2ª sessão: R$ 10,76 vs MM200 R$ 10,64 (+1
+· linha     T09 CURY3 — CURY3 +1,8% com volume 3,1x a mediana de 20 sessões, a R$ 26,88
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,6744 (-1,8% no dia · 5 dias seguidos de movimento doméstico
+· linha     F03 BRENT — Brent sobe a US$ 89,43 (+3,8% no dia)
+· linha     F06 ETH — ETH sobe a US$ 1.493 (+9,9% em 24h)
+· linha     F06 BTC — BTC sobe a US$ 46.153 (cruzou US$ 45.000)
+· (+165 notícias só manchete, em noticias.md)
 
