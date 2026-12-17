@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 14h05
+NOTÍCIAS E FATOS · 17/12 14h13
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 483 veículo fora da lista, 40 sem ativo, 1 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 9 novas (18 consultas; descartadas: 477 veículo fora da lista, 41 sem ativo, 0 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -21,7 +21,23 @@ Fonte: SEC EDGAR 2026-12-17
 id: E04-TSM-26000878-2026-12-17 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · AXIA3 · Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos
+InfoMoney · 17/12 14h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade O JPMorgan vê um ponto de entrada atrativo nas ações da Axia Energia (AXIA3), após desempenho cerca de 10% inferior ao do setor nos últimos três meses.
+  – Para o banco, as preocupações com os resultados de curto prazo podem estar ofuscando o potencial de dividend yield (retorno em dividendos) superior a 12% em 2027 e 2028.
+  – Com base nisso, o banco manteve recomendação de compra e elevou o preço-alvo de R$ 62 para R$ 63.
+  – O banco reduziu em 11% sua estimativa de Ebitda (lucro antes de juros, impostos, depreciação e amortização) para 2027, para R$ 32 bilhões, diante da queda dos preços de energia elétrica.
+  – A projeção está 5% abaixo do consenso do mercado.
+  – Com a cotação atual, o JPMorgan calcula uma taxa interna de retorno real de aproximadamente 14% para as ações da Axia em seu cenário-base.
+Link: https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: AXIA3 · JPM
+Como falar: 'saiu no InfoMoney: Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 17/12 14h00
+id: E05-AXIA3-3f42d6a18e-2026-12-17 · status: pendente
 
 [ATENÇÃO] E05 · GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
 Yahoo Finance · 17/12 10h14 · fonte única · licença: resumo
@@ -36,7 +52,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: GOOGL
 Como falar: 'saiu no Yahoo Finance: Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 17/12 10h14
-id: E05-GOOGL-c2b38f0f11-2026-12-17 · status: pendente
+id: E05-GOOGL-c2b38f0f11-2026-12-17 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
 Suno Noticias · 17/12 12h00 · fonte única · licença: resumo
@@ -149,8 +165,16 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (84)
+## OUTRAS NOTÍCIAS (só manchete) (92)
 
+· AMZN US appeals court overturns $525 million patent verdict against Amazon (Reuters) https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/
+· TSLA Tesla: This Could Get Ugly (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4978617-tesla-this-could-get-ugly
+· NVDA Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-could-worth-much-162501793.html
+· UST SCHP: A Lesson For Investing In Treasury Inflation-Protected Securities (NYSEARCA:SCHP) (Seeking Alpha) https://seekingalpha.com/article/4978669-schp-a-lesson-for-investing-in-treasury-inflation-protected-securities-tips
+· PETR4 Enquanto não me expulsarem (da empresa), eu estou por aqui, diz presidente da Petrobras (eixos) https://eixos.com.br/empresas/enquanto-nao-me-expulsarem-da-empresa-eu-estou-por-aqui-diz-presidente-da-petrobras/
+· TSLA Musk: China’s Solar Output Will “Exceed Coal in 3 or 4 Years.” Can Tesla’s 100GW Solar Plan Keep Up? (Yahoo Finance) https://finance.yahoo.com/energy/articles/musk-china-solar-output-exceed-142524762.html
+· JPM Jim Cramer: Regional Banks “May Not Have the Horses” to Fend Off Hackers. That’s Good News for JPMorgan (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-regional-banks-may-024309392.html
+· PLTR Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) (Yahoo Finance) https://ca.finance.yahoo.com/news/data-partnership-expansion-could-big-201004736.html
 · NVDA Watch Howard Lutnick’s Senate Testimony: Nvidia, Chip Smuggling, Conflicts, and More (Barron's) https://www.barrons.com/articles/lutnick-senate-testimony-nvidia-chip-smuggling-watch-57292a4e
 · MU Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t (MarketWatch) https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7
 · ETH Ethereum earns top score in S&P Global blockchain risk report, Base ranks last (The Block) https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943
@@ -203,12 +227,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · BAC Bank of America's Brutal Sell-Off Has Created an Intriguing Setup for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-americas-brutal-sell-off-131500208.html
 · AVGO Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales (Yahoo Finance) https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html
 · CVX Has Chevron Stock Become A Different Bet? (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1d3bE83YlpBOUhURjBCQ0xDcEhGUlNFVEJCLVUwT0RGNlREdnFGQkxlaHZCbHQ1RDBUb1dXM3pwaEFQZW1nREZ3QjVJbjhzVmRsN29qTlU4S3k0REhiMC02UWw2TjRPYm5sRG0zenFFMVR5d1NzVVExOFFkZ3pQSk0yY3RfTm84M1ROZDBNaHBMQXgzTXhXY0stUXNQa3Ry?oc=5
-· GOOGL Arctera Expands AI Converge with Google Gemini Connectivity (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxNVlVYTTdvRXZ5OWpUaWNfWURIWHdYY01MRnd2am91TlRYVVZiZVZoLU14OWJ4bUlzSEpfUmZLMTE1MkpOWVNQYUNVSWNDQ09oV3E5VU14RGJtNGRfNldTdjhTQ2tkaUkyUXN2Zy1hVHRlZXNSYjREd0ZGeTlhZ1ZyRl9CN1M0M0k2bDlvd2hWTzVNSEdtV2NtdTJITUNsRVE?oc=5
-· DI Selic em 2027: o que dizem as projeções do mercado (Suno Noticias) https://www.suno.com.br/noticias/selic-em-2027-projecoes-mercado/
-· MU Watch Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video
-· USDBRL Dólar abre em queda, acompanhando movimento no exterior (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml
-· NVDA Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market (Barron's) https://www.barrons.com/articles/stock-market-things-to-know-today-29fc3a36
-· BBAS3 FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado (Seu Dinheiro) https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/
-· USDBRL Dólar desaba 1% com relatório do BC sobre economia e exterior (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/17/dolar-e-bolsa-abertura-17-de-dezembro-de-2026.ghtm
-· DI BC considera cenário de Selic mantida em 13,75% pelo menos até agosto de 2027 (InfoMoney) https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/
-· (+24 manchetes; lista completa em eventos/noticias.json)
+· (+32 manchetes; lista completa em eventos/noticias.json)
