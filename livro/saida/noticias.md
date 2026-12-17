@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 16h05
+NOTÍCIAS E FATOS · 17/12 17h05
 
-Pernas: noticias ok 9 novas (18 consultas; descartadas: 481 veículo fora da lista, 40 sem ativo, 0 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 484 veículo fora da lista, 41 sem ativo, 6 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -165,8 +165,20 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (121)
+## OUTRAS NOTÍCIAS (só manchete) (133)
 
+· BTC Prediction: Where Could Bitcoin End 2026? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/prediction-where-could-bitcoin-end-195855062.html
+· BTC Is This Bitcoin’s Worst December Ever? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-worst-december-ever-194406171.html
+· CVX How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story (Yahoo Finance) https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html
+· USDBRL Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed (InfoMoney) https://www.infomoney.com.br/mercados/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-das-incertezas-sobre-fed/
+· NVDA Nvidia considers revenue sharing with cloud firms under its new GPU leasing plan: report (Seeking Alpha) https://seekingalpha.com/news/4684035-nvidia-considers-revenue-sharing-with-cloud-firms-under-its-new-gpu-leasing-plan-report
+· BBDC4 PMEs, carros, casas e até pets: Bradesco quer fisgar milhões de brasileiros com seguros em 2027 (Money Times) https://www.moneytimes.com.br/pmes-carros-casas-e-ate-pets-bradesco-quer-fisgar-milhoes-de-brasileiros-com-seguros-em-2027-miql/
+· BBAS3 FII vende agência do Banco do Brasil em Fortaleza por R$ 32 milhões (Estadao) https://www.estadao.com.br/einvestidor/fii-vende-agencia-do-banco-do-brasil-em-fortaleza-por-r-32-milhoes/
+· USDBRL Bolsa sobe com blue chips e política monetária no radar; dólar recua (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-17-dezembro-2026/
+· BTC Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-bounces-fear-index-stays-180158264.html
+· MU Micron reports after the closing bell. What Jim Cramer sees happening with the stock (CNBC) https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html
+· MRVL Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/marvell-technology-inc-mrvl-unstoppable-172324195.html
+· AVGO Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales (Yahoo Finance) https://ca.finance.yahoo.com/news/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html
 · USDBRL Ibovespa sobe quase 1% com blue chips e humor positivo em NY; dólar derrete 1,7% e cai a R$ 5,67 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/
 · MELI34 Mercado livre de energia: como atender milhões de novos consumidores? (UOL Economia) https://megawhat.uol.com.br/videos/mercado-livre-de-energia-como-atender-milhoes-de-novos-consumidores/
 · USDBRL Ouro fecha em alta com dólar mais fraco apesar da persistência de incertezas sobre Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-da-persistencia-de-incertezas-sobre-fed.htm
@@ -215,16 +227,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · BTC CryptoQuant says Bitcoin demand is rising while price nears December lows (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:11159c1a0094b:0-cryptoquant-says-bitcoin-demand-is-rising-while-price-nears-december-lows/
 · NVDA CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-9-nebius-10-153541401.html
 · MU Liquidation or Squeeze? Micron Earnings and Quad Witching Put Wall Street on a Knife's Edge (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:aff274f9c094b:0-liquidation-or-squeeze-micron-earnings-and-quad-witching-put-wall-street-on-a-knife-s-edge/
-· KO Investors Heavily Search CocaCola Company (The) (KO): Here is What You Need to Know (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cocacola-company-130004792.html
-· BTC CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT (The Block) https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953
-· BTC Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027 (Barron's) https://www.barrons.com/articles/bitcoin-price-crypto-stocks-2027-outlook-5ad61566
-· DI Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic (InfoMoney) https://www.infomoney.com.br/economia/estagflacao-risco-queda-pib-2027-sondagem-bc/
-· ITUB4 Nem resultados melhores, nem virada operacional: por que o Itaú BBA elevou a Klabin (KLBN11) para compra? (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/nem-resultados-melhores-nem-virada-operacional-por-que-o-itau-bba-elevou-a-klabin-klbn11-para-compra-lmrs/
-· COHR Coherent climbs 7% amid broad gains in technology shares (COHR) (Seeking Alpha) https://seekingalpha.com/news/4683893-coherent-climbs-7-percent-amid-broad-gains-in-technology-shares
-· COHR Why is Coherent stock surging today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-coherent-stock-surging-today-93CH-5093011
-· NVDA Strategist buying Nvidia stock warns of a 5-year bear market (Yahoo Finance) https://au.finance.yahoo.com/news/strategist-buying-nvidia-stock-warns-151031681.html
-· MU Nvidia, Micron, Moderna, Accenture, Lennar, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-e5e589f8
-· NVDA Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-1-257-invested-nvidia-142002500.html
-· INTC Intel Is Still Up 43% in a Year. Cantor Fitzgerald Says That’s Enough (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-still-43-cantor-fitzgerald-140807714.html
-· AMD Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/former-amd-intel-data-center-140000903.html
-· (+61 manchetes; lista completa em eventos/noticias.json)
+· (+73 manchetes; lista completa em eventos/noticias.json)
