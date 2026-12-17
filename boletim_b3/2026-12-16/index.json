@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-16",
- "coletado_em": "2026-12-17T11:55:48Z",
+ "coletado_em": "2026-12-17T17:19:59Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-17T08:43:21.113",
+   "atualizado_em": "2026-12-17T10:53:49.187",
    "sla": "8:00:00",
    "linhas": 419,
    "truncada": false
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-17T08:53:11.857",
+   "atualizado_em": "2026-12-17T10:53:03.613",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
