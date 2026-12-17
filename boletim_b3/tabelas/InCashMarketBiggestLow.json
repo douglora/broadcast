@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-15",
+ "pregao": "2026-12-16",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-15T19:24:03.553",
+ "atualizado_em": "2026-12-16T18:50:04.813",
  "truncada": false,
  "linhas": [
-  ["BCOM39", "DRE ED", 45.81, -25.55],
-  ["C1AB34", "DRN", 18.5, -21.34],
-  ["N1WL34", "DRN", 29.1, -18.07],
-  ["HRDF11", "CI", 2.29, -17.92],
-  ["CXRI11", "CI", 54.06, -15.37],
-  ["BEWY39", "DRE ED", 85.99, -14.61],
-  ["PDGR3", "ON      NM", 0.12, -14.28],
-  ["J1KH34", "DRN ED", 211.42, -13.75],
-  ["RZDL11", "CI", 75.1, -13.65],
-  ["RAIZ55", "PNA P   N2", 14.4, -12.72]
+  ["DEFT31", "DR1", 1.25, -33.51],
+  ["SEQR11", "CI  ER", 37, -32.35],
+  ["C1AB34", "DRN", 13.88, -24.97],
+  ["M2PR34", "DRN", 95.48, -21.87],
+  ["PMSP11B", "CPA AEP MB", 2401, -19.96],
+  ["B2YN34", "DRN", 45.9, -19.41],
+  ["RAPT3", "ON      N1", 4.5, -19.35],
+  ["RECR11", "CI  ERS", 51.71, -17.4],
+  ["AZEV4", "PN", 0.72, -17.24],
+  ["GFSA12", "BNS ORD NM", 0.06, -14.28]
  ]
 }
