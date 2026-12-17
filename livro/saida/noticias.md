@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 14h13
+NOTÍCIAS E FATOS · 17/12 15h05
 
-Pernas: noticias ok 9 novas (18 consultas; descartadas: 477 veículo fora da lista, 41 sem ativo, 0 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 435 veículo fora da lista, 41 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -165,8 +165,18 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (92)
+## OUTRAS NOTÍCIAS (só manchete) (102)
 
+· NVDA Four takeaways from Commerce Secretary Lutnick's testimony on Nvidia (Reuters) https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/
+· NVDA Nvidia’s board told to testify publicly about chip smuggling next year (TechCrunch) https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
+· JPM JPMorgan's list of 33 top value stocks to buy for 2027 (VTV) (Seeking Alpha) https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027
+· JPM JPMorgan's list of top growth stock picks for 2027 looks well beyond AI (VUG) (Seeking Alpha) https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai
+· BTC Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness (Yahoo Finance) https://finance.yahoo.com/video/onramp-2026-repricing-reveals-drove-164047057.html
+· NVDA NVIDIA Stocks Jump 9.09% as Lutnick Defends Chip Export Record in Senate (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:370adc7d1094b:0-nvidia-stocks-jump-9-09-as-lutnick-defends-chip-export-record-in-senate/
+· TSLA EXCLUSIVE: Forget Tesla Optimus — This CEO Sees a Bigger Near-Term Opportunity in Robot Arms (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:4d7654b11094b:0-exclusive-forget-tesla-optimus-this-ceo-sees-a-bigger-near-term-opportunity-in-robot-arms/
+· NVDA Nvidia (NVDA) Down 18.3% Since Last Earnings Report: Can It Rebound? (Yahoo Finance) https://au.finance.yahoo.com/news/nvidia-nvda-down-18-3-153004207.html
+· TSLA TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:ffc16b73d094b:0-tsla-vs-gm-which-auto-stock-offers-better-value-going-into-2027/
+· BTC Bitcoin Cycle Explorer: indicador de BattleReady (TradingView (Reuters)) https://es.tradingview.com/script/YF17dBTr-Bitcoin-Cycle-Explorer/
 · AMZN US appeals court overturns $525 million patent verdict against Amazon (Reuters) https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/
 · TSLA Tesla: This Could Get Ugly (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4978617-tesla-this-could-get-ugly
 · NVDA Nvidia Stock Could Be Worth This Much If It Hits Wall Street's $725 Billion Revenue Forecast (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-could-worth-much-162501793.html
@@ -217,14 +227,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · KLBN4 Klabin (KLBN11): Itaú BBA vê motivos para comprar mesmo sem melhora dos resultados no curto prazo (Money Times) https://www.moneytimes.com.br/klabin-klbn11-itau-bba-ve-motivos-para-comprar-mesmo-sem-melhora-dos-resultados-no-curto-prazo-lmrs/
 · DI AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027 (Suno Noticias) https://www.suno.com.br/noticias/azquest-cortes-selic-segundo-trimestre-2027-fs/
 · ITUB4 Klabin volta aos preços do início da pandemia e Itaú BBA enxerga oportunidade (Estadao) https://www.estadao.com.br/einvestidor/onde-investir/klabin-volta-aos-precos-do-inicio-da-pandemia-e-itau-bba-enxerga-oportunidade/
-· MU Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html
-· ETH Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says (The Block) https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926
-· BTC Onramp Releases The Repricing, a Year-End Report on Bitcoin and Where It Goes From Here (TradingView (Reuters)) https://www.tradingview.com/news/financewire:1eef1caad094b:0-onramp-releases-the-repricing-a-year-end-report-on-bitcoin-and-where-it-goes-from-here/
-· AVGO Broadcom: The Dependable, Disciplined, No Drama AI Company Lands SpaceX (Seeking Alpha) https://seekingalpha.com/article/4978614-broadcom-the-dependable-disciplined-no-drama-ai-company-lands-spacex
-· USDBRL Dólar abre em queda e chega a recuar 1%, com cenário externo favorável (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/dolar-abre-em-queda-e-chega-a-recuar-1-com-cenario-externo-favoravel.htm
-· BTC Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5% (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5
-· MU Micron's options prices in 6.8% post-earnings swing; Wells Fargo cuts target (MU) (Seeking Alpha) https://seekingalpha.com/news/4683800-microns-options-prices-in-68-post-earnings-swing-wells-fargo-cuts-target
-· BAC Bank of America's Brutal Sell-Off Has Created an Intriguing Setup for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-americas-brutal-sell-off-131500208.html
-· AVGO Musk disputes SpaceX chip report as Broadcom's top 5 customers drive half its sales (Yahoo Finance) https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcoms-top-5-customers-drive-half-its-sales-131215034.html
-· CVX Has Chevron Stock Become A Different Bet? (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1d3bE83YlpBOUhURjBCQ0xDcEhGUlNFVEJCLVUwT0RGNlREdnFGQkxlaHZCbHQ1RDBUb1dXM3pwaEFQZW1nREZ3QjVJbjhzVmRsN29qTlU4S3k0REhiMC02UWw2TjRPYm5sRG0zenFFMVR5d1NzVVExOFFkZ3pQSk0yY3RfTm84M1ROZDBNaHBMQXgzTXhXY0stUXNQa3Ry?oc=5
-· (+32 manchetes; lista completa em eventos/noticias.json)
+· (+42 manchetes; lista completa em eventos/noticias.json)
