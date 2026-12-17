@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 15h16
+NOTÍCIAS E FATOS · 17/12 16h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 478 veículo fora da lista, 42 sem ativo, 1 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 9 novas (18 consultas; descartadas: 481 veículo fora da lista, 40 sem ativo, 0 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -165,8 +165,17 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (112)
+## OUTRAS NOTÍCIAS (só manchete) (121)
 
+· USDBRL Ibovespa sobe quase 1% com blue chips e humor positivo em NY; dólar derrete 1,7% e cai a R$ 5,67 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-busca-pistas-sobre-o-futuro-da-selic-de-olho-nos-juros-na-europa/
+· MELI34 Mercado livre de energia: como atender milhões de novos consumidores? (UOL Economia) https://megawhat.uol.com.br/videos/mercado-livre-de-energia-como-atender-milhoes-de-novos-consumidores/
+· USDBRL Ouro fecha em alta com dólar mais fraco apesar da persistência de incertezas sobre Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/17/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-da-persistencia-de-incertezas-sobre-fed.htm
+· NVDA Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers
+· LITE Lumentum Stocks Climb 8.89% as AI Optics Suppliers Rally (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:c48f395fe094b:0-lumentum-stocks-climb-8-89-as-ai-optics-suppliers-rally/
+· CVX Now Chevron Stock Is Becoming an AI Play (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/now-chevron-stock-becoming-ai-155755820.html
+· MU Micron Stock Could Move 7% After Today's Earnings (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:1bd53986e094b:0-micron-stock-could-move-7-after-today-s-earnings/
+· CVX Chevron Wins Texas Permits: Can AI Power Fuel Its Next Growth Leg? (Yahoo Finance) https://finance.yahoo.com/energy/articles/chevron-wins-texas-permits-ai-155500184.html
+· AVGO Great News for Broadcom Stock Investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/great-news-broadcom-stock-investors-151201021.html
 · BABA BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt (PR Newswire) https://www.prnewswire.com/news-releases/baba-shareholder-alert-alibaba-group-holding-limited-securities-class-action-lawsuit---investors-with-losses-may-contact-suewallst-302969549.html
 · MRVL Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ba294ecc7094b:0-marvell-technology-stocks-surge-8-5-as-custom-ai-chip-makers-lead-rally/
 · INTC Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-47-only-14-buy-174748883.html
@@ -218,13 +227,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · NVDA Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-1-257-invested-nvidia-142002500.html
 · INTC Intel Is Still Up 43% in a Year. Cantor Fitzgerald Says That’s Enough (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-still-43-cantor-fitzgerald-140807714.html
 · AMD Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/former-amd-intel-data-center-140000903.html
-· NVDA Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4978622-nvidia-buy-ahead-of-the-us-government-upgrade
-· MU Micron Stock: Earnings Test and a Massive-Buyback Wild Card (Barron's) https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5
-· NVDA Sen. Warren alleges Nvidia helped shape US chip export rules (Yahoo Finance) https://finance.yahoo.com/video/sen-warren-alleges-nvidia-helped-shape-us-chip-export-rules-150217352.html
-· NVDA Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling (Reuters) https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/
-· MU Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html
-· BTC Could Bitcoin Fall Below $10,000 in 2027? ChatGPT Responds to Peter Schiff’s Argument (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-bitcoin-fall-below-10-144212544.html
-· DI Galípolo ou Copom? XP mede o que mais movimenta os juros futuros (InfoMoney) https://www.infomoney.com.br/onde-investir/galipolo-ou-copom-xp-mede-o-que-mais-movimenta-os-juros-futuros/
-· UST Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49
-· BTC Bitcoin’s Fear Gauge Hits All-Time High (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-fear-gauge-hits-time-142300354.html
-· (+52 manchetes; lista completa em eventos/noticias.json)
+· (+61 manchetes; lista completa em eventos/noticias.json)
