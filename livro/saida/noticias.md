@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 12h05
+NOTÍCIAS E FATOS · 17/12 13h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 477 veículo fora da lista, 36 sem ativo, 8 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 477 veículo fora da lista, 36 sem ativo, 8 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -21,7 +21,22 @@ Fonte: SEC EDGAR 2026-12-17
 id: E04-TSM-26000878-2026-12-17 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
+Yahoo Finance · 17/12 10h14 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - Alphabet's share price has gained 94.3% over the past three years, which puts a lot of weight on whether its current earnings can support that kind of re-rating.
+  – The issue now is whether Alphabet's current share price near US$266 is justified by the earnings power investors are paying for today.
+  – If you want to stress test whether Alphabet's recent gains and earnings multiple stack up against other AI focused players, it helps to look across 53 AI infrastructure stocks.
+  – On this metric, Alphabet trades on about 13.9x earnings, compared with roughly 11.4x for the wider Interactive Media and Services group.
+  – Despite the Federal Reserve's tighter stance weighing on tech sentiment this year, that 13.9x multiple still sits below where a more tailored fair P/E would be expected for Alphabet's mix of scale, cash generation and A…
+Link: https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-could-undervalued-131412242.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: GOOGL
+Como falar: 'saiu no Yahoo Finance: Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 17/12 10h14
+id: E05-GOOGL-c2b38f0f11-2026-12-17 · status: pendente
 
 [ATENÇÃO] E05 · BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
 Suno Noticias · 17/12 12h00 · fonte única · licença: resumo
@@ -68,7 +83,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: KLBN4
 Como falar: 'saiu no InfoMoney: Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 17/12 10h44
-id: E05-KLBN4-7e7b6bf9cf-2026-12-17 · status: pendente
+id: E05-KLBN4-7e7b6bf9cf-2026-12-17 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · Bradesco anuncia R$ 3,9 bilhões em JCP complementares; veja quem tem direito ao pagamento
 ADVFN · 17/12 08h58 · + Estadao · licença: manchete
@@ -77,7 +92,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBDC4
 Como falar: 'saiu no ADVFN: Bradesco anuncia R$ 3,9 bilhões em JCP complementares; veja quem tem direito ao pagamento; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 17/12 08h58
-id: E05-BBDC4-1870e0c9a3-2026-12-17 · status: pendente
+id: E05-BBDC4-1870e0c9a3-2026-12-17 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · Bradesco aprova R$3,9 bi em JCP
 UOL Economia · 16/12 18h41 · fonte única · licença: manchete
@@ -134,8 +149,21 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (59)
+## OUTRAS NOTÍCIAS (só manchete) (72)
 
+· BTC CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT (The Block) https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953
+· BTC Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027 (Barron's) https://www.barrons.com/articles/bitcoin-price-crypto-stocks-2027-outlook-5ad61566
+· DI Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic (InfoMoney) https://www.infomoney.com.br/economia/estagflacao-risco-queda-pib-2027-sondagem-bc/
+· ITUB4 Nem resultados melhores, nem virada operacional: por que o Itaú BBA elevou a Klabin (KLBN11) para compra? (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/nem-resultados-melhores-nem-virada-operacional-por-que-o-itau-bba-elevou-a-klabin-klbn11-para-compra-lmrs/
+· COHR Coherent climbs 7% amid broad gains in technology shares (COHR) (Seeking Alpha) https://seekingalpha.com/news/4683893-coherent-climbs-7-percent-amid-broad-gains-in-technology-shares
+· COHR Why is Coherent stock surging today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-coherent-stock-surging-today-93CH-5093011
+· NVDA Strategist buying Nvidia stock warns of a 5-year bear market (Yahoo Finance) https://au.finance.yahoo.com/news/strategist-buying-nvidia-stock-warns-151031681.html
+· MU Nvidia, Micron, Moderna, Accenture, Lennar, and More Stocks That Explain Today’s Market (Barron's) https://www.barrons.com/articles/stock-movers-e5e589f8
+· NVDA Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-1-257-invested-nvidia-142002500.html
+· INTC Intel Is Still Up 43% in a Year. Cantor Fitzgerald Says That’s Enough (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-still-43-cantor-fitzgerald-140807714.html
+· AMD Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/former-amd-intel-data-center-140000903.html
+· NVDA Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4978622-nvidia-buy-ahead-of-the-us-government-upgrade
+· MU Micron Stock: Earnings Test and a Massive-Buyback Wild Card (Barron's) https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5
 · NVDA Sen. Warren alleges Nvidia helped shape US chip export rules (Yahoo Finance) https://finance.yahoo.com/video/sen-warren-alleges-nvidia-helped-shape-us-chip-export-rules-150217352.html
 · NVDA Senators grill Commerce Secretary Lutnick over Nvidia chip smuggling (Reuters) https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/
 · MU Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html
@@ -183,15 +211,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · BRENT Dólar abre em queda, de olho na alta do petróleo e quadro fiscal brasileiro (g1) https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml
 · BTC Key facts: Bitcoin ETF outflows surged; four-session outflows continued; BlackRock's fund set record (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:e4d85f46c82dc:0-key-facts-bitcoin-etf-outflows-surged-four-session-outflows-continued-blackrock-s-fund-set-record/
 · BTC Current price of Bitcoin for Dec. 17, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-17-2026/
-· AXIA3 Raízen, Porto, Axia, IRB, Hapvida, IRB e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/raizen-porto-axia-irb-hapvida-irb-e-mais-acoes-para-acompanhar-hoje/
-· NVDA Chip stocks rally ahead of Lutnick's Nvidia grilling (CNBC) https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html
-· BTC Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/quantum-fears-rattled-bitcoin-december-110000668.html
-· MU Bom dia ADVFN – Balanço da Micron Technology, Banco Central Europeu (BCE) e Banco da Inglaterra (BoE) decidem juros (ADVFN) https://br.advfn.com/jornal/2026/12/bom-dia-advfn-balanco-da-micron-technology-banco-central-europeu-bce-e-banco-da-inglaterra-boe-decidem-juros
-· USDBRL RPM e decisões de juro na Europa dão o tom dos negócios; Ibovespa em dólar sobe nesta quinta-feira (17) (Money Times) https://news.google.com/rss/articles/CBMi0gFBVV95cUxNczBXeUREV01veFk5YjZUbkw1Q0dJY1FfYWZVT0ItVWhZQmc2QVVMby04SkFnUnVXN0hMTGd3R1N1M2lxbHU0eFVKdnhQOW94NE1OalEtYk13SmRLdTZEdk04VFdDZGo3V3EyeFVScVhXd1dxeGJmcTd1U1hqTURiNE1UdTNaZ3hkUll1Umo5azhaeWJsZW85dmVJclpMaTFOSG05UXNYd3k2dGF4Ylc3dHI3N0tTbWk2NlZCdm1jUnlWRmFCWEo0aWhoTnZyOEZqN3c?oc=5
-· BBAS3 Fundo imobiliário vende agência do Banco do Brasil (BBAS3) por R$ 32 milhões; IFIX cai (Money Times) https://news.google.com/rss/articles/CBMiugFBVV95cUxQcTdkamNZX09CVFlKcm8tSDl1amhhLWp5c1dvdElhMU8ya28wM0wzc3NZUG9vTWtwZzVmZGhhenZqOTdaYnBiVXhLVmcyQ3JMc1B6NnFYcDZKR2tFVWRFQlJyaGZCS0hWNEhzdDJSWUszNkw4ZENzVzNPZ0FtT05RVlZnZDZNVmY2ZmdIb29TdGZMYVNnUFUtWWFjcjM4MGxYQ0doNnpYdnBmS2R4RUsyblZIU0pYV3JxNFE?oc=5
-· MU US Stock Futures Advance as AI Investment Announcements Support Technology Shares Ahead of Micron Earnings: Dow Jones, S&P, Nasdaq, Wall Street (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxOYThZdVhDTzdpTkZPSG9GdGhRT0x3QVBwU2JZYWVqeHQ2MmswYzdwaUxSTWh3Z2VIUDAyYXFEZnE4cXQ3bWNwZU1Sam1ROUFseUlNVENtWFBuYlVEU05Zbzd2R05GcERvcTY0WEZCSVZ1WWhvMHpabjVSWjhNdjZMTXAzdVVQRElnTDNlbUNqZDdoUXk4aWc?oc=5
-· NVDA Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China (CNBC) https://news.google.com/rss/articles/CBMifkFVX3lxTFBDMnVrSzRUdEZEMlpVSDJRRno1WHc2aWsxbDVkbjI0QWN5cWxGc0tsRHhLTS0tR05rZS1LUzVwdDR0Vi1SdG45Y0syRWxHVWt5dWJPOFBSVXJ2NXB0UkpVNVdqTGk0OGFHd0hqR1F1bVVhMlNRaHBCdi1yQUhYd9IBgwFBVV95cUxOTG11dTJ2c3NQNVZjXzg3TUJyamJydXBaTHVOcnFsZi1MYVFmQkQ1QVdfUjRVdUdERjZnT01uN0twUE1td1hNQUxSMHQ3ZngwdkxJSnYwQ0I3WWx4UjduTXVFMHVIcDJ2ZHZUUTdkSFFReGFfc2paOTFGdGd2dHFmVEtaWQ?oc=5
-· UST Treasury yields rise as stocks recover and oil climbs (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQkVVbVo3ODgzYjhOd2JwcGRjaVJqTzVhU3ZKZkJYY3NJYVFYTmptYjZTdks4UUI5TWVsN1VQbm1OSGFRRlViRzYyUEhXTUhMNzluNXpISE54bHMyWmg0eDJuLW94MktrVHR6TmF1QdIBdEFVX3lxTE1OZFlZMVpNYTFkeFBBZExhZVo4MTlaMFlVcWRMSEdlOVFJMGdDS0JqdVZGTzdVNWJrUHJadTdKRVpiQm5ycXYzSzlmUHZQUE5uWEFOOUt1OGxYSGdkc0VfWGR3Zmc5eVRNb0xiTXduWTIzNklo?oc=5
-· BTC A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-wallet-2011-just-moved-012953603.html
-· TSM Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-where-think-taiwan-semiconductor-005202350.html
-· MCHI Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey (South China Morning Post) https://www.scmp.com/business/markets/article/3378345/hang-seng-index-expected-hit-27000-points-end-2027-survey
+· (+12 manchetes; lista completa em eventos/noticias.json)
