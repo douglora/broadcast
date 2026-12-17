@@ -1,8 +1,35 @@
-NOTÍCIAS E FATOS · 17/12 17h05
+NOTÍCIAS E FATOS · 17/12 18h05
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 484 veículo fora da lista, 41 sem ativo, 6 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 468 veículo fora da lista, 41 sem ativo, 1 teto); 1 falhas · cvm ok 1 novos de 10 (7 cias casadas) · sec ok 1 novos em 3 dias
 
-## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[INFO] E03 · SAPR4 · Aviso aos Acionistas: Outros avisos
+CVM · entregue 17/12/2026 18:08 · Outros avisos
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602051
+Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
+Ativos: SAPR4
+Como falar: 'a Sanepar publicou aviso aos acionistas sobre Outros avisos'
+Fonte: CVM 17/12
+id: E03-SAPR4-1602051-2026-12-17 · status: linha
+
+
+## SEC (8-K, 6-K, 10-Q, 10-K) (2)
+
+[ATENÇÃO] E04 · MU · 8-K: 2.02 resultado do trimestre
+SEC EDGAR · aceito 17/12 18h02 · 8-K
+Do documento:
+  – 0000723125 FALSE 0000723125 2026-12-17 2026-12-17   UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
+  – 20549   FORM 8-K   CURRENT REPORT   Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934   December 17, 2026   Date of Report (date of earliest event reported)   MICRON TECHNOLOGY, INC.
+  – On December 17, 2026 , Micron Technology, Inc. (the "Company", "we" or "our") announced the financial results for our first quarter of fiscal 2027 ended December 3, 2026.
+  – The full text of the press release issued in connection with the announcement is attached as Exhibit 99.1 to this Current Report on Form 8-K.
+  – Date: December 17, 2026 By: /s/ Mark Murphy   Name: Mark Murphy   Title: Executive Vice President and Chief Financial Officer
+Link: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm
+Por que importa: resultado do trimestre reprecifica lucro, guidance e multiplo; comparar com o consenso
+Ativos: MU
+Como falar: 'a MU protocolou 8-K na SEC (2.02 resultado do trimestre)'
+Fonte: SEC EDGAR 2026-12-17
+id: E04-MU-26000042-2026-12-17 · status: pendente · íntegra disponível
 
 [INFO] E04 · TSM · 6-K: 6-K
 SEC EDGAR · aceito 16/12 20h17 · 6-K
@@ -165,8 +192,21 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (133)
+## OUTRAS NOTÍCIAS (só manchete) (146)
 
+· USDBRL Ouro sobe 2,63% com enfraquecimento do dólar, mas juros limitam ganhos (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ouro-fecha-em-alta-com-dolar-mais-fraco-apesar-da-persistencia-de-incertezas-sobre-fed/
+· USDBRL Dólar cai 1,72% a R$ 5,677 e Bolsa sobe com otimismo externo (Poder360) https://www.poder360.com.br/poder-economia/dolar-cai-172-a-r-5677-e-bolsa-sobe-com-otimismo-externo/
+· AXIA3 Painel S.A.: Axia, ex-Eletrobras, é alvo de ação de R$ 56 milhões por queda de torre com mortes (Folha de S.Paulo) https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-e-alvo-de-acao-de-r-56-milhoes-por-queda-de-torre-com-mortes.shtml
+· USDBRL Dólar fecha em queda de 1,72% com retorno do apetite por risco global (Money Times) https://www.moneytimes.com.br/dolar-fecha-em-queda-de-172-a-r-56781-com-retorno-do-apetite-por-risco-global-davs/
+· USDBRL Dólar cai frente ao real, com maior apetite por risco nos mercados globais (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-cai-frente-ao-real-com-maior-apetite-por-risco-nos-mercados-globais
+· BBDC4 Plano para PMEs, produto para pets, volta do VGBL e até ajuda para quitar financiamento: as apostas do Bradesco para 2027 (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/plano-para-pmes-produto-para-pets-volta-do-vgbl-e-ate-ajuda-para-quitar-financiamento-as-apostas-do-bradesco-para-2027-miql/
+· USDBRL Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar (InfoMoney) https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/
+· BRENT Dólar cai a R$ 5,68, seguindo exterior; Bolsa sobe com petróleo e bancos (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/17/fechamento-dolar-bolsa-ibovespa-17-dezembro-2026.ghtm
+· BTC Mercado Bitcoin reopens crypto withdrawals 45 days after November hack (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:c60d784fb094b:0-mercado-bitcoin-reopens-crypto-withdrawals-45-days-after-november-hack/
+· USDBRL Dólar à vista fecha em queda de 1,74%, a R$5,6770 na venda (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/17/dolar-a-vista-fecha-em-queda-de-174-a-r56770-na-venda.htm
+· USDBRL Dólar fecha abaixo de R$5,70 em meio à busca global por ativos de risco Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-queda-de-174-a-r56770-na-venda-2156952
+· PETR4 Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1% (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/
+· AVGO Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixgFBVV95cUxNeFV3aDFlQklJNHItZkNNajVxalYxYWFzRExMby1YcDV5Y0VpR25ZQXdoTm5XTzJHTDd1Nkc1MmFMRlhoNG9admJZX1JabldtSUpvcWRFakRhSm1lUEpMNzVCblRpZkJXRFF4QmFHTF9GY05UNVhCUjJlZ0MwZ3B4TkVOUHBLWG9faUM2QXVBZHdOSGU0NkJPYzV1RUVFd2kwTkhzcU5OUlR6M0gwdTQ1RW14VGVseE5tVHhoYUZVUlM5RlIwRWc?oc=5
 · BTC Prediction: Where Could Bitcoin End 2026? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/prediction-where-could-bitcoin-end-195855062.html
 · BTC Is This Bitcoin’s Worst December Ever? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-worst-december-ever-194406171.html
 · CVX How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story (Yahoo Finance) https://finance.yahoo.com/energy/articles/power-plant-approval-chevron-cvx-192257858.html
@@ -214,17 +254,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · UST SCHP: A Lesson For Investing In Treasury Inflation-Protected Securities (NYSEARCA:SCHP) (Seeking Alpha) https://seekingalpha.com/article/4978669-schp-a-lesson-for-investing-in-treasury-inflation-protected-securities-tips
 · PETR4 Enquanto não me expulsarem (da empresa), eu estou por aqui, diz presidente da Petrobras (eixos) https://eixos.com.br/empresas/enquanto-nao-me-expulsarem-da-empresa-eu-estou-por-aqui-diz-presidente-da-petrobras/
 · TSLA Musk: China’s Solar Output Will “Exceed Coal in 3 or 4 Years.” Can Tesla’s 100GW Solar Plan Keep Up? (Yahoo Finance) https://finance.yahoo.com/energy/articles/musk-china-solar-output-exceed-142524762.html
-· JPM Jim Cramer: Regional Banks “May Not Have the Horses” to Fend Off Hackers. That’s Good News for JPMorgan (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-regional-banks-may-024309392.html
-· PLTR Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) (Yahoo Finance) https://ca.finance.yahoo.com/news/data-partnership-expansion-could-big-201004736.html
-· NVDA Watch Howard Lutnick’s Senate Testimony: Nvidia, Chip Smuggling, Conflicts, and More (Barron's) https://www.barrons.com/articles/lutnick-senate-testimony-nvidia-chip-smuggling-watch-57292a4e
-· MU Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t (MarketWatch) https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7
-· ETH Ethereum earns top score in S&P Global blockchain risk report, Base ranks last (The Block) https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943
-· MU Stock Market Outlook: Micron Earnings Could Spark an Early Santa Claus Rally (Barron's) https://www.barrons.com/articles/micron-earnings-stock-santa-claus-rally-f4c25c1e
-· AMD AMD Stocks Climb 6.79% as China Chip Export Hopes Fuel Chip Rally (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:928e435c3094b:0-amd-stocks-climb-6-79-as-china-chip-export-hopes-fuel-chip-rally/
-· DI O que poderia fazer o Banco Central voltar a subir a Selic? Dirigentes explicam cenário para 2027 (Money Times) https://www.moneytimes.com.br/o-que-poderia-fazer-o-banco-central-voltar-a-subir-a-selic-o-pesadelo-do-bc-para-2027-jcav/
-· GOOGL Antler and Google for Startups partner to bring frontier AI to the earliest-stage startups (Yahoo Finance) https://au.finance.yahoo.com/news/antler-google-startups-partner-bring-160000486.html
-· NVDA Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (MarketWatch) https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5
-· BTC CryptoQuant says Bitcoin demand is rising while price nears December lows (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:11159c1a0094b:0-cryptoquant-says-bitcoin-demand-is-rising-while-price-nears-december-lows/
-· NVDA CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-9-nebius-10-153541401.html
-· MU Liquidation or Squeeze? Micron Earnings and Quad Witching Put Wall Street on a Knife's Edge (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:aff274f9c094b:0-liquidation-or-squeeze-micron-earnings-and-quad-witching-put-wall-street-on-a-knife-s-edge/
-· (+73 manchetes; lista completa em eventos/noticias.json)
+· (+86 manchetes; lista completa em eventos/noticias.json)
