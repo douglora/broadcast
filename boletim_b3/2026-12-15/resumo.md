@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 15/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-17T06:34:55Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-17T11:55:48Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -270,7 +270,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Lacunas e pendências
 
-- aluguel por corretora: ignorado
+- aluguel por corretora: falhou: tabela BTBTrade: HTTP 500
 - cadastro de instrumentos: aguardando
 - RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.

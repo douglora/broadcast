@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-16",
- "coletado_em": "2026-12-17T06:34:55Z",
+ "coletado_em": "2026-12-17T11:55:48Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-17T03:23:03.09",
+   "atualizado_em": "2026-12-17T08:43:21.113",
    "sla": "8:00:00",
    "linhas": 419,
    "truncada": false
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-16T22:40:22.59",
+   "atualizado_em": "2026-12-17T08:53:11.857",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -300,24 +300,24 @@
   },
   "Stock": {
    "titulo": "Estoque",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-16T00:00:38.02",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-17T05:04:58.687",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 43,
    "truncada": false
   },
   "Register": {
    "titulo": "Registro",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-16T00:00:38.02",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-17T05:06:10.487",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 15,
    "truncada": false
   },
   "RepurchaseDealings": {
    "titulo": "Negociações compromissadas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-16T00:00:38.02",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-17T08:05:39.83",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
@@ -332,18 +332,18 @@
   },
   "BTBLendingOpenPosition": {
    "titulo": "Posições em aberto",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-16T00:00:38.02",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-17T03:43:21.613",
    "sla": "8:00:00",
-   "linhas": 995,
+   "linhas": 2943,
    "truncada": false
   },
   "BTBLoanBalance": {
    "titulo": "Empréstimos registrados",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-16T00:00:38.02",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-17T03:53:01.387",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 4750,
    "truncada": false
   },
   "PreviaQuadrimestral": {
@@ -394,8 +394,8 @@
   },
   "DerivativesOpenPosition": {
    "arquivo": "DerivativesOpenPositionFile_20261216_1",
-   "bytes": 154092,
-   "linhas": 2084,
+   "bytes": 3305586,
+   "linhas": 41281,
    "estado": null
   }
  },
