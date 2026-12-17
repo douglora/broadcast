@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 13h05
+NOTÍCIAS E FATOS · 17/12 14h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 477 veículo fora da lista, 36 sem ativo, 8 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 483 veículo fora da lista, 40 sem ativo, 1 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -52,7 +52,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBDC4
 Como falar: 'saiu no Suno Noticias: BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 17/12 12h00
-id: E05-BBDC4-20a0b21a5e-2026-12-17 · status: pendente
+id: E05-BBDC4-20a0b21a5e-2026-12-17 · status: expirado
 
 [ATENÇÃO] E05 · GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
 Yahoo Finance · 17/12 10h14 · fonte única · licença: resumo
@@ -67,7 +67,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: GOOGL
 Como falar: 'saiu no Yahoo Finance: Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 17/12 10h14
-id: E05-GOOGL-00bbbde12a-2026-12-17 · status: pendente
+id: E05-GOOGL-00bbbde12a-2026-12-17 · status: expirado
 
 [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Itaú BBA vê valuation atrativo e eleva recomendação para compra
 InfoMoney · 17/12 10h44 · fonte única · licença: resumo
@@ -149,8 +149,20 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (72)
+## OUTRAS NOTÍCIAS (só manchete) (84)
 
+· NVDA Watch Howard Lutnick’s Senate Testimony: Nvidia, Chip Smuggling, Conflicts, and More (Barron's) https://www.barrons.com/articles/lutnick-senate-testimony-nvidia-chip-smuggling-watch-57292a4e
+· MU Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t (MarketWatch) https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7
+· ETH Ethereum earns top score in S&P Global blockchain risk report, Base ranks last (The Block) https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943
+· MU Stock Market Outlook: Micron Earnings Could Spark an Early Santa Claus Rally (Barron's) https://www.barrons.com/articles/micron-earnings-stock-santa-claus-rally-f4c25c1e
+· AMD AMD Stocks Climb 6.79% as China Chip Export Hopes Fuel Chip Rally (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:928e435c3094b:0-amd-stocks-climb-6-79-as-china-chip-export-hopes-fuel-chip-rally/
+· DI O que poderia fazer o Banco Central voltar a subir a Selic? Dirigentes explicam cenário para 2027 (Money Times) https://www.moneytimes.com.br/o-que-poderia-fazer-o-banco-central-voltar-a-subir-a-selic-o-pesadelo-do-bc-para-2027-jcav/
+· GOOGL Antler and Google for Startups partner to bring frontier AI to the earliest-stage startups (Yahoo Finance) https://au.finance.yahoo.com/news/antler-google-startups-partner-bring-160000486.html
+· NVDA Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (MarketWatch) https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5
+· BTC CryptoQuant says Bitcoin demand is rising while price nears December lows (TradingView (Reuters)) https://www.tradingview.com/news/cryptobriefing:11159c1a0094b:0-cryptoquant-says-bitcoin-demand-is-rising-while-price-nears-december-lows/
+· NVDA CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-9-nebius-10-153541401.html
+· MU Liquidation or Squeeze? Micron Earnings and Quad Witching Put Wall Street on a Knife's Edge (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:aff274f9c094b:0-liquidation-or-squeeze-micron-earnings-and-quad-witching-put-wall-street-on-a-knife-s-edge/
+· KO Investors Heavily Search CocaCola Company (The) (KO): Here is What You Need to Know (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cocacola-company-130004792.html
 · BTC CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT (The Block) https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953
 · BTC Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027 (Barron's) https://www.barrons.com/articles/bitcoin-price-crypto-stocks-2027-outlook-5ad61566
 · DI Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic (InfoMoney) https://www.infomoney.com.br/economia/estagflacao-risco-queda-pib-2027-sondagem-bc/
@@ -199,16 +211,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · BBAS3 FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado (Seu Dinheiro) https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/
 · USDBRL Dólar desaba 1% com relatório do BC sobre economia e exterior (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/17/dolar-e-bolsa-abertura-17-de-dezembro-de-2026.ghtm
 · DI BC considera cenário de Selic mantida em 13,75% pelo menos até agosto de 2027 (InfoMoney) https://www.infomoney.com.br/mercados/bc-considera-cenario-de-selic-mantida-em-1375-pelo-menos-ate-agosto-de-2027/
-· USDBRL Dólar hoje recua ante o real acompanhando exterior (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/
-· BTC Bitcoin's scariest signal is here and it has a bullish history (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history
-· MU Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ee726b403094b:0-top-bank-names-amd-broadcom-and-micron-its-top-chip-stocks-for-2027/
-· BTC Crypto crash punishes Trump-backed firms over aggressive bitcoin bets (Reuters) https://www.reuters.com/business/crypto-crash-punishes-trump-backed-firms-over-aggressive-bitcoin-bets-2026-12-17/
-· BAC Does India Stake Approval Change The Bull Case For Bank of America (BAC)? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/does-india-stake-approval-change-032213820.html
-· NOK How Investors Are Reacting To Nokia (HLSE:NOKIA) BT Network Deal გაფ (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/investors-reacting-nokia-hlse-nokia-211644924.html
-· EQTL3 Há vagas: Grupo Equatorial abre inscrições para Programa de Estágio Superior 2027 (CanalEnergia) https://www.canalenergia.com.br/noticias/53363174/ha-vagas-grupo-equatorial-abre-inscricoes-para-programa-de-estagio-superior-2027
-· ETH Current price of Ethereum for Dec. 17, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-17-2026/
-· AMZN Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-17/amazon-sells-walled-garden-cloud-technology-to-israel-military
-· BRENT Dólar abre em queda, de olho na alta do petróleo e quadro fiscal brasileiro (g1) https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml
-· BTC Key facts: Bitcoin ETF outflows surged; four-session outflows continued; BlackRock's fund set record (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:e4d85f46c82dc:0-key-facts-bitcoin-etf-outflows-surged-four-session-outflows-continued-blackrock-s-fund-set-record/
-· BTC Current price of Bitcoin for Dec. 17, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-17-2026/
-· (+12 manchetes; lista completa em eventos/noticias.json)
+· (+24 manchetes; lista completa em eventos/noticias.json)
