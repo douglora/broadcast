@@ -17,20 +17,20 @@ Fonte: InfoMoney 17/12 14h00
 ids: E05-AXIA3-3f42d6a18e-2026-12-17
 
 Info (só linha no Fechamento):
-· E05 NVDA · Four takeaways from Commerce Secretary Lutnick's testimony on Nvidia
-· E05 NVDA · Nvidia’s board told to testify publicly about chip smuggling next year
-· E05 JPM · JPMorgan's list of 33 top value stocks to buy for 2027 (VTV)
-· E05 JPM · JPMorgan's list of top growth stock picks for 2027 looks well beyond AI (VUG)
-· E05 BTC · Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness
-· E05 NVDA · NVIDIA Stocks Jump 9.09% as Lutnick Defends Chip Export Record in Senate
-· E05 TSLA · EXCLUSIVE: Forget Tesla Optimus — This CEO Sees a Bigger Near-Term Opportunity in Robot Arms
-· E05 NVDA · Nvidia (NVDA) Down 18.3% Since Last Earnings Report: Can It Rebound?
-· E05 TSLA · TSLA vs. GM: Which Auto Stock Offers Better Value Going Into 2027?
-· E05 BTC · Bitcoin Cycle Explorer: indicador de BattleReady
+· E05 BABA · BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt
+· E05 MRVL · Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally
+· E05 INTC · Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+· E05 NVDA · EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports
+· E05 BTC · Why Bitcoin Is Up Today
+· E05 AMD · Why Advanced Micro Devices Just Jumped Again
+· E05 GOOGL · Alphabet: Negative Free Cash Flow Is A Gift (NASDAQ:GOOGL)
+· E05 AMD · AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded”
+· E05 MU · Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks (MU)
+· E05 PETR4 · Tempo real: Ibovespa sobe 1% com Petrobras (PETR4) e Vale (VALE3); dólar cai em sintonia com exterior
 
 
 Alertas do dia (todos, com status):
-· pendente  E05 AXIA3 — AXIA3 · Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próxim
+· expirado  E05 AXIA3 — AXIA3 · Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próxim
 · expirado  E05 GOOGL — GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlem
 · expirado  E05 BBDC4 — BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
 · expirado  E05 GOOGL — GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlem
@@ -41,8 +41,8 @@ Alertas do dia (todos, com status):
 · expirado  E05 MU — MU · Micron Q1 Earnings: AI Memory Fears vs. $35 Billion Buyback
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; SpaceX chip claim disputed; five ta
 · expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram 
-· linha     F01 USDBRL — Real sobe: USD/BRL 5,6937 (-1,4% contra o dólar global) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 89,13 (+3,4% no dia) (parcial, intradia)
-· linha     F06 ETH — ETH sobe a US$ 1.488 (+9,5% em 24h) (parcial, intradia)
-· linha     F06 BTC — BTC sobe a US$ 46.226 (cruzou US$ 45.000) (parcial, intradia)
-· (+108 notícias só manchete, em noticias.md)
+· linha     F01 USDBRL — Real sobe: USD/BRL 5,6941 (3 dias seguidos de movimento doméstico) (parcial, int
+· linha     F03 BRENT — Brent sobe a US$ 89,23 (+3,5% no dia) (parcial, intradia)
+· linha     F06 ETH — ETH sobe a US$ 1.491 (+9,7% em 24h) (parcial, intradia)
+· linha     F06 BTC — BTC sobe a US$ 46.365 (cruzou US$ 45.000) (parcial, intradia)
+· (+118 notícias só manchete, em noticias.md)

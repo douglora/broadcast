@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 17/12 15h05
+NOTÍCIAS E FATOS · 17/12 15h16
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 435 veículo fora da lista, 41 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 478 veículo fora da lista, 42 sem ativo, 1 teto) · cvm ok 0 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -37,7 +37,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: AXIA3 · JPM
 Como falar: 'saiu no InfoMoney: Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 17/12 14h00
-id: E05-AXIA3-3f42d6a18e-2026-12-17 · status: pendente
+id: E05-AXIA3-3f42d6a18e-2026-12-17 · status: expirado
 
 [ATENÇÃO] E05 · GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
 Yahoo Finance · 17/12 10h14 · fonte única · licença: resumo
@@ -165,8 +165,18 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (102)
+## OUTRAS NOTÍCIAS (só manchete) (112)
 
+· BABA BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt (PR Newswire) https://www.prnewswire.com/news-releases/baba-shareholder-alert-alibaba-group-holding-limited-securities-class-action-lawsuit---investors-with-losses-may-contact-suewallst-302969549.html
+· MRVL Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ba294ecc7094b:0-marvell-technology-stocks-surge-8-5-as-custom-ai-chip-makers-lead-rally/
+· INTC Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-47-only-14-buy-174748883.html
+· NVDA EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports (Reuters) https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/
+· BTC Why Bitcoin Is Up Today (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-today-173502805.html
+· AMD Why Advanced Micro Devices Just Jumped Again (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-just-171901786.html
+· GOOGL Alphabet: Negative Free Cash Flow Is A Gift (NASDAQ:GOOGL) (Seeking Alpha) https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift
+· AMD AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded” (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amd-quiet-winner-oracle-says-151905758.html
+· MU Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks (MU) (Seeking Alpha) https://seekingalpha.com/news/4683838-micron-downgraded-at-wells-fargo-on-limited-upside-potential-amd-broadcom-top-picks
+· PETR4 Tempo real: Ibovespa sobe 1% com Petrobras (PETR4) e Vale (VALE3); dólar cai em sintonia com exterior (Money Times) https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/
 · NVDA Four takeaways from Commerce Secretary Lutnick's testimony on Nvidia (Reuters) https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/
 · NVDA Nvidia’s board told to testify publicly about chip smuggling next year (TechCrunch) https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
 · JPM JPMorgan's list of 33 top value stocks to buy for 2027 (VTV) (Seeking Alpha) https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027
@@ -217,14 +227,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · DI Galípolo ou Copom? XP mede o que mais movimenta os juros futuros (InfoMoney) https://www.infomoney.com.br/onde-investir/galipolo-ou-copom-xp-mede-o-que-mais-movimenta-os-juros-futuros/
 · UST Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49
 · BTC Bitcoin’s Fear Gauge Hits All-Time High (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-fear-gauge-hits-time-142300354.html
-· USDBRL Ibovespa sobe pela 2ª sessão seguida e dólar cai: veja o que move os mercados (Exame) https://exame.com/invest/mercados/ibovespa-hoje-17-12-2026/
-· NVDA Lutnick testifies to Senate amid Nvidia export scrutiny (Yahoo Finance) https://finance.yahoo.com/video/lutnick-testifies-to-senate-amid-nvidia-export-scrutiny-140158947.html
-· NVDA Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick’s Senate Grilling (Barron's) https://www.barrons.com/articles/nvidia-stock-price-lutnick-hearing-64bcc9f1
-· NVDA The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters. (MarketWatch) https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92
-· INTC Intel Is Up 45% in 2026 but 62% Below Its June High. Time to Buy Before January’s Report? (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxOcnpTc2xrY2xHdk5JdDRPOVRBVmZqM1JIUFlicWNIMG91MjFybWRaOGdET1lHb21xUFFSR1RnNGpOLXF3LWNJN1RrNzVZSmRJTTVLSUVEb2lZWE90UW03TGVGMi1PVkNYNXp3RjNPLWljdVVGVW9zSmRFVDZFS2I3NnFVZFNYdTk0ZEg0dWI3ME4?oc=5
-· DI Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa (Estadao) https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW9QQVVFLVZuRThwV2h3ZzNVY01uUjhtODZZaENYZUFadEJnRmZLX25TODZFU09NMFMwSVVJRzdTUVpmWGkwLW9oZW42SUNJeTZlaFFxNGhYYjk5N1hFcXVVbUNpWkZhcUtWRlBaSXg2bGFaRjZ3aEtnTGlrT1lRaXFqaEY4eDVYX3k3WWM3ck5Ccnl6UjV3M1JOTDRIQmxHeVlNTXNvY0lFZmVGN19hZzNfVUVPQ3pybFdidE81TWU2NGdES253TFpkLWlsY2xfdVBR0gHYAUFVX3lxTE5PZnBGcHRmcGdkWnloaXhnUVpvZll1aXgyTG1rQTlrS0hodUZGV2dxeXJBQXd6ZjBPYktlNGFkOUVSM2YxNU9yMkV0bE9GVWMyYVBINnBrTHI0S2s0RmhUVFBpb2pOVFh0VHU3UTVmVHJac0ZXZVREdTJodlVuMlNzNjBCSW8xLXQ1RklnUGNmVktiQTV3anBOdG93Y0h6Ti05ZUNScmlzOWZHRk10ZmxTRXAwTk1zbHlzYkV2X25OQjd5M0xrMmNjdUU4SS1FMXpEeGdaZVJ4SA?oc=5
-· AMD Former AMD and Intel Data Center Leader Joins EnCharge AI as Chief Business Officer (Business Wire) https://www.businesswire.com/news/home/20261217766001/en/Former-AMD-and-Intel-Data-Center-Leader-Joins-EnCharge-AI-as-Chief-Business-Officer
-· KLBN4 Klabin (KLBN11): Itaú BBA vê motivos para comprar mesmo sem melhora dos resultados no curto prazo (Money Times) https://www.moneytimes.com.br/klabin-klbn11-itau-bba-ve-motivos-para-comprar-mesmo-sem-melhora-dos-resultados-no-curto-prazo-lmrs/
-· DI AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027 (Suno Noticias) https://www.suno.com.br/noticias/azquest-cortes-selic-segundo-trimestre-2027-fs/
-· ITUB4 Klabin volta aos preços do início da pandemia e Itaú BBA enxerga oportunidade (Estadao) https://www.estadao.com.br/einvestidor/onde-investir/klabin-volta-aos-precos-do-inicio-da-pandemia-e-itau-bba-enxerga-oportunidade/
-· (+42 manchetes; lista completa em eventos/noticias.json)
+· (+52 manchetes; lista completa em eventos/noticias.json)
