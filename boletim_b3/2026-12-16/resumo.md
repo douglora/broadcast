@@ -1,25 +1,27 @@
 # Boletim da B3: pregão de 16/12/2026 (quarta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-17T00:53:07Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-17T06:35:42Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (8)
+## Sinais do dia (10)
 
 **Novos hoje**
 
 - **Crédito: taxa abriu.** AEGPB0 (Aegea Saneamento e Participacoes, debênture incentivada): taxa média dos negócios da B3 abriu 953 pb contra 23/10, para Pré 26,14%, em R$ 5,6 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12)_
 - **Crédito: taxa abriu.** SABP12 (Riomais Saneamento Bl3, debênture incentivada): taxa média dos negócios da B3 abriu 91 pb contra 10/12, para IPCA+ 12,88%, em R$ 9,5 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12)_
-- **Crédito: prêmio alto.** TEPA12 (Brasil Tecnologia e Participacao, debênture incentivada): negociada a IPCA+ 29,21%, 2.179 pb acima do juro real de mercado de prazo equivalente, em R$ 45,9 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12)_
+- **Crédito: prêmio alto.** TEPA12 (Brasil Tecnologia e Participacao, debênture incentivada): negociada a IPCA+ 29,21%, 2.179 pb acima do juro real de mercado de prazo equivalente, em R$ 56,8 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12)_
 - **Crédito: prêmio alto.** CRA021001PQ (Opea Securitizadora, CRA): negociada a IPCA+ 17,55%, 1.072 pb acima do juro real de mercado de prazo equivalente, em R$ 6,5 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12)_
 - **Crédito: prêmio alto.** VERO25 (Vero, debênture incentivada): negociada a IPCA+ 16,12%, 862 pb acima do juro real de mercado de prazo equivalente, em R$ 17,6 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 1.909 mi líquidos em 14/12; no mês, até 14/12, saldo de -R$ 14.684 mi. _(B3, SharesInvesVolum, 14/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (2º), ITUB4 (3º), VALE3 (4º); calls mais negociadas: PETRA442 (1º), ITUBA387 (4º); puts mais negociadas: PETRM442 (2º). _(B3, tabelas de maiores oscilacoes, 16/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: DIRR3 (1º), CURY3 (8º); maiores baixas do Ibovespa: VALE3 (6º); mais negociadas à vista: PETR4 (2º), ITUB4 (3º), VALE3 (4º); calls mais negociadas: PETRA442 (1º), ITUBA387 (4º); puts mais negociadas: PETRM442 (2º). _(B3, tabelas de maiores oscilacoes, 16/12)_
 
 **Já vinham de pregões anteriores**
 
 - **Crédito: taxa abriu.** CRA021001PQ (Opea Securitizadora, CRA): taxa média dos negócios da B3 abriu 75 pb contra 15/12, para IPCA+ 17,55%, em R$ 6,5 mi. _(B3, Trade + InstrumentRegistration (preliminar), 16/12 · 2º pregão seguido)_
+- **Posição em aberto.** Ibovespa - futuro: contratos em aberto caíram 42,9% em um pregão, para 177.974. _(B3, AnalyticalFramework2, 16/12 · 3º pregão seguido)_
+- **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 16/12 · 12º pregão seguido)_
 
 ## Índices
 
@@ -61,18 +63,30 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,653% | +0,0 pb | - |
-| DI1F28 | 13,627% | +3,6 pb | - |
-| DI1F29 | 13,619% | +1,8 pb | - |
-| DI1F30 | 13,770% | +0,6 pb | - |
-| DI1F32 | 13,986% | +0,0 pb | - |
-| DI1F35 | 14,131% | -1,2 pb | - |
-| DAPK31 | 7,400% | -2,5 pb | - |
-| DAPQ30 | 7,315% | -4,5 pb | - |
-| DOLF27 | 5.782,14 | -0,31% | - |
+| DI1F27 | 13,653% | +0,0 pb | 8.812.486 |
+| DI1F28 | 13,627% | +3,6 pb | 5.123.566 |
+| DI1F29 | 13,619% | +1,8 pb | 3.728.573 |
+| DI1F30 | 13,770% | +0,6 pb | 1.938.656 |
+| DI1F32 | 13,986% | +0,0 pb | 1.386.049 |
+| DI1F35 | 14,131% | -1,2 pb | 819.418 |
+| DAPK31 | 7,400% | -2,5 pb | 176.710 |
+| DAPQ30 | 7,315% | -4,5 pb | 450.719 |
+| DOLF27 | 5.782,14 | -0,31% | 908.559 |
 | INDZ26 | 163.401,00 | +0,40% | - |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
+
+## Posições em aberto por mercado (futuros)
+
+| Mercado | Contratos | Variação no pregão | Referencial (R$ mi) |
+|---|---:|---:|---:|
+| IND | 177.974 | -42,89% | 29.712 |
+| WIN | 941.958 | -41,56% | 31.403 |
+| WDO | 1.418.039 | +3,35% | 82.001 |
+| DOL | 931.874 | +1,10% | 269.473 |
+| DAP | 3.522.660 | +0,45% | 504.322 |
+| DDI | 4.814.959 | +0,67% | 1.303.165 |
+| DI1 | 43.699.416 | +0,31% | 3.589.546 |
 
 ## O livro em blocos
 
@@ -120,7 +134,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 99,88 | +0,02% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 +1,67% contra REMX em reais +1,67% (lá fora +1,70%, câmbio -0,03%); desvio de +0,00%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 +1,67% contra REMX em reais +1,91% (lá fora +1,70%, câmbio +0,20%); desvio de -0,24%. Fechamentos em horários diferentes: é aproximação.
 
 **Volume fora do padrão no mercado:** MOTV3 6,2x (-1,67%), LAVV3 3,0x (+0,97%), BRAV3 2,5x (+4,64%), BRSR6 2,3x (+4,61%), CPFE3 2,1x (+0,95%).
 
@@ -132,17 +146,17 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
-| Debêntures incentivadas | R$ 2,8 bi | IPCA+ 8,04% | +70 pb |
-| CRI | R$ 857,9 mi | IPCA+ 8,57% e CDI+ 1,30% | +129 pb |
-| CRA | R$ 314,0 mi | IPCA+ 10,75% e CDI+ 3,82% | +328 pb |
+| Debêntures incentivadas | R$ 2,9 bi | IPCA+ 8,03% | +70 pb |
+| CRI | R$ 862,4 mi | IPCA+ 8,57% e CDI+ 1,30% | +129 pb |
+| CRA | R$ 317,3 mi | IPCA+ 10,75% e CDI+ 3,82% | +328 pb |
 
-Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 16/12) foi IPCA+ 8,01%.
+Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 16/12) foi IPCA+ 8,00%.
 
 **Papéis acompanhados (config/boletim.yaml)**
 
 | Papel | Taxa de referência | B3 negócios de 16/12 | Sobre o juro real |
 |---|---:|---:|---:|
-| CGOS16 | IPCA+ 8,50% (ANBIMA indicativa de 16/12) | IPCA+ 8,44%, R$ 29,5 mi | +102 pb na duration |
+| CGOS16 | IPCA+ 8,50% (ANBIMA indicativa de 16/12) | IPCA+ 8,44%, R$ 29,6 mi | +102 pb na duration |
 | CGOS28 | IPCA+ 8,50% (ANBIMA indicativa de 16/12) | IPCA+ 8,65%, R$ 166,2 mil | +103 pb na duration |
 | 22B0006022 (MRV (CRI em IPCA, única série)) | IPCA+ 28,78% (B3 negócios de 16/12) | R$ 1,3 mi | +2.178 pb no vencimento |
 | CRA025003UZ (Cooxupé (% do CDI, única série)) | 113,1% do CDI (B3 negócios de 16/12) | R$ 1,6 mi | - |
@@ -178,8 +192,8 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 16/12) foi I
 **Abriram taxa pela indicativa da ANBIMA:** CLTM14 +11,4 pb contra 15/12, para IPCA+ 9,51% (R$ 86,8 mi); RMSA12 +3,3 pb contra 15/12, para IPCA+ 10,91% (R$ 3,4 mi); TIET29 +3 pb contra 15/12, para IPCA+ 7,65% (R$ 6,1 mi); ECHP22 +2,7 pb contra 15/12, para IPCA+ 7,67% (R$ 5,7 mi); CTGE11 +2,7 pb contra 15/12, para IPCA+ 7,23% (R$ 4,3 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** ECER12 -13 pb contra 15/12, para IPCA+ 5,23% (R$ 3,5 mi); EGIE27 -12,3 pb contra 15/12, para IPCA+ 6,44% (R$ 6,5 mi); CEEBF3 -12 pb contra 15/12, para 14,23% pré (R$ 7,0 mi); RALM11 -9,3 pb contra 15/12, para IPCA+ 9,23% (R$ 13,3 mi); SBSPK8 -8,4 pb contra 15/12, para IPCA+ 7,72% (R$ 12,1 mi).
 **Abriram taxa pelos negócios da B3:** AEGPB0 +953 pb contra 23/10, para 26,14% pré (R$ 5,6 mi); 22I0970868 +179 pb contra 09/11, para IPCA+ 11,15% (R$ 3,0 mi); SABP12 +91 pb contra 10/12, para IPCA+ 12,88% (R$ 9,5 mi); CRA021001PQ +75 pb contra 15/12, para IPCA+ 17,55% (R$ 6,5 mi); 22G0282329 +44 pb contra 05/11, para CDI+ 1,92% (R$ 4,0 mi).
-**Fecharam taxa pelos negócios da B3:** 23F2455004 -44 pb contra 15/12, para 17,44% pré (R$ 13,9 mi); 22G0282361 -24 pb contra 15/12, para CDI+ 1,14% (R$ 5,3 mi); PEAG12 -11 pb contra 15/12, para IPCA+ 7,09% (R$ 5,4 mi); CRA02300GCY -5 pb contra 26/11, para CDI+ 0,07% (R$ 3,8 mi); PTCE11 -5 pb contra 10/12, para IPCA+ 10,76% (R$ 3,7 mi).
-**Prêmio alto:** TEPA12 a IPCA+ 29,21% (B3 negócios de 16/12), +2.179 pb no vencimento, R$ 45,9 mi; CRA021001PQ a IPCA+ 17,55% (B3 negócios de 16/12), +1.072 pb no vencimento, R$ 6,5 mi; VERO25 a IPCA+ 16,12% (B3 negócios de 16/12), +862 pb no vencimento, R$ 17,6 mi; ASER12 a IPCA+ 13,35% (ANBIMA indicativa de 16/12), +630 pb no vencimento, R$ 9,1 mi; SABP12 a IPCA+ 12,88% (B3 negócios de 16/12), +583 pb no vencimento, R$ 9,5 mi.
+**Fecharam taxa pelos negócios da B3:** 23F2455004 -44 pb contra 15/12, para 17,44% pré (R$ 13,9 mi); 22G0282361 -24 pb contra 15/12, para CDI+ 1,14% (R$ 5,3 mi); PEAG12 -11 pb contra 15/12, para IPCA+ 7,09% (R$ 5,4 mi); PTCE11 -5 pb contra 10/12, para IPCA+ 10,76% (R$ 3,7 mi); CRA02300GCY -5 pb contra 26/11, para CDI+ 0,07% (R$ 3,8 mi).
+**Prêmio alto:** TEPA12 a IPCA+ 29,21% (B3 negócios de 16/12), +2.179 pb no vencimento, R$ 56,8 mi; CRA021001PQ a IPCA+ 17,55% (B3 negócios de 16/12), +1.072 pb no vencimento, R$ 6,5 mi; VERO25 a IPCA+ 16,12% (B3 negócios de 16/12), +862 pb no vencimento, R$ 17,6 mi; ASER12 a IPCA+ 13,35% (ANBIMA indicativa de 16/12), +630 pb no vencimento, R$ 9,1 mi; SABP12 a IPCA+ 12,88% (B3 negócios de 16/12), +583 pb no vencimento, R$ 9,5 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
 
@@ -194,6 +208,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (15/12): LEILÃO DE VENDA DE AÇÕES ORDINÁRIAS DA   FRASLE MOBILITY S.A.
 - Comunicado (15/12): RET - LEILÃO DE VENDA DE AÇÕES ORDINÁRIAS DA   FRASLE MOBILITY S.A.
 - Comunicado (30/11): Edital da OPA Voluntária da Kepler Weber
+- 2ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (84 papéis, R$ 234,4 mi)
 
@@ -208,21 +223,14 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Lacunas e pendências
 
-- quadro de posições em aberto: aguardando
 - saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
-- Custody: aguardando
-- DIover: aguardando
-- posições em aberto (opções e futuros): aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
+- aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 15/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 16/12 de MELI nas séries do livro.

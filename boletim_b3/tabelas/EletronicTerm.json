@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-15",
+ "pregao": "2026-12-16",
  "nome": "EletronicTerm",
  "titulo": "Termo eletrônico",
  "sla": "3:00:00",
@@ -7,9 +7,11 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Código IF"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "NmbrBusinesses", "titulo": "Número de negócios"}, {"nome": "NationalVol", "titulo": "Volume (R$)"}, {"nome": "InternationalVol", "titulo": "Volume (US$)"}],
  "texto": ["Mostra os contratos de termo eletrônico de renda fixa, destacando volumes e características das operações. Os detalhes sobre as regras utilizadas, bem como a definição de cada um dos campos, estão disponíveis no <a href=\"https://www.b3.com.br/data/files/70/F3/F6/C4/73E609105FE89209AC094EA8/Glossario%20do%20BDI_v3.pdf\">Glossário</a>."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-15T21:50:47.223",
+ "atualizado_em": "2026-12-16T22:10:42.267",
  "truncada": false,
  "linhas": [
-  ["Termo de Taxa de Câmbio", "2027-12-16", 1, 1442150, 249214]
+  ["Termo de Taxa de Câmbio", "2027-01-18", 2, 50705, 8789],
+  ["Termo de Taxa de Câmbio", "2027-05-18", 1, 8680200, 1504602],
+  ["Termo de Taxa de Câmbio", "2027-06-15", 1, 1157360, 200614]
  ]
 }
