@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 16/12 18h37
+NOTÍCIAS E FATOS · 16/12 22h45
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 512 veículo fora da lista, 34 sem ativo, 3 teto) · cvm ok 4 novos de 7 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 494 veículo fora da lista, 33 sem ativo, 25 teto) · cvm ok 2 novos de 9 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (4)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
 [ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco ou Sociedade) comunica aos seus acionistas e ao mercado em geral que o Conselho d…
 CVM · entregue 16/12/2026 18:31
@@ -16,6 +16,24 @@ Ativos: BBDC4
 Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o O Banco Bradesco S.A. (Bradesco o…'
 Fonte: CVM 16/12
 id: E03-BBDC4-1601458-2026-12-16 · status: pendente · íntegra disponível
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 16/12/2026 19:18 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601680
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 16/12
+id: E03-AXIA3-1601680-2026-12-16 · status: linha
+
+[INFO] E03 · BBDC4 · Aviso aos Acionistas: Outros avisos
+CVM · entregue 16/12/2026 18:46 · Outros avisos
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1601471
+Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
+Ativos: BBDC4
+Como falar: 'a Bradesco publicou aviso aos acionistas sobre Outros avisos'
+Fonte: CVM 16/12
+id: E03-BBDC4-1601471-2026-12-16 · status: linha
 
 [INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 16/12/2026 18:22 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -61,7 +79,46 @@ Fonte: SEC EDGAR 2026-12-16
 id: E04-TSM-26000876-2026-12-16 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (15)
+
+[ATENÇÃO] E05 · NVDA · Watch Lutnick to Face Senate Panel on Nvidia; AI Buildout’s 2027 Outlook
+Bloomberg · 16/12 19h20 · fonte única · licença: manchete
+Link: https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-businessweek-daily-12-16-2026-video
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Bloomberg: Watch Lutnick to Face Senate Panel on Nvidia; AI Buildout’s 2027 Outlook; confirmar o número no texto antes de repassar'
+Fonte: Bloomberg 16/12 19h20
+id: E05-NVDA-998ca88363-2026-12-16 · status: pendente
+
+[ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) aprova pagamento de R$ 3,9 bi em JCP a acionistas; confira condições
+InfoMoney · 16/12 18h57 · + TradingView (Reuters), Investing.com · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade SÃO PAULO, 16 Dez (Reuters) – O Bradesco ‌(BBDC3;BBDC4) anunciou nesta quarta-feira que seu ‌conselho de administração aprovou pagamento de juros sobre capital ‌próprio (JCP) complementares de R$ 3,9 bilhões…
+  – O valor equivale a R$ 0,333 por ação ordinária e R$ 0,366 por ação preferencial.
+  – Terão direito os acionistas que estiverem posicionados nos ativos em 28 de dezembro (data-base de direito), e as ações passarão a ser negociadas “ex-juros sobre o capital próprio complementares” a partir de 29 de dezemb…
+  – O pagamento ‌ocorrerá até 30 de julho de 2027 pelo valor líquido de R$ 0,274 por ação ordinária e R$ 0,302 por ação preferencial, já deduzido o Imposto de Renda de 17,5%, disse o banco.
+Link: https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBDC4
+Como falar: 'saiu no InfoMoney: Bradesco (BBDC4) aprova pagamento de R$ 3,9 bi em JCP a acionistas; confira condições; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 16/12 18h57
+id: E05-BBDC4-a5aafb43de-2026-12-16 · status: pendente
+
+[ATENÇÃO] E05 · BBDC4 · Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe
+Money Times · 16/12 18h47 · + Seu Dinheiro · licença: integral
+Do texto:
+  – Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe O Bradesco (BBDC4) anunciou nesta quarta-feira (16) o pagamento de R$ 3,9 bilhões em juros sobre o capital próprio (JCP) complementares, conforme fato…
+  – O valor corresponde a R$ 0,332685438 por ação ordinária (BBDC3) e R$ 0,365953982 por ação preferencial (BBDC4).
+  – Com a retenção de 17,5% de Imposto de Renda na fonte, os valores líquidos serão de R$ 0,274465486 e R$ 0,301912035 por ação ordinária e preferencial, respectivamente.
+  – Terão direito aos proventos os acionistas com posição no banco em 28 de dezembro de 2026.
+  – A partir do dia 29, as ações passarão a ser negociadas ex-JCP, ou seja, sem direito à distribuição anunciada.
+  – O pagamento será realizado até 30 de julho de 2027, por meio de crédito nas contas bancárias cadastradas pelos acionistas ou pelas corretoras responsáveis pela custódia dos papéis na B3.
+Link: https://www.moneytimes.com.br/bradesco-bbdc4-pagara-quase-r-4-bilhoes-em-jcp-veja-quem-recebe/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBDC4
+Como falar: 'saiu no Money Times: Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe; confirmar o número no texto antes de repassar'
+Fonte: Money Times 16/12 18h47
+id: E05-BBDC4-ee111b3136-2026-12-16 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · AVGO · Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.
 Yahoo Finance · 16/12 16h05 · fonte única · licença: resumo
@@ -77,7 +134,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 16/12 16h05
-id: E05-AVGO-fb91861aba-2026-12-16 · status: pendente
+id: E05-AVGO-fb91861aba-2026-12-16 · status: expirado
 
 [ATENÇÃO] E05 · KLBN4 · Klabin (KLBN11): Após queda de 24% no ano, Genial eleva recomendação, mas dólar pode mudar tudo
 Money Times · 16/12 15h21 · fonte única · licença: integral
@@ -207,8 +264,23 @@ Fonte: TradingView (Reuters) 16/12 00h55
 id: E05-UST-c978923edf-2026-12-16 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (160)
+## OUTRAS NOTÍCIAS (só manchete) (175)
 
+· BTC A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-wallet-2011-just-moved-012953603.html
+· TSM Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-where-think-taiwan-semiconductor-005202350.html
+· MCHI Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey (South China Morning Post) https://www.scmp.com/business/markets/article/3378345/hang-seng-index-expected-hit-27000-points-end-2027-survey
+· BBDC4 Mariana Barbosa: Bradesco distribui R$ 3,9 bi a acionistas após 'desenrola dos bancos' (UOL Economia) https://economia.uol.com.br/colunas/mariana-barbosa/2026/12/16/bradesco-distribui-r-39-bi-a-acionistas-apos-desenrola-dos-bancos.htm
+· TSM TSMC confirms new $22.6 billion factory in Texas (Reuters) https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/
+· JPM How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/cybersecurity-risks-jpmorgan-chase-jpm-231808631.html
+· AVGO Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html
+· AVGO Half of Broadcom's revenue came from five customers last year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/half-of-broadcoms-revenue-came-from-five-customers-last-year-223714136.html
+· GOOGL Google’s latest service shutdown says a lot about where it’s headed (Yahoo Finance) https://sg.finance.yahoo.com/news/google-latest-shutdown-says-lot-223000708.html
+· AVGO EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say (Reuters) https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/
+· AXIA3 Aneel autoriza transferência de instalações de transmissão da Axia Sul para a CPFL Transmissão (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/aneel-autoriza-transferencia-de-instalacoes-de-transmissao-da-axia-sul-para-a-cpfl-transmissao.htm
+· JPM JPMorgan Matt Boss: Nike earnings get worse before they get better (CNBC) https://www.cnbc.com/video/2026/12/16/jpmorgan-matt-boss-nike-earnings-get-worse-before-they-get-better.html
+· AVGO Broadcom FY 2026: Revenue $106.53B, EPS $9.31 — 10-K Summary (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkRBNGZEd2ppcEkzN1JnSnNoMFNHXzlNdk5Sa1JnaG4xOHV0OTFqNHRPS2xLU3hWYlBlQUtFN3VOMzFNUDFaVDNKdjAwOU1kRFVmcDF2dmxwR1h2NVZhRGtvcVVDRWlqdndrQzZPcnJNQkU3NEhuVlcxSHE2V1BYT3hRSGtJS2p6S2NoM0xpT2xSRE52b1JsbmNleWVBcXpHU3RoMHBsMEEwZk9lLS10eU9nMkRZOUU?oc=5
+· USDBRL Dólar sobe com visão de Fed duro, enquanto peso resiste à recessão técnica argentina (InfoMoney) https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzhQeDNJTkk3MEhDbW5PMkFRdXp6RDZvM0JoZi1sWWdvMUlsRXNjajBHQ3d1MWtzQWkzY3F4U0o5TmdQbW1WTlU4Y2pfQUx0TEtnalhPdEh0dEFuUmxlT3dsZHNwc01kbUdBNUJqZWdYazlYZnVXWG9SQ2lXNUJIS1h3bzEyTUtNUVpIcGNjdGxjRkdwTjllSzRicFJuUGVEV0hIeFhIUG5xTGJYNS1JRFNMQ0dSeWdjSjdjVDlFSdIBxAFBVV95cUxQVUFEZXpuTG9VUFNFanhJZHFmQWM1Wl94WERYSlE2b0dDbkJ2cmM2VWpBZGo1cGFTSU9kWnNrNUloZG5OakZaZnVYbUd6dEZxR0NIaWhUbjNMM2Z4NDVhWEJPbmc1ZENxZ3BCUUNDSTBnTDY5RmRFMEFXay1LcTFCdDhlNkVBYW9MU2tVNUI0VkNSRzQzT3BJX0FxcGlGUUVLVjRnaGw5cWota1Y3eFJFUkNtVGVOeElnZ1YtQlc0UWNnQlQt?oc=5
+· USDBRL Dólar tem ligeira alta em dia de fortalecimento global da moeda norte-americana (UOL Economia) https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTHE1WEhzbnJFMlRhUzJGQi05RUp5UVc4MVpMUUpoQzhBWlBYVk00Ykc0RDNKODJZcGt4eVNjby1CODlIRUx3RzdKUTJLNWhWYzdxTHBVRHhMSzhZVG5XZlNpQWdyZkRmSnh1d2ZTczRqZWhjSFJkcENsOEVtcGFLMllRTGJ0ckx5V2JmOEdvR2RXakwyUU5nUHlSbjlsWFpSN3dacm5DWlRneXNoQU9BNi03d2ctcnJpR0w1U0xUZGNKdVJOdjl3bzJmWUQ2dE5ONVB4aFZac1dUbDYwdElYT2JB?oc=5
 · GOOGL Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html
 · MU Options Action: Micron reports earnings tomorrow (CNBC) https://www.cnbc.com/video/2026/12/16/options-action-micron-reports-earnings-tomorrow.html
 · BTC Bitcoin High Income ETF declares monthly distribution of $0.3878 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:bc9a72823094b:0-bitcoin-high-income-etf-declares-monthly-distribution-of-0-3878/
@@ -254,19 +326,4 @@ id: E05-UST-c978923edf-2026-12-16 · status: expirado
 · NVDA Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-68-170026685.html
 · GOOGL Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents (TradingView (Reuters)) https://www.tradingview.com/news/prnewswire:3b0ae1cb74014:0-cognizant-collaborates-with-google-cloud-to-bring-industry-specific-intelligence-to-customer-experience-ai-agents/
 · AMZN Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/AMZN/
-· GOOGL US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC) https://www.bbc.com/news/articles/c3pw4glkp202o
-· UST Treasury Yield 30 Years (^TYX) Charts, Data & News - Yahoo Finance (Yahoo Finance) https://ca.finance.yahoo.com/quote/%255ETYX/
-· PLTR Palantir: Why Smarter AI Models Could Eventually Erode Its Biggest Moat (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4978153-palantir-why-smarter-ai-models-could-eventually-erode-its-biggest-moat-downgrade
-· SBSP3 Tarcísio diz que fundo para conter reajustes da Sabesp é sustentável sem novos aportes públicos (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/16/tarcisio-diz-que-fundo-para-conter-reajustes-da-sabesp-e-sustentavel-sem-novos-aportes-publicos.htm
-· NVDA Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:3c5caba28094b:0-nvidia-stocks-rise-1-68-after-beijing-says-trump-is-willing-to-export-more-chips/
-· GOOGL Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents (Yahoo Finance) https://sg.finance.yahoo.com/news/cognizant-collaborates-google-cloud-bring-170000993.html
-· INTC Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:87d145fcf094b:0-intel-stocks-climb-3-52-with-chip-rally-though-export-readout-changes-little-for-it/
-· AMD AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:f4b014855094b:0-amd-stocks-climb-4-99-as-china-readout-lifts-hopes-for-wider-chip-exports/
-· VALE3 Mineração pode atingir 15% do PIB se potencial for aproveitado, afirma presidente da Vale (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/16/mineracao-pode-atingir-15percent-do-pib-se-potencial-for-aproveitado-afirma-presidente-da-vale.ghtml
-· BRENT OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus
-· NVDA Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-just-164201419.html
-· VALE3 Vale: JPMorgan vê potencial de alta de 114% para as ações e mantém recomendação de compra (ADVFN) https://br.advfn.com/jornal/2026/12/vale-jpmorgan-ve-potencial-de-alta-de-114-para-as-acoes-e-mantem-recomendacao-de-compra
-· MU Micron’s memory pricing power faces next test as Q1 earnings approach (MU) (Seeking Alpha) https://seekingalpha.com/news/4683365-micron-s-memory-pricing-power-faces-next-test-as-q1-earnings-approach
-· BTC Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-keeps-sliding-extreme-fear-161809331.html
-· AMZN Amazon.com, Inc. (AMZN) stock price, news, quote and history (Yahoo Finance) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5
-· (+100 manchetes; lista completa em eventos/noticias.json)
+· (+115 manchetes; lista completa em eventos/noticias.json)
