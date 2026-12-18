@@ -1,16 +1,17 @@
 # Boletim da B3: pregão de 17/12/2026 (quinta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-18T00:54:03Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-18T05:53:30Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (15)
+## Sinais do dia (24)
 
 **Novos hoje**
 
 - **Volume fora do padrão.** DIRR3 girou 2,3x a média de 20 pregões (R$ 225 mi contra R$ 99 mi), com o preço em +6,44% no dia. _(B3, TradeInformationConsolidated, 17/12)_
 - **Volume fora do padrão.** CURY3 girou 2,9x a média de 20 pregões (R$ 317 mi contra R$ 109 mi), com o preço em +2,19% no dia. _(B3, TradeInformationConsolidated, 17/12)_
+- **Aluguel mudou.** BBDC4: saldo alugado subiu 24,8% em um pregão, para 385,8 mi de ações, com o preço em +2,09% no dia. _(B3, BTBLendingOpenPosition, 17/12)_
 - **Crédito: giro.** Debêntures incentivadas: R$ 5.356 mi negociados no balcão, 2,1x a média de 20 pregões. _(B3, Trade (preliminar), 17/12)_
 - **Crédito: giro.** CRA: R$ 745 mi negociados no balcão, 2,1x a média de 20 pregões. _(B3, Trade (preliminar), 17/12)_
 - **Crédito: taxa abriu.** CLTM14 (Concessionaria das Linhas 8 e 9 do Si…, debênture incentivada): a taxa indicativa da ANBIMA abriu 46,3 pb de 16/12 para 17/12, para IPCA+ 9,97%; na B3, negócios de 17/12 a IPCA+ 10,54% em R$ 37,3 mi. _(ANBIMA, taxa indicativa de debêntures, 17/12)_
@@ -23,7 +24,18 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 1.945 mi líquidos em 15/12; no mês, até 15/12, saldo de -R$ 16.629 mi. _(B3, SharesInvesVolum, 15/12)_
 - **Juros.** A curva de juros fechou: DI1F29 −11 pb, para 13,51%, DI1F30 −11 pb, para 13,66%, DI1F32 −12 pb, para 13,86%, DI1F35 −14 pb, para 13,99%. _(B3, TradeInformationConsolidated, 17/12)_
 - **Paridade.** RARA11 fez +1,73% contra +3,33% de REMX em reais (+3,71% lá fora, câmbio -0,36%): descolamento de -1,60 ponto no dia. _(B3, TradeInformationConsolidated + series do livro, 17/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), BBDC4 (2º), VALE3 (3º), ITUB4 (4º); calls mais negociadas: BBDCA153 (3º), BBDCA131 (4º), PETRA447 (5º); puts mais negociadas: PETRX551 (4º), BBDCM161 (5º). _(B3, tabelas de maiores oscilacoes, 17/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: UGPA3 (6º), PETR4 (8º), DIRR3 (10º); mais negociadas à vista: PETR4 (1º), BBDC4 (2º), VALE3 (3º), ITUB4 (4º); calls mais negociadas: BBDCA153 (3º), BBDCA131 (4º), PETRA447 (5º); puts mais negociadas: PETRX551 (4º), BBDCM161 (5º). _(B3, tabelas de maiores oscilacoes, 17/12)_
+
+**Já vinham de pregões anteriores**
+
+- **Aluguel alto.** BBAS3: saldo alugado de 440,0 mi de ações, 15,5% da quantidade teórica do índice e 8,7 pregões de giro. _(B3, BTBLendingOpenPosition, 17/12 · 70º pregão seguido)_
+- **Aluguel alto.** BBDC4: saldo alugado de 385,8 mi de ações, 7,6% da quantidade teórica do índice e 6,1 pregões de giro. _(B3, BTBLendingOpenPosition, 17/12 · 7º pregão seguido)_
+- **Aluguel alto.** CURY3: saldo alugado de 23,5 mi de ações, 14,6% da quantidade teórica do índice e 5,2 pregões de giro. _(B3, BTBLendingOpenPosition, 17/12 · 70º pregão seguido)_
+- **Aluguel alto.** DIRR3: saldo alugado de 65,3 mi de ações, 20,0% da quantidade teórica do índice e 5,7 pregões de giro. _(B3, BTBLendingOpenPosition, 17/12 · 70º pregão seguido)_
+- **Aluguel alto.** MRVE3: saldo alugado de 69,1 mi de ações, 18,4% da quantidade teórica do índice e 4,0 pregões de giro. _(B3, BTBLendingOpenPosition, 17/12 · 70º pregão seguido)_
+- **Aluguel alto.** PETR4: saldo alugado de 393,1 mi de ações, 8,9% da quantidade teórica do índice e 7,4 pregões de giro. _(B3, BTBLendingOpenPosition, 17/12 · 18º pregão seguido)_
+- **Aluguel mudou.** SAPR4: saldo alugado caiu 12,4% em um pregão, para 0,9 mi de ações, com o preço em +0,00% no dia. _(B3, BTBLendingOpenPosition, 17/12 · 3º pregão seguido)_
+- **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 17/12 · 13º pregão seguido)_
 
 ## Índices
 
@@ -117,6 +129,32 @@ Juros no mesmo dia: DI1F27 +0,1 pb, DI1F28 -7,4 pb, DI1F29 -10,7 pb, DI1F30 -10,
 
 x média = volume do dia dividido pela média dos pregões anteriores no histórico (até 20).
 
+## Livro: aluguel de ações
+
+| Ativo | Saldo alugado em mi de ações (% do free float) | Variação no pregão | Taxa do tomador (ao ano) |
+|---|---:|---:|---:|
+| EQTL3 | 33,9 (2,7%) | +1,98% | - |
+| SAPR4 | 0,87 | -12,42% | - |
+| KLBN4 | 14,3 | -1,38% | - |
+| ALUP4 | 0,01 | -0,79% | - |
+| ITUB4 | 219,4 (4,1%) | +2,81% | - |
+| BBDC4 | 385,8 (7,6%) | +24,78% | - |
+| PETR4 | 393,1 (8,9%) | -3,57% | - |
+| VALE3 | 178,3 (4,8%) | +2,02% | - |
+| MELI34 | 4,5 | -2,34% | - |
+| UGPA3 | 36,4 (3,4%) | -0,06% | - |
+| AXIA3 | 51,7 (2,3%) | -0,26% | - |
+| ITSA4 | 85,6 (1,4%) | +4,85% | - |
+| BBAS3 | 440,0 (15,5%) | +1,23% | - |
+| SBSP3 | 114,3 (3,2%) | +5,56% | - |
+| SMAL11 | 17,7 | -2,53% | - |
+| RARA11 | 0,00 | +5,87% | - |
+| DIRR3 | 65,3 (20,0%) | +2,29% | - |
+| MRVE3 | 69,1 (18,4%) | +4,66% | - |
+| CURY3 | 23,5 (14,6%) | -0,22% | - |
+
+Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vende a descoberto, então o saldo mede a aposta vendida. Free float aqui é a quantidade teórica da carteira de índice.
+
 ## ETFs do livro
 
 | ETF | Valor de referência da cota (IOPV) | Prêmio ou desconto | Cotas criadas no dia |
@@ -125,6 +163,22 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | RARA11 | - | - | - |
 
 - Paridade: RARA11 +1,73% contra REMX em reais +3,33% (lá fora +3,71%, câmbio -0,36%); desvio de -1,60%. Fechamentos em horários diferentes: é aproximação.
+
+## Radar do mercado: aluguel
+
+| Mais alugadas | % das ações | Taxa | Preço em 5 pregões |
+|---|---:|---:|---:|
+| MOVI3 | 25,7% | - | +12,36% |
+| TTEN3 | 25,5% | - | +1,77% |
+| RIAA3 | 25,2% | - | +3,37% |
+| TAEE11 | 23,8% | - | +1,22% |
+| PLPL3 | 22,8% | - | +11,74% |
+| BBSE3 | 21,9% | - | +1,08% |
+
+**Saldo alugado que mais subiu no pregão:** BBDC3 +67,7%, BBDC4 +24,8%, LAVV3 +18,7%, AUAU3 +16,3%, CBAV3 +11,2%, GGBR4 +8,7%.
+**Saldo que mais caiu:** ASAI3 -12,7%, ISAE4 -11,6%, ALPA4 -10,5%, KEPL3 -6,9%, WEGE3 -6,9%, CVCB3 -6,0%.
+**Vendidos sob pressão (muito alugadas, preço subindo):** MOVI3 +12,4%, PLPL3 +11,7%, CURY3 +11,1%, DIRR3 +10,2%, YDUQ3 +9,8%, SBFG3 +6,9%.
+**Aposta vendida crescendo (aluguel subindo, preço caindo):** BRAV3 -6,0%.
 
 **Volume fora do padrão no mercado:** BMGB4 5,0x (+5,24%), AUAU3 4,7x (+1,07%), MYPK3 3,4x (+0,38%), BBDC3 3,3x (+1,90%), CURY3 2,9x (+2,19%), DIRR3 2,3x (+6,44%).
 
@@ -194,6 +248,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (15/12): LEILÃO DE VENDA DE ATIVOS  POR SOLICITAÇÃO DO PODER JUDICIÁRIO
 - Comunicado (17/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
 - Comunicado (30/11): Edital da OPA Voluntária da Kepler Weber
+- 2ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (85 papéis, R$ 174,3 mi)
 
@@ -208,22 +263,14 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Lacunas e pendências
 
-- quadro de posições em aberto: aguardando
-- saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
-- Custody: aguardando
-- DIover: aguardando
+- aluguel por corretora: ignorado
 - posições em aberto (opções e futuros): aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
 - cadastro de instrumentos: aguardando
-- ProventionCreditVariable: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 16/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 17/12 de MELI nas séries do livro.

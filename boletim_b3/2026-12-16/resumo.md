@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 16/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-18T00:52:55Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-18T05:52:59Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -20,11 +20,11 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 
 **Já vinham de pregões anteriores**
 
-- **Aluguel alto.** BBAS3: saldo alugado de 434,6 mi de ações, 15,3% da quantidade teórica do índice e 8,4 pregões de giro; taxa média do tomador de 0,35% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 70º pregão seguido)_
+- **Aluguel alto.** BBAS3: saldo alugado de 434,6 mi de ações, 15,3% da quantidade teórica do índice e 8,4 pregões de giro; taxa média do tomador de 0,35% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 69º pregão seguido)_
 - **Aluguel alto.** BBDC4: saldo alugado de 309,2 mi de ações, 6,1% da quantidade teórica do índice e 5,2 pregões de giro; taxa média do tomador de 0,07% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 6º pregão seguido)_
-- **Aluguel alto.** CURY3: saldo alugado de 23,5 mi de ações, 14,6% da quantidade teórica do índice e 5,7 pregões de giro; taxa média do tomador de 0,93% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 70º pregão seguido)_
-- **Aluguel alto.** DIRR3: saldo alugado de 63,8 mi de ações, 19,5% da quantidade teórica do índice e 5,9 pregões de giro; taxa média do tomador de 1,96% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 70º pregão seguido)_
-- **Aluguel alto.** MRVE3: saldo alugado de 66,0 mi de ações, 17,6% da quantidade teórica do índice e 3,7 pregões de giro; taxa média do tomador de 0,42% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 70º pregão seguido)_
+- **Aluguel alto.** CURY3: saldo alugado de 23,5 mi de ações, 14,6% da quantidade teórica do índice e 5,7 pregões de giro; taxa média do tomador de 0,93% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 69º pregão seguido)_
+- **Aluguel alto.** DIRR3: saldo alugado de 63,8 mi de ações, 19,5% da quantidade teórica do índice e 5,9 pregões de giro; taxa média do tomador de 1,96% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 69º pregão seguido)_
+- **Aluguel alto.** MRVE3: saldo alugado de 66,0 mi de ações, 17,6% da quantidade teórica do índice e 3,7 pregões de giro; taxa média do tomador de 0,42% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 69º pregão seguido)_
 - **Pressão vendida.** PETR4: em 5 pregões o saldo alugado subiu 35,6% e o preço caiu 5,5%: posição vendida crescendo junto com a queda. _(B3, BTBLendingOpenPosition, 16/12 · 2º pregão seguido)_
 - **Aluguel alto.** PETR4: saldo alugado de 407,6 mi de ações, 9,2% da quantidade teórica do índice e 7,9 pregões de giro; taxa média do tomador de 0,57% ao ano. _(B3, BTBLendingOpenPosition, 16/12 · 17º pregão seguido)_
 - **Aluguel mudou.** SAPR4: saldo alugado caiu 16,3% em um pregão, para 1,0 mi de ações, com o preço em +0,91% no dia. _(B3, BTBLendingOpenPosition, 16/12 · 2º pregão seguido)_
@@ -241,7 +241,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 16/12) foi I
 | CLTM14 (Concessionaria Das Linhas 8 ) | IPCA+ 9,51% (ANBIMA indicativa de 16/12) | IPCA+ 9,83%, R$ 86,8 mi | +204 pb na duration |
 | MOTVB9 (Motiva Infraestrutura De Mob) | IPCA+ 7,98% (ANBIMA indicativa de 16/12) | IPCA+ 8,03%, R$ 79,7 mi | +54 pb na duration |
 
-**Abriram taxa pela indicativa da ANBIMA:** CLTM14 +11,4 pb contra 15/12, para IPCA+ 9,51% (R$ 86,8 mi); RMSA12 +3,3 pb contra 15/12, para IPCA+ 10,91% (R$ 3,4 mi); TIET29 +3 pb contra 15/12, para IPCA+ 7,65% (R$ 6,1 mi); ECHP22 +2,7 pb contra 15/12, para IPCA+ 7,67% (R$ 5,7 mi); CTGE11 +2,7 pb contra 15/12, para IPCA+ 7,23% (R$ 4,3 mi).
+**Abriram taxa pela indicativa da ANBIMA:** CLTM14 +11,4 pb contra 15/12, para IPCA+ 9,51% (R$ 86,8 mi); RMSA12 +3,3 pb contra 15/12, para IPCA+ 10,91% (R$ 3,4 mi); TIET29 +3 pb contra 15/12, para IPCA+ 7,65% (R$ 6,1 mi); CTGE11 +2,7 pb contra 15/12, para IPCA+ 7,23% (R$ 4,3 mi); ECHP22 +2,7 pb contra 15/12, para IPCA+ 7,67% (R$ 5,7 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** ECER12 -13 pb contra 15/12, para IPCA+ 5,23% (R$ 3,5 mi); EGIE27 -12,3 pb contra 15/12, para IPCA+ 6,44% (R$ 6,5 mi); CEEBF3 -12 pb contra 15/12, para 14,23% pré (R$ 7,0 mi); RALM11 -9,3 pb contra 15/12, para IPCA+ 9,23% (R$ 13,3 mi); SBSPK8 -8,4 pb contra 15/12, para IPCA+ 7,72% (R$ 12,1 mi).
 **Abriram taxa pelos negócios da B3:** AEGPB0 +953 pb contra 23/10, para 26,14% pré (R$ 5,6 mi); 22I0970868 +179 pb contra 09/11, para IPCA+ 11,15% (R$ 3,0 mi); SABP12 +91 pb contra 10/12, para IPCA+ 12,88% (R$ 9,5 mi); CRA021001PQ +75 pb contra 15/12, para IPCA+ 17,55% (R$ 6,5 mi); 22G0282329 +44 pb contra 05/11, para CDI+ 1,92% (R$ 4,0 mi).
 **Fecharam taxa pelos negócios da B3:** 23F2455004 -44 pb contra 15/12, para 17,44% pré (R$ 13,9 mi); 22G0282361 -24 pb contra 15/12, para CDI+ 1,14% (R$ 5,3 mi); PEAG12 -11 pb contra 15/12, para IPCA+ 7,09% (R$ 5,4 mi); PTCE11 -5 pb contra 10/12, para IPCA+ 10,76% (R$ 3,7 mi); CRA02300GCY -5 pb contra 26/11, para CDI+ 0,07% (R$ 3,8 mi).
