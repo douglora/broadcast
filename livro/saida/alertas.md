@@ -1,4 +1,4 @@
-ALERTAS · eventos
+ALERTAS · Fechamento 18h
 
 (pendente de slot anterior) [ATENÇÃO] E04 · MU · 8-K: 2.02 resultado do trimestre
 SEC EDGAR · aceito 17/12 18h02 · 8-K
@@ -15,35 +15,72 @@ Como falar: 'a MU protocolou 8-K na SEC (2.02 resultado do trimestre)'
 Fonte: SEC EDGAR 2026-12-17
 ids: E04-MU-26000042-2026-12-17
 
-(pendente de slot anterior) [ATENÇÃO] S01 · coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltaram ptax_venda, selic_meta, ipca_mes, ipca_12m, cdi_dia)
-O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
-Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
-Fonte: manifest do runner
-ids: S01-SISTEMA-fechamento-2026-12-17
-
-[ATENÇÃO] E05 · MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
+(pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
 The Wall Street Journal · 17/12 18h34 · fonte única · licença: manchete
 Link: https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e
 Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
 Ativos: MU
 Como falar: 'saiu no The Wall Street Journal: Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion; confirmar o número no texto antes de repassar'
 Fonte: The Wall Street Journal 17/12 18h34
-Push: [ATENÇÃO] MU · Micron Revenue Growth Soars, Buyback Authorization Boos · detalhe na sessão
 ids: E05-MU-749fa4e608-2026-12-17
 
+[ATENÇÃO] E03 · DIRR3 · Fato Relevante: DIRR3) (“Companhia”) vem a público informar que o Conselho de Administração da Companhia, em reunião realizada nesta data (“RCA”), aprovou a distribu…
+CVM · entregue 17/12/2026 19:50
+Do documento:
+  – Os dividendos intermediários ora declarados serão pagos aos acionistas com base na posição  acionária de 28/12/2026.
+  – Desse modo, as ações de emissão da Companhia passarão a ser  negociadas ex-dividendos a partir de 29/12/2026, com o pagamento ocorrendo no dia 12/01/2027.
+  – Belo Horizonte, 17 de dezembro de 2026.
+  – Considering the total number of shares of  518,898,690 (excluding treasury shares), the total amount corresponds to BRL 259,449,345.00 as of  this date.
+  – The dividends hereby declared will be paid to shareholders based on the shareholding position as of  December 28, 2026.
+  – Accordingly, the Company’s shares will trade “ex-dividends” as of December 29,  2026, with the payment scheduled for January 12, 2027.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602263
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: DIRR3
+Como falar: 'a Direcional Engenharia publicou fato relevante sobre DIRR3) (“Companhia”) vem a público informar que o Conselho de Adminis…'
+Fonte: CVM 17/12
+Push: Fechamento 18h: 3 alertas de atenção — E03 DIRR3, E05 DIRR3, E05 DIRR3 · detalhe na sessão
+ids: E03-DIRR3-1602263-2026-12-17
+
+[ATENÇÃO] E05 · DIRR3 · Direcional aprova dividendos intermediários de R$ 0,50 por ação
+UOL Economia · 17/12 20h47 · fonte única · licença: manchete
+Link: https://economia.uol.com.br/noticias/redacao/2026/12/17/direcional-aprova-dividendos-intermediarios-de-r-050-por-acao.ghtm
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: DIRR3
+Como falar: 'saiu no UOL Economia: Direcional aprova dividendos intermediários de R$ 0,50 por ação; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 17/12 20h47
+ids: E05-DIRR3-0c8c82f5f8-2026-12-17
+
+[ATENÇÃO] E05 · DIRR3 · Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe
+Money Times · 17/12 20h06 · fonte única · licença: integral
+Do texto:
+  – Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia.
+  – O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria.
+  – Para ter direito aos proventos, os investidores deverão manter as ações da construtora em carteira até 28 de dezembro de 2026.
+  – A partir de 29 de dezembro, os papéis serão negociados na condição ex-dividendos, ou seja, sem direito a receber essa distribuição.
+  – O pagamento está previsto para 12 de janeiro de 2027.
+Link: https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: DIRR3
+Como falar: 'saiu no Money Times: Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe; confirmar o número no texto antes de repassar'
+Fonte: Money Times 17/12 20h06
+ids: E05-DIRR3-df7a742087-2026-12-17
+
 Info (só linha no Fechamento):
-· E03 SAPR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 BBAS3 · Banco do Brasil (BBSA3) ganha 'ticket dourado': por que aumento de impostos é bom para banco?
-· E05 MU · Micron warns of demand pressures even as it forecasts revenue above estimates
-· E05 USDBRL · Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba
-· E05 USDBRL · Bitcoin sobe com maior apetite por risco e alívio no dólar
-· E05 BTC · Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security
+· E05 USDBRL · Ibovespa fecha acima dos 165 mil pontos e dólar encerra abaixo dos R$5,70
+· E05 SAPR4 · R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia
+· E05 MRVL · Marvell Technology (MRVL) Stock Sees Fair Value Cut As Analysts Reset Sector Multiples
+· E05 MU · Micron Q1 Earnings: The Most Dangerous 5x P/E On Wall Street (NASDAQ:MU)
+· E05 MU · 'Fast Money' traders talk Micron selling despite earnings beat
+· E05 MU · Micron Earnings: (MU) Outlook Underwhelms Investors After AI-Fueled Stock Rally
+· E05 MU · Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings
+· E05 PLTR · Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work”
+· E05 CVX · Here's Why Chevron (CVX) Gained But Lagged the Market Today
 · E05 MU · Micron earnings: What they reveal about the AI boom
-· E05 MU · Micron Q1 revenue surges 366%, while margins strengthen
-· E05 USDBRL · Dólar cai 1,72% e Bolsa sobe com falas de Galípolo e forte recuperação de Wall Street
-· E05 UST · Buy The 10-Year U.S. Treasury Now, Thank Me Later (SP500)
-· E05 INTC · Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk
-· E05 MU · Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally
+· E05 MU · Watch Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell
+· E05 MU · Micron forecasts second-quarter revenue above estimates on steady memory chip demand
+· E05 NVDA · Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal
+· E05 MU · Micron Reports Strong Earnings. The Stock Slides Anyway.
+· C05 Pre 2032 FECHA 17 bps (PU +0,8%) (base 17/12)
 · C01 A curva FECHOU: F29 6 pregões seguidos (-46 bps) · F30 6 pregões seguidos (-52 bps) · F32 -41 bps em 5 pregões (ajuste B3 17/12)
 · C07 UST ABRIU: 2y +10 bps (17/12)
 · C02 Inclinação da curva DI: F35-F28 -23 bps em 5 pregões
@@ -52,9 +89,13 @@ Info (só linha no Fechamento):
 · T03 XLK formou death cross: MM50 US$ 171,94 cruzou abaixo da MM200 US$ 172,79 pela 2ª sessão; preço US$ 165,48, -4,2% da MM200, +19% em 12m
 · T10 PLTR no máximo de força relativa em 63 sessões contra SPX: +24% vs -1,7% em 20 sessões (+27% relativo)
 
-Suprimidos pelo teto (viram linha do Fechamento): C01-DI-fechou-2026-12-17 (teto de atenção), C07-UST-abriu-2026-12-17 (teto de atenção), C02-DI-inclinacao-2026-12-17 (teto de atenção), C06-TESOURO-implicita-2026-12-17 (teto de atenção), T03-RBOT-death-2026-12-17 (teto de atenção), T03-XLK-death-2026-12-17 (teto de atenção), T10-PLTR-máximo-2026-12-17 (teto de atenção)
+Suprimidos pelo teto (viram linha do Fechamento): C05-TESOURO-fechou-2026-12-17 (teto de atenção), C01-DI-fechou-2026-12-17 (teto de atenção), C07-UST-abriu-2026-12-17 (teto de atenção), C02-DI-inclinacao-2026-12-17 (teto de atenção), C06-TESOURO-implicita-2026-12-17 (teto de atenção), T03-RBOT-death-2026-12-17 (teto de atenção), T03-XLK-death-2026-12-17 (teto de atenção), T10-PLTR-máximo-2026-12-17 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· linha     C05 TESOURO — Pre 2032 FECHA 17 bps (PU +0,8%) (base 17/12)
+· pendente  E03 DIRR3 — DIRR3 · Fato Relevante: DIRR3) (“Companhia”) vem a público informar que o Consel
+· pendente  E05 DIRR3 — DIRR3 · Direcional aprova dividendos intermediários de R$ 0,50 por ação
+· pendente  E05 DIRR3 — DIRR3 · Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem rece
 · pendente  E05 MU — MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
 · linha     C01 DI — A curva FECHOU: F29 6 pregões seguidos (-46 bps) · F30 6 pregões seguidos (-52 b
 · linha     C07 UST — UST ABRIU: 2y +10 bps (17/12)
@@ -63,8 +104,7 @@ Alertas do dia (todos, com status):
 · linha     T03 RBOT — RBOT (iShares Automation & Robotics UCITS ETF USD (Acc)) formou death cross: MM5
 · linha     T03 XLK — XLK formou death cross: MM50 US$ 171,94 cruzou abaixo da MM200 US$ 172,79 pela 2
 · linha     T10 PLTR — PLTR no máximo de força relativa em 63 sessões contra SPX: +24% vs -1,7% em 20 s
-· pendente  E04 MU — MU · 8-K: 2.02 resultado do trimestre
-· pendente  S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 0 de 5 séries (falt
+· expirado  E04 MU — MU · 8-K: 2.02 resultado do trimestre
 · expirado  E05 AXIA3 — AXIA3 · Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próxim
 · expirado  E05 GOOGL — GOOGL · Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlem
 · expirado  E05 BBDC4 — BBDC4 · BBDC4: Bradesco aprova JCP complementar de R$ 3,9 bilhões
@@ -87,4 +127,4 @@ Alertas do dia (todos, com status):
 · linha     F03 BRENT — Brent sobe a US$ 89,43 (+3,8% no dia)
 · linha     F06 ETH — ETH sobe a US$ 1.493 (+9,9% em 24h)
 · linha     F06 BTC — BTC sobe a US$ 46.153 (cruzou US$ 45.000)
-· (+165 notícias só manchete, em noticias.md)
+· (+179 notícias só manchete, em noticias.md)

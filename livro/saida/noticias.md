@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 17/12 19h42
+NOTÍCIAS E FATOS · 17/12 21h24
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 498 veículo fora da lista, 38 sem ativo, 13 teto) · cvm ok 1 novos de 11 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 504 veículo fora da lista, 37 sem ativo, 3 teto) · cvm ok 1 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (3)
+
+[ATENÇÃO] E03 · DIRR3 · Fato Relevante: DIRR3) (“Companhia”) vem a público informar que o Conselho de Administração da Companhia, em reunião realizada nesta data (“RCA”), aprovou a distribu…
+CVM · entregue 17/12/2026 19:50
+Do documento:
+  – Os dividendos intermediários ora declarados serão pagos aos acionistas com base na posição  acionária de 28/12/2026.
+  – Desse modo, as ações de emissão da Companhia passarão a ser  negociadas ex-dividendos a partir de 29/12/2026, com o pagamento ocorrendo no dia 12/01/2027.
+  – Belo Horizonte, 17 de dezembro de 2026.
+  – Considering the total number of shares of  518,898,690 (excluding treasury shares), the total amount corresponds to BRL 259,449,345.00 as of  this date.
+  – The dividends hereby declared will be paid to shareholders based on the shareholding position as of  December 28, 2026.
+  – Accordingly, the Company’s shares will trade “ex-dividends” as of December 29,  2026, with the payment scheduled for January 12, 2027.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602263
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: DIRR3
+Como falar: 'a Direcional Engenharia publicou fato relevante sobre DIRR3) (“Companhia”) vem a público informar que o Conselho de Adminis…'
+Fonte: CVM 17/12
+id: E03-DIRR3-1602263-2026-12-17 · status: pendente · íntegra disponível
 
 [INFO] E03 · SAPR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 17/12/2026 18:27 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -38,7 +54,7 @@ Por que importa: resultado do trimestre reprecifica lucro, guidance e multiplo; 
 Ativos: MU
 Como falar: 'a MU protocolou 8-K na SEC (2.02 resultado do trimestre)'
 Fonte: SEC EDGAR 2026-12-17
-id: E04-MU-26000042-2026-12-17 · status: pendente · íntegra disponível
+id: E04-MU-26000042-2026-12-17 · status: expirado · íntegra disponível
 
 [INFO] E04 · TSM · 6-K: 6-K
 SEC EDGAR · aceito 16/12 20h17 · 6-K
@@ -57,7 +73,31 @@ Fonte: SEC EDGAR 2026-12-17
 id: E04-TSM-26000878-2026-12-17 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (15)
+
+[ATENÇÃO] E05 · DIRR3 · Direcional aprova dividendos intermediários de R$ 0,50 por ação
+UOL Economia · 17/12 20h47 · fonte única · licença: manchete
+Link: https://economia.uol.com.br/noticias/redacao/2026/12/17/direcional-aprova-dividendos-intermediarios-de-r-050-por-acao.ghtm
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: DIRR3
+Como falar: 'saiu no UOL Economia: Direcional aprova dividendos intermediários de R$ 0,50 por ação; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 17/12 20h47
+id: E05-DIRR3-0c8c82f5f8-2026-12-17 · status: pendente
+
+[ATENÇÃO] E05 · DIRR3 · Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe
+Money Times · 17/12 20h06 · fonte única · licença: integral
+Do texto:
+  – Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia.
+  – O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria.
+  – Para ter direito aos proventos, os investidores deverão manter as ações da construtora em carteira até 28 de dezembro de 2026.
+  – A partir de 29 de dezembro, os papéis serão negociados na condição ex-dividendos, ou seja, sem direito a receber essa distribuição.
+  – O pagamento está previsto para 12 de janeiro de 2027.
+Link: https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: DIRR3
+Como falar: 'saiu no Money Times: Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe; confirmar o número no texto antes de repassar'
+Fonte: Money Times 17/12 20h06
+id: E05-DIRR3-df7a742087-2026-12-17 · status: pendente · íntegra disponível
 
 [ATENÇÃO] E05 · MU · Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion
 The Wall Street Journal · 17/12 18h34 · fonte única · licença: manchete
@@ -210,8 +250,22 @@ Fonte: GlobeNewswire 17/12 00h22
 id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (157)
+## OUTRAS NOTÍCIAS (só manchete) (171)
 
+· USDBRL Ibovespa fecha acima dos 165 mil pontos e dólar encerra abaixo dos R$5,70 (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47S1GT:0/
+· SAPR4 R$ 875 milhões na mesa: Sanepar (SAPR11) e mais 3 empresas anunciam proventos; veja como garantir sua fatia (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/r-875-milhoes-na-mesa-sanepar-sapr11-e-mais-3-empresas-anunciam-proventos-veja-como-garantir-sua-fatia/
+· MRVL Marvell Technology (MRVL) Stock Sees Fair Value Cut As Analysts Reset Sector Multiples (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-stock-sees-231723266.html
+· MU Micron Q1 Earnings: The Most Dangerous 5x P/E On Wall Street (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4978800-micron-q1-earnings-the-most-dangerous-5x-pe-on-wall-street
+· MU 'Fast Money' traders talk Micron selling despite earnings beat (CNBC) https://www.cnbc.com/video/2026/12/17/fast-money-traders-talk-micron-selling-despite-earnings-beat.html
+· MU Micron Earnings: (MU) Outlook Underwhelms Investors After AI-Fueled Stock Rally (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally
+· MU Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html
+· PLTR Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-soars-6-ai-rally-220445903.html
+· CVX Here's Why Chevron (CVX) Gained But Lagged the Market Today (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-why-chevron-cvx-gained-214504055.html
+· MU Micron earnings: What they reveal about the AI boom (Yahoo Finance) https://ca.finance.yahoo.com/video/micron-earnings-what-they-reveal-about-the-ai-boom-213443400.html
+· MU Watch Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video
+· MU Micron forecasts second-quarter revenue above estimates on steady memory chip demand (Reuters) https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5
+· NVDA Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal (Reuters) https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5
+· MU Micron Reports Strong Earnings. The Stock Slides Anyway. (Barron's) https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RrRWZlaThLQ0w4RTJFWWF6NWh0aEV6VEkyR3JuOTcyZlNXUzd2Vnd5dFpKMFU1WWJvV3JyZnY2TUluRl9mWWp6dzNmUktraU5RZlhxVnVLNkFLSEVuY1RkWmFvd1hlWnZtekU3OEhjVkhNdWNSSTJxRERid0EtR0dtRVM3cDA?oc=5
 · BBAS3 Banco do Brasil (BBSA3) ganha 'ticket dourado': por que aumento de impostos é bom para banco? (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbsa3-ganha-ticket-dourado-por-que-aumento-de-impostos-e-bom-para-banco/
 · MU Micron warns of demand pressures even as it forecasts revenue above estimates (Reuters) https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/
 · USDBRL Ibovespa volta aos 165 mil pontos, Yduqs (YDUQ3) dispara 7,75% e dólar desaba (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-17-dezembro-alta-yduqs-dolar/
@@ -258,18 +312,4 @@ id: E05-BABA-b62bb267c0-2026-12-17 · status: linha
 · CVX Chevron Wins Texas Permits: Can AI Power Fuel Its Next Growth Leg? (Yahoo Finance) https://finance.yahoo.com/energy/articles/chevron-wins-texas-permits-ai-155500184.html
 · AVGO Great News for Broadcom Stock Investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/great-news-broadcom-stock-investors-151201021.html
 · BABA BABA Shareholder Alert: ALIBABA GROUP HOLDING LIMITED Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt (PR Newswire) https://www.prnewswire.com/news-releases/baba-shareholder-alert-alibaba-group-holding-limited-securities-class-action-lawsuit---investors-with-losses-may-contact-suewallst-302969549.html
-· MRVL Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ba294ecc7094b:0-marvell-technology-stocks-surge-8-5-as-custom-ai-chip-makers-lead-rally/
-· INTC Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-47-only-14-buy-174748883.html
-· NVDA EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports (Reuters) https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/
-· BTC Why Bitcoin Is Up Today (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-today-173502805.html
-· AMD Why Advanced Micro Devices Just Jumped Again (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-just-171901786.html
-· GOOGL Alphabet: Negative Free Cash Flow Is A Gift (NASDAQ:GOOGL) (Seeking Alpha) https://seekingalpha.com/article/4978696-alphabet-negative-free-cash-flow-is-a-gift
-· AMD AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded” (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/amd-quiet-winner-oracle-says-151905758.html
-· MU Micron downgraded at Wells Fargo on limited upside potential; AMD, Broadcom top picks (MU) (Seeking Alpha) https://seekingalpha.com/news/4683838-micron-downgraded-at-wells-fargo-on-limited-upside-potential-amd-broadcom-top-picks
-· PETR4 Tempo real: Ibovespa sobe 1% com Petrobras (PETR4) e Vale (VALE3); dólar cai em sintonia com exterior (Money Times) https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/
-· NVDA Four takeaways from Commerce Secretary Lutnick's testimony on Nvidia (Reuters) https://www.reuters.com/legal/government/four-takeaways-commerce-secretary-lutnicks-testimony-nvidia-2026-12-17/
-· NVDA Nvidia’s board told to testify publicly about chip smuggling next year (TechCrunch) https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
-· JPM JPMorgan's list of 33 top value stocks to buy for 2027 (VTV) (Seeking Alpha) https://seekingalpha.com/news/4684000-jpmorgans-list-of-33-top-value-stocks-to-buy-for-2027
-· JPM JPMorgan's list of top growth stock picks for 2027 looks well beyond AI (VUG) (Seeking Alpha) https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai
-· BTC Onramp’s 2026 ‘The Repricing’ Reveals What Drove Bitcoin Price Choppiness (Yahoo Finance) https://finance.yahoo.com/video/onramp-2026-repricing-reveals-drove-164047057.html
-· (+97 manchetes; lista completa em eventos/noticias.json)
+· (+111 manchetes; lista completa em eventos/noticias.json)
