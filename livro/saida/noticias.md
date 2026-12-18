@@ -1,8 +1,50 @@
-NOTÍCIAS E FATOS · 18/12 15h02
+NOTÍCIAS E FATOS · 18/12 18h50
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 508 veículo fora da lista, 27 sem ativo, 1 teto) · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 510 veículo fora da lista, 21 sem ativo, 27 teto) · cvm ok 4 novos de 16 (8 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
+
+[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bradesco S.A. (“Bradesco”, “Banco” ou “Companhia”), reportando-se ao Fato Relevante…
+CVM · entregue 18/12/2026 18:09
+Do documento:
+  – Entre 2009 e 2018, exerceu o cargo de Chief  Executive Officer (CEO) do Bradesco.
+  – Sempre atento ao desenvolvimento social do País, presidiu os  Órgãos de Administração da Fundação Bradesco, que, há 70 anos, transforma vidas  por meio da educação gratuita e de qualidade em todo o Brasil.
+  – Passou a integrar o Conselho de  Administração em 2018 e vem ocupando posições de destaque na administração das  empresas controladoras da Organização.
+  – É Coordenador do Comitê de Riscos do Bradesco, Membro  do Conselho de Administração e do Comitê de Riscos e Financeiro da B3, além de  integrar a administração das empresas controladoras da Organização.
+  – Cidade de Deus, Osasco, SP, 18 de dezembro de 2026    Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602626
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: BBDC4
+Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bra…'
+Fonte: CVM 18/12
+id: E03-BBDC4-1602626-2026-12-18 · status: pendente · íntegra disponível
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 18/12/2026 18:26 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602651
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 18/12
+id: E03-AXIA3-1602651-2026-12-18 · status: linha
+
+[INFO] E03 · KLBN4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 18/12/2026 18:09 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602627
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: KLBN4
+Como falar: 'a Klabin publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 18/12
+id: E03-KLBN4-1602627-2026-12-18 · status: linha
+
+[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 18/12/2026 18:02 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602617
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: PETR4
+Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 18/12
+id: E03-PETR4-1602617-2026-12-18 · status: linha
 
 [INFO] E03 · MRVE3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 18/12/2026 09:41 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -26,7 +68,23 @@ Fonte: SEC EDGAR 2026-12-18
 id: E04-MU-26000044-2026-12-18 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
+Yahoo Finance · 18/12 15h09 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Broadcom has delivered very strong long term gains, yet with the stock around US$389 at the last close, the real issue for you is whether that market price lines up with the cash the business is expected to generate.
+  – - Over the past 5 years the share price return is extremely large, which puts a lot of focus on whether the current valuation can be explained by the cash flows behind it.
+  – See why Broadcom's 40.8x P/E tells a different valuation story.
+  – If you want to test whether the same cash flow questions around AI heavy businesses apply elsewhere in your portfolio, scan a wider field with the 53 AI infrastructure stocks.
+  – Latest twelve month free cash flow is about $45.7b, and the projections used in the model assume those cash flows keep growing rather than shrinking, then slow toward a more mature pace in a second stage.
+  – Because the DCF estimate comes out meaningfully above the current share price of $389.05, the implication is that the market is not fully reflecting those projected cash returns.
+Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-may-28-180933185.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 18/12 15h09
+id: E05-AVGO-b512b3f79c-2026-12-18 · status: pendente
 
 [ATENÇÃO] E05 · BTC · Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands
 Yahoo Finance · 18/12 12h17 · fonte única · licença: resumo
@@ -162,8 +220,21 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (88)
+## OUTRAS NOTÍCIAS (só manchete) (101)
 
+· BBDC4 Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/18/trabuco-deixa-presidencia-do-conselho-do-bradesco-para-assumir-fazenda.ghtm
+· USDBRL Ibovespa e dólar fecham semana em queda; veja os destaques da Bolsa (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-e-dolar-fecham-semana-em-queda-veja-os-destaques-da-bolsa/
+· USDBRL Dólar fecha em queda ante o real, apesar da valorização da moeda norte-americana no exterior (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-ante-o-real-apesar-da-valorizacao-da-moeda-norte-americana-no-exterior
+· MU Micron earnings analysis: questions answered and next catalysts (Investing.com) https://www.investing.com/news/stock-market-news/micron-earnings-analysis-questions-answered-and-next-catalysts-93CH-5095569
+· USDBRL Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje (Money Times) https://www.moneytimes.com.br/dolar-ignora-preocupacoes-fiscais-e-fecha-em-queda-de-031-a-r-56603-davs/
+· USDBRL Dólar fecha a R$ 5,659 com queda de 0,32% e Bolsa tem leve alta (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-a-r-5659-com-queda-de-032-e-bolsa-tem-leve-alta/
+· BRENT Dólar à vista cai 1,6% na semana com ajustes de fim de ano e ajuda do petróleo (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/18/dolar-a-vista-cai-16percent-na-semana-com-ajustes-de-fim-de-ano-e-ajuda-do-petroleo.ghtml
+· USDBRL Dólar cai 1,59% na semana e fecha cotado a R$ 5,66; Bolsa oscila (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/18/fechamento-bolsa-dolar-ibovespa-18-dezembro-2026.ghtm
+· AXIA3 Sindicatos entram com ação de R$ 56 milhões contra Axia, ex-Eletrobras, após queda de torre que matou 6 em MG (g1) https://g1.globo.com/mg/grande-minas/noticia/2026/12/18/axia-ex-eletrobras-e-alvo-de-acao-de-r-56-milhoes-apos-queda-de-torre-com-seis-mortes-em-mg.ghtml
+· PETR4 Petrobras (PETR4) reina na Bolsa; veja as 10 ações mais negociadas da B3 (Suno Noticias) https://www.suno.com.br/noticias/acoes-mais-negociadas-b3-novembro-petrobras/
+· KO Coca-Cola (KO) Proposed Nordic Bottling Shift Makes It Sole Regional Franchisor (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-proposed-nordic-191333934.html
+· MRVL How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/could-marvell-technology-mrvl-aec-191012751.html
+· KO Coca-Cola Consolidated adds 5%, extending its recent gains (COKE) (Seeking Alpha) https://news.google.com/rss/articles/CBMipAFBVV95cUxNNmExTWFXOUo1b0dyVGtBVGl3Uzd3T0NZS0gta3c3VDNkMllLSWg0QjdMSUViTGdRVjRrUGl6QWtGZlRRZDZIWEpZR2lFRWExODAzYlY0OUFLTUpsckJIcmtyc2NYZmxmdTFEMU1Wd3U4cXBhNmZtTGk5LXRGR2RXenpiYlM5X2hDbjdsRldXTFhxRXJtT3FselZwU2Z0emQwYzFZMw?oc=5
 · BABA BABA ALERT: Bragar Eagel & Squire, P.C Urges Alibaba Group (GlobeNewswire) https://news.google.com/rss/articles/CBMizAJBVV95cUxOckpNR3o2Yi10ckhQOWpBMEhDUl85amgtLWZiREV2WDRaNXZyTlFTVk1Bbm1qMDZuV053RnpSNWctYkxCZDZWUEZQcGJLSHlVSnM5VjcwZzJ0TzJMRDBHQVZSeFhwSklOZjNCQWxlbnpXZWhGMW5Mam5nZ1JrWmZOZ2R5MXEwRU9jZnRUa25fTGJlb215dDFDMlhSUFBxQVJhZVRwVHYtZjl0a01kUDVZZ2o3SHdXazNYNnRoYTVJdG5vY3ZFZ1M4Vjk4UWlpOUYzbmxxVy1WNE5QWDZsTDM3Z2JOcENJbk1lYWQ1T0FaMHV4NUZKQ25COU9VZUVHSnZKSFVNX296UzBRMnA3UU1DMl9fajZmdzd6WXdBN2d4OEJ6MElMTzRXU0d3UFBzcUstTXVjUng1bWo0ZGppSXRJMGJQNFBHNVlEOFd0OA?oc=5
 · MU Wall St rises as megacaps, financials offset Micron warning impact (Reuters) https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5
 · MU Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI (Barron's) https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5
@@ -211,17 +282,4 @@ id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 · BTC Current price of Bitcoin for Dec. 18, 2026 (Fortune) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JaGhlZklySFdKQWRONC04RWJyOTdCekdSSndRMlF6dzRDTXRLTnlidG8xcXNvQUdWclN3STFGd2xxYlB0TGNfNkNnUllTclBOTHRuX3RuR0hzNnFCcnp6UTVPbnd0eTg?oc=5
 · NVDA Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDBRZHBSbzBsbXJ1b2N2SmpQNlgxVUtJNlpiUm5YLUlzMnkzNVJPSFk2N0FtUTBJaHJKSXBIV1ZVb3NFOFlMNmhUckI3SzMxN252Z3pzUWtPM0psS0FFV3dDejMzZDFlSzM0RzNkQjZFNHU5N05WUVJWNGVsNUxCOWo5ckljWm5oUU5OTEhOYXh5UkxEZlE?oc=5
 · INTC Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns (INTC) (Seeking Alpha) https://seekingalpha.com/news/4684408-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns
-· MU Wall St set for lower open as Micron results stall chip-led rally; Nike slides (Reuters) https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/
-· BTC Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:6f926d094094b:0-citi-s-72-600-bitcoin-price-target-has-one-catch-zero-net-etf-inflows/
-· NVDA Nvidia is making AI cloud providers police their customers’ customer, documents show (CNBC) https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
-· AVGO Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math. (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html
-· MU Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html
-· MU US Stock Futures Slip as Micron’s Outlook Cools AI Fervor (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm
-· BTC Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoins-40k-zone-level-125558674.html
-· MU US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/us-semiconductor-shares-decline-micron-125523054.html
-· JPM JPMorgan revamps S&P 500 target for 2027 in a rare flip (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-revamps-p-500-target-021700138.html
-· MU Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand (CNBC) https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html
-· AMZN Amazon Cloud Growth Beats Retail AI Savings For 2027 (Yahoo Finance) https://finance.yahoo.com/video/amazon-cloud-growth-beats-retail-191322035.html
-· MU Micron dips on guidance: What Wall Street's saying (MU) (Seeking Alpha) https://seekingalpha.com/news/4684349-micron-dips-on-guidance-what-wall-streets-saying
-· USDBRL Dólar abre próximo da estabilidade com fiscal e cenário externo (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml
-· (+28 manchetes; lista completa em eventos/noticias.json)
+· (+41 manchetes; lista completa em eventos/noticias.json)
