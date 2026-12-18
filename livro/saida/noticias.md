@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 18/12 13h40
+NOTÍCIAS E FATOS · 18/12 13h47
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 464 veículo fora da lista, 27 sem ativo, 10 teto); 1 falhas · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 3 novas (18 consultas; descartadas: 467 veículo fora da lista, 27 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -51,7 +51,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: BABA
 Como falar: 'saiu no PR Newswire: BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Se…; confirmar o número no texto antes de repassar'
 Fonte: PR Newswire 18/12 11h10
-id: E05-BABA-af99c708cb-2026-12-18 · status: pendente
+id: E05-BABA-af99c708cb-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · SAPR4 · Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja valores por ação e datas
 ADVFN · 18/12 11h05 · fonte única · licença: manchete
@@ -60,7 +60,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: SAPR4
 Como falar: 'saiu no ADVFN: Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja valores por ação e…; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 18/12 11h05
-id: E05-SAPR4-bb56035985-2026-12-18 · status: pendente
+id: E05-SAPR4-bb56035985-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · DIRR3 · Direcional aprova R$ 259,4 milhões em dividendos; veja quem terá direito ao pagamento
 ADVFN · 18/12 10h47 · fonte única · licença: manchete
@@ -69,7 +69,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: DIRR3
 Como falar: 'saiu no ADVFN: Direcional aprova R$ 259,4 milhões em dividendos; veja quem terá direito ao pagamento; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 18/12 10h47
-id: E05-DIRR3-9776e4a6da-2026-12-18 · status: pendente
+id: E05-DIRR3-9776e4a6da-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · MU · Morning Call Sheet: Market rally, Micron earnings and 2027 outlook
 CNBC · 18/12 09h12 · fonte única · licença: resumo
@@ -162,8 +162,11 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (70)
+## OUTRAS NOTÍCIAS (só manchete) (73)
 
+· NVDA NVIDIA Corporation (NVDA) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/NVDA/
+· MRVL Why is Marvell Technology stock sliding today? By Investing.com (Investing.com) https://in.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5764853
+· BTC What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:574bc369f094b:0-what-s-moving-in-crypto-bitcoin-reclaims-45-000-ethereum-powers-up-on-sec-clarity/
 · MINERIO Iron ore price set for second weekly loss as hot metal output hits nine-month low (Mining.com) https://www.mining.com/web/iron-ore-price-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/
 · BTC Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-solana-cardano-stellar-161607486.html
 · AMD AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4979023-amd-a-300-billion-ai-reckoning-is-coming
@@ -221,7 +224,4 @@ id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 · BTC Bitcoin likely to remain subdued next year after a painful 2026 (Reuters) https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5
 · MU Micron shares slide as export curbs, weak China demand cloud outlook (Reuters) https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/
 · SAPR4 Direcional, Renner, Sanepar, C&A e mais empresas anunciam proventos; veja valores (InfoMoney) https://www.infomoney.com.br/mercados/direcional-renner-sanepar-ca-e-mais-empresas-anunciam-proventos-veja-valores/
-· NVDA Nvidia’s Smooth Profit Margins Deserve More Scrutiny (The Wall Street Journal) https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138
-· UST Treasury yields are little changed as 10-year hovers under 5% (CNBC) https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html
-· BBAS3 O curioso caso do Banco do Brasil (BBAS3), que despencou em 2026 e ficou ainda mais caro (Seu Dinheiro) https://www.seudinheiro.com/2026/colunistas/o-curioso-caso-de-banco-do-brasil-bbas3-que-despencou-em-2026-e-ficou-ainda-mais-caro-ccgg/
-· (+10 manchetes; lista completa em eventos/noticias.json)
+· (+13 manchetes; lista completa em eventos/noticias.json)
