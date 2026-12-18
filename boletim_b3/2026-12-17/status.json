@@ -1,22 +1,22 @@
 {
  "pregao": "2026-12-17",
- "situacao": "publicando",
- "errata": false,
- "atualizado_em": "2026-12-18T02:45:38.09",
+ "situacao": "publicado",
+ "errata": true,
+ "atualizado_em": "2026-12-18T07:55:38",
  "completo": {
-  "arquivo": "",
-  "pdf": ""
+  "arquivo": "BDI_00_20261217.pdf",
+  "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_00_20261217.pdf"
  },
  "cadernos": [
   {
    "id": 1,
    "nome": "Renda fixa",
    "pai": null,
-   "situacao": "publicando",
-   "errata": false,
-   "atualizado_em": "2026-12-18T01:33:05.473",
-   "arquivo": "",
-   "pdf": ""
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-18T08:01:08.407",
+   "arquivo": "BDI_01_20261217.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_01_20261217.pdf"
   },
   {
    "id": 20,
@@ -43,8 +43,8 @@
    "nome": "Indicadores e informativos",
    "pai": 20,
    "situacao": "republicado",
-   "errata": false,
-   "atualizado_em": "2026-12-18T02:45:38.09",
+   "errata": true,
+   "atualizado_em": "2026-12-18T08:45:41.173",
    "arquivo": "BDI_02_20261217.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_02_20261217.pdf"
   },
@@ -54,7 +54,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-18T02:45:38.09",
+   "atualizado_em": "2026-12-18T03:25:38.093",
    "arquivo": "BDI_02-3_20261217.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_02-3_20261217.pdf"
   },
@@ -72,9 +72,9 @@
    "id": 33,
    "nome": "Derivativos de balcão",
    "pai": 3,
-   "situacao": "publicado",
-   "errata": false,
-   "atualizado_em": "2026-12-18T02:45:38.09",
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-18T08:01:08.407",
    "arquivo": "BDI_03-3_20261217.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_03-3_20261217.pdf"
   },
@@ -82,9 +82,9 @@
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-18T02:25:38.09",
+   "atualizado_em": "2026-12-18T03:35:38.1",
    "arquivo": "BDI_03-4_20261217.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_03-4_20261217.pdf"
   },
@@ -104,7 +104,7 @@
    "pai": 4,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-18T02:35:38.153",
+   "atualizado_em": "2026-12-18T03:55:38.097",
    "arquivo": "BDI_04-2_20261217.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-17/BDI_04-2_20261217.pdf"
   },
