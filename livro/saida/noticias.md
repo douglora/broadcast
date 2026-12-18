@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 18/12 13h47
+NOTÍCIAS E FATOS · 18/12 15h02
 
-Pernas: noticias ok 3 novas (18 consultas; descartadas: 467 veículo fora da lista, 27 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 508 veículo fora da lista, 27 sem ativo, 1 teto) · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -42,7 +42,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 18/12 12h17
-id: E05-BTC-79b4eff412-2026-12-18 · status: pendente
+id: E05-BTC-79b4eff412-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
 PR Newswire · 18/12 11h10 · fonte única · licença: integral
@@ -162,8 +162,23 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (73)
+## OUTRAS NOTÍCIAS (só manchete) (88)
 
+· BABA BABA ALERT: Bragar Eagel & Squire, P.C Urges Alibaba Group (GlobeNewswire) https://news.google.com/rss/articles/CBMizAJBVV95cUxOckpNR3o2Yi10ckhQOWpBMEhDUl85amgtLWZiREV2WDRaNXZyTlFTVk1Bbm1qMDZuV053RnpSNWctYkxCZDZWUEZQcGJLSHlVSnM5VjcwZzJ0TzJMRDBHQVZSeFhwSklOZjNCQWxlbnpXZWhGMW5Mam5nZ1JrWmZOZ2R5MXEwRU9jZnRUa25fTGJlb215dDFDMlhSUFBxQVJhZVRwVHYtZjl0a01kUDVZZ2o3SHdXazNYNnRoYTVJdG5vY3ZFZ1M4Vjk4UWlpOUYzbmxxVy1WNE5QWDZsTDM3Z2JOcENJbk1lYWQ1T0FaMHV4NUZKQ25COU9VZUVHSnZKSFVNX296UzBRMnA3UU1DMl9fajZmdzd6WXdBN2d4OEJ6MElMTzRXU0d3UFBzcUstTXVjUng1bWo0ZGppSXRJMGJQNFBHNVlEOFd0OA?oc=5
+· MU Wall St rises as megacaps, financials offset Micron warning impact (Reuters) https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5
+· MU Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI (Barron's) https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5
+· MU Micron stock slumps as Wall Street says some guidance was 'underwhelming' (Yahoo Finance) https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5
+· ETH Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security (The Block) https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTBBTzEwcE5lTl9NRjJYajA4S09JV2hFVElZMXVEVUUyeXc2c05FSWZIRDR5cl84N1czc18temJsZ1V4Q2VnWHdfQVFJN01JbDU2dFRqVTliN3J6UGRxSXFKT0xGdXQtb192aWlCU3g4UkFPNkdLdkZBYmpQLVR6MjFZelpXYnRIVDN4X3MtbnpPS09KdkxPRWxpQWpidF9BTTVCSENNMUNsNG80cVlKVFVXY0FITE5qV0pmYzJIZ0RUVGg1Q19jSk55LW1SaEtt?oc=5
+· MU Micron Is Trading At 4.77 Times Forward Earnings And I Think It's Undervalued (NASDAQ:MU) (Seeking Alpha) https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHE1Vy1GLXN1Z08zNEQ0bzF5LTFZejQxRnhFU1g1Y29vSXR1blZEMkdZa014WUlwV0d5ejNYUlRROXFqSmFmeEttTi1SWTJldVRMYVNsdHpYN0tKZHBEcFM4Ujc1azlzVUhGdGxHczR0RWkwT3g4VE1uWUdzWFVhNktpeEFES09Md3FjWWxROXY5UldvRXUzS0s0dWdweWhfZy1OZlo3TTZZTDVWUGpTZkpVb2Z4aWlX?oc=5
+· MU Why Micron Stock Is Tumbling After Its Big Earnings Beat (Barron's) https://news.google.com/rss/articles/CBMif0FVX3lxTE10VGVId2gwdFRLTlpUNGUzYmtoSkh1NXNVYVdhWVdfREFzNE82VDVqSF9fdVV1OWxybHFSVlJRNVYwTVhiczdyWERzeUl1dmQ5ckludVRTQ0ZUWjFWQmFlbXdmM1ZRbnJ1Mm9WVVgwV2xVUUZqMTNBODdYdEFPZ00?oc=5
+· BTC Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks (Yahoo Finance) https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2g4TWwxSWU3RVhVVVdSb1U2a1k4WkY1amZ6ZmpGaExSZ3FWdTA3MktIa3ZBdm1oOGxRN1dhaGlib3hSVExBbEluRDN3elc2Y09ob056TzVNQUNKR2xLdy1xSlM5SzMwUGZ6VVVrY2owMENuYVBjNjFNaXhUTklPcFNqd1ZXU09Gb0sw?oc=5
+· ETH Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXBjWmRUaVg5MGZ0R1hrbDRQUnBzSUlac2FSZ0NNM2l4ZHhVMHRaUFhzNjFoeUdvYUdCRnR1aHJoeFFvT3loTDMwZEdKbDBrVnBCNGhZbDlJaW05cnZQOTl5UWwteHYtVEd5LTNaRVpVWTVxREJuR2VPb2oyLUc4NDdEdWpjSEVsc2RtektnZjEyc2dZTk9NVTdtNUk4ajYzeWtzdEdfZ0k2QW15bVVNdl8yaWp6TmltQWhQVGNuWExTSFMyaHJjVXBOTVo2WVJFaDRKc0tn?oc=5
+· USDBRL Tempo real: Ibovespa cai com fiscal e fraqueza de Wall Street; dólar recua (Money Times) https://news.google.com/rss/articles/CBMickFVX3lxTFBQY2FINDEtZVA5bUVtYkFfUEUxT0FadW1MZDRFdEwySkFKMXlqOHl4QS13b1N2UTQtTXRodG5vNlpsUEFSRERQa2NsQ3hUekt0NzZGNGVvclFTWDNpYlFyaFpNMDFPSjdkeG9ZQUEyb1ZwUQ?oc=5
+· BABA Can Alibaba's Cloud Unit Offset E-Commerce Softness for Its Stock Now? (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFBOdnVBQ280bU1zbHJWV1NHU1pNTmNvQmZTQkwteW05MmlacnFZamQ2Y1RpSTRVWjdBYjd0OUpWMW1kSXVreW1pVl9wTk9HSUVwX3Nad3dvU2haYlRlalpDRXZBQS1hZDlKaWlXQ1NUcENNZGo2eGdmSWJfZHY0b3lYWU11eWlmX3hIN1BvQWlFQ0hDSWZN?oc=5
+· MU Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand (Yahoo Finance) https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWpwUTV4NWYwaVBTUExTVFE3aGpEeW5IdzNON09XMElqNWtyektJbWRMR3I0R1dkaTY0MmhfNEUycVlmZlhFY0lreU15dXZiTjR6RGhKSHMyR01wTGduQWxQb2tfNnJlbEZyLUNNRG5wV0pJZV9UMmQtam5WQTZXZlpCci12WFE4NUE?oc=5
+· VALE3 Dólar sobe a R$ 5,68 com contas externas; Bolsa recua pressionada por Vale (UOL Economia) https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSTA0dXkxQ1RlSEhEYUtsMkNHdnZuS3VkM2doMDRHVUlDaHFXSW5IYkY5UTc4SWVuWTZFcG1OMWtPLUh2Z2J2TE45RlRWSXBBNnlITlMwR1F5a2lYbzZZUWIyUXBMNVZ2eXRhRUQwTUFNT2F1dHQ0cGpXSFd2Yk1BZ3hjUVF2ZVUtWjZnSmtvZy0yR3AzYVRvREV6WlJia1VOOWFZanRmTzd1YWo4YndPT2dnaWFhaXZfeTh3YkxBeXhYVTZ5YmRtRkQ2WUVUYWtsMUFFbA?oc=5
+· UST U.S. Treasury Yields Little Changed, 10-Year Yield Holds Below 5% (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWpyVS0zVDhFc1JndG8wcm1Qa2dvLWI0cFNoLU9XX2xoZFJsUGhvNjVKOWVkeG5Wc1JmV28ybXdzNVpjeTdqU3hLN25WQ2dvRjhENzBQS0VoZW9ZdzVaTU9Yem4yRUVYZW96dFpaTlZTdG5PMG05bUYyWUI4OHY5ZGkxWGhBd195UjZ6WjMzWlBOcXpVMmJ1S0tKdWZpX3FOZ2M4QzBHbFBtTWZZN1BTM3RZTXJtVUZ0OXlhcmg3MlYtck0?oc=5
+· JPM JPMorgan’s Dimon says targeting post-quantum encryption by July - Reuters (Investing.com) https://news.google.com/rss/articles/CBMixAFBVV95cUxOYk11cV9MUnprejl6bUdUNHA4UVBGOG92ZlZRX3pyMXlTUmNvUmp6Q3RNM1IxcXpLN3BiRWMzVV9HaTJRXzlfclpRLU4wekxYNkJmRjZKSkdneWlZT2xNTk41NloxYkd6ejc1R19XMUlCOUxEazNGV1ZrbTJ3MndKQ0tjc2RPaC1FVVl5dE15ZFQ1NFpsM3FJN1JHZmQxZVJtNTFlVE43SUxEaGs4cFpXc3ZzTlJxNTBHdjg2MzlTWnJKNVMy?oc=5
 · NVDA NVIDIA Corporation (NVDA) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/NVDA/
 · MRVL Why is Marvell Technology stock sliding today? By Investing.com (Investing.com) https://in.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5764853
 · BTC What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:574bc369f094b:0-what-s-moving-in-crypto-bitcoin-reclaims-45-000-ethereum-powers-up-on-sec-clarity/
@@ -209,19 +224,4 @@ id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 · AMZN Amazon Cloud Growth Beats Retail AI Savings For 2027 (Yahoo Finance) https://finance.yahoo.com/video/amazon-cloud-growth-beats-retail-191322035.html
 · MU Micron dips on guidance: What Wall Street's saying (MU) (Seeking Alpha) https://seekingalpha.com/news/4684349-micron-dips-on-guidance-what-wall-streets-saying
 · USDBRL Dólar abre próximo da estabilidade com fiscal e cenário externo (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml
-· USDBRL Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-18-dezembro-2026/
-· BTC Bitcoin’s year in summary: More pain, less gain (CoinDesk) https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain
-· USDBRL Dólar abre perto da estabilidade a R$ 5,68 de olho nas contas externas (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/18/dolar-abre-perto-da-estabilidade-a-r-568-de-olho-nas-contas-externas.ghtm
-· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/
-· USDBRL Dólar abre em leve alta, com dados do setor externo e quadro fiscal no radar (g1) https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml
-· SAPR4 Tenda (TEND3), Marcopolo (POMO4), Sanepar (SAPR11) e outros destaques desta sexta-feira (18) (Money Times) https://www.moneytimes.com.br/tenda-tend3-marcopolo-pomo4-sanepar-sapr11-e-outros-destaques-desta-sexta-feira-mlem/
-· MU Micron offers year-end reassurance on AI buildout. But skepticism remains (CNBC) https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html
-· ETH Current price of Ethereum for Dec. 18, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-18-2026/
-· BTC Key facts: Bitcoin ETFs see outflows; banks cut targets; researchers flag possible attack (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:e8ef039a4d1f8:0-key-facts-bitcoin-etfs-see-outflows-banks-cut-targets-researchers-flag-possible-attack/
-· MU Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump (CNBC) https://www.cnbc.com/video/2026/12/18/nasdaq-100-futures-slide-dragged-lower-by-microns-post-earnings-slump.html
-· MU David Katz on Nike's turnaround, Micron earnings and buying the tech dip (CNBC) https://www.cnbc.com/video/2026/12/18/david-katz-on-nikes-turnaround-micron-earnings-and-buying-the-tech-dip.html
-· NVDA US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say (Reuters) https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5
-· BTC Bitcoin likely to remain subdued next year after a painful 2026 (Reuters) https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5
-· MU Micron shares slide as export curbs, weak China demand cloud outlook (Reuters) https://www.reuters.com/world/china/micron-shares-slide-export-curbs-weak-china-demand-cloud-outlook-2026-12-18/
-· SAPR4 Direcional, Renner, Sanepar, C&A e mais empresas anunciam proventos; veja valores (InfoMoney) https://www.infomoney.com.br/mercados/direcional-renner-sanepar-ca-e-mais-empresas-anunciam-proventos-veja-valores/
-· (+13 manchetes; lista completa em eventos/noticias.json)
+· (+28 manchetes; lista completa em eventos/noticias.json)
