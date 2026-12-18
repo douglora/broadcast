@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-16",
+ "pregao": "2026-12-17",
  "nome": "OptionsPurshase",
  "titulo": "Ações mais negociadas - opções de compra",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Mostra as opções de compra mais negociadas, indicando as ações com maior interesse dos investidores."],
  "situacao": "republicado",
- "atualizado_em": "2026-12-16T20:52:33.1",
+ "atualizado_em": "2026-12-17T20:02:40.707",
  "truncada": false,
  "linhas": [
-  ["PETRA442", "2027-01-15T20:59:59", 40.73, 21112.385, 1.2987717665766236],
-  ["IBOVA163", "2027-01-13T20:59:59", 163000, 11940.686800000001, 0.7345558964263948],
-  ["IBOVH174", "2027-08-18T20:59:59", 175000, 11188.8, 0.68830203417911],
-  ["ITUBA387", "2027-01-15T20:59:59", 38.37, 7168.433, 0.4409808930159319],
-  ["IBOVB17", "2027-02-17T20:59:59", 170000, 6960, 0.4281587085198238]
+  ["IBOVB1", "2027-02-17T20:59:59", 140000, 106603.458, 4.318721958498278],
+  ["BOVAA160", "2027-01-15T20:59:59", 160, 14761.189289999998, 0.5980056699499617],
+  ["BBDCA153", "2027-01-15T20:59:59", 14.57, 8766.773, 0.3551597271851146],
+  ["BBDCA131", "2027-01-15T20:59:59", 13.16, 8114.137, 0.32872012121936367],
+  ["PETRA447", "2027-01-15T20:59:59", 41.73, 8081.705, 0.32740623522367657]
  ]
 }

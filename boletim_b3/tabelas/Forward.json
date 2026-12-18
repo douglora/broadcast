@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-16",
+ "pregao": "2026-12-17",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-16T18:50:29.743",
+ "situacao": "republicado",
+ "atualizado_em": "2026-12-17T21:46:21.82",
  "truncada": false,
  "linhas": [
-  ["HYPERA      ON      NM", "ON      NM", 362, 26.17, 80000, 2093.6000000000004, 2.323616453411926],
-  ["FII TRX REALCI", "CI", 30, 48.6, 115000, 5589, 3.340198651779644],
-  ["VAMOS       ON      NM", "ON      NM", 28, 2.65, 519500, 1376.675, 15.08898434434369],
-  ["TENDA       ON      NM", "ON      NM", 65, 16.17, 550000, 8893.500000000002, 15.974863117206992],
-  ["FII CAPI SECCI  ER", "CI  ER", 61, 6.51, 1468000, 9556.68, 42.63836192010885]
+  ["ISHARES BOVACI", "CI", 90, 167.95, 17400, 2922.33, 0.23314952039535727],
+  ["BRADESCO    PN      N1", "PN      N1", 33, 14.35, 200000, 2870, 2.6798795447742214],
+  ["RAIZEN      PNA P   N2", "PNA P   N2", 60, 14.18, 1000000, 14180, 13.39939772387111],
+  ["ENERGISA    UNT     N2", "UNT     N2", 90, 52.44, 1573400, 82509.096, 21.0826123787388],
+  ["ENERGISA    UNT     N2", "UNT     N2", 120, 53, 1828800, 96926.4, 24.50481855741548]
  ]
 }

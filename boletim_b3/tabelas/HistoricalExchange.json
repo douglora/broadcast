@@ -1,17 +1,17 @@
 {
- "pregao": "2026-12-16",
+ "pregao": "2026-12-17",
  "nome": "HistoricalExchange",
  "titulo": "Histórico de taxas de câmbio (Resolução BCB nº 120)",
  "sla": "21:00:00",
  "paginas": 1,
  "colunas": [{"nome": "RptDt", "titulo": "Data de referência"}, {"nome": "TckrSymb", "titulo": "Ativo"}, {"nome": "Symb", "titulo": "Instrumento financeiro"}, {"nome": "EcncIndDesc", "titulo": "Descrição"}, {"nome": "PricVal", "titulo": "Preço"}],
  "texto": ["Disponibiliza as taxas de câmbio oficiais determinadas pelo Banco Central no período dos últimos 5 anos completos mais o ano atual. As informações são úteis para análises financeiras, planejamento de negócios e acompanhamento de tendências de mercado."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-16T16:11:19.57",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-17T16:11:34.703",
  "truncada": false,
  "linhas": [
-  ["2026-12-16", "DOL", "RTDOLD2", "Indicadores gerais", 5.7738],
-  ["2026-12-16", "DOL", "RTDOLD1", "Indicador Econômico", 5.7715],
-  ["2026-12-16", "DOL", "RTDOLCL", "Indicadores gerais", 5.7699]
+  ["2026-12-17", "DOL", "RTDOLD2", "Indicadores gerais", 5.6847],
+  ["2026-12-17", "DOL", "RTDOLD1", "Indicador Econômico", 5.6825],
+  ["2026-12-17", "DOL", "RTDOLCL", "Indicadores gerais", 5.6724]
  ]
 }
