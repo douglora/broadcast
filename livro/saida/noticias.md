@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 18/12 12h06
+NOTÍCIAS E FATOS · 18/12 13h40
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 493 veículo fora da lista, 26 sem ativo, 0 teto) · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 464 veículo fora da lista, 27 sem ativo, 10 teto); 1 falhas · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -26,7 +26,23 @@ Fonte: SEC EDGAR 2026-12-18
 id: E04-MU-26000044-2026-12-18 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · BTC · Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands
+Yahoo Finance · 18/12 12h17 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Key Takeaways - Bitcoin open interest reached a record high near 800,000 BTC across 35 derivatives exchanges.
+  – - Binance leads the market with a 20.69% share, followed by CME at 13.98% and MEXC at 11.64%.
+  – - A similar surge in open interest occurred near Bitcoin's 2022 bear market bottom, although this does not guarantee a price recovery.
+  – Bitcoin's open interest has reached a new all-time high when measured in BTC, approaching 800,000 BTC across 35 cryptocurrency derivatives exchanges, according to data from blockchain analytics platform Alphractal.
+  – The record comes amid comparisons with the 2022 bear market bottom, when Bitcoin experienced a similar increase in outstanding derivatives positions.
+  – Bitcoin Open Interest Surges Despite Market Uncertainty Separate data from CoinGlass showed that Bitcoin futures open interest stood at $35.35 billion, equivalent to approximately 788,750 BTC, as of Dec.
+Link: https://finance.yahoo.com/markets/crypto/articles/bitcoin-open-interest-hits-record-151716392.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 18/12 12h17
+id: E05-BTC-79b4eff412-2026-12-18 · status: pendente
 
 [ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
 PR Newswire · 18/12 11h10 · fonte única · licença: integral
@@ -146,8 +162,21 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (57)
+## OUTRAS NOTÍCIAS (só manchete) (70)
 
+· MINERIO Iron ore price set for second weekly loss as hot metal output hits nine-month low (Mining.com) https://www.mining.com/web/iron-ore-price-set-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/
+· BTC Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-solana-cardano-stellar-161607486.html
+· AMD AMD: A $300 Billion AI Reckoning Is Coming (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4979023-amd-a-300-billion-ai-reckoning-is-coming
+· BTC Strategy (MSTR) Could Be 57% Undervalued On Bitcoin Price And Financing Risks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-could-57-undervalued-161059010.html
+· BTC Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/tom-lee-predicted-250-000-153915338.html
+· NVDA TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tsmc-november-revenue-surged-once-152002307.html
+· MU Dow Jones hoje sobe, mas tombo da Micron arrasta ações de tecnologia em Wall Street (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-recuam-com-tombo-da-micron-apos-balanco/
+· BTC Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/kevin-o-leary-says-bitcoin-145313987.html
+· MU Micron’s days of blowout earnings forecasts may be in the past (MarketWatch) https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f
+· CVX Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) (Yahoo Finance) https://finance.yahoo.com/energy/articles/rising-crude-oil-prices-geopolitical-140602778.html
+· MU Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html
+· AMD AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-jumped-22-lisa-133332132.html
+· AMD Why Is Advanced Micro Devices Stock Falling Today? (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPUG4tdUo1Q1UyRFpqRk9pZV9OWTN5bE1DbkJCT3FXRVZxRmlLNWpONk9jRDZJTG13VkZUVFRzZFZiRVptay1aVkpEbTV3WVg1VS1FanRycXRpZTA4cjJILWwtdDZGQWxkTVBnTWJvUjRiMW91OHFPUUIyYXRhQWdkZXoxRjI4ZDQ4MG1WUFpVdXVzWFVITlp1S2djVWNwdw?oc=5
 · PETR4 Petrobras destina mais de R$ 51 milhões a projetos para catadores (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/18/petrobras-destina-mais-de-r-51-milhoes-a-projetos-para-catadores.ghtm
 · BBAS3 Banco do Brasil (BBAS3): o paradoxo tributário que pode dar um fôlego bilionário ao banco (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-paradoxo-tributario-que-pode-dar-um-folego-bilionario-ao-banco/
 · MU Micron CEO: Data center demand continues to be very strong, higher than what we projected (CNBC) https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html
@@ -195,13 +224,4 @@ id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 · NVDA Nvidia’s Smooth Profit Margins Deserve More Scrutiny (The Wall Street Journal) https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138
 · UST Treasury yields are little changed as 10-year hovers under 5% (CNBC) https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html
 · BBAS3 O curioso caso do Banco do Brasil (BBAS3), que despencou em 2026 e ficou ainda mais caro (Seu Dinheiro) https://www.seudinheiro.com/2026/colunistas/o-curioso-caso-de-banco-do-brasil-bbas3-que-despencou-em-2026-e-ficou-ainda-mais-caro-ccgg/
-· UST U.S. Treasury Yields Little Changed, European Bond Yields Fall (The Wall Street Journal) https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e
-· MU Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets (Yahoo Finance) https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html
-· JPM Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:07c461261094b:0-jamie-dimon-sounds-quantum-encryption-alarm-sets-july-2027-target-for-jpmorgan-s-security-revamp-report/
-· MU Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade (MarketWatch) https://news.google.com/rss/articles/CBMixAFBVV95cUxOZW1qaWdxLWFDa2gyQ3FDZXpWeFVvMVFjUlJBY04wc1lVZEozSGJxYmJWd1BXeFF2SFh0d1p2Q0g4S1I0QzZVcjRaVWhNclVqLU5mWVQ0NVRZVWFCSVhMYUZBR19VRlNsX1pyeE9QekE4UHo5dWI2ZjBITjktS1d3MVJqaUdLUnlVZFdoTi12UTRxWWdqOS1pS1VTVmVEOXg5UXVXSTRqcTN4TUxFSTdTV3pyRUNEeURDUFpfNnZGTTF5VWdR?oc=5
-· MU Nasdaq futures fall as Micron earnings disappoint investors (SPX) (Seeking Alpha) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXN2b240MU4zbWdhZFdFWF9iMGdaUkEyNTlMVXRwVzNtbjVOMUlxYzBlYUx6dFdDMUpZbmtUU25jRmdzNTBFd0p5cjRTUGJMODRleFNITmNTV3Zrd2dsMHM0LXMwNU5oSTNOMVJrYlZWVkNCd1pwOGNaQTJJbFQ4STZDS3dEZ1Bu?oc=5
-· ITUB4 Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação (InfoMoney) https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWF9vSkZfRVJXaUVBSVNNT0Q2OWlNQzBtSFJ1U3R2ZlpyNHkybkZHYkY5MVNjRkUxdXlqbXR5QWFrNUEtcHVYUVM4MjF1TzVLWFdSa0NIMWN4bjFuNXBGM1YtVjlBbU9KVGQ3d2FNMTVBMV9fNE12MDVpZVgxeEtqSmJNR1NDMUd1UjlN0gGQAUFVX3lxTFBET0xJakNXWWdPTzZRaWg3SmlTMklBaFV1M09DMjFRWkhJTENzcm1kOENVNHVYUWR2TGZpN2pETERfRkoyVHc1Z0k4M2pMQzh0OGRKaHNTcllvdVkwZVZpUXNsZmlUUmp2YTNuNHhVMjdpalBoVDZQeEplU0twZi1wb3dfckoyR3JNUVVtRmxxWQ?oc=5
-· USDBRL Dólar cai a R$ 5,67 com apoio de exterior favorável (Valor Economico) https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbHZZV1pFLXNpdVBfWVpnMmFpVzMydG9FUmtYR2JsZVBZaGFvT1FoOUxzazh0VGhKT2tvX2pCR2VaOGFvdnlnMmpxdFFiNlZDZFlsZjA3S1hiQ1p3VlJXV2tqYjhFSi1iYjdqbzFyZy10V1RjNTUyczBFdXIyLVo4cFdjN0U2bHhhTjFaQjhmR09oSDFfTDRhTFVZZnBSVDZ1MHl1SzY3bERzdU3SAboBQVVfeXFMTll3cUJYMF9nMzhJUndfYVRqWWNmZ18tVkZfZ3VicXVZODRhTlpuZHJLZC0yS2hiZDJwUWRWRW9uNUFENm1ibE9vb0dFenJMTzl3bVZvQVZQam1lWHNlMFROeWRsRDdrTEtSZG9FYVdoSEhkdUotdWRyeTEza3lYT19QeGp6NGJWbVl6S2pKbFBLd25lckgyaS0tMmtjd3FFUmNZb3hvRTlFOUttTW5pdWhMcDUxUU56b0Nn?oc=5
-· AVGO Key facts: Broadcom AI sales surged; analysts split on target; Musk denied SpaceX chip deal (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYXdHemVIU0VrVWU2YjF2SjZtUC1EZElEckJ3anAyb3E1bEtHXzFCYUZJMDdJRmp5bDJybGpVbEFxX3BhOTdzckpMRmNQbnlPNlBVVFpINE5ZVFI4YzNscm9pdjNkSHhFclp6ckVHSmkwYTVFMFUxTldYWl9lNzAzRDVrMWk1U0lkQ29pS3Nxam9OdDJybi1uY0dmY2R6eGNYQnBnYjdCYkxYYWJUTjlPeDZGRElYZVNVWVpFblZ1MGtGNzkxUzZQX1BSMkxnUjJjQU9WOGpPS2NTMGZUeXFQV29HOVk?oc=5
-· PLTR Palantir's Real Test Isn't The Next Deal, It's The First Renewal (NASDAQ:PLTR) (Seeking Alpha) https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFBwOWZ2NExNam1xbzh5ZWhIYkY1UW9RSUgwcDJTc0owVHRBSEZPYW5YOG9TSjNwd2tFWnp3bEJiRlBMTlVLY1B3QjBLZi1jX0RkU3JNdVZlVFFtZ0xUNHJPNzl6WXFDSTRPWXNxWHU2YUo2UjlMWjBmbHoxQ3JZTTE2M1B2YjZka3VmNzB5UVVJYUIyY2lRQ2R1M2I1MmNzcHIw?oc=5
-· MU Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism (The Wall Street Journal) https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDZMNVFSNzRYMDAtOEY0aVhoRlp1MVMwdmNZWXplal9OQXQ2cDFmVU5xck5jQ2czVmFfd1RnOGtLLXRlQkhLck11dHlwVU9ZTFFVY0I0VXFMNWstTnQzQjBQTEpCSUlfZWwxQ1NnX1dVVjBEYXI0dnB3VEVSWktiLUx3c19aM3NYMFgxNjBDYw?oc=5
+· (+10 manchetes; lista completa em eventos/noticias.json)
