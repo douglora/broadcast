@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 18/12 18h50
+NOTÍCIAS E FATOS · 18/12 19h49
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 510 veículo fora da lista, 21 sem ativo, 27 teto) · cvm ok 4 novos de 16 (8 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 500 veículo fora da lista, 26 sem ativo, 1 teto) · cvm ok 0 novos de 16 (8 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -220,8 +220,19 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (101)
+## OUTRAS NOTÍCIAS (só manchete) (112)
 
+· BBDC4 Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco (InfoMoney) https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/
+· BBDC4 Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco (Poder360) https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/
+· USDBRL Dólar cai 0,31% e fecha a semana cotado a R$ 5,65 (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565
+· BBDC4 Trabuco passa a coroa no Bradesco (BBDC4): conheça o executivo que vai comandar o conselho do banco (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/trabuco-passa-a-coroa-no-bradesco-bbdc4-conheca-o-executivo-que-vai-comandar-o-conselho-do-banco/
+· BBDC4 Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027 (Exame) https://exame.com/invest/mercados/trabuco-renuncia-a-presidencia-dos-conselhos-do-bradesco-e-da-bradespar-para-assumir-fazenda-em-2027/
+· USDBRL Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força (InfoMoney) https://www.infomoney.com.br/mercados/moedas-globais-dolar-sobe-com-aposta-de-juros-mais-altos-em-2027-iene-perde-forca/
+· BBDC4 Bradesco (BBDC4): Trabuco já tem um sucessor; veja quem assume (Money Times) https://www.moneytimes.com.br/bradesco-bbdc4-trabuco-ja-tem-um-sucessor-veja-quem-assume/
+· USDBRL Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/
+· MU Watch Micron Outlook Derails Wall Street Rally (Bloomberg) https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-open-interest-12-18-2026-video
+· AVGO Broadcom: Why Wall Street Is Still Too Cautious (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4979000-broadcom-wall-street-still-too-cautious
+· AMZN How to Play STMicroelectronics Stock on a New AWS Deal (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/play-stmicroelectronics-stock-aws-deal-131838865.html
 · BBDC4 Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/18/trabuco-deixa-presidencia-do-conselho-do-bradesco-para-assumir-fazenda.ghtm
 · USDBRL Ibovespa e dólar fecham semana em queda; veja os destaques da Bolsa (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-e-dolar-fecham-semana-em-queda-veja-os-destaques-da-bolsa/
 · USDBRL Dólar fecha em queda ante o real, apesar da valorização da moeda norte-americana no exterior (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-ante-o-real-apesar-da-valorizacao-da-moeda-norte-americana-no-exterior
@@ -271,15 +282,4 @@ id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 · MU Micron CEO: Data center demand continues to be very strong, higher than what we projected (CNBC) https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html
 · INTC Intel: Buy Before The Turnaround Picks Up Pace In 2027 (Rating Upgrade) (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4978977-intel-buy-before-turnaround-picks-up-pace-in-2027
 · MU Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-point-lower-142055575.html
-· PLTR Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantirs-slowing-contract-growth-warning-142000524.html
-· MRVL Custom AI Chips Could Give Marvell a Bigger Role in the Data Center Market (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/custom-ai-chips-could-marvell-141743982.html
-· INTC Stronger Operating Results and AI/Foundry Optimism Spark Intel (INTC) Share Rebound (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stronger-operating-results-ai-foundry-140838123.html
-· INTC Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:f2c08d795094b:0-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns/
-· JPM Jamie Dimon Sets Urgent July 2027 Quantum Target (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:246b3af60094b:0-jamie-dimon-sets-urgent-july-2027-quantum-target/
-· BTC What Could $1,000 in Bitcoin Be Worth by 2030? Three Scenarios to Consider (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/could-1-000-bitcoin-worth-133008346.html
-· MU U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower (The Wall Street Journal) https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1
-· MMM 3M Gains From Strength in Safety & Industrial Unit: Can It Sustain? (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxPekFQbm50Z1Q4SC0td0JydXQxdTFKZ05Hd1B3ZkQxVks5UmttbWt2R3phVXlSaWJsLUpGMUdWV0VYNFBSZFFYVW5kUGxOLW5tZmEzLW5WYmVXQ29Lb3p6ZXgtU0Z5TGI1dVNPZnBLYkRVVFpLelpEQVl0WkxTZ3p1bDVxT0U4WEt3dFRiTWs2MWFyTHVwVjFmS3NWU2VYOWlIT0E?oc=5
-· BTC Current price of Bitcoin for Dec. 18, 2026 (Fortune) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JaGhlZklySFdKQWRONC04RWJyOTdCekdSSndRMlF6dzRDTXRLTnlidG8xcXNvQUdWclN3STFGd2xxYlB0TGNfNkNnUllTclBOTHRuX3RuR0hzNnFCcnp6UTVPbnd0eTg?oc=5
-· NVDA Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPVDBRZHBSbzBsbXJ1b2N2SmpQNlgxVUtJNlpiUm5YLUlzMnkzNVJPSFk2N0FtUTBJaHJKSXBIV1ZVb3NFOFlMNmhUckI3SzMxN252Z3pzUWtPM0psS0FFV3dDejMzZDFlSzM0RzNkQjZFNHU5N05WUVJWNGVsNUxCOWo5ckljWm5oUU5OTEhOYXh5UkxEZlE?oc=5
-· INTC Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns (INTC) (Seeking Alpha) https://seekingalpha.com/news/4684408-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns
-· (+41 manchetes; lista completa em eventos/noticias.json)
+· (+52 manchetes; lista completa em eventos/noticias.json)
