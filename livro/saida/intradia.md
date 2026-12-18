@@ -1,45 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E03 · DIRR3 · Fato Relevante: DIRR3) (“Companhia”) vem a público informar que o Conselho de Administração da Companhia, em reunião realizada nesta data (“RCA”), aprovou a distribu…
-CVM · entregue 17/12/2026 19:50
-Do documento:
-  – Os dividendos intermediários ora declarados serão pagos aos acionistas com base na posição  acionária de 28/12/2026.
-  – Desse modo, as ações de emissão da Companhia passarão a ser  negociadas ex-dividendos a partir de 29/12/2026, com o pagamento ocorrendo no dia 12/01/2027.
-  – Belo Horizonte, 17 de dezembro de 2026.
-  – Considering the total number of shares of  518,898,690 (excluding treasury shares), the total amount corresponds to BRL 259,449,345.00 as of  this date.
-  – The dividends hereby declared will be paid to shareholders based on the shareholding position as of  December 28, 2026.
-  – Accordingly, the Company’s shares will trade “ex-dividends” as of December 29,  2026, with the payment scheduled for January 12, 2027.
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602263
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: DIRR3
-Como falar: 'a Direcional Engenharia publicou fato relevante sobre DIRR3) (“Companhia”) vem a público informar que o Conselho de Adminis…'
-Fonte: CVM 17/12
-ids: E03-DIRR3-1602263-2026-12-17
-
-(pendente de slot anterior) [ATENÇÃO] E05 · DIRR3 · Direcional aprova dividendos intermediários de R$ 0,50 por ação
-UOL Economia · 17/12 20h47 · fonte única · licença: manchete
-Link: https://economia.uol.com.br/noticias/redacao/2026/12/17/direcional-aprova-dividendos-intermediarios-de-r-050-por-acao.ghtm
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: DIRR3
-Como falar: 'saiu no UOL Economia: Direcional aprova dividendos intermediários de R$ 0,50 por ação; confirmar o número no texto antes de repassar'
-Fonte: UOL Economia 17/12 20h47
-ids: E05-DIRR3-0c8c82f5f8-2026-12-17
-
-(pendente de slot anterior) [ATENÇÃO] E05 · DIRR3 · Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe
-Money Times · 17/12 20h06 · fonte única · licença: integral
-Do texto:
-  – Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe A Direcional (DIRR3) vai distribuir R$ 259,4 milhões em dividendos intermediários, conforme aprovado pelo Conselho de Administração da companhia.
-  – O montante corresponde a R$ 0,50 por ação, considerando as 518,9 milhões de ações em circulação, excluídos os papéis mantidos em tesouraria.
-  – Para ter direito aos proventos, os investidores deverão manter as ações da construtora em carteira até 28 de dezembro de 2026.
-  – A partir de 29 de dezembro, os papéis serão negociados na condição ex-dividendos, ou seja, sem direito a receber essa distribuição.
-  – O pagamento está previsto para 12 de janeiro de 2027.
-Link: https://www.moneytimes.com.br/direcional-dirr3-pagara-r-2594-milhoes-em-dividendos-veja-quem-recebe/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: DIRR3
-Como falar: 'saiu no Money Times: Direcional (DIRR3) pagará R$ 259,4 milhões em dividendos; veja quem recebe; confirmar o número no texto antes de repassar'
-Fonte: Money Times 17/12 20h06
-ids: E05-DIRR3-df7a742087-2026-12-17
-
 (pendente de slot anterior) [ATENÇÃO] C03 · Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%)
 Por que importa: o prefixado em número redondo é a taxa que o cliente memoriza; extremos de um ano mudam a conversa de alongamento
 Como falar: 'o prefixado cruzou um nível referência; é o momento de rever se o prazo compensa o risco'
@@ -95,39 +55,37 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: ANET beats Q3 guidance; M
 Fonte: TradingView (Reuters) 18/12 05h00
 ids: E05-JPM-858acdf76c-2026-12-18
 
-[ATENÇÃO] E05 · MU · Morning Call Sheet: Market rally, Micron earnings and 2027 outlook
+(pendente de slot anterior) [ATENÇÃO] E05 · MU · Morning Call Sheet: Market rally, Micron earnings and 2027 outlook
 CNBC · 18/12 09h12 · fonte única · licença: resumo
 Link: https://www.cnbc.com/video/2026/12/18/morning-call-sheet-market-rally-micron-earnings-and-2027-outlook.html
 Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
 Ativos: MU
 Como falar: 'saiu no CNBC: Morning Call Sheet: Market rally, Micron earnings and 2027 outlook; confirmar o número no texto antes de repassar'
 Fonte: CNBC 18/12 09h12
-Push: [ATENÇÃO] MU · Morning Call Sheet · detalhe na sessão
 ids: E05-MU-ad167e85d7-2026-12-18
 
 Info (só linha no Fechamento):
-· E03 MRVE3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 MU · Micron dips on guidance: What Wall Street's saying (MU)
-· E05 USDBRL · Dólar abre próximo da estabilidade com fiscal e cenário externo
-· E05 USDBRL · Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar
-· E05 BTC · Bitcoin’s year in summary: More pain, less gain
-· E05 USDBRL · Dólar abre perto da estabilidade a R$ 5,68 de olho nas contas externas
-· E05 USDBRL · Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta sexta
-· E05 USDBRL · Dólar abre em leve alta, com dados do setor externo e quadro fiscal no radar
-· E05 SAPR4 · Tenda (TEND3), Marcopolo (POMO4), Sanepar (SAPR11) e outros destaques desta sexta-feira (18)
-· E05 MU · Micron offers year-end reassurance on AI buildout. But skepticism remains
-· E05 ETH · Current price of Ethereum for Dec. 18, 2026
-· E05 BTC · Key facts: Bitcoin ETFs see outflows; banks cut targets; researchers flag possible attack
-· E05 MU · Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump
-· E05 MU · David Katz on Nike's turnaround, Micron earnings and buying the tech dip
-· E05 NVDA · US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
-· E05 BTC · Bitcoin likely to remain subdued next year after a painful 2026
+· E05 INTC · Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns (INTC)
+· E05 MU · Wall St set for lower open as Micron results stall chip-led rally; Nike slides
+· E05 BTC · Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows
+· E05 NVDA · Nvidia is making AI cloud providers police their customers’ customer, documents show
+· E05 AVGO · Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.
+· E05 MU · Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits
+· E05 MU · US Stock Futures Slip as Micron’s Outlook Cools AI Fervor
+· E05 BTC · Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'
+· E05 MU · US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat
+· E05 JPM · JPMorgan revamps S&P 500 target for 2027 in a rare flip
+· E05 MU · Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand
+· E05 AMZN · Amazon Cloud Growth Beats Retail AI Savings For 2027
+· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
 
+Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-18 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
 · pendente  E05 MU — MU · Morning Call Sheet: Market rally, Micron earnings and 2027 outlook
-· pendente  E05 ITUB4 — ITUB4 · CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer
-· pendente  E05 MU — MU · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Est
-· pendente  E05 JPM — JPM · Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan nam
-· (+37 notícias só manchete, em noticias.md)
+· expirado  E05 ITUB4 — ITUB4 · CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer
+· expirado  E05 MU — MU · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Est
+· expirado  E05 JPM — JPM · Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan nam
+· (+49 notícias só manchete, em noticias.md)
 

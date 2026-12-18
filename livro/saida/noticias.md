@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 18/12 10h05
+NOTÍCIAS E FATOS · 18/12 11h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 483 veículo fora da lista, 30 sem ativo, 9 teto) · cvm ok 1 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 493 veículo fora da lista, 27 sem ativo, 0 teto) · cvm ok 0 novos de 12 (7 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -51,7 +51,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4
 Como falar: 'saiu no Money Times: CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer no dividendo ext…; confirmar o número no texto antes de repassar'
 Fonte: Money Times 18/12 07h00
-id: E05-ITUB4-cc98eddf55-2026-12-18 · status: pendente · íntegra disponível
+id: E05-ITUB4-cc98eddf55-2026-12-18 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · MU · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street
 Yahoo Finance · 18/12 06h59 · fonte única · licença: resumo
@@ -67,7 +67,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: MU
 Como falar: 'saiu no Yahoo Finance: US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Ban…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 18/12 06h59
-id: E05-MU-1fe92b2248-2026-12-18 · status: pendente
+id: E05-MU-1fe92b2248-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · JPM · Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan names it 2027 pick
 TradingView (Reuters) · 18/12 05h00 · fonte única · licença: manchete
@@ -76,7 +76,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: JPM
 Como falar: 'saiu no TradingView (Reuters): Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan names it 2027 pick; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 18/12 05h00
-id: E05-JPM-858acdf76c-2026-12-18 · status: pendente
+id: E05-JPM-858acdf76c-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · MU · Watch AI Optimism Fuels Tech Rally, Micron's 2Q Guidance Underwhelms
 Bloomberg · 18/12 03h10 · fonte única · licença: manchete
@@ -119,8 +119,20 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (42)
 
+· INTC Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns (INTC) (Seeking Alpha) https://seekingalpha.com/news/4684408-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns
+· MU Wall St set for lower open as Micron results stall chip-led rally; Nike slides (Reuters) https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/
+· BTC Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:6f926d094094b:0-citi-s-72-600-bitcoin-price-target-has-one-catch-zero-net-etf-inflows/
+· NVDA Nvidia is making AI cloud providers police their customers’ customer, documents show (CNBC) https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
+· AVGO Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math. (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html
+· MU Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html
+· MU US Stock Futures Slip as Micron’s Outlook Cools AI Fervor (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm
+· BTC Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoins-40k-zone-level-125558674.html
+· MU US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/us-semiconductor-shares-decline-micron-125523054.html
+· JPM JPMorgan revamps S&P 500 target for 2027 in a rare flip (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-revamps-p-500-target-021700138.html
+· MU Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand (CNBC) https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html
+· AMZN Amazon Cloud Growth Beats Retail AI Savings For 2027 (Yahoo Finance) https://finance.yahoo.com/video/amazon-cloud-growth-beats-retail-191322035.html
 · MU Micron dips on guidance: What Wall Street's saying (MU) (Seeking Alpha) https://seekingalpha.com/news/4684349-micron-dips-on-guidance-what-wall-streets-saying
 · USDBRL Dólar abre próximo da estabilidade com fiscal e cenário externo (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml
 · USDBRL Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-18-dezembro-2026/
