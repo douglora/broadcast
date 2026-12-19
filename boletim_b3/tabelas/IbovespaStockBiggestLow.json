@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-17",
+ "pregao": "2026-12-18",
  "nome": "IbovespaStockBiggestLow",
  "titulo": "Ações do IBOVESPA - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA que apresentaram as maiores quedas de preços em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-17T23:30:17.25",
+ "atualizado_em": "2026-12-18T23:30:08.84",
  "truncada": false,
  "linhas": [
-  ["VIVA3", "ON      NM", 14.45, -3.6],
-  ["CSMG3", "ON      NM", 62.11, -3.25],
-  ["AZZA3", "ON      NM", 13.89, -2.79],
-  ["SUZB3", "ON  EJ  NM", 46.67, -2.6],
-  ["BEEF3", "ON      NM", 3.9, -2.5],
-  ["CSAN3", "ON      NM", 3.15, -2.47],
-  ["MBRF3", "ON      NM", 18.73, -1.88],
-  ["CEAB3", "ON      NM", 7.7, -1.78],
-  ["LREN3", "ON      NM", 8.75, -1.68],
-  ["USIM5", "PNA     N1", 4.62, -1.49]
+  ["TEND3", "ON      NM", 15.8, -7.38],
+  ["MRVE3", "ON      NM", 4.77, -6.83],
+  ["CSMG3", "ON      NM", 59.05, -4.92],
+  ["RADL3", "ON  EJ  NM", 15.98, -3.32],
+  ["VBBR3", "ON      NM", 31.93, -3.24],
+  ["YDUQ3", "ON  ED  NM", 9.81, -3.1],
+  ["CYRE3", "ON      NM", 19.94, -2.82],
+  ["USIM5", "PNA     N1", 4.49, -2.81],
+  ["DIRR3", "ON      NM", 9.34, -2.5],
+  ["SMFT3", "ON      NM", 19.1, -2.3]
  ]
 }

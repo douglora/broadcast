@@ -7,17 +7,17 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Período"}, {"nome": "TotalWithMinis", "titulo": "Total com minis"}, {"nome": "TotalNoMinis", "titulo": "Total sem minis"}, {"nome": "ColOrder", "titulo": "Ordem"}],
  "texto": ["Médias diárias de contratos negociados."],
  "situacao": "republicado",
- "atualizado_em": "2026-12-18T20:40:58.553",
+ "atualizado_em": "2026-12-18T22:40:17.1",
  "truncada": false,
  "linhas": [
-  ["Dia", 29323253, 12566483, 1],
-  ["Mês", 42615856.428571425, 21772256.785714287, 2],
+  ["Dia", 51901504, 35144734, 1],
+  ["Mês", 44228588.64285714, 23384989, 2],
   ["Mês anterior", 58798245.368421055, 34171938.94736842, 3],
-  ["Trimestre", 138852067.85714287, 78692822.90476191, 4],
+  ["Trimestre", 139927222.66666666, 79767977.71428572, 4],
   ["Trimestre anterior", 45510770.24615385, 26562911.353846155, 5],
-  ["Semestre", 49362130.176470585, 28396122.00840336, 6],
+  ["Semestre", 49551863.37815126, 28585855.210084032, 6],
   ["Semestre anterior", 59458480.24590164, 38409709.13934426, 7],
-  ["Ano", 54473145.56431536, 33465240.804979254, 8],
+  ["Ano", 54566831.25311203, 33558926.493775934, 8],
   ["Ano anterior", 49163413.67460317, 31961295.785714287, 9]
  ]
 }
