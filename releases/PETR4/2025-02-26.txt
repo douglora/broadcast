@@ -14,7 +14,6 @@ Principais itens e indicadores 9
 Resultado consolidado 10 
 Eventos exclusivos 11 
 Investimentos 13 
-Tabela 3 – Investimentos 13 
 Indicadores de endividamento 19 
 Resultados por segmento de negócio 20 
 Exploração e Produção 20 
@@ -36,14 +35,14 @@ PETROBRAS | Relatório de Desempenho | 4T24 3
 DISCLAIMER 
 Este relatório pode conter previsões acerca de eventos futuros. Tais previsões refletem apenas expectativas dos 
 administradores da Companhia sobre condições futuras da economia, além do setor de atuação, do desempenho 
-e dos resultados financeiros da Compan hia, dentre outros. Os termos “antecipa", "acredita", "espera", "prevê", 
+e dos resultados financeiros da Companhia, dentre outros. Os termos “antecipa", "acredita", "espera", "prevê", 
 "pretende", "planeja", "projeta", "objetiva", "deverá", bem como outros termos similares, visam a identificar tais 
 previsões, as quais, evidentemente, envolvem riscos e incertezas previstos ou não pela Companhia e, 
 consequentemente, não são garantias de resultados futuros da Companhia. Portanto, os resultados futuros das 
 operações da Companhia podem diferir das atuais expectativas, e o leitor não deve se basear exclusivamente 
 nas informações aqui contidas. A Companhia não se obriga a atualizar as apresentações e previsões à luz de 
 novas informações ou de seus desdobramentos futuros. Os valores informados para 4T24 em diante são 
-estimativas ou metas. Adicionalmente, esta apresentação con tém alguns indicadores financeiros que não são 
+estimativas ou metas. Adicionalmente, esta apresentação contém alguns indicadores financeiros que não são 
 reconhecidos pelo BR GAAP ou IFRS. Esses indicadores não possuem significados padronizados e podem não ser 
 comparáveis a indicadores com descrição similar utilizados por outras companhias. Nós fornecemos estes 
 indicadores porque os utilizamos como medidas de performance da companhia; eles não devem ser 
@@ -69,7 +68,7 @@ que não afeta nosso caixa: a variação cambial das dívidas entre a Petrobras 
 exterior*. O resultado do ano também foi impactado pelos efeitos, no 2T24, da transação tributária que 
 encerrou disputas judiciais de R$ 45 bilhões. Esta transação tributária, destaco, tem repercussão 
 amplamente positiva para a Petrobras sob as perspectivas de mitigação de riscos e de desembolsos de 
-caixa. Expurgan do os eventos exclusivos, o lucro líquido do ano seria de US$ 19,4 bilhões (R$ 103 
+caixa. Expurgando os eventos exclusivos, o lucro líquido do ano seria de US$ 19,4 bilhões (R$ 103 
 bilhões) e o EBITDA, US$ 45,9 bilhões (R$ 245,8 bilhões). 
 Em 2024, atingimos novamente nossas metas de produção de óleo e gás. Como sempre friso: toda gota 
 de óleo que gera lucro para a companhia importa. Portanto, a realização das metas de produção é 
@@ -81,12 +80,12 @@ entrada em operação do FPSO Maria Quitéria no campo de Jubarte, o atingimento
 máxima de produção do FPSO Sepetiba, no campo de Mero, e a entrada em produção do FPSO Marechal 
 Duque de Caxias, também no campo de Mero. 
 No refino, aumentamos o fator de utilização das nossas refinarias para 93%, o maior em dez anos, e 
-batemos recorde de processamento de óleos do pré -sal – que somaram 70% do total processado. 
+batemos recorde de processamento de óleos do pré-sal – que somaram 70% do total processado. 
 Também constituíram recordes históricos a produção de gasolina e diesel S-10. 
 A despeito da excelência de nossos resultados de 2024, queremos e iremos fazer muito mais. 
 No refino, teremos, em 2025, um incremento de 25 mil bpd de capacidade de processamento com a 
 conclusão do revamp do Trem 1 da RNEST, já considerando a entrada da Unidade de SNOx em 2024. 
-Alcançaremos também 63 mil bpd adicionais de produção de diesel S -10 com a nova unidade de 
+Alcançaremos também 63 mil bpd adicionais de produção de diesel S-10 com a nova unidade de 
 Hidrotratamento (HDT) da Replan. 
 Na exploração & produção (E&P), vamos aumentar a produção de petróleo em 100 mil bpd, avançando 
 rumo à marca de 2,5 milhões de bpd em 2027. Também aumentaremos a oferta de gás para 50 milhões 
@@ -94,7 +93,7 @@ de m3/dia em 2026. Para atingir esse objetivo, iniciaremos a operação, em 2025
 da unidade de processamento de gás do Complexo Boaventura, com capacidade para processar 10,5 
 milhões de m3/dia, totalizando 21 milhões de m³/dia de capacidade total. Ainda em 2025, 
 adicionaremos uma capacidade de produção de petróleo de 585 mil bpd mediante o comissionamento 
-de três novas unidades de produção no pré -sal. A primeira delas, o FPSO Almirante Tamandaré, é a
+de três novas unidades de produção no pré-sal. A primeira delas, o FPSO Almirante Tamandaré, é a
 
 [p. 5]
 PETROBRAS | Relatório de Desempenho | 4T24 5 
@@ -143,7 +142,7 @@ bilhão em investimentos socioambientais voluntários e obrigatórios, patrocín
 PETROBRAS | Relatório de Desempenho | 4T24 6 
 Nossos esforços nas áreas ambiental, social e de governança receberam um importante 
 reconhecimento: neste ano, Petrobras retornou ao Índice Dow Jones de Sustentabilidade, um dos mais 
-importantes do mundo. A Petrobras é uma das nove empresas globais de ener gia qualificadas entre 
+importantes do mundo. A Petrobras é uma das nove empresas globais de energia qualificadas entre 
 mais de 50 companhias do setor avaliadas. 
 Continuaremos a gerar altos retornos à sociedade e aos acionistas e estou convicta de que o caminho 
 para isso é continuar investindo em projetos rentáveis, com disciplina de capital, racionalidade, 
@@ -170,7 +169,7 @@ Fernando Melgarejo, Diretor Financeiro e de Relacionamento com Investidores
  
 Principais destaques financeiros 
  
-• Manutenção da forte geração de caixa com Fluxo de Caixa Operacional de US$ 3 8,0 bilhões e 
+• Manutenção da forte geração de caixa com Fluxo de Caixa Operacional de US$ 38,0 bilhões e 
 Fluxo de Caixa Livre de US$ 23,3 bilhões em 2024 
 • Dívida financeira atingiu US$ 23,2 bilhões no final do ano, menor nível desde 2008 
 • Resultados consistentes: EBITDA ajustado sem eventos exclusivos de US$ 45,9 bilhões e Lucro 
@@ -180,7 +179,7 @@ líquido sem eventos exclusivos de US$ 19,4 bilhões
 a variação cambial em dívidas entre a Petrobras e suas subsidiárias no exterior. São operações 
 financeiras entre empresas do mesmo grupo, que geram efeitos opostos que ao final se equilibram 
 economicamente. Isso porque a variação cambial nestas transações entra no resultado líquido da 
-holding no Brasil e impactou negativamente o lucro de 2024. Ao mesmo tempo, houve i mpacto 
+holding no Brasil e impactou negativamente o lucro de 2024. Ao mesmo tempo, houve impacto 
 positivo direto no patrimônio”. 
 Fernando Melgarejo, Diretor Financeiro e de Relacionamento com Investidores 
  
@@ -219,13 +218,13 @@ Principais destaques operacionais
 • Tivemos o início de produção do FPSO Maria Quitéria e do FPSO Marechal Duque de Caxias e 
 atingimos o topo de produção do navio-plataforma Sepetiba 
 • Estabelecemos novos recordes anuais de produção total própria e operada no pré-sal, com 2,2 
-milhões de boed e 3,2 milhões de boed, respectivamente. O volume de produção no pré -sal 
+milhões de boed e 3,2 milhões de boed, respectivamente. O volume de produção no pré-sal 
 representa 81% da produção total da companhia em 2024 
 • Confirmamos, junto a parceiros, uma descoberta de 6 trilhões de pés cúbicos (Tcf) in place 
 (VGIP), com a perfuração do poço Sirius-2. A maior descoberta de gás da história da Colômbia 
 • O fator de utilização total (FUT) em 2024 foi de 93%, a maior utilização do parque de refino dos 
 últimos 10 anos considerando as refinarias atuais da Petrobras 
-• Alcançamos recorde de 70% de participação do óleo do pré -sal na carga processada e 
+• Alcançamos recorde de 70% de participação do óleo do pré-sal na carga processada e 
 registramos recordes de produção de gasolina (420 mil bpd) e diesel S-10 (452 mil bpd) 
 • Tivemos o Início da operação comercial da UPGN do Complexo de Energias Boaventura e a 
 entrada em operação da SNOx da RNEST
@@ -236,12 +235,7 @@ Destaques – 4T24
 Principais itens e indicadores 
 Tabela 1 - Principais indicadores 
  Variação (%) 
- R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+ R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Receita de vendas 121.268 129.582 134.258 490.829 511.994 (6,4) (9,7) (4,1) 
 Lucro bruto 58.136 66.578 72.626 246.462 269.933 (12,7) (20,0) (8,7) 
 Despesas operacionais (43.081) (19.988) (32.655) (105.794
@@ -305,12 +299,7 @@ Eventos exclusivos
 Eventos exclusivos 
 Tabela 2 - Eventos exclusivos 
  Variação (%) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Lucro líquido (prejuízo) (16.962) 32.676 31.163 37.009 125.166 − − (70,4) 
 Eventos exclusivos (52.639) 3.329 (10.287) (95.790) (5.471) − 411,7 1650,9 
 Eventos exclusivos que não afetam 
@@ -383,12 +372,7 @@ Investimentos
 Investimentos 
 Tabela 3 – Investimentos 
  Variação (%) 
-US$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+US$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Exploração & Produção 4.899 3.773 2.752 13.912 10.283 29,8 78,0 35,3 
 Refino, Transporte e Comercialização 538 452 530 1.799 1.559 18,8 1,5 15,4 
 Gás & Energias de Baixo Carbono 129 97 134 426 277 33,7 (3,7) 53,9 
@@ -430,17 +414,17 @@ câmbio do PN) de US$ 18,5 bilhões, com uma variação de +/– 10%, consideran
 de valor com a antecipação do vetor de CAPEX ao longo dos próximos anos, sem que isso resulte em 
 incremento no valor total previsto para execução dos projetos no período de 2024 a 2029 (Guidance + 
 PN 2025-29). Contudo, manteremos as datas mais prováveis divulgadas de entrada dos sistemas e o 
-CAPEX do PN 2025 -29, considerando os riscos e incertezas intrínsecos à implantação dos projetos , 
+CAPEX do PN 2025-29, considerando os riscos e incertezas intrínsecos à implantação dos projetos, 
 contidos na margem de +/- 10%. 
 No 4T24, os investimentos totalizaram US$ 5,7 bilhões, 29% acima do 3T24, principalmente devido aos 
-maiores dispêndios em grandes projetos do pré -sal, em especial nos novos sistemas de produção do 
+maiores dispêndios em grandes projetos do pré-sal, em especial nos novos sistemas de produção do 
 campo de Búzios. 
 No segmento de Exploração e Produção, os investimentos, que totalizaram US$ 4,9 bilhões no 4T24, 
 patamar 30% acima do 3T24, concentraram-se principalmente: (i) no desenvolvimento da produção do 
 polo pré-sal da Bacia de Santos (US$ 2,8 bilhão); (ii) no desenvolvimento da produção do pré e pós-sal 
 da Bacia de Campos (US$ 0,9 bilhão); e (iii) em investimentos exploratórios (US$ 0,3 bilhão). O aumento 
 em relação ao último trimestre deve-se ao avanço na construção dos novos sistemas de produção do 
-campo de Búzio s, com destaque para investimentos associados a chegada de equipamentos nas 
+campo de Búzios, com destaque para investimentos associados a chegada de equipamentos nas 
 plataformas P-80, P-82 e P-83 e construção de módulos das unidades P-78 e P-79. 
 No segmento de Refino, Transporte e Comercialização, os investimentos totalizaram US$ 0,5 bilhão no 
 4T24, um crescimento de 19% quando comparados ao 3T24. Este aumento ocorreu, em função de 
@@ -466,8 +450,7 @@ PETROBRAS | Relatório de Desempenho | 4T24 15
 Investimentos 
  
 Tabela 4 – Principais projetos 
-Projeto Início de 
-Operação 
+Projeto Início de Operação 
 Capacidade 
 da 
 Plataforma 
@@ -599,8 +582,7 @@ Investimentos
  
  
 Sépia 2 
-P-85 2030 225.000 0,2 4,7 55,3% Projeto em fase de 
-execução. 
+P-85 2030 225.000 0,2 4,7 55,3% Projeto em fase de execução. 
 (1) Investimento total dos projetos considerando as premissas do PN 2025-2029+ no work interest (WI) Petrobras. Não inclui os valores 
 das unidades afretadas. 
 (2) Unidade de Produção para Projeto de Revitalização. Informação relativa somente a poços novos. Também é escopo do projeto o 
@@ -663,11 +645,11 @@ PETROBRAS | Relatório de Desempenho | 4T24 18
 Liquidez e recursos de capital 
 Em 2024, os recursos gerados pelas atividades operacionais alcançaram R$ 204,0 bilhões e o fluxo de 
 caixa livre positivo totalizou R$ 124,1 bilhões. Este nível de geração de caixa foi utilizado para: (a) 
-remunerar os acionistas (R$ 102,2 bilhões), (b) realizar investimentos (R $ 79,9 bilhões), (c) amortizar 
+remunerar os acionistas (R$ 102,2 bilhões), (b) realizar investimentos (R$ 79,9 bilhões), (c) amortizar 
 passivos de arrendamento (R$ 42,7 bilhões), e (d) amortizar o principal e juros devidos no período (R$ 
 46,2 bilhões). 
-No ano de 2024, a companhia liquidou diversos empréstimos e financiamentos, no valor de R $ 46,2 
-bilhões, destacando -se a recompra e resgate de R$ 14,6 bilhões de títulos no mercado de capitais 
+No ano de 2024, a companhia liquidou diversos empréstimos e financiamentos, no valor de R$ 46,2 
+bilhões, destacando-se a recompra e resgate de R$ 14,6 bilhões de títulos no mercado de capitais 
 internacional e o pré-pagamento de R$ 1,3 bilhão de empréstimo no mercado bancário internacional. 
 Em 2024, a companhia captou R$ 12,0 bilhões destacando-se a oferta de títulos no mercado de capitais 
 internacional (Global Notes) no valor de R$ 5,4 bilhões com vencimento em 2035 e as captações no 
@@ -716,12 +698,7 @@ Resultados por segmento de negócio
 Exploração e Produção 
 Tabela 7 - Resultado da Exploração e Produção 
  Variação (%) (*) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Receita de vendas 78.212 85.299 91.760 324.934 333.934 (8,3) (14,8) (2,7) 
 Lucro bruto 43.125 52.146 54.160 191.374 198.004 (17,3) (20,4) (3,3) 
 Despesas operacionais (25.603) (6.768) (18.550) (43.688) (27.586) 278,3 38,0 58,4 
@@ -751,7 +728,7 @@ governamentais + Afretamento 21,97 21,94 22,05 22,24 21,76 0,1 (0,4) 2,2
 (*) Variações de margem EBITDA e ROCE em pontos percentuais. 
 Em 2024, o lucro bruto do E&P foi de R$ 191,4 bilhões, uma redução de 3% em comparação a 2023, 
 decorrente, principalmente, da queda na cotação do Brent e da menor produção. Ainda assim, 
-atingimos o compromisso de produção de óleo estabelecido no Plano Estratégico 2024- 2028+, 
+atingimos o compromisso de produção de óleo estabelecido no Plano Estratégico 2024-2028+, 
 considerando o intervalo de +- 4%. 
 O lucro operacional no ano foi de R$ 147,7 bilhões, 13% menor em relação a 2023, devido, 
 principalmente, à maior despesa com provisão de descomissionamento de campos em processo de 
@@ -767,22 +744,22 @@ despesas operacionais, principalmente, a maior provisão de gastos com descomiss
 campos em processo de devolução . 
 O lifting cost apurado em 2024, sem participação governamental e sem afretamento, foi de US$ 
 6,05/boe, representando um aumento de 8% em relação a 2023 (US$ 5,59/boe), principalmente, pelos 
-maiores gastos com integridade em plataformas, inspe ções submarinas e intervençõ es de po ços, 
+maiores gastos com integridade em plataformas, inspeções submarinas e intervenções de poços, 
 associados aos maiores gastos com escoamento pela entrada em operação do gasoduto Rota 3. Além 
-disso, no 4T24, entraram em opera ção o FPSO Marechal Duque de Caxias e FPSO Maria Quit éria, que 
-contribuem transitoriamente para o aumento do indicador, até que o ram p up de produção atinja um 
+disso, no 4T24, entraram em operação o FPSO Marechal Duque de Caxias e FPSO Maria Quitéria, que 
+contribuem transitoriamente para o aumento do indicador, até que o ramp up de produção atinja um 
 patamar que compense os custos operacionais associados. Esses aumentos foram compensados pela 
 desvalorização do Real frente ao Dólar.   
 No 4T24, registramos incremento de 10% no lifting cost em relação ao 3T24, decorrente, 
 principalmente, dos maiores gastos associados ao início da operação do gasoduto Rota 3 para 
 escoamento de gás, dos maiores gastos com intervenções em poços na Bacia de Campos, 
-principalmente, nos campos de Barracuda, Carati nga, Marlim Sul e Roncador entrada em operação o 
+principalmente, nos campos de Barracuda, Caratinga, Marlim Sul e Roncador entrada em operação o 
 FPSO Marechal Duque de Caxias e FPSO Maria Quitéria, que contribuem transitoriamente para o 
 aumento do indicador, até que o ramp up de produção atinja um patamar que compense os custos 
 operacionais associados, além do impacto da menor produção por conta das paradas para 
 manutenções no campo de Búzios. Esses efeitos foram parcialmente compensados pela 
 desvalorização do Real frente ao Dólar. 
-No pré -sal, o lifting cost apresentou um aumento de 6%, influenciado, principalmente, pela menor 
+No pré-sal, o lifting cost apresentou um aumento de 6%, influenciado, principalmente, pela menor 
 produção no campo de Búzios devido às paradas de produção realizadas, além de maiores gastos com 
 escoamento de gás decorrente do aumento do volume escoado com o início da operação do gasoduto 
 Rota 3. Esses efeitos foram parcialmente compensados pela desvalorização do Real frente ao Dólar. 
@@ -799,12 +776,7 @@ Resultados por segmento de negócio
 Refino, Transporte e Comercialização 
 Tabela 8 - Resultados do RTC 
  Variação (%) (1) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Receita de vendas 112.376 120.558 125.208 457.774 474.338 (6,8) (10,2) (3,5) 
 Lucro bruto 8.709 6.849 10.777 34.317 46.080 27,2 (19,2) (25,5) 
 Despesas operacionais (5.592) (4.330) (4.773) (17.725) (20.446) 29,1 17,2 (13,3) 
@@ -851,7 +823,7 @@ maior volume de vendas de gasolina e QAV, motivados pela sazonalidade com o per�
 festas de fim de ano. 
 No 4T24, o lucro operacional foi 24% maior que o do 3T24, refletindo a elevação do lucro bruto, 
 parcialmente compensado pelo aumento das despesas operacionais. 
-Por fim, no 4T24 o custo unitário de refino em reais ficou 7% abaixo do 3T24. Destacaram -se as 
+Por fim, no 4T24 o custo unitário de refino em reais ficou 7% abaixo do 3T24. Destacaram-se as 
 reduções dos gastos com materiais e serviços para manutenção e conservação das unidades 
 operacionais. A carga processada ficou em linha entre os trimestres.
 
@@ -861,12 +833,7 @@ Resultados por segmento de negócio
 Gás e Energias de Baixo Carbono 
 Tabela 9 - Resultados do Gás e Energias de Baixo Carbono 
  Variação (%) (1) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Receita de vendas 14.970 12.986 14.139 51.394 55.476 15,3 5,9 (7,4) 
 Lucro bruto 6.892 5.388 7.093 24.159 27.064 27,9 (2,8) (10,7) 
 Despesas operacionais (5.510) (4.439) (4.623) (18.886) (16.898) 24,1 19,2 11,8 
@@ -892,7 +859,7 @@ em leilão.
 relatório definitivo da Câmara de Comercialização de Energia Elétrica - CCEE. 
 (5) Número do trimestre anterior revisado após emissão do relatório definitivo da Câmara de Comercialização de Energia Elétrica - CCEE. 
 Em 2024, o lucro bruto foi 11% inferior ao de 2023, refletindo menores volumes e preços de venda de 
-gás, decorrentes da abertura do mercado de gás natural, da redução de market -share e dos 
+gás, decorrentes da abertura do mercado de gás natural, da redução de market-share e dos 
 movimentos para preservação da competitividade da Petrobras, tais como o prêmio por performance 
 implementado a partir de junho. Os encerramentos de contratos de energia, tanto nos ambientes 
 regulado quanto livre, também contribuíram para esse desempenho. 
@@ -910,11 +877,11 @@ o lucro, resultado financeiro líquido, depreciação e amortização. A Petrobr
 conforme faculta a Resolução CVM Nº 156, de junho de 2022. 
 Visando refletir a visão dos Administradores quanto à formação do resultado das atividades correntes 
 da companhia, o EBITDA também é apresentado ajustado (EBITDA Ajustado) por: resultado da 
-participação em investimentos, Impairment , resultados com acordo de coparticipação em áreas 
+participação em investimentos, Impairment, resultados com acordo de coparticipação em áreas 
 licitadas e o resultado com alienação e baixa de ativos. 
 O EBITDA Ajustado, quando refletindo o somatório dos últimos 12 meses, também representa uma 
 alternativa da geração operacional de caixa da companhia. Esta medida é utilizada para cálculo da 
-métrica Dívida bruta e Dívida líquida sobre EBITDA A justado, auxiliando na avaliação da alavancagem 
+métrica Dívida bruta e Dívida líquida sobre EBITDA Ajustado, auxiliando na avaliação da alavancagem 
 e liquidez da companhia. 
 O EBITDA e o EBITDA Ajustado não estão previstos nas normas internacionais de relatório-financeiro 
 – IFRS, e não devem servir como base de comparação com os divulgados por outras empresas, assim 
@@ -923,12 +890,7 @@ o IFRS. Estas medidas devem ser consideradas em conjunto com outras medidas e in
 melhor entendimento sobre o desempenho e condições financeiras da companhia. 
 Tabela 10 - Reconciliação do EBITDA Ajustado 
  Variação (%) (*) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Lucro (prejuízo) líquido do exercício (16.962) 32.676 31.163 37.009 125.166 − − (70,4) 
 Resultado Financeiro Líquido 34.935 1.561 (1.368) 82.471 11.861 2138,0 − 595,3 
 Imposto de renda e contribuição social (4.804) 12.225 9.833 17.721 52.315 − − (66,1) 
@@ -1120,12 +1082,7 @@ PETROBRAS | Relatório de Desempenho | 4T24 31
 Anexos 
 Tabela 14 - Receita líquida por produtos 
  Variação (%) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Diesel 37.475 38.989 43.042 147.911 161.279 (3,9) (12,9) (8,3) 
 Gasolina 19.106 17.415 16.970 68.404 71.519 9,7 12,6 (4,4) 
 Gás liquefeito de petróleo (GLP) 4.474 4.709 3.882 17.073 17.530 (5,0) 15,2 (2,6) 
@@ -1157,19 +1114,11 @@ PETROBRAS | Relatório de Desempenho | 4T24 32
 Anexos 
 Tabela 15 - Custo dos produtos vendidos por natureza 
  Variação (%) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Matérias-primas, produtos para 
 revenda, materiais e serviços 
 contratados (*) 
-(31.653) (31.232) (26.458) (120.204
-) 
-(109.524
-) 1,3 19,6 9,8 
+(31.653) (31.232) (26.458) (120.204 ) (109.524 ) 1,3 19,6 9,8 
 Compras e importações (23.193) (22.925) (18.469) (87.585) (81.153) 1,2 25,6 7,9 
 Petróleo (13.558) (13.233) (14.495) (50.968) (46.800) 2,5 (6,5) 8,9 
 Derivados (6.412) (7.321) (1.036) (27.169) (23.366) (12,4) 518,9 16,3 
@@ -1191,12 +1140,7 @@ PETROBRAS | Relatório de Desempenho | 4T24 33
 Anexos 
 Tabela 16 - Despesas operacionais 
  Variação (%) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Despesas com vendas e gerais e 
 administrativas (8.873) (8.884) (8.832) (36.065) (33.115) (0,1) 0,5 8,9 
 Vendas (6.299) (6.617) (6.583) (26.134) (25.163) (4,8) (4,3) 3,9 
@@ -1230,12 +1174,7 @@ PETROBRAS | Relatório de Desempenho | 4T24 34
 Anexos 
 Tabela 17 - Resultado financeiro 
  Variação (%) 
-R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 
-3T24 
-4T24 X 
-4T23 
-2024 X 
-2023 
+R$ milhões 4T24 3T24 4T23 2024 2023 4T24 X 3T24 4T24 X 4T23 2024 X 2023 
 Receitas Financeiras 2.541 2.723 2.915 10.488 10.821 (6,7) (12,8) (3,1) 
 Receita com aplicações financeiras e 
 títulos públicos 1.936 2.015 2.207 8.072 8.258 (3,9) (12,3) (2,3) 
@@ -1585,12 +1524,12 @@ Glossário
 Glossário 
 A 
 Alavancagem: Índice que mede a relação entre o Endividamento Líquido e a soma do Endividamento Líquido 
-e do valor de mercado ( Market cap ). Esta métrica não está prevista nas normas internacionais de 
+e do valor de mercado (Market cap). Esta métrica não está prevista nas normas internacionais de 
 contabilidade – IFRS e é possível que não seja comparável com índices similares reportados por outras 
 companhias. 
  
 C 
-CAPEX – Capital Expenditure : investimentos que contemplam aquisição de ativos imobilizados, incluindo 
+CAPEX – Capital Expenditure: investimentos que contemplam aquisição de ativos imobilizados, incluindo 
 gastos com arrendamentos, intangíveis, investimentos das controladas, aportes nas coligadas, gastos com 
 geologia e geofísica e gastos pré-operacionais. 
 Capital empregado médio: média trimestral considerando as contas de estoques, intangível e imobilizado 
@@ -1607,16 +1546,16 @@ outras empresas, contudo a Administração acredita que é uma informação supl
 liquidez e auxilia a gestão da alavancagem. 
  
 E 
-EBITDA Ajustado : Somatório do EBITDA, participações em investimentos, Impairment , realização dos 
+EBITDA Ajustado: Somatório do EBITDA, participações em investimentos, Impairment, realização dos 
 resultados abrangentes por alienação de participação societária, resultados com acordo de coparticipação 
 em áreas licitadas e o resultado com alienação e baixa de ativos. Esta métrica não está prevista nas normas 
-internacionais de contabili dade – IFRS e é possível que não seja comparável com índices similares 
+internacionais de contabilidade – IFRS e é possível que não seja comparável com índices similares 
 reportados por outras companhias, contudo a Administração acredita que é uma informação suplementar 
-para avaliar a rentab ilidade. O EBITDA Ajustado deve ser considerado em conjunto com outras métricas 
+para avaliar a rentabilidade. O EBITDA Ajustado deve ser considerado em conjunto com outras métricas 
 para um melhor entendimento da performance da Companhia. 
 Endividamento líquido: Endividamento bruto subtraído das disponibilidades ajustadas. Esta métrica não 
 está prevista nas normas internacionais de contabilidade – IFRS e não deve ser considerada isoladamente 
-ou em substituição ao endividamento total de longo prazo, calculado de ac ordo com IFRS. O cálculo do 
+ou em substituição ao endividamento total de longo prazo, calculado de acordo com IFRS. O cálculo do 
 endividamento líquido não deve ser base de comparação com o de outras empresas, contudo a 
 Administração acredita que é uma informação suplementar que ajuda os investidores a avaliar a liquidez e 
 auxilia a gestão da alavancagem.
@@ -1630,7 +1569,7 @@ nossas refinarias domésticas. Este segmento também opera por meio de parcerias
 incluindo participações em empresas estrangeiras neste segmento. 
  
 F 
-Fluxo de caixa livre : Corresponde ao fluxo de caixa operacional deduzido das aquisições de ativos 
+Fluxo de caixa livre: Corresponde ao fluxo de caixa operacional deduzido das aquisições de ativos 
 imobilizados, intangíveis e participações societárias. A medida fluxo de caixa livre não está prevista nas 
 normas internacionais de contabilidade, não devendo ser considerada isoladamente ou em substituição ao 
 caixa e equivalentes de caixa apurados em IFRS. Além disso, não deve ser base de comparação com o de 
@@ -1639,7 +1578,7 @@ outras empresas.
 G 
 Gás & Energias de Baixo Carbono (G&EBC): O segmento abrange as atividades de logística e comercialização 
 de gás natural e eletricidade, o transporte e a comercialização de GNL, a geração de eletricidade por meio 
-de usinas termelétricas, bem como o processamento de gás natural. Também inclui negócio s de energia 
+de usinas termelétricas, bem como o processamento de gás natural. Também inclui negócios de energia 
 renovável, serviços de baixo carbono (captura, utilização e armazenamento de carbono) e a produção de 
 biodiesel e seus derivados. 
  
@@ -1647,7 +1586,7 @@ I
 Investimentos: Investimentos baseados nas premissas de custo e metodologia financeira adotadas no Plano 
 Estratégico, que incluem a aquisição de ativos imobilizados e intangíveis, investimentos societários e outros 
 itens que não necessariamente se qualificam como fluxo de caixa usado em atividades de investimento, 
-principalmente despesas com geologia e geofísica, gastos pré -operacionais, aquisição de imobilizado a 
+principalmente despesas com geologia e geofísica, gastos pré-operacionais, aquisição de imobilizado a 
 prazo e custos de empréstimos diretamente atribuíveis a obras em andamento. 
  
 L 
@@ -1656,19 +1595,19 @@ consideração a relação entre os custos e a produção. Inclui os gastos com 
 processos de produção. Não são considerados nesse indicador os custos relacionados ao afretamento de 
 plataformas de terceiros, às participações governamentais e à depreciação, depleção e amortização. 
 Lifting cost + Afretamento: Indicador que engloba os custos relacionados ao afretamento de plataformas de 
-terceiros no cálculo do Lifting cost . Não são considerados os custos relacionados às participações 
+terceiros no cálculo do Lifting cost. Não são considerados os custos relacionados às participações 
 governamentais e à depreciação, depleção e amortização. 
 Lifting cost + Afretamento + Participação Governamental: Indicador que engloba os custos relacionados à 
-afretamento de plataformas de terceiros e da Participação Governamental no cálculo do Lifting cost . Não 
+afretamento de plataformas de terceiros e da Participação Governamental no cálculo do Lifting cost. Não 
 são considerados os custos relacionados à depreciação, depleção e amortização. 
-Lifting cost + Participação Governamental : Indicador que engloba os custos relacionados à participação 
+Lifting cost + Participação Governamental: Indicador que engloba os custos relacionados à participação 
 governamental no cálculo do Lifting cost. Não são considerados os custos relacionados ao afretamento de 
 plataformas de terceiros e à depreciação, depleção e amortização.
 
 [p. 46]
 PETROBRAS | Relatório de Desempenho | 4T24 46 
 Glossário 
-LTM EBITDA Ajustado : Somatório dos últimos 12 meses ( Last Twelve Months ) do EBITDA Ajustado. Esta 
+LTM EBITDA Ajustado: Somatório dos últimos 12 meses (Last Twelve Months) do EBITDA Ajustado. Esta 
 métrica não está prevista nas normas internacionais de contabilidade – IFRS e é possível que não seja 
 comparável com índices similares reportados por outras companhias, contudo a Administração acredita que 
 é uma informação suplementar para avaliar a liquidez e auxilia a gestão da alavancagem. O EBITDA Ajustado 
@@ -1685,15 +1624,15 @@ Refino, Transporte e Comercialização (RTC): O segmento abrange as atividades d
 transporte, aquisição e exportação de petróleo bruto, bem como negociação de derivados de petróleo no 
 Brasil e no exterior. Este segmento também inclui operações petroquímicas (que envolvem participações 
 em empresas petroquímicas no Brasil) e produção de fertilizantes. 
-Resultados por Segmento de Negócio : As informações por segmento de negócio da companhia são 
+Resultados por Segmento de Negócio: As informações por segmento de negócio da companhia são 
 elaboradas com base em informações financeiras disponíveis e que são atribuíveis diretamente ao 
 segmento ou que podem ser alocadas em bases razoáveis, sendo apresentadas por atividades de negócio 
 utilizadas pela Diretoria Executiva para tomada de decisões de alocação de recursos e avaliação de 
 desempenho. Na apuração dos resultados segmentados são consideradas as transações realizadas com 
-terceiros, incluindo empreendimentos controlados em conjunto e c oligadas, e as transferências entre os 
+terceiros, incluindo empreendimentos controlados em conjunto e coligadas, e as transferências entre os 
 segmentos de negócio. As transações entre segmentos de negócio são valoradas por preços internos de 
 transferência apurados com base em metodologias que levam em consideração parâmetros de mercado, 
-sendo essas transaçõ es eliminadas, fora dos segmentos de negócios, para fins de conciliação das 
+sendo essas transações eliminadas, fora dos segmentos de negócios, para fins de conciliação das 
 informações segmentadas com as demonstrações financeiras consolidadas da companhia. 
 ROCE: Lucro operacional após impostos / Capital empregado médio, medidos em US$ na visão LTM (últimos 
 12 meses).
