@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-17",
+ "pregao": "2026-12-18",
  "nome": "OptionsPurshase",
  "titulo": "Ações mais negociadas - opções de compra",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Mostra as opções de compra mais negociadas, indicando as ações com maior interesse dos investidores."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-17T20:02:40.707",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-19T07:51:59.253",
  "truncada": false,
  "linhas": [
-  ["IBOVB1", "2027-02-17T20:59:59", 140000, 106603.458, 4.318721958498278],
-  ["BOVAA160", "2027-01-15T20:59:59", 160, 14761.189289999998, 0.5980056699499617],
-  ["BBDCA153", "2027-01-15T20:59:59", 14.57, 8766.773, 0.3551597271851146],
-  ["BBDCA131", "2027-01-15T20:59:59", 13.16, 8114.137, 0.32872012121936367],
-  ["PETRA447", "2027-01-15T20:59:59", 41.73, 8081.705, 0.32740623522367657]
+  ["PETRA318", "2027-01-15T20:59:59", 30.73, 57747.307, 4.396034685466341],
+  ["BBDCA150", "2027-01-15T20:59:59", 14.32, 11857.652, 0.9026680582730781],
+  ["VALEB566", "2027-02-19T20:59:59", 56.64, 9438.293, 0.718493477100052],
+  ["PETRL379", "2026-12-18T20:59:59", 34.45, 8696.486, 0.6620231502340436],
+  ["VALEA558", "2027-01-15T20:59:59", 55.89, 7944.508, 0.604778552304869]
  ]
 }

@@ -2,7 +2,7 @@
  "pregao": "2026-12-18",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-19T02:35:38.017",
+ "atualizado_em": "2026-12-19T08:45:38.013",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -14,7 +14,7 @@
    "pai": null,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-18T23:41:47.673",
+   "atualizado_em": "2026-12-19T07:12:54.78",
    "arquivo": "",
    "pdf": ""
   },
@@ -32,9 +32,9 @@
    "id": 21,
    "nome": "Resumo de ações",
    "pai": 20,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-18T20:43:52.383",
+   "atualizado_em": "2026-12-19T07:55:38.023",
    "arquivo": "BDI_02-1_20261218.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-18/BDI_02-1_20261218.pdf"
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-19T02:35:38.017",
+   "atualizado_em": "2026-12-19T08:45:38.013",
    "arquivo": "BDI_02_20261218.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-18/BDI_02_20261218.pdf"
   },
@@ -52,11 +52,11 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "atrasado",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-18T23:30:08.84",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-19T07:55:38.023",
+   "arquivo": "BDI_02-3_20261218.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-18/BDI_02-3_20261218.pdf"
   },
   {
    "id": 31,
@@ -74,7 +74,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-18T22:00:45.427",
+   "atualizado_em": "2026-12-19T07:02:45.327",
    "arquivo": "",
    "pdf": ""
   },
@@ -82,9 +82,9 @@
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-19T01:35:38.013",
+   "atualizado_em": "2026-12-19T07:55:38.023",
    "arquivo": "BDI_03-4_20261218.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-18/BDI_03-4_20261218.pdf"
   },
@@ -94,7 +94,7 @@
    "pai": 4,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-19T02:35:38.017",
+   "atualizado_em": "2026-12-19T08:45:38.013",
    "arquivo": "BDI_04-1_20261218.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-18/BDI_04-1_20261218.pdf"
   },
@@ -104,7 +104,7 @@
    "pai": 4,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-19T00:55:38.013",
+   "atualizado_em": "2026-12-19T04:25:38.013",
    "arquivo": "BDI_04-2_20261218.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-18/BDI_04-2_20261218.pdf"
   },
@@ -114,7 +114,7 @@
    "pai": 4,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-18T00:00:38.013",
+   "atualizado_em": "2026-12-19T07:02:47.03",
    "arquivo": "",
    "pdf": ""
   }
