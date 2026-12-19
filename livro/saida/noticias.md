@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 18/12 19h49
+NOTÍCIAS E FATOS · 18/12 21h19
 
-Pernas: noticias ok 11 novas (18 consultas; descartadas: 500 veículo fora da lista, 26 sem ativo, 1 teto) · cvm ok 0 novos de 16 (8 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 9 novas (18 consultas; descartadas: 506 veículo fora da lista, 23 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (5)
 
@@ -17,7 +17,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: BBDC4
 Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bra…'
 Fonte: CVM 18/12
-id: E03-BBDC4-1602626-2026-12-18 · status: pendente · íntegra disponível
+id: E03-BBDC4-1602626-2026-12-18 · status: expirado · íntegra disponível
 
 [INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 18/12/2026 18:26 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -84,7 +84,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 18/12 15h09
-id: E05-AVGO-b512b3f79c-2026-12-18 · status: pendente
+id: E05-AVGO-b512b3f79c-2026-12-18 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands
 Yahoo Finance · 18/12 12h17 · fonte única · licença: resumo
@@ -220,8 +220,17 @@ Fonte: Money Times 17/12 18h29
 id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 
 
-## OUTRAS NOTÍCIAS (só manchete) (112)
+## OUTRAS NOTÍCIAS (só manchete) (121)
 
+· BBDC4 Bradesco aprova juros sobre o capital próprio complementares de R$ 3,9 bilhões (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/18/bradesco-aprova-jcp-complementar-de-r-39-bilhoes.amp.htm
+· NVDA EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe (Reuters) https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/
+· LITE Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger (Yahoo Finance) https://sg.finance.yahoo.com/news/lumentum-holdings-lite-draws-legal-231456828.html
+· MU Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears (Yahoo Finance) https://sg.finance.yahoo.com/news/micron-mu-stock-sinks-q1-231422973.html
+· GOOGL SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:3c9997cd9094b:0-sa-asks-alphabet-hit-a-52-week-low-this-week-is-now-the-time-to-buy/
+· UST Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4
+· NVDA Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-now-removed-broader-semi-182500860.html
+· MU Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade (MarketWatch) https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046
+· LITE Lumentum Holdings Inc. (LITE) Stock Forecasts (Yahoo Finance) https://ca.finance.yahoo.com/research/reports/ARGUS_4688_QuantitativeReport_1796774400000
 · BBDC4 Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco (InfoMoney) https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/
 · BBDC4 Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco (Poder360) https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/
 · USDBRL Dólar cai 0,31% e fecha a semana cotado a R$ 5,65 (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565
@@ -273,13 +282,4 @@ id: E05-SAPR4-db351a934f-2026-12-17 · status: linha · íntegra disponível
 · MU Dow Jones hoje sobe, mas tombo da Micron arrasta ações de tecnologia em Wall Street (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-futuros-de-ny-recuam-com-tombo-da-micron-apos-balanco/
 · BTC Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/kevin-o-leary-says-bitcoin-145313987.html
 · MU Micron’s days of blowout earnings forecasts may be in the past (MarketWatch) https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f
-· CVX Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) (Yahoo Finance) https://finance.yahoo.com/energy/articles/rising-crude-oil-prices-geopolitical-140602778.html
-· MU Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html
-· AMD AMD Stock Jumped 22% Right After Lisa Su’s Planned Sale (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-jumped-22-lisa-133332132.html
-· AMD Why Is Advanced Micro Devices Stock Falling Today? (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxPUG4tdUo1Q1UyRFpqRk9pZV9OWTN5bE1DbkJCT3FXRVZxRmlLNWpONk9jRDZJTG13VkZUVFRzZFZiRVptay1aVkpEbTV3WVg1VS1FanRycXRpZTA4cjJILWwtdDZGQWxkTVBnTWJvUjRiMW91OHFPUUIyYXRhQWdkZXoxRjI4ZDQ4MG1WUFpVdXVzWFVITlp1S2djVWNwdw?oc=5
-· PETR4 Petrobras destina mais de R$ 51 milhões a projetos para catadores (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/18/petrobras-destina-mais-de-r-51-milhoes-a-projetos-para-catadores.ghtm
-· BBAS3 Banco do Brasil (BBAS3): o paradoxo tributário que pode dar um fôlego bilionário ao banco (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-paradoxo-tributario-que-pode-dar-um-folego-bilionario-ao-banco/
-· MU Micron CEO: Data center demand continues to be very strong, higher than what we projected (CNBC) https://www.cnbc.com/video/2026/12/18/micron-ceo-on-data-center-demand.html
-· INTC Intel: Buy Before The Turnaround Picks Up Pace In 2027 (Rating Upgrade) (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4978977-intel-buy-before-turnaround-picks-up-pace-in-2027
-· MU Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-point-lower-142055575.html
-· (+52 manchetes; lista completa em eventos/noticias.json)
+· (+61 manchetes; lista completa em eventos/noticias.json)

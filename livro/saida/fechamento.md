@@ -1,7 +1,7 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · sex 18/12 · 19h49 BRT
-Relógios: Yahoo 19h49 · DI ajuste D0 · Tesouro base
+FECHAMENTO DO LIVRO · sex 18/12 · 21h19 BRT
+Relógios: Yahoo 21h19 · DI ajuste D0 · Tesouro base
   18/12 · UST CMT D0 · PTAX 18/12
 
 ALERTAS DO DIA (29 · 1 crítico)
@@ -34,8 +34,8 @@ ALERTAS DO DIA (29 · 1 crítico)
           +225% em 12m
 (+21 em alertas.md)
 
-ALTAS  PLTR +4,9% · WQTMUS +4,6% · TSLA +4,6% · WQTM
-       +4,0% · QNTM +3,9%
+ALTAS  ETH +6,2% · PLTR +4,9% · WQTMUS +4,6% · TSLA
+       +4,6% · WQTM +4,0%
 BAIXAS MRVE3 -6,8% · MU -6,2% · EWY -2,6% · ALUP4
        -2,5% · DIRR3 -2,5%
 
@@ -184,8 +184,8 @@ Macro
 USDBRL USD/BRL  5,6565 -0,3 -1,6 -3,5 +9,2 +2,5 +3,3
 DXY    DXY      106,44 +0,4 +0,9 +2,5 +5,5 +8,1 +8,3
 BRENT  Brent     90,48 +0,9 +6,7 -1,6  +13  +51  +49
-BTC*   BTC      45.831 +2,4 -2,3  -27  -28  -46  -48
-ETH*   ETH       1.525 +6,2 +5,2  -14  -11  -46  -49
+BTC    BTC      45.831 +2,4 -2,3  -27  -28  -46  -48
+ETH    ETH       1.525 +6,2 +5,2  -14  -11  -46  -49
 MINER* Minerio   89,62 +0,1 -1,5 -1,1  -11  -16  -16
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World

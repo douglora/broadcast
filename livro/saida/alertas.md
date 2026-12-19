@@ -1,6 +1,6 @@
 ALERTAS · Fechamento 18h
 
-[CRÍTICO] CURVA · C01 A curva FECHOU: F29 7 pregões seguidos (-53 bps) · F30 7 pregões seguidos (-61 bps) · F32 -44 bps em 5 pregões (ajuste B3 18/12) / C05 Pre 2029 FECHA 16 bps (PU +0,3%) · Pre 2032 FECHA 22 bps (PU +1,0%) (base 18/12) / C02 Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -24 bps em 5 pregões
+(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F29 7 pregões seguidos (-53 bps) · F30 7 pregões seguidos (-61 bps) · F32 -44 bps em 5 pregões (ajuste B3 18/12) / C05 Pre 2029 FECHA 16 bps (PU +0,3%) · Pre 2032 FECHA 22 bps (PU +1,0%) (base 18/12) / C02 Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -24 bps em 5 pregões
 DI F28 13,53 (-2) · F29 13,44 (-7) · F30 13,57 (-9) · F32 13,76 (-10) · F35 13,89 (-10)
 Inclinação F35-F28 +35 bps (-8)
 TD Pre 2029 13,50 (-16) · IPCA+ 2032 7,46 (-4) · IPCA+ 2040 7,07 (-1) · IPCA+ 2050 7,09 (0) · Pre 2032 13,87 (-22) PU +1,0%
@@ -12,7 +12,6 @@ Implícita 2031/32 (descasado): 6,00% (-28 bps na semana) vs Focus IPCA 2030 3,9
 Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
 Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
 Fonte: B3 ajuste 18/12 · Tesouro Transparente base 18/12; BCB Focus · Tesouro Transparente, base 18/12 · ajuste B3 18/12
-Push: [CRÍTICO] DI A curva FECHOU | TESOURO Pre 2029 FECHA 16 bps (PU +0,3%) · Pre 2032 FECHA 22 bps (PU | DI Inclinação da curva DI +3 · detalhe na sessão
 ids: C01-DI-fechou-2026-12-18, C05-TESOURO-fechou-2026-12-18, C02-DI-inclinacao-2026-12-18, C03-DI-di-2026-12-18, C03-TESOURO-td-2026-12-18, C06-TESOURO-implicita-2026-12-18
 
 (pendente de slot anterior) [ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bradesco S.A. (“Bradesco”, “Banco” ou “Companhia”), reportando-se ao Fato Relevante…
@@ -47,26 +46,15 @@ Fonte: Yahoo Finance 18/12 15h09
 ids: E05-AVGO-b512b3f79c-2026-12-18
 
 Info (só linha no Fechamento):
-· T01 TSLA retomou a média de 200 dias pela 1ª sessão: US$ 393,33 vs MM200 US$ 379,07 (+3,8%)
-· T01 CVX retomou a média de 200 dias pela 1ª sessão: US$ 200,57 vs MM200 US$ 195,89 (+2,4%)
-· T02 AMD retomou a MM50 pela 2ª sessão: US$ 512,84, acima da MM200 (tendência longa preservada)
-· T02 MU retomou a MM50 pela 2ª sessão: US$ 806,37, acima da MM200 (tendência longa preservada)
-· T02 LITE retomou a MM50 pela 2ª sessão: US$ 691,19, ainda abaixo da MM200 (repique dentro da baixa)
-· T02 MMM retomou a MM50 pela 2ª sessão: US$ 185,43, acima da MM200 (tendência longa preservada)
-· T02 ALUP4 perdeu a MM100 pela 2ª sessão: R$ 10,43, já abaixo da MM200 (confirma tendência de baixa)
-· T09 CVX +1,9% com volume 2,7x a mediana de 20 sessões, a US$ 200,57
-· F06 ETH sobe a US$ 1.525 (cruzou US$ 1.500)
-· E05 BBDC4 · Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco
-· E05 BBDC4 · Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco
-· E05 USDBRL · Dólar cai 0,31% e fecha a semana cotado a R$ 5,65
-· E05 BBDC4 · Trabuco passa a coroa no Bradesco (BBDC4): conheça o executivo que vai comandar o conselho do banco
-· E05 BBDC4 · Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027
-· E05 USDBRL · Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força
-· E05 BBDC4 · Bradesco (BBDC4): Trabuco já tem um sucessor; veja quem assume
-· E05 USDBRL · Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior
-· E05 MU · Watch Micron Outlook Derails Wall Street Rally
-· E05 AVGO · Broadcom: Why Wall Street Is Still Too Cautious (Rating Upgrade)
-· E05 AMZN · How to Play STMicroelectronics Stock on a New AWS Deal
+· E05 BBDC4 · Bradesco aprova juros sobre o capital próprio complementares de R$ 3,9 bilhões
+· E05 NVDA · EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe
+· E05 LITE · Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger
+· E05 MU · Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears
+· E05 GOOGL · SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?
+· E05 UST · Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%
+· E05 NVDA · Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD
+· E05 MU · Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade
+· E05 LITE · Lumentum Holdings Inc. (LITE) Stock Forecasts
 · T03 VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) formou death cross: MM50 US$ 184,96 cruzou abaixo da MM200 US$ 185,56 pela 2ª sessão; preço US$ 180,86, -2,5% da MM200, +7,4% em 12m
 · T03 MU formou death cross: MM50 US$ 791,84 cruzou abaixo da MM200 US$ 802,27 pela 2ª sessão; preço US$ 806,37, +0,5% da MM200, +225% em 12m
 · T11 BTC descolou atrás de ETH: -23% vs -7,4% em 20 sessões (z -3,1 em 252 sessões, 2º dia)
@@ -83,8 +71,8 @@ Alertas do dia (todos, com status):
 · linha     T03 VWRA — VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) formou death cross: MM
 · linha     T03 MU — MU formou death cross: MM50 US$ 791,84 cruzou abaixo da MM200 US$ 802,27 pela 2ª
 · linha     T11 BTC — BTC descolou atrás de ETH: -23% vs -7,4% em 20 sessões (z -3,1 em 252 sessões, 2
-· pendente  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. 
-· pendente  E05 AVGO — AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
+· expirado  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. 
+· expirado  E05 AVGO — AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
 · expirado  E05 BTC — BTC · Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Mar
 · expirado  E05 BABA — BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA)
 · expirado  E05 SAPR4 — SAPR4 · Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja va
@@ -103,4 +91,4 @@ Alertas do dia (todos, com status):
 · linha     T09 CVX — CVX +1,9% com volume 2,7x a mediana de 20 sessões, a US$ 200,57
 · linha     F06 ETH — ETH sobe a US$ 1.525 (cruzou US$ 1.500)
 · linha     F06 BTC — BTC sobe a US$ 45.831 (cruzou US$ 45.000)
-· (+122 notícias só manchete, em noticias.md)
+· (+131 notícias só manchete, em noticias.md)

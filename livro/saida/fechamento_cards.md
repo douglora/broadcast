@@ -1,4 +1,4 @@
-## Fechamento do livro · sex 18/12 · 19h49 BRT
+## Fechamento do livro · sex 18/12 · 21h19 BRT
 
 ---
 
@@ -25,7 +25,7 @@
 
 ### Destaques do dia
 
-**Altas** PLTR +4,9% (vol 2,1x) · WQTMUS +4,6% (fechou na máxima) · TSLA +4,6% (vol 1,6x · fechou na máxima) · WQTM +4,0% (vol 0,4x · fechou na máxima) · QNTM +3,9% (vol 0,3x · fechou na máxima)
+**Altas** ETH +6,2% · PLTR +4,9% (vol 2,1x) · WQTMUS +4,6% (fechou na máxima) · TSLA +4,6% (vol 1,6x · fechou na máxima) · WQTM +4,0% (vol 0,4x · fechou na máxima)
 **Baixas** MRVE3 -6,8% (vol 1,4x · fechou na mínima) · MU -6,2% (vol 1,7x · fechou na máxima) · EWY -2,6% · ALUP4 -2,5% (vol 0,4x · fechou na mínima) · DIRR3 -2,5% (fechou na mínima)
 
 ---
@@ -197,8 +197,8 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | **USDBRL** Dolar/Real | 5,6565 | **-0,3** | -1,6 | -3,5 | +10 | +9,2 | +2,5 | +3,3 | -0,6 |
 | **DXY** Indice Dolar DXY | 106,44 | **+0,4** | +0,9 | +2,5 | +6,2 | +5,5 | +8,1 | +8,3 | +10 |
 | **BRENT** Petroleo Brent | 90,48 | **+0,9** | +6,7 | -1,6 | -13 | +13 | +51 | +49 | +23 |
-| **BTC** Bitcoin _(parcial)_ | 45.831 | **+2,4** | -2,3 | -27 | -43 | -28 | -46 | -48 | -1,9 |
-| **ETH** Ethereum _(parcial)_ | 1.525 | **+6,2** | +5,2 | -14 | -42 | -11 | -46 | -49 | -61 |
+| **BTC** Bitcoin | 45.831 | **+2,4** | -2,3 | -27 | -43 | -28 | -46 | -48 | -1,9 |
+| **ETH** Ethereum | 1.525 | **+6,2** | +5,2 | -14 | -42 | -11 | -46 | -49 | -61 |
 | **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 17/12)_ | 89,62 | **+0,1** | -1,5 | -1,1 | -8,0 | -11 | -16 | -16 | -20 |
 
 **Brent em reais:** R$ 511,80 por barril (18/12) · dia +0,6% · 1 mês -5,1% · no ano +54% (Brent do 1º vencimento × dólar).
@@ -209,11 +209,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 607 | +0,6 | -0,2 | -1,1 | 18/12 |
-| **Minerio de ferro Dalian** | 82 | -0,5 | -2,7 | -4,7 | 18/12 |
+| **Celulose fibra longa** | 606 | +0,5 | -0,3 | -1,2 | 18/12 |
+| **Minerio de ferro Dalian** | 82 | -0,6 | -2,8 | -4,8 | 18/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.594 a USD/CNY 6,70 = US$ 686/t com IVA
-- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 620 a USD/CNY 6,70 = US$ 93/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.594 a USD/CNY 6,71 = US$ 685/t com IVA
+- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 620 a USD/CNY 6,71 = US$ 92/t com IVA
 
 ---
 
@@ -296,7 +296,7 @@ Inflação implícita 2029 6,04% · 2032 5,97% · 2031/32 (descasado) 6,04% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 19h49 · DI ajuste D0 · Tesouro base 18/12 · UST CMT D0 · PTAX 18/12
+**Relógios:** Yahoo 21h19 · DI ajuste D0 · Tesouro base 18/12 · UST CMT D0 · PTAX 18/12
 **Lacunas:** WUTI: barra de 18/12 não bate com a cotação do Yahoo às 15:24 (69,21 contra 69,61, +0.59%); variação do dia a confirmar.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.

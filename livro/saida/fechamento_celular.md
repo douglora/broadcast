@@ -78,8 +78,8 @@ Macro
 USDBRL USD/BR 5,6565 -0,3 -1,6 -3,5 +3,3
 DXY    DXY    106,44 +0,4 +0,9 +2,5 +8,3
 BRENT  Brent   90,48 +0,9 +6,7 -1,6  +49
-BTC*   BTC    45.831 +2,4 -2,3  -27  -48
-ETH*   ETH     1.525 +6,2 +5,2  -14  -49
+BTC    BTC    45.831 +2,4 -2,3  -27  -48
+ETH    ETH     1.525 +6,2 +5,2  -14  -49
 MINER* Mineri  89,62 +0,1 -1,5 -1,1  -16
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
