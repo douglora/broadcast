@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 18/12/2026 (sexta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros). A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-19T11:51:57Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-19T16:01:46Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -275,7 +275,6 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - posições em aberto (opções e futuros): aguardando
 - cadastro de instrumentos: aguardando
 - RepurchaseDealings: aguardando
-- Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
