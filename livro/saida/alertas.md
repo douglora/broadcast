@@ -1,4 +1,4 @@
-ALERTAS · Fechamento 18h
+ALERTAS · Manhã 08h30
 
 (pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F29 7 pregões seguidos (-53 bps) · F30 7 pregões seguidos (-61 bps) · F32 -44 bps em 5 pregões (ajuste B3 18/12) / C05 Pre 2029 FECHA 16 bps (PU +0,3%) · Pre 2032 FECHA 22 bps (PU +1,0%) (base 18/12) / C02 Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -24 bps em 5 pregões
 DI F28 13,53 (-2) · F29 13,44 (-7) · F30 13,57 (-9) · F32 13,76 (-10) · F35 13,89 (-10)
@@ -9,65 +9,39 @@ F30-F28 +4 bps (-7 dia · -24 5 pregões)
 Implícita 2029: 6,18% (-8 bps na semana) vs Focus IPCA 2029 4,00% (+218 bps)
 Implícita 2032: 5,97% (-39 bps na semana) vs Focus IPCA 2030 3,92% (+204 bps)
 Implícita 2031/32 (descasado): 6,00% (-28 bps na semana) vs Focus IPCA 2030 3,92% (+208 bps)
+Implícita 2029: 6,18% (-8 bps na semana) vs Focus IPCA 2029 4,00% (+218 bps)
+Implícita 2032: 6,06% (-25 bps na semana) vs Focus IPCA 2030 3,95% (+211 bps)
+Implícita 2031/32 (descasado): 6,00% (-28 bps na semana) vs Focus IPCA 2030 3,95% (+205 bps)
 Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
 Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
-Fonte: B3 ajuste 18/12 · Tesouro Transparente base 18/12; BCB Focus · Tesouro Transparente, base 18/12 · ajuste B3 18/12
-ids: C01-DI-fechou-2026-12-18, C05-TESOURO-fechou-2026-12-18, C02-DI-inclinacao-2026-12-18, C03-DI-di-2026-12-18, C03-TESOURO-td-2026-12-18, C06-TESOURO-implicita-2026-12-18
+Fonte: B3 ajuste 18/12 · Tesouro Transparente base 18/12; BCB Focus · Tesouro Transparente base 21/12; BCB Focus · Tesouro Transparente, base 18/12 · Tesouro Transparente, base 21/12 · ajuste B3 18/12
+ids: C01-DI-fechou-2026-12-18, C05-TESOURO-fechou-2026-12-18, C02-DI-inclinacao-2026-12-18, C03-DI-di-2026-12-18, C03-TESOURO-td-2026-12-18, C06-TESOURO-implicita-2026-12-18, C03-TESOURO-td-2026-12-21, C06-TESOURO-implicita-2026-12-21
 
-(pendente de slot anterior) [ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bradesco S.A. (“Bradesco”, “Banco” ou “Companhia”), reportando-se ao Fato Relevante…
-CVM · entregue 18/12/2026 18:09
-Do documento:
-  – Entre 2009 e 2018, exerceu o cargo de Chief  Executive Officer (CEO) do Bradesco.
-  – Sempre atento ao desenvolvimento social do País, presidiu os  Órgãos de Administração da Fundação Bradesco, que, há 70 anos, transforma vidas  por meio da educação gratuita e de qualidade em todo o Brasil.
-  – Passou a integrar o Conselho de  Administração em 2018 e vem ocupando posições de destaque na administração das  empresas controladoras da Organização.
-  – É Coordenador do Comitê de Riscos do Bradesco, Membro  do Conselho de Administração e do Comitê de Riscos e Financeiro da B3, além de  integrar a administração das empresas controladoras da Organização.
-  – Cidade de Deus, Osasco, SP, 18 de dezembro de 2026    Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602626
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: BBDC4
-Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bra…'
-Fonte: CVM 18/12
-ids: E03-BBDC4-1602626-2026-12-18
-
-(pendente de slot anterior) [ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
-Yahoo Finance · 18/12 15h09 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Broadcom has delivered very strong long term gains, yet with the stock around US$389 at the last close, the real issue for you is whether that market price lines up with the cash the business is expected to generate.
-  – - Over the past 5 years the share price return is extremely large, which puts a lot of focus on whether the current valuation can be explained by the cash flows behind it.
-  – See why Broadcom's 40.8x P/E tells a different valuation story.
-  – If you want to test whether the same cash flow questions around AI heavy businesses apply elsewhere in your portfolio, scan a wider field with the 53 AI infrastructure stocks.
-  – Latest twelve month free cash flow is about $45.7b, and the projections used in the model assume those cash flows keep growing rather than shrinking, then slow toward a more mature pace in a second stage.
-  – Because the DCF estimate comes out meaningfully above the current share price of $389.05, the implication is that the market is not fully reflecting those projected cash returns.
-Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-may-28-180933185.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 18/12 15h09
-ids: E05-AVGO-b512b3f79c-2026-12-18
+[ATENÇÃO] M03 · Focus de 18/12: IPCA: 2026 5,20% (+0 bps) · 2027 5,38% (+2 bps)
+Selic fim de ano: 2026 13,75% (0 bps) · 2027 12,75% (-25 bps)
+Câmbio fim de ano: 2026 R$ 5,68 (+0,05) · 2027 R$ 5,55 (+0,04)
+Por que importa: a mediana do Focus é a régua do Copom; mudança de 10 bps no IPCA ou 25 bps na Selic muda a leitura da curva
+Ativos: DI · Tesouro · USD/BRL
+Como falar: 'o mercado revisou as projeções; comparar com o que a curva de juros já precifica'
+Fonte: BCB Focus (Olinda) 18/12
+Push: [ATENÇÃO] MACRO Focus de 18/12 · detalhe na sessão
+ids: M03-MACRO-focus-2026-12-18
 
 Info (só linha no Fechamento):
-· E05 BBDC4 · Bradesco aprova juros sobre o capital próprio complementares de R$ 3,9 bilhões
-· E05 NVDA · EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe
-· E05 LITE · Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger
-· E05 MU · Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears
-· E05 GOOGL · SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy?
-· E05 UST · Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%
-· E05 NVDA · Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD
-· E05 MU · Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade
-· E05 LITE · Lumentum Holdings Inc. (LITE) Stock Forecasts
-· T03 VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) formou death cross: MM50 US$ 184,96 cruzou abaixo da MM200 US$ 185,56 pela 2ª sessão; preço US$ 180,86, -2,5% da MM200, +7,4% em 12m
-· T03 MU formou death cross: MM50 US$ 791,84 cruzou abaixo da MM200 US$ 802,27 pela 2ª sessão; preço US$ 806,37, +0,5% da MM200, +225% em 12m
-· T11 BTC descolou atrás de ETH: -23% vs -7,4% em 20 sessões (z -3,1 em 252 sessões, 2º dia)
+· E02 GFS fica ex-dividendo em 22/12: US$ 0,12 (0,30% do preço)
+· E02 PETR4 fica ex-dividendo em 22/12: R$ 1,19 (2,92% do preço)
 
-Suprimidos pelo teto (viram linha do Fechamento): T03-VWRA-death-2026-12-18 (teto de atenção), T03-MU-death-2026-12-18 (teto de atenção), T11-BTC-ETH_abaixo-2026-12-18 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  C01 DI — A curva FECHOU: F29 7 pregões seguidos (-53 bps) · F30 7 pregões seguidos (-61 b
-· pendente  C05 TESOURO — Pre 2029 FECHA 16 bps (PU +0,3%) · Pre 2032 FECHA 22 bps (PU +1,0%) (base 18/12)
-· pendente  C02 DI — Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -24 bps em 5 preg
-· pendente  C03 DI — DI em nível: F29 cruzou 13,50% (para baixo, agora 13,44%)
-· pendente  C03 TESOURO — Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%) · Pre 2032 cruzou 14,0
-· pendente  C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -39 
+· expirado  C01 DI — A curva FECHOU: F29 7 pregões seguidos (-53 bps) · F30 7 pregões seguidos (-61 b
+· pendente  C03 TESOURO — Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%)
+· pendente  C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -25 
+· pendente  M03 MACRO — Focus de 18/12: IPCA: 2026 5,20% (+0 bps) · 2027 5,38% (+2 bps)
+· expirado  C05 TESOURO — Pre 2029 FECHA 16 bps (PU +0,3%) · Pre 2032 FECHA 22 bps (PU +1,0%) (base 18/12)
+· expirado  C02 DI — Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -24 bps em 5 preg
+· expirado  C03 DI — DI em nível: F29 cruzou 13,50% (para baixo, agora 13,44%)
+· expirado  C03 TESOURO — Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%) · Pre 2032 cruzou 14,0
+· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -39 
 · linha     T03 VWRA — VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) formou death cross: MM
 · linha     T03 MU — MU formou death cross: MM50 US$ 791,84 cruzou abaixo da MM200 US$ 802,27 pela 2ª
 · linha     T11 BTC — BTC descolou atrás de ETH: -23% vs -7,4% em 20 sessões (z -3,1 em 252 sessões, 2
@@ -91,4 +65,4 @@ Alertas do dia (todos, com status):
 · linha     T09 CVX — CVX +1,9% com volume 2,7x a mediana de 20 sessões, a US$ 200,57
 · linha     F06 ETH — ETH sobe a US$ 1.525 (cruzou US$ 1.500)
 · linha     F06 BTC — BTC sobe a US$ 45.831 (cruzou US$ 45.000)
-· (+131 notícias só manchete, em noticias.md)
+· (+11 notícias só manchete, em noticias.md)
