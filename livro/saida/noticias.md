@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 17h15
+NOTÍCIAS E FATOS · 21/12 18h05
 
-Pernas: noticias ok 3 novas (18 consultas; descartadas: 502 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 504 veículo fora da lista, 33 sem ativo, 1 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -51,7 +51,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: INTC
 Como falar: 'saiu no Yahoo Finance: What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 21/12 15h10
-id: E05-INTC-5d70275f7b-2026-12-21 · status: pendente
+id: E05-INTC-5d70275f7b-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027
 InfoMoney · 21/12 15h43 · fonte única · licença: resumo
@@ -261,8 +261,20 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (96)
+## OUTRAS NOTÍCIAS (só manchete) (108)
 
+· NVDA Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4979514-nvidia-the-selloff-of-a-lifetime-the-opportunity-of-a-decade
+· USDBRL Dólar fecha em leve queda, com baixa liquidez e atenção à inflação no Brasil e nos EUA (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-leve-queda-com-baixa-liquidez-e-atencao-a-inflacao-no-brasil-e-nos-eua
+· AMD AMD: Another Victim Of The AI Balance Sheet Crisis (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4979512-amd-another-victim-of-the-ai-balance-sheet-crisis
+· USDBRL Dólar à vista termina perto da estabilidade, apesar de relatos de fluxo de saída (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/21/dolar-a-vista-termina-perto-da-estabilidade-apesar-de-relatos-de-fluxo-de-saida.ghtml
+· USDBRL Dólar recua a R$ 5,66 em pregão com baixa liquidez na semana de Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/21/dolar-e-bolsa-fechamento-21-de-dezembro-de-2026.ghtm
+· USDBRL Dólar fecha em queda com adiamento da reforma tributária (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-com-adiamento-da-reforma-tributaria/
+· GOOGL Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines (TechCrunch) https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/
+· MU Micron Is Priced For Disaster (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4979490-micron-is-priced-for-disaster
+· TSLA Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’ (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:a2717b7e9094b:0-tesla-investor-ross-gerber-upgrades-fsd-verdict-pretty-good-becomes-very-good/
+· PETR4 Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/
+· GOOGL Ingram Micro Expands Google Cloud Alliance: A New Growth Catalyst? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:a07642edf094b:0-ingram-micro-expands-google-cloud-alliance-a-new-growth-catalyst/
+· LITE Is Lumentum Holdings Stock Outperforming the S&P 500? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-stock-outperforming-p-141731565.html
 · USDBRL Dólar acompanha fraqueza externa e cai a R$ 5,65; fiscal fica no radar (Money Times) https://www.moneytimes.com.br/dolar-21-12-26-lils/
 · MU Micron: The Bears Have A Point - They're Still Wrong (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4979493-micron-the-bears-have-a-point-theyre-still-wrong
 · NVDA 28 of 30 Chip Stocks Are Now Beating Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/28-30-chip-stocks-now-193201581.html
@@ -311,16 +323,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · BTC Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus
 · NVDA China Will Be “Completely Semiconductor Independent by 2030,” per David Sacks. Nvidia’s China Upside Has an Expiry Date (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/china-completely-semiconductor-independent-2030-143748146.html
 · TESOURO Tesouro Direto: taxas sobem com Focus e reforma tributária no radar (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/
-· MU 3 Reasons Micron Stock Hasn’t Peaked Yet (Barron's) https://www.barrons.com/articles/micron-stock-price-market-share-1b6902e8
-· MU Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat (TradingView (Reuters)) https://www.tradingview.com/news/zacks:29db957b9094b:0-bet-on-these-etfs-as-micron-shares-drop-6-despite-q1-earnings-beat/
-· USDBRL Dólar sobe a R$ 5,68 e Bolsa modera alta em semana mais curta pelo Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/21/dolar-bolsa-abre-hoje-21-de-dezembro-de-2026.ghtm
-· PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e externo positivo; dólar avança (Money Times) https://news.google.com/rss/articles/CBMickFVX3lxTE80c1BROW1qNmJuQWFvNGhVa1BGUGJtZHBQdzFmR1hRMXZ2d0xwQ2pMS3l2bTdXNzI2SmtyaXJLd2tQZk9HUGhNSzhmMWZHR3E4a0VBbUE4dlR6YlVZTjNoSVByZERGZ3Bqamc4UF9tcHBTUQ?oc=5
-· JPM Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas (InfoMoney) https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/
-· ETH Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying (The Block) https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310
-· MU Micron's Earnings Confirm The Cycle Isn't Over Yet (MU) (Seeking Alpha) https://seekingalpha.com/article/4979359-microns-earnings-confirm-the-cycle-isnt-over-yet
-· MU Micron Stock (MU) Is Rebounding in Overnight Trading Following a 6% Drop. Here’s What Analysts Expect After Q1 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-mu-rebounding-overnight-141545970.html
-· BTC Strategy Buys More Bitcoin Even With Crypto Headed for First Back-to-Back Annual Loss (Barron's) https://www.barrons.com/articles/strategy-stock-bitcoin-crypto-a450005b
-· JPM What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html
-· UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://in.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200641964
-· BAC Bank of America Spots 5 Stock Plays as America Ages (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:923cef368094b:0-bank-of-america-spots-5-stock-plays-as-america-ages/
-· (+36 manchetes; lista completa em eventos/noticias.json)
+· (+48 manchetes; lista completa em eventos/noticias.json)
