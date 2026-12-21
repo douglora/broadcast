@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 11h05
+NOTÍCIAS E FATOS · 21/12 12h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 475 veículo fora da lista, 43 sem ativo, 3 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 452 veículo fora da lista, 31 sem ativo, 10 teto); 1 falhas · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -58,7 +58,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: JPM
 Como falar: 'saiu no CNBC: JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield; confirmar o número no texto antes de repassar'
 Fonte: CNBC 21/12 09h48
-id: E05-JPM-02d8511219-2026-12-21 · status: pendente
+id: E05-JPM-02d8511219-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · KLBN4 · Klabin recebe aporte de R$ 1,2 bilhão em operação com investidor institucional
 ADVFN · 21/12 09h34 · fonte única · licença: manchete
@@ -67,7 +67,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: KLBN4
 Como falar: 'saiu no ADVFN: Klabin recebe aporte de R$ 1,2 bilhão em operação com investidor institucional; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 21/12 09h34
-id: E05-KLBN4-8c66681393-2026-12-21 · status: pendente
+id: E05-KLBN4-8c66681393-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
 TradingView (Reuters) · 21/12 08h50 · + Investing.com · licença: manchete
@@ -76,7 +76,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: DI
 Como falar: 'saiu no TradingView (Reuters): Analistas reduzem projeção para Selic em 2027 a 12,75%; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 21/12 08h50
-id: E05-DI-fde5943fbd-2026-12-21 · status: pendente
+id: E05-DI-fde5943fbd-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · DI · Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027
 InfoMoney · 21/12 08h34 · fonte única · licença: resumo
@@ -161,8 +161,22 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (44)
 
+· JPM Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas (InfoMoney) https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/
+· ETH Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying (The Block) https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310
+· MU Micron's Earnings Confirm The Cycle Isn't Over Yet (MU) (Seeking Alpha) https://seekingalpha.com/article/4979359-microns-earnings-confirm-the-cycle-isnt-over-yet
+· MU Micron Stock (MU) Is Rebounding in Overnight Trading Following a 6% Drop. Here’s What Analysts Expect After Q1 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-mu-rebounding-overnight-141545970.html
+· BTC Strategy Buys More Bitcoin Even With Crypto Headed for First Back-to-Back Annual Loss (Barron's) https://www.barrons.com/articles/strategy-stock-bitcoin-crypto-a450005b
+· JPM What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html
+· UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://in.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200641964
+· BAC Bank of America Spots 5 Stock Plays as America Ages (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:923cef368094b:0-bank-of-america-spots-5-stock-plays-as-america-ages/
+· MU Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-turned-10-000-95-134531215.html
+· AMD AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html
+· BTC Justin Sun Gave Away 5,000 Bitcoin — His Own Price Prediction Could Make That a $5B Mistake (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/justin-sun-gave-away-5-131216996.html
+· PLTR Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:124c94351094b:0-palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand/
+· BTC What Every Past Bitcoin Bear Market Says About the Next 12 Months (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/every-past-bitcoin-bear-market-130542347.html
+· MU Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bet-etfs-micron-shares-drop-130300235.html
 · UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://ca.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200630054
 · BTC Strategy Could Double Without Bitcoin Making Highs (MSTR) (Seeking Alpha) https://seekingalpha.com/article/4979398-strategy-could-double-without-bitcoin-making-highs?source=generic_rss
 · GOOGL Google’s Cloud Business Could Change How Investors Value Alphabet (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/google-cloud-business-could-change-134746463.html
