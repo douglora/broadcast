@@ -1,145 +1,155 @@
-NOTÍCIAS E FATOS · 21/12 09h31
+NOTÍCIAS E FATOS · 21/12 10h05
 
-Pernas: noticias ok 0 novas (18 consultas; descartadas: 0 veículo fora da lista, 0 sem ativo, 0 teto); 18 falhas · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 24 novas (18 consultas; descartadas: 485 veículo fora da lista, 46 sem ativo, 51 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 1 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
-[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bradesco S.A. (“Bradesco”, “Banco” ou “Companhia”), reportando-se ao Fato Relevante…
-CVM · entregue 18/12/2026 18:09
+[INFO] E04 · NOK · 6-K: 6-K
+SEC EDGAR · aceito 21/12 09h47 · FORM 6-K
 Do documento:
-  – Entre 2009 e 2018, exerceu o cargo de Chief  Executive Officer (CEO) do Bradesco.
-  – Sempre atento ao desenvolvimento social do País, presidiu os  Órgãos de Administração da Fundação Bradesco, que, há 70 anos, transforma vidas  por meio da educação gratuita e de qualidade em todo o Brasil.
-  – Passou a integrar o Conselho de  Administração em 2018 e vem ocupando posições de destaque na administração das  empresas controladoras da Organização.
-  – É Coordenador do Comitê de Riscos do Bradesco, Membro  do Conselho de Administração e do Comitê de Riscos e Financeiro da B3, além de  integrar a administração das empresas controladoras da Organização.
-  – Cidade de Deus, Osasco, SP, 18 de dezembro de 2026    Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602626
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: BBDC4
-Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bra…'
-Fonte: CVM 18/12
-id: E03-BBDC4-1602626-2026-12-18 · status: expirado · íntegra disponível
+  – 6-K  1  tm2632446d1_6k.htm  FORM 6-K  UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
+  – Date: December 21, 2026 Nokia Corporation   By: /s/ Johanna Mandelin   Name: Johanna Mandelin   Title: Global Head of Corporate Legal
+Link: https://www.sec.gov/Archives/edgar/data/924613/000110465926139382/tm2632446d1_6k.htm
+Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
+Ativos: NOK
+Como falar: 'a NOK protocolou 6-K na SEC (6-K)'
+Fonte: SEC EDGAR 2026-12-21
+id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
 ## NOTÍCIAS COM MATERIALIDADE (9)
 
-[ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
-Yahoo Finance · 18/12 15h09 · fonte única · licença: resumo
+[ATENÇÃO] E05 · JPM · JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield
+CNBC · 21/12 09h48 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – Broadcom has delivered very strong long term gains, yet with the stock around US$389 at the last close, the real issue for you is whether that market price lines up with the cash the business is expected to generate.
-  – - Over the past 5 years the share price return is extremely large, which puts a lot of focus on whether the current valuation can be explained by the cash flows behind it.
-  – See why Broadcom's 40.8x P/E tells a different valuation story.
-  – If you want to test whether the same cash flow questions around AI heavy businesses apply elsewhere in your portfolio, scan a wider field with the 53 AI infrastructure stocks.
-  – Latest twelve month free cash flow is about $45.7b, and the projections used in the model assume those cash flows keep growing rather than shrinking, then slow toward a more mature pace in a second stage.
-  – Because the DCF estimate comes out meaningfully above the current share price of $389.05, the implication is that the market is not fully reflecting those projected cash returns.
-Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-may-28-180933185.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 18/12 15h09
-id: E05-AVGO-b512b3f79c-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · BTC · Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands
-Yahoo Finance · 18/12 12h17 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Key Takeaways - Bitcoin open interest reached a record high near 800,000 BTC across 35 derivatives exchanges.
-  – - Binance leads the market with a 20.69% share, followed by CME at 13.98% and MEXC at 11.64%.
-  – - A similar surge in open interest occurred near Bitcoin's 2022 bear market bottom, although this does not guarantee a price recovery.
-  – Bitcoin's open interest has reached a new all-time high when measured in BTC, approaching 800,000 BTC across 35 cryptocurrency derivatives exchanges, according to data from blockchain analytics platform Alphractal.
-  – The record comes amid comparisons with the 2022 bear market bottom, when Bitcoin experienced a similar increase in outstanding derivatives positions.
-  – Bitcoin Open Interest Surges Despite Market Uncertainty Separate data from CoinGlass showed that Bitcoin futures open interest stood at $35.35 billion, equivalent to approximately 788,750 BTC, as of Dec.
-Link: https://finance.yahoo.com/markets/crypto/articles/bitcoin-open-interest-hits-record-151716392.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no Yahoo Finance: Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 18/12 12h17
-id: E05-BTC-79b4eff412-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027
-PR Newswire · 18/12 11h10 · fonte única · licença: integral
-Link: https://www.prnewswire.com/news-releases/baba-upcoming-deadline-faruqi--faruqi-llp-reminds-alibaba-nyse-baba-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302970493.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no PR Newswire: BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA) Investors of Se…; confirmar o número no texto antes de repassar'
-Fonte: PR Newswire 18/12 11h10
-id: E05-BABA-af99c708cb-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · SAPR4 · Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja valores por ação e datas
-ADVFN · 18/12 11h05 · fonte única · licença: manchete
-Link: https://br.advfn.com/jornal/2026/12/sanepar-anuncia-r-130-6-milhoes-em-juros-sobre-capital-proprio-veja-valores-por-acao-e-datas
+  – The investment bank upgraded the lawn and garden stock to overweight from neutral on Monday, giving Scotts a $67 price target, implying more than 30% upside from Friday's close.
+  – "Scotts' shares are lower … versus an S & P 500 that [is] higher by 7% [year to date]," analysts led by Jeffrey Zekauskas said Monday in a note to clients.
+  – JPMorgan's price target suggests a multiple of roughly 10.5 times EV-to-EBITDA.
+  – Ohio-based Scotts, which sells lawn and garden fertilizer, seed and nutrients, has fallen about 12% in 2026 as rising fertilizer and freight costs tied to the Iran war have squeezed profit margins and demand has shown s…
+  – SMG YTD mountain Shares are down about 12% year to date.
+  – Now the company is planning to raise prices by 4% on average to offset as much as $100 million worth of raw material cost inflation, JPMorgan said.
+Link: https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: SAPR4
-Como falar: 'saiu no ADVFN: Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja valores por ação e…; confirmar o número no texto antes de repassar'
-Fonte: ADVFN 18/12 11h05
-id: E05-SAPR4-bb56035985-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · DIRR3 · Direcional aprova R$ 259,4 milhões em dividendos; veja quem terá direito ao pagamento
-ADVFN · 18/12 10h47 · fonte única · licença: manchete
-Link: https://br.advfn.com/jornal/2026/12/direcional-aprova-r-259-4-milhoes-em-dividendos-veja-quem-tera-direito-ao-pagamento
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: DIRR3
-Como falar: 'saiu no ADVFN: Direcional aprova R$ 259,4 milhões em dividendos; veja quem terá direito ao pagamento; confirmar o número no texto antes de repassar'
-Fonte: ADVFN 18/12 10h47
-id: E05-DIRR3-9776e4a6da-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · MU · Morning Call Sheet: Market rally, Micron earnings and 2027 outlook
-CNBC · 18/12 09h12 · fonte única · licença: resumo
-Link: https://www.cnbc.com/video/2026/12/18/morning-call-sheet-market-rally-micron-earnings-and-2027-outlook.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MU
-Como falar: 'saiu no CNBC: Morning Call Sheet: Market rally, Micron earnings and 2027 outlook; confirmar o número no texto antes de repassar'
-Fonte: CNBC 18/12 09h12
-id: E05-MU-ad167e85d7-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · ITUB4 · CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer no dividendo extra; será?
-Money Times · 18/12 07h00 · fonte única · licença: integral
-Do texto:
-  – CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer no dividendo extra; será?
-  – Na bolsa brasileira, quando o assunto é bancos, esse porto tem nome e sobrenome: Itaú Unibanco (ITUB4).
-  – Com retorno sobre patrimônio líquido (ROE) acima de 20% há alguns anos, o “laranjinha” do brasileiro paga juros sobre capital próprio todo mês e também trimestralmente após os resultados.
-  – Além disso distribui um dividendo complementar, referente ao 4º trimestre, no começo do ano subsequente.
-  – De ser uma ação de dividendos baixos e focada em crescimento foi se tornando o queridinho dos investidores que buscam renda passiva, saindo na frente dos rivais a cada balanço e conquistando a posição do banco mais resi…
-  – O Banco do Brasil (BBAS3), que por muito tempo disputou com ele a preferência de quem vive de renda, ficou para trás ao cortar o payout (parcela do lucro destinada a proventos) em meio ao calote no agronegócio.
-Link: https://www.moneytimes.com.br/cfo-do-itau-itub4-diz-estar-pronto-para-matar-o-leao-de-2027-sem-mexer-no-dividendo-extra/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: ITUB4
-Como falar: 'saiu no Money Times: CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer no dividendo ext…; confirmar o número no texto antes de repassar'
-Fonte: Money Times 18/12 07h00
-id: E05-ITUB4-cc98eddf55-2026-12-18 · status: expirado · íntegra disponível
-
-[ATENÇÃO] E05 · MU · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street
-Yahoo Finance · 18/12 06h59 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – At 07:59 GMT, Nasdaq 100 futures were down 219 points, or 0.8%, while S&P 500 futures declined 32 points, or 0.4%.
-  – Dow futures slipped 79 points, or 0.2%.
-  – The declines followed gains on Wall Street during Thursday's session, when the Nasdaq Composite and S&P 500 recorded their largest daily advances since last month.
-  – Nvidia (NASDAQ:NVDA) shares gained nearly 12% during regular trading on Thursday before falling more than 2% in extended trading.
-  – Micron Shares Fall Despite Higher Quarterly Revenue and Earnings Micron Technology (NASDAQ:MU) reported a 366% year-on-year increase in fiscal first-quarter revenue, while earnings per share increased by 737%.
-  – However, sequential revenue growth moderated to 17%, compared with 74% earlier in the year.
-Link: https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-decline-micron-095939239.html
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: MU
-Como falar: 'saiu no Yahoo Finance: US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Ban…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 18/12 06h59
-id: E05-MU-1fe92b2248-2026-12-18 · status: expirado
-
-[ATENÇÃO] E05 · JPM · Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan names it 2027 pick
-TradingView (Reuters) · 18/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:37eddb8e916c4:0-key-facts-anet-beats-q3-guidance-melius-names-it-2027-pick-jpmorgan-names-it-2027-pick/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: JPM
-Como falar: 'saiu no TradingView (Reuters): Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan names it 2027 pick; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 18/12 05h00
-id: E05-JPM-858acdf76c-2026-12-18 · status: expirado
+Como falar: 'saiu no CNBC: JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield; confirmar o número no texto antes de repassar'
+Fonte: CNBC 21/12 09h48
+id: E05-JPM-02d8511219-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · KLBN4 · Klabin recebe aporte de R$ 1,2 bilhão em operação com investidor institucional
+ADVFN · 21/12 09h34 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/klabin-recebe-aporte-de-r-1-2-bilhao-em-operacao-com-investidor-institucional
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: KLBN4
+Como falar: 'saiu no ADVFN: Klabin recebe aporte de R$ 1,2 bilhão em operação com investidor institucional; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 21/12 09h34
+id: E05-KLBN4-8c66681393-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
+TradingView (Reuters) · 21/12 08h50 · + Investing.com · licença: manchete
+Link: https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W09R:0/
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI
+Como falar: 'saiu no TradingView (Reuters): Analistas reduzem projeção para Selic em 2027 a 12,75%; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 08h50
+id: E05-DI-fde5943fbd-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · DI · Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027
+InfoMoney · 21/12 08h34 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade O mercado financeiro manteve em 5,20% a projeção para a inflação de 2026, mas elevou de 5,32% para 5,38% a estimativa para 2027, segundo o Boletim Focus divulgado nesta segunda-feira (21) pelo Banco Central.
+  – A expectativa para o crescimento do Produto Interno Bruto (PIB) em 2026 caiu para 1,69%.
+  – Para o câmbio, a projeção para o fim de 2026 subiu de R$ 5,60 para R$ 5,68.
+  – Inflação A projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) de 2026 permaneceu em 5,20%, estável há uma semana.
+  – Para 2027, a estimativa subiu de 5,32% para 5,38%, interrompendo uma semana de estabilidade.
+  – Para 2028, a previsão avançou de 4,02% para 4,07%, após uma semana sem alterações.
+Link: https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: DI
+Como falar: 'saiu no InfoMoney: Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 21/12 08h34
+id: E05-DI-7ee24f7375-2026-12-21 · status: linha
+
+[ATENÇÃO] E05 · AVGO · Weekly Recap: Broadcom raises FY2027 AI outlook and backs Anthropic's $63B deal
+TradingView (Reuters) · 21/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:2d045afd081be:0-weekly-recap-broadcom-raises-fy2027-ai-outlook-and-backs-anthropic-s-63b-deal/
+Por que importa: aquisicao ou venda muda alavancagem, mix de receita e o multiplo; olhar preco pago e financiamento
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises FY2027 AI outlook and backs Anthropic's $63B deal; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 08h00
+id: E05-AVGO-9f19ac65d5-2026-12-21 · status: linha
+
+[ATENÇÃO] E05 · BAC · Weekly Recap: Bank of America agrees to $408 million settlement and reports 1.34% delinquency
+TradingView (Reuters) · 21/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:bdacc367a55db:0-weekly-recap-bank-of-america-agrees-to-408-million-settlement-and-reports-1-34-delinquency/
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BAC
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Bank of America agrees to $408 million settlement and reports 1.34% delinqu…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 08h00
+id: E05-BAC-46daba9a3a-2026-12-21 · status: linha
+
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4), Copel (CPLE3) e mais duas empresas pagam dividendos nesta semana
+Money Times · 21/12 07h05 · fonte única · licença: integral
+Do texto:
+  – Petrobras (PETR4), Copel (CPLE3) e mais duas empresas pagam dividendos nesta semana Algumas companhias listadas no Ibovespa, como Petrobras (PETR4) e Copel (CPLE3), distribuem dividendos ou juros sobre capital próprio (…
+  – Na segunda-feira (21), a estatal abre a semana remunerando seus acionistas com posição até o dia 21 de agosto deste ano.
+  – No caso dos detentores das ações PETR4, serão pagos R$ 0,2025 por papel em JCP.
+  – Já para quem possui os papéis PETR3, serão pagos dividendos de R$ 0,4716 por ação.
+  – Quem fecha o período também é a Petrobras, desta vez, remunerando R$ 1,2104 por ação aos acionistas com posição até 7 de dezembro de 2026.
+  – Além da petroleira, o outro destaque da semana vai para a Copel, que paga R$ 0,1683 aos acionistas com posição até o dia 30 de novembro.
+Link: https://www.moneytimes.com.br/petrobras-petr4-copel-cple3-jcp-pagamento-proventos-dividendos-nesta-semana-mlem/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Money Times: Petrobras (PETR4), Copel (CPLE3) e mais duas empresas pagam dividendos nesta semana; confirmar o número no texto antes de repassar'
+Fonte: Money Times 21/12 07h05
+id: E05-PETR4-04df57a70a-2026-12-21 · status: linha · íntegra disponível
+
+[ATENÇÃO] E05 · PETR4 · Petrobras paga dividendos e JCP hoje; veja quem recebe e quanto cai por ação
+Exame · 21/12 06h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Petrobras: pagamento desta segunda-feira vale para quem tinha ações em 21 de agosto (Fernando Frazão/Agência Brasil) A Petrobras paga em 21 de dezembro de 2026 a segunda parcela dos proventos aprovados em agosto.
+  – Recebe quem tinha PETR3 ou PETR4 em 21 de agosto.
+  – Já a posição no fechamento de 21 de dezembro define quem terá direito aos pagamentos de fevereiro e março de 2027.
+  – A Petrobras (PETR3 e PETR4) paga nesta segunda-feira, 21, cerca de R$ 0,6741 por ação, em valores brutos, entre dividendos e juros sobre capital próprio (JCP).
+  – Recebe quem tinha os papéis no fechamento do pregão de 21 de agosto de 2026, segundo a companhia.
+  – O dia 21 de dezembro também é a data-base de outra distribuição.
+Link: https://exame.com/invest/mercados/petrobras-dividendos-jcp-21-dezembro-2026/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Exame: Petrobras paga dividendos e JCP hoje; veja quem recebe e quanto cai por ação; confirmar o número no texto antes de repassar'
+Fonte: Exame 21/12 06h00
+id: E05-PETR4-ab042e25e0-2026-12-21 · status: linha
+
+[ATENÇÃO] E05 · VALE3 · Ero Copper, sócia da Vale no Pará, segue com mina de cobre parada quase um mês após vazamento ácido e soma R$ 27,8 mi em multas
+CNN Brasil · 20/12 17h57 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A empresa acumula R$ 27,8 milhões em multas ambientais, aplicadas pelo estado e pela prefeitura de São Félix do Xingu.
+  – A Ero afirmou que entregou os documentos do plano no dia 3 de dezembro.
+  – A interdição foi determinada em 23 de novembro, depois que uma fiscalização identificou o lançamento de efluente industrial ácido em um afluente do rio Jatobá.
+  – A empresa declarou que, nos primeiros 20 dias de novembro, a chuva na região ficou 170% acima da média sazonal para todo o mês.
+  – Houve ainda picos de chuva superiores a 70 milímetros por hora, segundo informações divulgadas pela companhia.
+  – Segundo o órgão, houve um agravante porque a Ero Copper não avisou a secretaria nem a Defesa Civil em até 48 horas após o vazamento.
+Link: https://www.cnnbrasil.com.br/infra/ero-copper-socia-da-vale-no-para-segue-com-mina-de-cobre-parada-quase-um-mes-apos-vazamento-acido-e-soma-r-278-mi-em-multas/
+Por que importa: evento operacional afeta producao e custo no trimestre corrente
+Ativos: VALE3
+Como falar: 'saiu no CNN Brasil: Ero Copper, sócia da Vale no Pará, segue com mina de cobre parada quase um mês após vazam…; confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 20/12 17h57
+id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (9)
+## OUTRAS NOTÍCIAS (só manchete) (15)
 
-· BBDC4 Bradesco aprova juros sobre o capital próprio complementares de R$ 3,9 bilhões (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/18/bradesco-aprova-jcp-complementar-de-r-39-bilhoes.amp.htm
-· NVDA EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe (Reuters) https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/
-· LITE Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger (Yahoo Finance) https://sg.finance.yahoo.com/news/lumentum-holdings-lite-draws-legal-231456828.html
-· MU Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears (Yahoo Finance) https://sg.finance.yahoo.com/news/micron-mu-stock-sinks-q1-231422973.html
-· GOOGL SA Asks: Alphabet hit a 52-week low this week. Is now the time to buy? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:3c9997cd9094b:0-sa-asks-alphabet-hit-a-52-week-low-this-week-is-now-the-time-to-buy/
-· UST Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4
-· NVDA Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-now-removed-broader-semi-182500860.html
-· MU Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade (MarketWatch) https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046
-· LITE Lumentum Holdings Inc. (LITE) Stock Forecasts (Yahoo Finance) https://ca.finance.yahoo.com/research/reports/ARGUS_4688_QuantitativeReport_1796774400000
+· ETH Ethereum plans to suspend security penalty over quantum attack concerns (CoinDesk) https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns
+· USDBRL Dólar à vista avança descolado do exterior e fluxo de saída pode explicar pressão (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/21/dolar-a-vista-avanca-descolado-do-exterior-e-fluxo-de-saida-pode-explicar-pressao.ghtml
+· PETR4 Petrobras vence terceira arbitragem movida por minoritários e afasta pedido de indenização (ADVFN) https://br.advfn.com/jornal/2026/12/petrobras-vence-terceira-arbitragem-movida-por-minoritarios-e-afasta-pedido-de-indenizacao
+· VALE3 Como um pouso forçado na Amazônia levou à descoberta de Carajás, da Vale (Exame) https://exame.com/invest/mercados/como-um-pouso-forcado-na-amazonia-levou-a-descoberta-de-carajas-da-vale/
+· BBDC4 Bradesco: Luiz Carlos Trabuco deixa presidência do conselho e Alexandre Glüher assume comando (ADVFN) https://br.advfn.com/jornal/2026/12/bradesco-luiz-carlos-trabuco-deixa-presidencia-do-conselho-e-alexandre-gluher-assume-comando
+· USDBRL Dólar sobe ante o real em meio a liquidez reduzida Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-o-real-em-meio-a-liquidez-reduzida-2158748
+· USDBRL Dólar hoje sobe em semana de feriado e expectativa por dados de inflação (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBSYVhLY3VkTXV3a2ozSVhHOFhtd1k1UGM0YlB0MktKaTYybE5EU1RTdzM5Zm94NmVsX1FzcllEd2JhZGJyVk04UHdvTWJqa2lyLWdFU1d2TFQzbE45OVVoVWpTUE42QjdfS0VmVzkxeTZqZHdFU29Iek12NC1MaG1ZbktJTUUzMm04WmdFNWtpSGs4bmV1OW9BbFnSAaIBQVVfeXFMTV9RdEZ3NmxDbWdpbjU3emk2dFhoLWhBWlNJdk5XajJQazFNNGNKRkpDTl9ibDJVN2JjZXlKcjZaQmE4OU11TnVUUFcxTlJNeHJMMjVCVVZhTUFnQmRGWVZVVnFhMmV6SVBOS25Gc1hvM3g3TkFENEoyeXdRWU16aDU0Vm5IalBKelhMVUNHZkR2MHA1NUxSeElzUzdaVTc3WGV3?oc=5
+· USDBRL Dólar abre em alta, a R$ 5,68, em semana de PIB nos EUA e IPCA-15 no Brasil (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnNpMzlkc2daYl9aeTc2dnFTX3JNdEJiTmFSUVR6bW1Ua21yS2lvTi1aXzh1UDdPQko2U3JubEo5WFFpT1J6YXA2LUsxNVA3MDdfYzYzdUNTUFdaT1ladTlwbktkTkxNa25LVzF4M2EwNWV6em9MREFYZkk3RmFPQzBhX21zZ2dyQ19sYmYzZ2dEREZrRmxWOERFZE1xU3hPbEpLU2NsVk9Ta2VTOFBFTHRwV1Y?oc=5
+· NVDA Nvidia activist investors file proposals targeting board accountability: report (NVDA) (Seeking Alpha) https://news.google.com/rss/articles/CBMitwFBVV95cUxNbG1PSFNDTGFGOXliaWxpWGtQdGRfVXdpeGx3R0RqVWZwbkl5bEtIeVpVeFllWjFvYXhqb2E1NWxoUzduSXYyVTZYTVkzdS1ZZXpUWVVNVl9PcjFoOURpaklSbHp2SDFHdEROLXZiUGhzS2NfdWZrdjhIdEgzaE5lX1gwUklWQUE0ajBsYkYzYTg1S3V0dFJIZnpFV3c2LUhnZUhDX3duTkhFWVRhM0xBRmkxNVNRdUE?oc=5
+· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda (InfoMoney) https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5
+· ETH Current price of Ethereum for Dec. 21, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSWxWZDE3MXBNa0Q5WHNibkktTkxkOWVjRjFDc1FaUGpVYnpEVzFJa0hkZkY2bDZOSU5LaVNUU3NlQ084RFU1b094aDVwT3pnMXBRUkFsZV9oT2lsNzh4aC12MGUwaUJO?oc=5
+· BTC Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5
+· USDBRL Dólar abre em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar (g1) https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZ0VZdFRhc29HUkhNY2M0THBDN2ZZZ2tSb0RnTnM4M0o4TnhmODZfYkxpTlZZOHNjSkV4ZHFQSVp6bG9Cbld6YkNNWTIxZTF3SS1YZnRockFHRmQ0M1VfQko0Y19fN2pGbGdMTUU4SEhTZGRJRkxybdIBhwFBVV95cUxNTWQ4RlBCVzlweDdCejZPemRqRFAzX09ta2I1Tno3RVQ3TUMwQlA0bnFSTng3cGswTkUtR3ZZeXRwQjRpc0NXdmczS3JFZW9EbmhEdWlwQS1DaDlwbWE4bk5vd3pteWNycTliN2hfQ2xvTi1GdElwbnJnZFVVUnkwXzUxQ3JkZEE?oc=5
+· DI Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano (Folha de S.Paulo) https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmM3ZGdCX1BIbTU4ZllnbHB0YXpRclBjRWNpdWlPekQxQ3hYR0hPaW1oRkRKMmFwX0hSd3ZTUmc4YlF2RHlZaVZkS3FVMnhGc2pMSG9jZURyc3RWSVBlZlNKS1lPTVpfTXZKSHlkaXZua2ZqWHdzUGZQcUpocTExb2k4NEtXaXhJMnMtZHJUeWtWek1fUVk1Yjl2cG1HOFRLSTQ5N2pncF9WblF1eVRVaGJyUi1lMl9aYWY0c256c2xMUFJKQXc?oc=5
+· USDBRL Focus: mercado eleva previsão para o dólar a R$ 5,68 em dezembro (Exame) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hR3NzcHdwQ3NNUU0yeldoTUZOWC0xNXYxeUVQbEYzNEMydmhxTHZBTmpXUjZhRUhNRHhKbTE1ZFFaZU5XckpNRGJfcmdBb3ZUdlJDOGdfaC1fR2xSU2dUelF1WE1ERk95?oc=5
