@@ -1,10 +1,36 @@
 {
- "gerado_em": "2026-12-15T10:54:40Z",
+ "gerado_em": "2026-12-21T21:45:43Z",
  "canal": "https://www.youtube.com/@KineaInvestimentos",
  "listagem": "yt-dlp",
  "fora_do_tema": 0,
  "fonte": "YouTube (legenda publicada pelo proprio YouTube; a automatica e transcricao de maquina e pode errar nome proprio)",
  "videos": [
+  {
+   "id": "YCySFeX-n0Y",
+   "titulo": "10 teses de investimento para 2027 | Resumo Kinea Insights",
+   "aba": "videos",
+   "url": "https://www.youtube.com/watch?v=YCySFeX-n0Y",
+   "data": "2026-12-19",
+   "descricao": "Inspirado em um romance de Agatha Christie, o Kinea Insights No início eram 10 apresenta os argumentos a favor e contra cada tese antes de chegar a um veredito. No Brasil, o resumo aborda o risco de uma recessão de balanço, quando o endividamento pesa sobre a demanda e o crédito, e discute quais medidas seriam necessárias para tornar as contas públicas sustentáveis. No exterior, a análise passa pelo mercado imobiliário e pela dívida na China, pela trajetória da dívida pública na França e por uma pergunta sobre inteligência artificial: o que chega primeiro, o retorno dos investimentos em IA ou a conta da dívida contraída para financiá-los? Em commodities, o vídeo antecipa a discussão sobre o transporte de petróleo por rotas de maior risco, o excesso de cobre nos Estados Unidos e a expansão da produção de alumínio na Ásia.\n\nAssista ao vídeo Kinea Insights - 10 ideias que influenciarão nossos investimentos em 2027 - No Início Eram Dez...: https://youtu.be/sXVlSQ9f6pg\n\nPara ler este conteúdo, acesse o blog da Kinea em: https://www.kinea.com.br/blog/kinea-insights-a-bela-adormecida/\n\nAcesse a comunidade da Kinea no Whatsapp e fique por dentro de tudo: https://kinea.me/3KrOUkb  \n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/",
+   "coleta": 2,
+   "duracao_min": null,
+   "capitulos": [],
+   "ao_vivo": false,
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] YCySFeX-n0Y: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
+  {
+   "id": "sXVlSQ9f6pg",
+   "titulo": "10 ideias que influenciarão nossos investimentos em 2027 | Kinea Insights - No Início Eram Dez...",
+   "aba": "videos",
+   "url": "https://www.youtube.com/watch?v=sXVlSQ9f6pg",
+   "data": "2026-12-15",
+   "descricao": "Inspirados no maior romance policial de todos os tempos, colocamos 2027 no banco dos réus. São dez teses, e cada uma passa por um julgamento com acusação e defesa, antes do nosso veredito. Quantas teses sobreviverão até o fim do ano? No fim, dizemos onde estão as nossas principais prefererências.\n\nNeste vídeo: \n00:00 Introdução e perspectivas para 2027\n02:24 1. O desafio fiscal no Brasil e a convergência do primário\n08:50 2. Risco de recessão de balanço, crédito e economia brasileira\n15:32 3. Inteligência Artificial: investimentos, dívida e financiamento\n20:02 4. O futuro do Dólar global e a inflação nos EUA\n24:06 5. Juros globais: o fim do bull market de bonds e juros curtos vs. longos\n27:59 6. França: crise fiscal, eleições e impacto na Europa\n31:39 7. Petróleo, guerra no Irã e o Estreito de Ormuz\n34:42 8. China: crise imobiliária, varejo fraco e força nas exportações\n39:08 9. Metais industriais: cobre, alumínio e minério de ferro\n42:36 10. O papel do Ouro no portfólio\n45:34 Conclusão e próximos passos para 2027\n\nPor Ruy Alves, Sócio e Gestor de Investimentos e Marco Freire, Sócio e CIO da Kinea.\n\nPara ler este conteúdo, acesse o blog da kinea em: https://www.kinea.com.br/blog/perspectivas-para-2027-no-inicio-eram-dez/\n\nAcesse a comunidade da Kinea no Whatsapp e fique por dentro de tudo: https://kinea.me/3KrOUkb  \n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/",
+   "coleta": 2,
+   "duracao_min": null,
+   "capitulos": [],
+   "ao_vivo": false,
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] sXVlSQ9f6pg: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
   {
    "id": "mMHf2ST6v3w",
    "titulo": "O Ajuste Fiscal Resolve a Dívida? | Kinea Expresso #08 com Marcos Mendes",
@@ -14,16 +40,6 @@
    "descricao": "Neste episódio do Kinea Expresso, o economista Marcos Mendes retoma a experiência do Plano Real e do teto de gastos para explicar por que os instrumentos usados em outros momentos não oferecem a mesma margem de manobra hoje. Ao examinar o orçamento de 2027, ele discute as premissas de arrecadação e despesa, o peso dos gastos obrigatórios e o efeito das operações de crédito e garantias públicas sobre a dívida. Mendes defende o que chama de “choque de gradualismo”: aprovar desde já medidas cujos efeitos sobre as contas públicas se acumulam ao longo do tempo, como mudanças na Previdência, na indexação de benefícios e no desenho dos programas sociais. A conversa também aborda o que tornaria esse pacote viável no Congresso e por que a credibilidade das medidas importa para os juros e para o crescimento.\n\nNeste vídeo:\n00:00 – Introdução\n01:32 – O ajuste fiscal por trás do Plano Real\n08:30 – Orçamento de 2027 e pressão sobre a dívida\n12:20 – O que é o “choque de gradualismo”\n15:31 – Programas sociais, Previdência e indexação\n22:33 – Arcabouço fiscal e viabilidade das reformas\n33:16 – O custo de adiar o ajuste\n40:23 – Juros, câmbio e percepção de risco\n\n#KineaInvestimentos #AjusteFiscal #MercadoFinanceiro #ContasPublicas\n\nAcesse a comunidade da Kinea no WhatsApp e fique por dentro de tudo: https://kinea.me/3KrOUkb \n\nInscreva-se para receber as informações sobre os próximos episódios do Kafé com Kinea:\nhttps://www.kinea.com.br/lp-kafe-com-kinea/\n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nAcesse as redes da Kinea e fique por dentro das novidades, clicando aqui: https://linktr.ee/kineainvestimentos\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/",
    "coleta": 2,
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] mMHf2ST6v3w: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
-  },
-  {
-   "id": "G-JS0auUmKM",
-   "titulo": "O futuro do Brasil com Lula 4, Trump e IA | Live Economia e Mercados ref. Novembro/26",
-   "aba": "streams",
-   "url": "https://www.youtube.com/watch?v=G-JS0auUmKM",
-   "data": "2026-12-02",
-   "descricao": "Receba a apresentação utilizada na live: https://www.kinea.com.br/livemensal/\n\nAcesse a comunidade da Kinea no WhatsApp e fique por dentro de todos os conteúdos da Kinea: https://kinea.me/3KrOUkb\n\nMais informações sobre os fundos Kinea em: https://www.kinea.com.br/\n\nSiga a Kinea no Linkedin: https://www.linkedin.com/company/kinea-investimentos/\n\nCadastre-se em nossa newsletter e receba as informações da Kinea em primeira mão: https://www.kinea.com.br/newsletter/\n\nMais informações sobre os fundos multimercados Kinea em:\nKinea Atlas (II): https://www.kinea.com.br/fundos/fundo-multimercado-atlas-ii/\nKinea Chronos: https://www.kinea.com.br/fundos/fundo-multimercado-chronos/\nKinea Apolo: https://www.kinea.com.br/fundos/fundo-multimercado-apolo/\nKinea Prev XTR: https://www.kinea.com.br/fundos/prev-xtr/\nKinea Prev MM: https://www.kinea.com.br/fundos/prev/\nKinea Prev Apolo: https://www.kinea.com.br/fundos/kinea-prev-apolo-itau/\n\nFale com a equipe Kinea para tirar dúvidas e saber mais sobre oportunidades de investimento:\nhttps://www.kinea.com.br/fale-conosco/\nrelacionamento@kinea.com.br",
-   "coleta": 2,
-   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] G-JS0auUmKM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
   },
   {
    "id": "8Emnyp82MmY",
@@ -37,6 +53,16 @@
    "capitulos": [],
    "ao_vivo": false,
    "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: nenhuma legenda listada | audio: padrao: DownloadError: ERROR: [youtube] 8Emnyp82MmY: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
+  },
+  {
+   "id": "G-JS0auUmKM",
+   "titulo": "O futuro do Brasil com Lula 4, Trump e IA | Live Economia e Mercados ref. Novembro/26",
+   "aba": "streams",
+   "url": "https://www.youtube.com/watch?v=G-JS0auUmKM",
+   "data": null,
+   "descricao": "",
+   "coleta": 2,
+   "erro": "painel: painel: get_transcript HTTP 400, 0 trechos | yt-dlp: android_vr: legenda listada mas nao entregue (o YouTube pede PO token) | audio: padrao: DownloadError: ERROR: [youtube] G-JS0auUmKM: Faça login para confirmar que você não é um bot. Isso ajuda a proteger nossa comunidade"
   },
   {
    "id": "5vkhf-BhJlg",
@@ -242,22 +268,6 @@
    "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
   },
   {
-   "id": "0Pq3omgT5P0",
-   "titulo": "Quanto um país aguenta de dívida? | Kinea Reflexões #13",
-   "aba": "videos",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=0Pq3omgT5P0",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "k6i02uNIlR4",
-   "titulo": "Kafé com Kinea #60 - Horizontes 2027",
-   "aba": "videos",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=k6i02uNIlR4",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
    "id": "wAhbls4vkoo",
    "titulo": "Irã: O Enigma de Ormuz - Ameaça ou Oportunidade? | Live Economia e Mercados ref. Abril/2026",
    "aba": "streams",
@@ -308,17 +318,9 @@
    "coleta": 2,
    "url": "https://www.youtube.com/watch?v=DCvfNkXIC2c",
    "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
-  },
-  {
-   "id": "CHhvgnB4J7U",
-   "titulo": null,
-   "aba": "site",
-   "coleta": 2,
-   "url": "https://www.youtube.com/watch?v=CHhvgnB4J7U",
-   "erro": "nao tentado nesta rodada: o YouTube recusou os anteriores"
   }
  ],
  "log": [
-  "parei em kvh6MnqHKAY: 6 videos seguidos sem legenda por erro do YouTube"
+  "parei em tpHBNW5ZLCc: 6 videos seguidos sem legenda por erro do YouTube"
  ]
 }
