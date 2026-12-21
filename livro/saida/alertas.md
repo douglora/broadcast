@@ -1,14 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
-UOL Economia · 21/12 08h53 · fonte única · licença: manchete
-Link: https://www.bol.uol.com.br/noticias/2026/12/21/analistas-reduzem-projecao-para-selic-em-2027-a-1275.amp.htm
-Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
-Ativos: DI
-Como falar: 'saiu no UOL Economia: Analistas reduzem projeção para Selic em 2027 a 12,75%; confirmar o número no texto antes de repassar'
-Fonte: UOL Economia 21/12 08h53
-ids: E05-DI-b3cb391b38-2026-12-21
-
 (pendente de slot anterior) [ATENÇÃO] E05 · CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine
 Yahoo Finance · 21/12 13h37 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -25,7 +16,7 @@ Como falar: 'saiu no Yahoo Finance: Chevron or Avient: I Can Only Pick One Divid
 Fonte: Yahoo Finance 21/12 13h37
 ids: E05-CVX-9198260f6e-2026-12-21
 
-[ATENÇÃO] E05 · BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027
+(pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027
 InfoMoney · 21/12 15h43 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Publicidade O executivo Alexandre Glüher assumiu a presidência do conselho do Bradesco (BBDC4), no lugar de Luiz Carlos Trabuco Cappi, que deixou o cargo na última sexta-feira, 18, para chefiar o Ministério da Fazenda.
@@ -39,10 +30,9 @@ Por que importa: troca no comando reabre a discussao de estrategia e de alocacao
 Ativos: BBDC4
 Como falar: 'saiu no InfoMoney: Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 21/12 15h43
-Push: intradia: 3 alertas de atenção — E05 BBDC4, E05 INTC, E05 NOK · detalhe na sessão
 ids: E05-BBDC4-3f8d71584d-2026-12-21
 
-[ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
+(pendente de slot anterior) [ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
 Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – - The complaint also cites the impact of a major explosion at Intel's Fab 28 facility in Israel, which plaintiffs link to revenue pressure and shipment disruption.
@@ -58,7 +48,7 @@ Como falar: 'saiu no Yahoo Finance: What Does Intel (INTC) Need To Prove After I
 Fonte: Yahoo Finance 21/12 15h10
 ids: E05-INTC-d4609ca41c-2026-12-21
 
-[ATENÇÃO] E05 · NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership extended to 2034
+(pendente de slot anterior) [ATENÇÃO] E05 · NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership extended to 2034
 TradingView (Reuters) · 21/12 02h00 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/tradingview:29dde9f0e27c5:0-weekly-recap-nokia-s-credit-outlook-raised-to-positive-and-bt-partnership-extended-to-2034/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -67,25 +57,44 @@ Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Nokia's credit outlook
 Fonte: TradingView (Reuters) 21/12 02h00
 ids: E05-NOK-f6475dbfce-2026-12-21
 
+[ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
+Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - The complaint also cites the impact of a major explosion at Intel's Fab 28 facility in Israel, which plaintiffs link to revenue pressure and shipment disruption.
+  – - There is much more to Intel than the Fab 28 disruption and the new AI security partnership with Duality and Red Hat.
+  – Check out 3 other big wins that Intel investors should know about.
+  – Intel's lawsuit and AI security push both test the "trust and execution" story Intel's Narrative is built on turning heavy AI focused capital spending into reliable capacity for customers who trust its governance, facto…
+  – "The main factor that has to go right is that Intel turns its very heavy 2026 and 2027 capital spending on U.S.
+  – fabs, 18A and 14A, and advanced packaging into foundry and server CPU capacity that matches the long term AI driven demand it is signaling..." See how the full story points towards a $88.71 fair value for Intel.
+Link: https://uk.finance.yahoo.com/news/does-intel-intc-prove-lawsuit-181057419.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: INTC
+Como falar: 'saiu no Yahoo Finance: What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 21/12 15h10
+Push: [ATENÇÃO] INTC · What Does Intel (INTC) Need To Prove After Its Lawsui · detalhe na sessão
+ids: E05-INTC-5d70275f7b-2026-12-21
+
 Info (só linha no Fechamento):
-· E05 BBDC4 · Bradesco pós-Trabuco: Alexandre Glüher prepara banco mais digital, enxuto e seletivo no crédito
-· E05 BBDC4 · Novo chairman do Bradesco vê 2027 mais desafiador que 2026, mas confia em trabalho de Trabuco
-· E05 BBDC4 · “Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027
-· E05 PLTR · Why Palantir Stock Climbed Today
-· E05 KO · Coca-Cola Stock Hit an All-Time High in November. Is It Too Late to Buy?
-· E05 GOOGL · Ingram Micro Expands Google Cloud Alliance: A New Growth Catalyst?
-· E05 GOOGL · JCB and Google team on AI-powered shopping in Japan
-· E05 NVDA · Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.
-· E05 MU · Micron’s Revenue More Than Quadrupled. Here’s Where The Stock is Headed
-· E05 GOOGL · NowVertical Group Inc. (NOW) Plans 2027 Launch of Google Cloud Fraud Solution
-· E05 PETR4 · Momento B3: BB Seguridade, Klabin, Petrobras, Movida e os principais destaques desta segunda-feira (21)
+· E05 MU · Micron: The Bears Have A Point - They're Still Wrong (NASDAQ:MU)
+· E05 NVDA · 28 of 30 Chip Stocks Are Now Beating Nvidia
+· E05 AMD · AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales
+· E05 AVGO · Broadcom: A Wonderful Company At A Fair Price (NASDAQ:AVGO)
+· E05 NVDA · AI chip export control bills up for House vote in Nvidia scandal's wake
+· E05 BBDC4 · Glüher assume presidência do Conselho do Bradesco e vê cenário difícil para bancos em 2027
+· E05 AVGO · Broadcom Stock Rises as FT Says It Will Backstop OpenAI's Jalapeno Chip Loans
+· E05 BBDC4 · Novo chairman do Bradesco vê 2027 mais desafiador, mas confia em trabalho de Trabuco
+· E05 USDBRL · 13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar
+· E05 GOOGL · Alphabet is Overvalued at 18.84X P/E: Buy, Sell or Hold the Stock?
+· E05 PLTR · Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?
+· E05 UST · 10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 INTC — INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disrupt
 · pendente  E05 BBDC4 — BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos 
 · pendente  E05 INTC — INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disrupt
 · pendente  E05 NOK — NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership
-· pendente  E05 CVX — CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Year
+· expirado  E05 CVX — CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Year
 · expirado  E05 DI — DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
 · expirado  E05 NVDA — NVDA · China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probabl
 · expirado  E05 JPM — JPM · JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns 
@@ -95,5 +104,5 @@ Alertas do dia (todos, com status):
 · expirado  C03 TESOURO — Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%)
 · expirado  C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -25 
 · expirado  M03 MACRO — Focus de 18/12: IPCA: 2026 5,20% (+0 bps) · 2027 5,38% (+2 bps)
-· linha     F06 ETH — ETH cai a US$ 1.475 (cruzou US$ 1.500) (parcial, intradia)
-· (+92 notícias só manchete, em noticias.md)
+· linha     F06 ETH — ETH cai a US$ 1.476 (cruzou US$ 1.500) (parcial, intradia)
+· (+104 notícias só manchete, em noticias.md)

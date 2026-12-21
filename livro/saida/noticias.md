@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 16h05
+NOTÍCIAS E FATOS · 21/12 17h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 486 veículo fora da lista, 41 sem ativo, 0 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 500 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -17,7 +17,23 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (16)
+## NOTÍCIAS COM MATERIALIDADE (17)
+
+[ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
+Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - The complaint also cites the impact of a major explosion at Intel's Fab 28 facility in Israel, which plaintiffs link to revenue pressure and shipment disruption.
+  – - There is much more to Intel than the Fab 28 disruption and the new AI security partnership with Duality and Red Hat.
+  – Check out 3 other big wins that Intel investors should know about.
+  – Intel's lawsuit and AI security push both test the "trust and execution" story Intel's Narrative is built on turning heavy AI focused capital spending into reliable capacity for customers who trust its governance, facto…
+  – "The main factor that has to go right is that Intel turns its very heavy 2026 and 2027 capital spending on U.S.
+  – fabs, 18A and 14A, and advanced packaging into foundry and server CPU capacity that matches the long term AI driven demand it is signaling..." See how the full story points towards a $88.71 fair value for Intel.
+Link: https://uk.finance.yahoo.com/news/does-intel-intc-prove-lawsuit-181057419.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: INTC
+Como falar: 'saiu no Yahoo Finance: What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 21/12 15h10
+id: E05-INTC-5d70275f7b-2026-12-21 · status: pendente
 
 [ATENÇÃO] E05 · BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027
 InfoMoney · 21/12 15h43 · fonte única · licença: resumo
@@ -74,7 +90,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CVX
 Como falar: 'saiu no Yahoo Finance: Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 21/12 13h37
-id: E05-CVX-9198260f6e-2026-12-21 · status: pendente
+id: E05-CVX-9198260f6e-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
 UOL Economia · 21/12 08h53 · fonte única · licença: manchete
@@ -227,8 +243,20 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (83)
+## OUTRAS NOTÍCIAS (só manchete) (95)
 
+· MU Micron: The Bears Have A Point - They're Still Wrong (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4979493-micron-the-bears-have-a-point-theyre-still-wrong
+· NVDA 28 of 30 Chip Stocks Are Now Beating Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/28-30-chip-stocks-now-193201581.html
+· AMD AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:9e5bbfbe1094b:0-amd-stock-falls-2-4-on-china-chip-curbs-despite-not-material-china-gpu-sales/
+· AVGO Broadcom: A Wonderful Company At A Fair Price (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4979489-broadcom-a-wonderful-company-at-a-fair-price
+· NVDA AI chip export control bills up for House vote in Nvidia scandal's wake (CNBC) https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+· BBDC4 Glüher assume presidência do Conselho do Bradesco e vê cenário difícil para bancos em 2027 (Estadao) https://www.estadao.com.br/economia/gluher-assume-presidencia-do-conselho-do-bradesco-e-ve-cenario-dificil-para-bancos-em-2027/
+· AVGO Broadcom Stock Rises as FT Says It Will Backstop OpenAI's Jalapeno Chip Loans (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dc5f8a59f094b:0-broadcom-stock-rises-as-ft-says-it-will-backstop-openai-s-jalapeno-chip-loans/
+· BBDC4 Novo chairman do Bradesco vê 2027 mais desafiador, mas confia em trabalho de Trabuco (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/novo-chairman-do-bradesco-ve-2027-mais-desafiador-mas-confia-em-trabalho-de-trabuco/
+· USDBRL 13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar (InfoMoney) https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/
+· GOOGL Alphabet is Overvalued at 18.84X P/E: Buy, Sell or Hold the Stock? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:d2bf887ec094b:0-alphabet-is-overvalued-at-18-84x-p-e-buy-sell-or-hold-the-stock/
+· PLTR Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-3-share-500-133324687.html
+· UST 10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays (CNBC) https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5
 · BBDC4 Bradesco pós-Trabuco: Alexandre Glüher prepara banco mais digital, enxuto e seletivo no crédito (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/bradesco-pos-trabuco-alexandre-gluher-prepara-banco-mais-digital-enxuto-e-seletivo-no-credito-miql/
 · BBDC4 Novo chairman do Bradesco vê 2027 mais desafiador que 2026, mas confia em trabalho de Trabuco (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/21/novo-chairman-do-bradesco-ve-2027-mais-desafiador-que-2026-mas-confia-em-trabalho-de-trabuco.htm
 · BBDC4 “Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027 (Money Times) https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/
@@ -277,16 +305,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://in.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200641964
 · BAC Bank of America Spots 5 Stock Plays as America Ages (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:923cef368094b:0-bank-of-america-spots-5-stock-plays-as-america-ages/
 · MU Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-turned-10-000-95-134531215.html
-· AMD AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html
-· BTC Justin Sun Gave Away 5,000 Bitcoin — His Own Price Prediction Could Make That a $5B Mistake (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/justin-sun-gave-away-5-131216996.html
-· PLTR Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:124c94351094b:0-palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand/
-· BTC What Every Past Bitcoin Bear Market Says About the Next 12 Months (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/every-past-bitcoin-bear-market-130542347.html
-· MU Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bet-etfs-micron-shares-drop-130300235.html
-· UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://ca.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200630054
-· BTC Strategy Could Double Without Bitcoin Making Highs (MSTR) (Seeking Alpha) https://seekingalpha.com/article/4979398-strategy-could-double-without-bitcoin-making-highs?source=generic_rss
-· GOOGL Google’s Cloud Business Could Change How Investors Value Alphabet (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/google-cloud-business-could-change-134746463.html
-· USDBRL Cobre sobe com suspensão de mina chilena e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0CJ:0/
-· BRENT Ibovespa sobe 1% com petróleo e ajustes antes do Natal; 5 coisas para saber antes de investir hoje (21) (Money Times) https://www.moneytimes.com.br/ibovespa-5-coisas-21-12-26-lils/
-· PETR4 Petrobras e Banco Banestes pagam dividendos nesta segunda-feira; saiba mais (Suno Noticias) https://www.suno.com.br/noticias/a-petrobras-petr4-agenda-dividendos-21122026/
-· BTC Strategy Raises $629.5 Million From MSTR Sales, Buys Bitcoin and Repurchases STRC (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b1337eb80b242:0-strategy-raises-629-5-million-from-mstr-sales-buys-bitcoin-and-repurchases-strc/
-· (+23 manchetes; lista completa em eventos/noticias.json)
+· (+35 manchetes; lista completa em eventos/noticias.json)
