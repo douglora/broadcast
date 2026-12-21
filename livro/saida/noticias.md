@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 15h05
+NOTÍCIAS E FATOS · 21/12 16h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 488 veículo fora da lista, 41 sem ativo, 10 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 486 veículo fora da lista, 41 sem ativo, 0 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -17,7 +17,48 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (16)
+
+[ATENÇÃO] E05 · BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027
+InfoMoney · 21/12 15h43 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade O executivo Alexandre Glüher assumiu a presidência do conselho do Bradesco (BBDC4), no lugar de Luiz Carlos Trabuco Cappi, que deixou o cargo na última sexta-feira, 18, para chefiar o Ministério da Fazenda.
+  – Em sua primeira conversa com a imprensa, Glüher disse que vê um cenário difícil para os bancos em 2027, em meio a juros altos, elevado endividamento das famílias e das empresas e menor crescimento do crédito.
+  – Glüher é apenas o quarto presidente do conselho nos 83 anos de história do Bradesco.
+  – “Minha história e minha carreira ajudam a me credenciar para esta função, que não é simples”, disse Glüher, ressaltando que está no banco há 50 anos.
+  – Ele entrou no conselho em 2018, mas não imaginava que chegaria à presidência.
+  – “Esperamos que 2027 seja um ano bem desafiador para os negócios” disse o novo presidente do conselho do Bradesco, ressaltando que os bancos dependem muito do desempenho da economia.
+Link: https://www.infomoney.com.br/mercados/novo-chairman-do-bradesco-assume-cargo-e-ve-cenario-dificil-para-bancos-em-2027/
+Por que importa: troca no comando reabre a discussao de estrategia e de alocacao de capital
+Ativos: BBDC4
+Como falar: 'saiu no InfoMoney: Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 21/12 15h43
+id: E05-BBDC4-3f8d71584d-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
+Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – - The complaint also cites the impact of a major explosion at Intel's Fab 28 facility in Israel, which plaintiffs link to revenue pressure and shipment disruption.
+  – - There is much more to Intel than the Fab 28 disruption and the new AI security partnership with Duality and Red Hat.
+  – Check out 3 other big wins that Intel investors should know about.
+  – Intel's lawsuit and AI security push both test the "trust and execution" story Intel's Narrative is built on turning heavy AI focused capital spending into reliable capacity for customers who trust its governance, facto…
+  – "The main factor that has to go right is that Intel turns its very heavy 2026 and 2027 capital spending on U.S.
+  – fabs, 18A and 14A, and advanced packaging into foundry and server CPU capacity that matches the long term AI driven demand it is signaling..." See how the full story points towards a $88.71 fair value for Intel.
+Link: https://finance.yahoo.com/markets/stocks/articles/does-intel-intc-prove-lawsuit-181057419.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: INTC
+Como falar: 'saiu no Yahoo Finance: What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 21/12 15h10
+id: E05-INTC-d4609ca41c-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership extended to 2034
+TradingView (Reuters) · 21/12 02h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:29dde9f0e27c5:0-weekly-recap-nokia-s-credit-outlook-raised-to-positive-and-bt-partnership-extended-to-2034/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NOK
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership extended to 20…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 02h00
+id: E05-NOK-f6475dbfce-2026-12-21 · status: pendente
 
 [ATENÇÃO] E05 · CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine
 Yahoo Finance · 21/12 13h37 · fonte única · licença: resumo
@@ -42,7 +83,7 @@ Por que importa: decisao de politica monetaria reprecifica toda a curva e o camb
 Ativos: DI
 Como falar: 'saiu no UOL Economia: Analistas reduzem projeção para Selic em 2027 a 12,75%; confirmar o número no texto antes de repassar'
 Fonte: UOL Economia 21/12 08h53
-id: E05-DI-b3cb391b38-2026-12-21 · status: pendente
+id: E05-DI-b3cb391b38-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine
 Yahoo Finance · 21/12 09h36 · fonte única · licença: resumo
@@ -186,8 +227,19 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (72)
+## OUTRAS NOTÍCIAS (só manchete) (83)
 
+· BBDC4 Bradesco pós-Trabuco: Alexandre Glüher prepara banco mais digital, enxuto e seletivo no crédito (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/bradesco-pos-trabuco-alexandre-gluher-prepara-banco-mais-digital-enxuto-e-seletivo-no-credito-miql/
+· BBDC4 Novo chairman do Bradesco vê 2027 mais desafiador que 2026, mas confia em trabalho de Trabuco (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/21/novo-chairman-do-bradesco-ve-2027-mais-desafiador-que-2026-mas-confia-em-trabalho-de-trabuco.htm
+· BBDC4 “Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027 (Money Times) https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/
+· PLTR Why Palantir Stock Climbed Today (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ba541c7cb094b:0-why-palantir-stock-climbed-today/
+· KO Coca-Cola Stock Hit an All-Time High in November. Is It Too Late to Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-stock-hit-time-175501478.html
+· GOOGL Ingram Micro Expands Google Cloud Alliance: A New Growth Catalyst? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/ingram-micro-expands-google-cloud-172400319.html
+· GOOGL JCB and Google team on AI-powered shopping in Japan (Nikkei Asia) https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan
+· NVDA Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. (MarketWatch) https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26
+· MU Micron’s Revenue More Than Quadrupled. Here’s Where The Stock is Headed (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-revenue-more-quadrupled-where-141712525.html
+· GOOGL NowVertical Group Inc. (NOW) Plans 2027 Launch of Google Cloud Fraud Solution (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b570ae1997cea:0-nowvertical-group-inc-now-plans-2027-launch-of-google-cloud-fraud-solution/
+· PETR4 Momento B3: BB Seguridade, Klabin, Petrobras, Movida e os principais destaques desta segunda-feira (21) (ADVFN) https://br.advfn.com/jornal/2026/12/momento-b3-bb-seguridade-klabin-petrobras-movida-e-os-principais-destaques-desta-segunda-feira-21
 · ITUB4 O freio dos investimentos já virou cancelamento de projetos, alerta Itaú (NeoFeed) https://neofeed.com.br/economia/o-freio-dos-investimentos-ja-virou-cancelamento-de-projetos-alerta-itau/
 · USDBRL Cobre sobe com suspensão de mina no Chile e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0IL:0/
 · TSLA America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4979461-americas-chinese-car-ban-could-cost-tesla-more-than-byd
@@ -237,15 +289,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · BRENT Ibovespa sobe 1% com petróleo e ajustes antes do Natal; 5 coisas para saber antes de investir hoje (21) (Money Times) https://www.moneytimes.com.br/ibovespa-5-coisas-21-12-26-lils/
 · PETR4 Petrobras e Banco Banestes pagam dividendos nesta segunda-feira; saiba mais (Suno Noticias) https://www.suno.com.br/noticias/a-petrobras-petr4-agenda-dividendos-21122026/
 · BTC Strategy Raises $629.5 Million From MSTR Sales, Buys Bitcoin and Repurchases STRC (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b1337eb80b242:0-strategy-raises-629-5-million-from-mstr-sales-buys-bitcoin-and-repurchases-strc/
-· BTC Current price of Bitcoin for Dec. 21, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-21-2026/
-· USDBRL Dólar abre em alta nesta segunda (21), a R$ 5,68; Bolsa também sobe (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-nesta-segunda-21-a-r-568.shtml
-· USDBRL Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/
-· BRENT Oil prices stable as caution remains over Middle East backdrop (Reuters) https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/
-· PETR4 Tempo real: Ibovespa reduz ganhos, mas mantém alta com Petrobras (PETR4) e externo positivo; dólar avança (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-21-12-26-lils/
-· JPM BAC, JPM & C: Who Can Best Absorb the Rising Cybersecurity Costs? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:efb707f2b094b:0-bac-jpm-c-who-can-best-absorb-the-rising-cybersecurity-costs/
-· TSM Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVFyRmVzZ29xRG1TTG9JMzRzam0yY2pBR0xsNjRXNHJjWVRjM2VrZ2J3WjZCZ0k0aU1maVlNaUlYM2E4YWVoaTNidThVWUhfdU1EREh6eUthVktaSms3bWZqT2ZGMFJlTmZtdDJtMHVhMVl6eHRlTS1FNWpacUVGUVgzMndqUlFIdXdyRm44c1hpSnlkYTV4dGlnd2pQX0VCSnBDZkJDb2Ytcl9QbGc?oc=5
-· MU Why is Micron stock bouncing back after a brutal post-earnings sell-off? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixwFBVV95cUxOSVVGQmJJTFJaY0I5OUpxc0Z0Z01CTkFDUkJwekhtSEFHVzVla1o2d1d5d0lpczlILUUybU5GdW5CbzVjWjdZYldCVENNdkwwc2RQdjhkNjlDV0dTbVpVTzhZdURCdkVkS01IQ3lqLWg1amNjdWstLVFPR3JIbEg5OWxXX3J4Ym5aMmt5cGVBemdNSEN0dk1RQVdHbHY4YmMxeDEyVXZwVlZ5cmliVVZaTEJEN0w2V2RtTGJCVDJXazFBME1vR3Bj?oc=5
-· ETH Ethereum plans to suspend security penalty over quantum attack concerns (CoinDesk) https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns
-· USDBRL Dólar à vista avança descolado do exterior e fluxo de saída pode explicar pressão (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/21/dolar-a-vista-avanca-descolado-do-exterior-e-fluxo-de-saida-pode-explicar-pressao.ghtml
-· PETR4 Petrobras vence terceira arbitragem movida por minoritários e afasta pedido de indenização (ADVFN) https://br.advfn.com/jornal/2026/12/petrobras-vence-terceira-arbitragem-movida-por-minoritarios-e-afasta-pedido-de-indenizacao
-· (+12 manchetes; lista completa em eventos/noticias.json)
+· (+23 manchetes; lista completa em eventos/noticias.json)
