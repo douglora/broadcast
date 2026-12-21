@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 13h05
+NOTÍCIAS E FATOS · 21/12 15h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 450 veículo fora da lista, 41 sem ativo, 2 teto); 1 falhas · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 488 veículo fora da lista, 41 sem ativo, 10 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -17,7 +17,23 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine
+Yahoo Finance · 21/12 13h37 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Key Takeaways - Chevron yields 3.5% and Avient 2.8%, and both grew their dividends nearly 6% a year from fiscal 2020 to fiscal 2025.
+  – - Both dividends are well-covered today: Chevron paid out 41% of its free cash flow over the 12 months to Sept.
+  – - Chevron's net debt is 0.4x EBITDA against Avient's 2.1x, though Chevron's free cash flow fell short of its dividend in fiscal 2016 and fiscal 2020.
+  – - Chevron has promised more detail on its 2027 capital program in December, and Avient's new CEO lays out his 2027 plan with fourth-quarter results in February.
+  – If you're picking one dividend stock to hold for the next 20 years, you're really picking the company you trust to keep raising the check through recessions, price swings and at least one management change.
+  – Chevron (CVX:NYSE) just handed holders plenty to like: its third-quarter free cash flow came in at $12.0 billion, up from $4.9 billion a year earlier.
+Link: https://finance.yahoo.com/markets/stocks/articles/chevron-avient-only-pick-one-163740973.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: CVX
+Como falar: 'saiu no Yahoo Finance: Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 21/12 13h37
+id: E05-CVX-9198260f6e-2026-12-21 · status: pendente
 
 [ATENÇÃO] E05 · DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
 UOL Economia · 21/12 08h53 · fonte única · licença: manchete
@@ -170,8 +186,23 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (57)
+## OUTRAS NOTÍCIAS (só manchete) (72)
 
+· ITUB4 O freio dos investimentos já virou cancelamento de projetos, alerta Itaú (NeoFeed) https://neofeed.com.br/economia/o-freio-dos-investimentos-ja-virou-cancelamento-de-projetos-alerta-itau/
+· USDBRL Cobre sobe com suspensão de mina no Chile e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0IL:0/
+· TSLA America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4979461-americas-chinese-car-ban-could-cost-tesla-more-than-byd
+· NVDA Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-stock-alternatives-ai-chips-171103907.html
+· AMZN Amazon (AMZN) Strengthens on AWS Backlog and Cloud Demand (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-strengthens-aws-backlog-171022273.html
+· NVDA Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html
+· KLBN4 Klabin reforça caixa em R$ 1,2 bilhão com negócio envolvendo ativos florestais no Paraná (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/klabin-reforca-caixa-em-r-12-bilhao-com-negocio-envolvendo-ativos-florestais-no-parana/
+· TSLA Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-cars-shrink-160901246.html
+· MU Here's why Jim Cramer sees a buying opportunity as Micron shares slide (CNBC) https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html
+· GOOGL Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:99f023a99094b:0-google-s-cheaper-gemini-helium-lifts-alphabet-stock-as-cloud-backlog-hits-561-billion/
+· INTC Intel: An Awkward 2027 Before A Strong 2028 (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4979429-intel-an-awkward-2027-before-a-strong-2028
+· USDBRL Dólar acima de R$ 4: ganhadores e perdedores (O Globo) https://oglobo.globo.com/economia/dolar-acima-de-4-ganhadores-perdedores-17569501?li_source=LI&li_medium=news-page-widget
+· NVDA AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ai-sentiment-never-more-negative-150657510.html
+· BTC Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-21/strategy-buys-more-bitcoin-as-saylor-downplays-quantum-threat
+· BRENT Oil prices advance as Middle East attacks outweigh supply expectations (Reuters) https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5
 · BTC Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:04d9bc97e094b:0-coinbase-says-92-of-the-bitcoin-it-holds-is-now-quantum-resistant/
 · USDBRL Dólar sobe com inflação e adiamento da reforma tributária em foco (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-com-inflacao-e-adiamento-da-reforma-tributaria-em-foco/
 · USDBRL Cobre sobe com suspensão das operações de mina chilena e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0GD:0/
@@ -217,15 +248,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · ETH Ethereum plans to suspend security penalty over quantum attack concerns (CoinDesk) https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns
 · USDBRL Dólar à vista avança descolado do exterior e fluxo de saída pode explicar pressão (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/21/dolar-a-vista-avanca-descolado-do-exterior-e-fluxo-de-saida-pode-explicar-pressao.ghtml
 · PETR4 Petrobras vence terceira arbitragem movida por minoritários e afasta pedido de indenização (ADVFN) https://br.advfn.com/jornal/2026/12/petrobras-vence-terceira-arbitragem-movida-por-minoritarios-e-afasta-pedido-de-indenizacao
-· VALE3 Como um pouso forçado na Amazônia levou à descoberta de Carajás, da Vale (Exame) https://exame.com/invest/mercados/como-um-pouso-forcado-na-amazonia-levou-a-descoberta-de-carajas-da-vale/
-· BBDC4 Bradesco: Luiz Carlos Trabuco deixa presidência do conselho e Alexandre Glüher assume comando (ADVFN) https://br.advfn.com/jornal/2026/12/bradesco-luiz-carlos-trabuco-deixa-presidencia-do-conselho-e-alexandre-gluher-assume-comando
-· USDBRL Dólar sobe ante o real em meio a liquidez reduzida Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-o-real-em-meio-a-liquidez-reduzida-2158748
-· USDBRL Dólar hoje sobe em semana de feriado e expectativa por dados de inflação (InfoMoney) https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBSYVhLY3VkTXV3a2ozSVhHOFhtd1k1UGM0YlB0MktKaTYybE5EU1RTdzM5Zm94NmVsX1FzcllEd2JhZGJyVk04UHdvTWJqa2lyLWdFU1d2TFQzbE45OVVoVWpTUE42QjdfS0VmVzkxeTZqZHdFU29Iek12NC1MaG1ZbktJTUUzMm04WmdFNWtpSGs4bmV1OW9BbFnSAaIBQVVfeXFMTV9RdEZ3NmxDbWdpbjU3emk2dFhoLWhBWlNJdk5XajJQazFNNGNKRkpDTl9ibDJVN2JjZXlKcjZaQmE4OU11TnVUUFcxTlJNeHJMMjVCVVZhTUFnQmRGWVZVVnFhMmV6SVBOS25Gc1hvM3g3TkFENEoyeXdRWU16aDU0Vm5IalBKelhMVUNHZkR2MHA1NUxSeElzUzdaVTc3WGV3?oc=5
-· USDBRL Dólar abre em alta, a R$ 5,68, em semana de PIB nos EUA e IPCA-15 no Brasil (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnNpMzlkc2daYl9aeTc2dnFTX3JNdEJiTmFSUVR6bW1Ua21yS2lvTi1aXzh1UDdPQko2U3JubEo5WFFpT1J6YXA2LUsxNVA3MDdfYzYzdUNTUFdaT1ladTlwbktkTkxNa25LVzF4M2EwNWV6em9MREFYZkk3RmFPQzBhX21zZ2dyQ19sYmYzZ2dEREZrRmxWOERFZE1xU3hPbEpLU2NsVk9Ta2VTOFBFTHRwV1Y?oc=5
-· NVDA Nvidia activist investors file proposals targeting board accountability: report (NVDA) (Seeking Alpha) https://news.google.com/rss/articles/CBMitwFBVV95cUxNbG1PSFNDTGFGOXliaWxpWGtQdGRfVXdpeGx3R0RqVWZwbkl5bEtIeVpVeFllWjFvYXhqb2E1NWxoUzduSXYyVTZYTVkzdS1ZZXpUWVVNVl9PcjFoOURpaklSbHp2SDFHdEROLXZiUGhzS2NfdWZrdjhIdEgzaE5lX1gwUklWQUE0ajBsYkYzYTg1S3V0dFJIZnpFV3c2LUhnZUhDX3duTkhFWVRhM0xBRmkxNVNRdUE?oc=5
-· USDBRL Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta segunda (InfoMoney) https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5
-· ETH Current price of Ethereum for Dec. 21, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUSWxWZDE3MXBNa0Q5WHNibkktTkxkOWVjRjFDc1FaUGpVYnpEVzFJa0hkZkY2bDZOSU5LaVNUU3NlQ084RFU1b094aDVwT3pnMXBRUkFsZV9oT2lsNzh4aC12MGUwaUJO?oc=5
-· BTC Wall Street’s Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks, ANT Shares Join Nasdaq-100 – 3 Charts To Watch This Week (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVhkYmpNWEJpVGlaNjd6YlQ0bVhIQW51cExwU2Z0ZFVVVWlQa1VEVFNYNFYzVjBGaURpWFlvVGJlWmNYdkNEMFoyR1N1V09SYks5YnFrNk10dHRwS1FERl9vaHdhOFJzTTVwR3RHa2NZZl91VThoejc5aWNOd3R5dTh3eDZvZmlzU3BtX1M5LWlaVnA4RWg5LVR3?oc=5
-· USDBRL Dólar abre em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar (g1) https://news.google.com/rss/articles/CBMieEFVX3lxTE9DZ0VZdFRhc29HUkhNY2M0THBDN2ZZZ2tSb0RnTnM4M0o4TnhmODZfYkxpTlZZOHNjSkV4ZHFQSVp6bG9Cbld6YkNNWTIxZTF3SS1YZnRockFHRmQ0M1VfQko0Y19fN2pGbGdMTUU4SEhTZGRJRkxybdIBhwFBVV95cUxNTWQ4RlBCVzlweDdCejZPemRqRFAzX09ta2I1Tno3RVQ3TUMwQlA0bnFSTng3cGswTkUtR3ZZeXRwQjRpc0NXdmczS3JFZW9EbmhEdWlwQS1DaDlwbWE4bk5vd3pteWNycTliN2hfQ2xvTi1GdElwbnJnZFVVUnkwXzUxQ3JkZEE?oc=5
-· DI Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano (Folha de S.Paulo) https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmM3ZGdCX1BIbTU4ZllnbHB0YXpRclBjRWNpdWlPekQxQ3hYR0hPaW1oRkRKMmFwX0hSd3ZTUmc4YlF2RHlZaVZkS3FVMnhGc2pMSG9jZURyc3RWSVBlZlNKS1lPTVpfTXZKSHlkaXZua2ZqWHdzUGZQcUpocTExb2k4NEtXaXhJMnMtZHJUeWtWek1fUVk1Yjl2cG1HOFRLSTQ5N2pncF9WblF1eVRVaGJyUi1lMl9aYWY0c256c2xMUFJKQXc?oc=5
-· USDBRL Focus: mercado eleva previsão para o dólar a R$ 5,68 em dezembro (Exame) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hR3NzcHdwQ3NNUU0yeldoTUZOWC0xNXYxeUVQbEYzNEMydmhxTHZBTmpXUjZhRUhNRHhKbTE1ZFFaZU5XckpNRGJfcmdBb3ZUdlJDOGdfaC1fR2xSU2dUelF1WE1ERk95?oc=5
+· (+12 manchetes; lista completa em eventos/noticias.json)
