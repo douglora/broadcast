@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 17h05
+NOTÍCIAS E FATOS · 21/12 17h15
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 500 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 3 novas (18 consultas; descartadas: 502 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -17,7 +17,25 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (17)
+## NOTÍCIAS COM MATERIALIDADE (19)
+
+[ATENÇÃO] E05 · PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
+TradingView (Reuters) · 21/12 16h26 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/gurufocus:26f9eec65094b:0-alex-karp-bets-on-shorter-contracts-as-palantir-stock-tops-500-billion/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PLTR
+Como falar: 'saiu no TradingView (Reuters): Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 16h26
+id: E05-PLTR-bfbeea372a-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement
+TradingView (Reuters) · 21/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:d13a35fb6c5f7:0-weekly-recap-jpmorgan-earnings-miss-estimates-and-joins-banks-408-million-settlement/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 08h00
+id: E05-JPM-53db234928-2026-12-21 · status: pendente
 
 [ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
 Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
@@ -49,7 +67,7 @@ Por que importa: troca no comando reabre a discussao de estrategia e de alocacao
 Ativos: BBDC4
 Como falar: 'saiu no InfoMoney: Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos em 2027; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 21/12 15h43
-id: E05-BBDC4-3f8d71584d-2026-12-21 · status: pendente
+id: E05-BBDC4-3f8d71584d-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
 Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
@@ -65,7 +83,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: INTC
 Como falar: 'saiu no Yahoo Finance: What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 21/12 15h10
-id: E05-INTC-d4609ca41c-2026-12-21 · status: pendente
+id: E05-INTC-d4609ca41c-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership extended to 2034
 TradingView (Reuters) · 21/12 02h00 · fonte única · licença: manchete
@@ -74,7 +92,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NOK
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership extended to 20…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 21/12 02h00
-id: E05-NOK-f6475dbfce-2026-12-21 · status: pendente
+id: E05-NOK-f6475dbfce-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine
 Yahoo Finance · 21/12 13h37 · fonte única · licença: resumo
@@ -243,8 +261,9 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (95)
+## OUTRAS NOTÍCIAS (só manchete) (96)
 
+· USDBRL Dólar acompanha fraqueza externa e cai a R$ 5,65; fiscal fica no radar (Money Times) https://www.moneytimes.com.br/dolar-21-12-26-lils/
 · MU Micron: The Bears Have A Point - They're Still Wrong (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4979493-micron-the-bears-have-a-point-theyre-still-wrong
 · NVDA 28 of 30 Chip Stocks Are Now Beating Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/28-30-chip-stocks-now-193201581.html
 · AMD AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:9e5bbfbe1094b:0-amd-stock-falls-2-4-on-china-chip-curbs-despite-not-material-china-gpu-sales/
@@ -304,5 +323,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · JPM What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html
 · UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://in.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200641964
 · BAC Bank of America Spots 5 Stock Plays as America Ages (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:923cef368094b:0-bank-of-america-spots-5-stock-plays-as-america-ages/
-· MU Micron Turned $10,000 Into $95,000 in 5 Years. Sandisk Just Lost 54% in 3 Months (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-turned-10-000-95-134531215.html
-· (+35 manchetes; lista completa em eventos/noticias.json)
+· (+36 manchetes; lista completa em eventos/noticias.json)
