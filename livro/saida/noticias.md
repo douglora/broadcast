@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 12h05
+NOTÍCIAS E FATOS · 21/12 13h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 452 veículo fora da lista, 31 sem ativo, 10 teto); 1 falhas · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 450 veículo fora da lista, 41 sem ativo, 2 teto); 1 falhas · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -17,7 +17,16 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
+UOL Economia · 21/12 08h53 · fonte única · licença: manchete
+Link: https://www.bol.uol.com.br/noticias/2026/12/21/analistas-reduzem-projecao-para-selic-em-2027-a-1275.amp.htm
+Por que importa: decisao de politica monetaria reprecifica toda a curva e o cambio
+Ativos: DI
+Como falar: 'saiu no UOL Economia: Analistas reduzem projeção para Selic em 2027 a 12,75%; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 21/12 08h53
+id: E05-DI-b3cb391b38-2026-12-21 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine
 Yahoo Finance · 21/12 09h36 · fonte única · licença: resumo
@@ -33,7 +42,7 @@ Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e 
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled C…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 21/12 09h36
-id: E05-NVDA-d826784ca5-2026-12-21 · status: pendente
+id: E05-NVDA-d826784ca5-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · JPM · JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns Chart - Yahoo Finance
 Yahoo Finance · 21/12 04h35 · fonte única · licença: resumo
@@ -42,7 +51,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: JPM
 Como falar: 'saiu no Yahoo Finance: JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns Chart - Yahoo F…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 21/12 04h35
-id: E05-JPM-a5ccc03f75-2026-12-21 · status: pendente
+id: E05-JPM-a5ccc03f75-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · JPM · JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield
 CNBC · 21/12 09h48 · fonte única · licença: resumo
@@ -161,8 +170,21 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (44)
+## OUTRAS NOTÍCIAS (só manchete) (57)
 
+· BTC Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:04d9bc97e094b:0-coinbase-says-92-of-the-bitcoin-it-holds-is-now-quantum-resistant/
+· USDBRL Dólar sobe com inflação e adiamento da reforma tributária em foco (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-com-inflacao-e-adiamento-da-reforma-tributaria-em-foco/
+· USDBRL Cobre sobe com suspensão das operações de mina chilena e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0GD:0/
+· ETH Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:00918bc90094b:0-bitmine-hits-alchemy-of-5-goal-tom-lee-claims-bmnr-plays-an-important-leadership-role-in-ethereum/
+· NVDA Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs (Barron's) https://www.barrons.com/articles/nvidia-stock-price-chip-exports-congress-7a4ad169
+· MINERIO Iron ore price hits over 4-year low on concerns over swelling stocks (Mining.com) https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/
+· BTC Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus
+· NVDA China Will Be “Completely Semiconductor Independent by 2030,” per David Sacks. Nvidia’s China Upside Has an Expiry Date (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/china-completely-semiconductor-independent-2030-143748146.html
+· TESOURO Tesouro Direto: taxas sobem com Focus e reforma tributária no radar (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/
+· MU 3 Reasons Micron Stock Hasn’t Peaked Yet (Barron's) https://www.barrons.com/articles/micron-stock-price-market-share-1b6902e8
+· MU Bet on These ETFs as Micron Shares Drop 6% Despite Q1 Earnings Beat (TradingView (Reuters)) https://www.tradingview.com/news/zacks:29db957b9094b:0-bet-on-these-etfs-as-micron-shares-drop-6-despite-q1-earnings-beat/
+· USDBRL Dólar sobe a R$ 5,68 e Bolsa modera alta em semana mais curta pelo Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/21/dolar-bolsa-abre-hoje-21-de-dezembro-de-2026.ghtm
+· PETR4 Tempo real: Ibovespa sobe com Petrobras (PETR4) e externo positivo; dólar avança (Money Times) https://news.google.com/rss/articles/CBMickFVX3lxTE80c1BROW1qNmJuQWFvNGhVa1BGUGJtZHBQdzFmR1hRMXZ2d0xwQ2pMS3l2bTdXNzI2SmtyaXJLd2tQZk9HUGhNSzhmMWZHR3E4a0VBbUE4dlR6YlVZTjNoSVByZERGZ3Bqamc4UF9tcHBTUQ?oc=5
 · JPM Bancos brasileiros devem enfrentar 2027 difícil, mas JPMorgan aponta ações favoritas (InfoMoney) https://www.infomoney.com.br/mercados/bancos-brasileiros-devem-enfrentar-2027-dificil-mas-jpmorgan-aponta-acoes-favoritas/
 · ETH Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying (The Block) https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310
 · MU Micron's Earnings Confirm The Cycle Isn't Over Yet (MU) (Seeking Alpha) https://seekingalpha.com/article/4979359-microns-earnings-confirm-the-cycle-isnt-over-yet
