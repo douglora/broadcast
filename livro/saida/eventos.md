@@ -1,67 +1,67 @@
 ALERTAS · eventos
 
-[ATENÇÃO] E03 · BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bradesco S.A. (“Bradesco”, “Banco” ou “Companhia”), reportando-se ao Fato Relevante…
-CVM · entregue 18/12/2026 18:09
-Do documento:
-  – Entre 2009 e 2018, exerceu o cargo de Chief  Executive Officer (CEO) do Bradesco.
-  – Sempre atento ao desenvolvimento social do País, presidiu os  Órgãos de Administração da Fundação Bradesco, que, há 70 anos, transforma vidas  por meio da educação gratuita e de qualidade em todo o Brasil.
-  – Passou a integrar o Conselho de  Administração em 2018 e vem ocupando posições de destaque na administração das  empresas controladoras da Organização.
-  – É Coordenador do Comitê de Riscos do Bradesco, Membro  do Conselho de Administração e do Comitê de Riscos e Financeiro da B3, além de  integrar a administração das empresas controladoras da Organização.
-  – Cidade de Deus, Osasco, SP, 18 de dezembro de 2026    Banco Bradesco S.A. Cassiano Ricardo Scarpelli  Diretor Vice-Presidente
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1602626
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: BBDC4
-Como falar: 'a Bradesco publicou fato relevante sobre Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. o O Banco Bra…'
-Fonte: CVM 18/12
-Push: eventos: 2 alertas de atenção — E03 BBDC4, E05 AVGO · detalhe na sessão
-ids: E03-BBDC4-1602626-2026-12-18
+(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva ABRIU: F30 7 pregões seguidos (-61 bps) · F32 7 pregões seguidos (-64 bps) · F35 7 pregões seguidos (-64 bps) (ajuste B3 21/12) / C02 Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -21 bps em 5 pregões
+DI F28 13,57 (+4) · F29 13,47 (+3) · F30 13,59 (+2) · F32 13,76 (-0) · F35 13,86 (-3)
+Inclinação F35-F28 +29 bps (-7)
+F35-F28 +29 bps (-7 dia · -30 5 pregões)
+F30-F28 +1 bps (-2 dia · -21 5 pregões)
+Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
+Como falar: 'o prefixado longo marcou a mercado para baixo; quem carrega até o vencimento não mudou de taxa'
+Fonte: B3 ajuste 21/12 · ajuste B3 21/12
+ids: C01-DI-abriu-2026-12-21, C02-DI-inclinacao-2026-12-21
 
-[ATENÇÃO] E05 · AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
-Yahoo Finance · 18/12 15h09 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Broadcom has delivered very strong long term gains, yet with the stock around US$389 at the last close, the real issue for you is whether that market price lines up with the cash the business is expected to generate.
-  – - Over the past 5 years the share price return is extremely large, which puts a lot of focus on whether the current valuation can be explained by the cash flows behind it.
-  – See why Broadcom's 40.8x P/E tells a different valuation story.
-  – If you want to test whether the same cash flow questions around AI heavy businesses apply elsewhere in your portfolio, scan a wider field with the 53 AI infrastructure stocks.
-  – Latest twelve month free cash flow is about $45.7b, and the projections used in the model assume those cash flows keep growing rather than shrinking, then slow toward a more mature pace in a second stage.
-  – Because the DCF estimate comes out meaningfully above the current share price of $389.05, the implication is that the market is not fully reflecting those projected cash returns.
-Link: https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-may-28-180933185.html
+(pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
+TradingView (Reuters) · 21/12 16h26 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/gurufocus:26f9eec65094b:0-alex-karp-bets-on-shorter-contracts-as-palantir-stock-tops-500-billion/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no Yahoo Finance: Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 18/12 15h09
-ids: E05-AVGO-b512b3f79c-2026-12-18
+Ativos: PLTR
+Como falar: 'saiu no TradingView (Reuters): Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 16h26
+ids: E05-PLTR-bfbeea372a-2026-12-21
+
+(pendente de slot anterior) [ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement
+TradingView (Reuters) · 21/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:d13a35fb6c5f7:0-weekly-recap-jpmorgan-earnings-miss-estimates-and-joins-banks-408-million-settlement/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: JPM
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 21/12 08h00
+ids: E05-JPM-53db234928-2026-12-21
 
 Info (só linha no Fechamento):
-· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E03 KLBN4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E03 PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 BBDC4 · Trabuco deixa presidência do conselho do Bradesco para assumir Fazenda
-· E05 USDBRL · Ibovespa e dólar fecham semana em queda; veja os destaques da Bolsa
-· E05 USDBRL · Dólar fecha em queda ante o real, apesar da valorização da moeda norte-americana no exterior
-· E05 MU · Micron earnings analysis: questions answered and next catalysts
-· E05 USDBRL · Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje
-· E05 USDBRL · Dólar fecha a R$ 5,659 com queda de 0,32% e Bolsa tem leve alta
-· E05 BRENT · Dólar à vista cai 1,6% na semana com ajustes de fim de ano e ajuda do petróleo
-· E05 USDBRL · Dólar cai 1,59% na semana e fecha cotado a R$ 5,66; Bolsa oscila
-· E05 AXIA3 · Sindicatos entram com ação de R$ 56 milhões contra Axia, ex-Eletrobras, após queda de torre que matou 6 em MG
-· E05 PETR4 · Petrobras (PETR4) reina na Bolsa; veja as 10 ações mais negociadas da B3
-· E05 KO · Coca-Cola (KO) Proposed Nordic Bottling Shift Makes It Sole Regional Franchisor
-· E05 MRVL · How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?
-· E05 KO · Coca-Cola Consolidated adds 5%, extending its recent gains (COKE)
+· E03 SBSP3 · Aviso aos Acionistas: Outros avisos
+· E05 USDBRL · Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65
+· E05 USDBRL · Dólar fecha estável ante o real em dia de liquidez reduzida nos mercados Por Reuters
+· E05 GOOGL · Alphabet vs Anthropic stock: Why a top analyst favours Google
+· T01 COHR fechou abaixo da média de 200 dias pela 1ª sessão: US$ 284,48 vs MM200 US$ 296,76 (-4,1%)
 
+Suprimidos pelo teto (viram linha do Fechamento): T01-COHR-perda-2026-12-21 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  E03 BBDC4 — BBDC4 · Fato Relevante: Página 1 de 2 Banco Bradesco S.A. o Banco Bradesco S.A. 
-· pendente  E05 AVGO — AVGO · Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
-· expirado  E05 BTC — BTC · Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Mar
-· expirado  E05 BABA — BABA · BABA UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alibaba (NYSE: BABA)
-· expirado  E05 SAPR4 — SAPR4 · Sanepar anuncia R$ 130,6 milhões em juros sobre capital próprio; veja va
-· expirado  E05 DIRR3 — DIRR3 · Direcional aprova R$ 259,4 milhões em dividendos; veja quem terá direito
-· expirado  E05 MU — MU · Morning Call Sheet: Market rally, Micron earnings and 2027 outlook
-· expirado  E05 ITUB4 — ITUB4 · CFO do Itaú (ITUB4) diz estar pronto para matar o leão de 2027 sem mexer
-· expirado  E05 MU — MU · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Est
-· expirado  E05 JPM — JPM · Key facts: ANET beats Q3 guidance; Melius names it 2027 pick; JPMorgan nam
-· linha     F06 BTC — BTC sobe a US$ 45.697 (cruzou US$ 45.000) (parcial, intradia)
-· (+111 notícias só manchete, em noticias.md)
+· pendente  C01 DI — A curva ABRIU: F30 7 pregões seguidos (-61 bps) · F32 7 pregões seguidos (-64 bp
+· pendente  C02 DI — Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -21 bps em 5 preg
+· linha     T01 COHR — COHR fechou abaixo da média de 200 dias pela 1ª sessão: US$ 284,48 vs MM200 US$ 
+· expirado  E05 PLTR — PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
+· expirado  E05 JPM — JPM · Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 milli
+· expirado  E05 INTC — INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disrupt
+· expirado  E05 BBDC4 — BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos 
+· expirado  E05 INTC — INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disrupt
+· expirado  E05 NOK — NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership
+· expirado  E05 CVX — CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Year
+· expirado  E05 DI — DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
+· expirado  E05 NVDA — NVDA · China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probabl
+· expirado  E05 JPM — JPM · JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns 
+· expirado  E05 JPM — JPM · JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yi
+· expirado  E05 KLBN4 — KLBN4 · Klabin recebe aporte de R$ 1,2 bilhão em operação com investidor institu
+· expirado  E05 DI — DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
+· expirado  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltar
+· expirado  C03 TESOURO — Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%)
+· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -25 
+· expirado  M03 MACRO — Focus de 18/12: IPCA: 2026 5,20% (+0 bps) · 2027 5,38% (+2 bps)
+· linha     T02 IGV — IGV retomou a MM50 pela 2ª sessão: US$ 104,67, acima da MM200 (tendência longa p
+· linha     T02 QTUM — QTUM retomou a MM50 pela 2ª sessão: US$ 132,90, ainda abaixo da MM200 (repique d
+· linha     T02 NOK — NOK retomou a MM50 pela 2ª sessão: US$ 8,36, ainda abaixo da MM200 (repique dent
+· linha     T10 AXIA3 — AXIA3 no máximo de força relativa em 63 sessões contra IBOV: +10% vs +1,6% em 20
+· linha     F06 ETH — ETH cai a US$ 1.474 (cruzou US$ 1.500)
+· (+121 notícias só manchete, em noticias.md)
 

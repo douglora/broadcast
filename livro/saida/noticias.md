@@ -1,6 +1,18 @@
-NOTÍCIAS E FATOS · 21/12 18h05
+NOTÍCIAS E FATOS · 21/12 18h36
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 504 veículo fora da lista, 33 sem ativo, 1 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 3 novas (18 consultas; descartadas: 506 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 1 novos de 6 (6 cias casadas) · sec ok 0 novos em 3 dias
+
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[INFO] E03 · SBSP3 · Aviso aos Acionistas: Outros avisos
+CVM · entregue 21/12/2026 18:12 · Outros avisos
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1603294
+Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou aviso aos acionistas sobre Outros avisos'
+Fonte: CVM 21/12
+id: E03-SBSP3-1603294-2026-12-21 · status: linha
+
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -26,7 +38,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: PLTR
 Como falar: 'saiu no TradingView (Reuters): Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 21/12 16h26
-id: E05-PLTR-bfbeea372a-2026-12-21 · status: pendente
+id: E05-PLTR-bfbeea372a-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement
 TradingView (Reuters) · 21/12 08h00 · fonte única · licença: manchete
@@ -35,7 +47,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: JPM
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 21/12 08h00
-id: E05-JPM-53db234928-2026-12-21 · status: pendente
+id: E05-JPM-53db234928-2026-12-21 · status: expirado
 
 [ATENÇÃO] E05 · INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?
 Yahoo Finance · 21/12 15h10 · fonte única · licença: resumo
@@ -261,8 +273,11 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (108)
+## OUTRAS NOTÍCIAS (só manchete) (111)
 
+· USDBRL Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65 (Money Times) https://www.moneytimes.com.br/ibovespa-21-12-26-lils/
+· USDBRL Dólar fecha estável ante o real em dia de liquidez reduzida nos mercados Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-fecha-estavel-ante-o-real-em-dia-de-liquidez-reduzida-nos-mercados-2159143
+· GOOGL Alphabet vs Anthropic stock: Why a top analyst favours Google (TradingView (Reuters)) https://www.tradingview.com/news/invezz:8960da674094b:0-alphabet-vs-anthropic-stock-why-a-top-analyst-favours-google/
 · NVDA Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4979514-nvidia-the-selloff-of-a-lifetime-the-opportunity-of-a-decade
 · USDBRL Dólar fecha em leve queda, com baixa liquidez e atenção à inflação no Brasil e nos EUA (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-leve-queda-com-baixa-liquidez-e-atencao-a-inflacao-no-brasil-e-nos-eua
 · AMD AMD: Another Victim Of The AI Balance Sheet Crisis (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4979512-amd-another-victim-of-the-ai-balance-sheet-crisis
@@ -320,7 +335,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · ETH Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:00918bc90094b:0-bitmine-hits-alchemy-of-5-goal-tom-lee-claims-bmnr-plays-an-important-leadership-role-in-ethereum/
 · NVDA Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs (Barron's) https://www.barrons.com/articles/nvidia-stock-price-chip-exports-congress-7a4ad169
 · MINERIO Iron ore price hits over 4-year low on concerns over swelling stocks (Mining.com) https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/
-· BTC Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus
-· NVDA China Will Be “Completely Semiconductor Independent by 2030,” per David Sacks. Nvidia’s China Upside Has an Expiry Date (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/china-completely-semiconductor-independent-2030-143748146.html
-· TESOURO Tesouro Direto: taxas sobem com Focus e reforma tributária no radar (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-taxas-sobem-com-focus-e-reforma-tributaria-no-radar/
-· (+48 manchetes; lista completa em eventos/noticias.json)
+· (+51 manchetes; lista completa em eventos/noticias.json)
