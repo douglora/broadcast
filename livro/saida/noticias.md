@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 10h05
+NOTÍCIAS E FATOS · 21/12 11h05
 
-Pernas: noticias ok 24 novas (18 consultas; descartadas: 485 veículo fora da lista, 46 sem ativo, 51 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 475 veículo fora da lista, 43 sem ativo, 3 teto) · cvm ok 0 novos de 5 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -17,7 +17,32 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · NVDA · China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine
+Yahoo Finance · 21/12 09h36 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Key Takeaways - China's customs data show $31.4 billion more Taiwan-made AI chips coming in over 2025 and 2026 than Taiwan reported shipping to China.
+  – 17 questioning Commerce Secretary Howard Lutnick about how Nvidia (NVDA:NASDAQ) chips ended up in China.
+  – On CNBC's Closing Bell: Overtime, he summed it up: "If you look at the trade data, it looks like China imported about $30 billion more AI chips than Taiwan said it exported.
+  – Those are probably all smuggled chips." That's a lot of hardware to lose track of.
+  – TIKR tracks 65 analysts on Nvidia.
+  – More than 500,000 investors use TIKR to research stocks like this one.
+Link: https://finance.yahoo.com/technology/ai/articles/china-imported-31-4-billion-123630634.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled C…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 21/12 09h36
+id: E05-NVDA-d826784ca5-2026-12-21 · status: pendente
+
+[ATENÇÃO] E05 · JPM · JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns Chart - Yahoo Finance
+Yahoo Finance · 21/12 04h35 · fonte única · licença: resumo
+Link: https://ca.finance.yahoo.com/quote/K55237B49945.KS/seasonality/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns Chart - Yahoo F…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 21/12 04h35
+id: E05-JPM-a5ccc03f75-2026-12-21 · status: pendente
 
 [ATENÇÃO] E05 · JPM · JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield
 CNBC · 21/12 09h48 · fonte única · licença: resumo
@@ -136,8 +161,23 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (15)
+## OUTRAS NOTÍCIAS (só manchete) (30)
 
+· UST REITs Outperform Stocks in 2026, but Treasury Yields Hold the Key to 2027 (Investing.com) https://ca.investing.com/analysis/reits-outperform-stocks-in-2026-but-treasury-yields-hold-the-key-to-2027-200630054
+· BTC Strategy Could Double Without Bitcoin Making Highs (MSTR) (Seeking Alpha) https://seekingalpha.com/article/4979398-strategy-could-double-without-bitcoin-making-highs?source=generic_rss
+· GOOGL Google’s Cloud Business Could Change How Investors Value Alphabet (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/google-cloud-business-could-change-134746463.html
+· USDBRL Cobre sobe com suspensão de mina chilena e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0CJ:0/
+· BRENT Ibovespa sobe 1% com petróleo e ajustes antes do Natal; 5 coisas para saber antes de investir hoje (21) (Money Times) https://www.moneytimes.com.br/ibovespa-5-coisas-21-12-26-lils/
+· PETR4 Petrobras e Banco Banestes pagam dividendos nesta segunda-feira; saiba mais (Suno Noticias) https://www.suno.com.br/noticias/a-petrobras-petr4-agenda-dividendos-21122026/
+· BTC Strategy Raises $629.5 Million From MSTR Sales, Buys Bitcoin and Repurchases STRC (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b1337eb80b242:0-strategy-raises-629-5-million-from-mstr-sales-buys-bitcoin-and-repurchases-strc/
+· BTC Current price of Bitcoin for Dec. 21, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-21-2026/
+· USDBRL Dólar abre em alta nesta segunda (21), a R$ 5,68; Bolsa também sobe (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-nesta-segunda-21-a-r-568.shtml
+· USDBRL Ibovespa sobe com reforma tributária e inflação dos EUA no radar; dólar cai (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-21-dezembro-2026/
+· BRENT Oil prices stable as caution remains over Middle East backdrop (Reuters) https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/
+· PETR4 Tempo real: Ibovespa reduz ganhos, mas mantém alta com Petrobras (PETR4) e externo positivo; dólar avança (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-21-12-26-lils/
+· JPM BAC, JPM & C: Who Can Best Absorb the Rising Cybersecurity Costs? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:efb707f2b094b:0-bac-jpm-c-who-can-best-absorb-the-rising-cybersecurity-costs/
+· TSM Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVFyRmVzZ29xRG1TTG9JMzRzam0yY2pBR0xsNjRXNHJjWVRjM2VrZ2J3WjZCZ0k0aU1maVlNaUlYM2E4YWVoaTNidThVWUhfdU1EREh6eUthVktaSms3bWZqT2ZGMFJlTmZtdDJtMHVhMVl6eHRlTS1FNWpacUVGUVgzMndqUlFIdXdyRm44c1hpSnlkYTV4dGlnd2pQX0VCSnBDZkJDb2Ytcl9QbGc?oc=5
+· MU Why is Micron stock bouncing back after a brutal post-earnings sell-off? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMixwFBVV95cUxOSVVGQmJJTFJaY0I5OUpxc0Z0Z01CTkFDUkJwekhtSEFHVzVla1o2d1d5d0lpczlILUUybU5GdW5CbzVjWjdZYldCVENNdkwwc2RQdjhkNjlDV0dTbVpVTzhZdURCdkVkS01IQ3lqLWg1amNjdWstLVFPR3JIbEg5OWxXX3J4Ym5aMmt5cGVBemdNSEN0dk1RQVdHbHY4YmMxeDEyVXZwVlZ5cmliVVZaTEJEN0w2V2RtTGJCVDJXazFBME1vR3Bj?oc=5
 · ETH Ethereum plans to suspend security penalty over quantum attack concerns (CoinDesk) https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns
 · USDBRL Dólar à vista avança descolado do exterior e fluxo de saída pode explicar pressão (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/21/dolar-a-vista-avanca-descolado-do-exterior-e-fluxo-de-saida-pode-explicar-pressao.ghtml
 · PETR4 Petrobras vence terceira arbitragem movida por minoritários e afasta pedido de indenização (ADVFN) https://br.advfn.com/jornal/2026/12/petrobras-vence-terceira-arbitragem-movida-por-minoritarios-e-afasta-pedido-de-indenizacao
