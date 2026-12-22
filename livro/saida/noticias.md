@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 22/12 17h05
+NOTÍCIAS E FATOS · 22/12 18h05
 
-Pernas: noticias ok 5 novas (18 consultas; descartadas: 521 veículo fora da lista, 29 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 517 veículo fora da lista, 26 sem ativo, 17 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (12)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+Investing.com · 22/12 15h01 · fonte única · licença: manchete
+Link: https://ca.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-5025983
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: TSLA
+Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 22/12 15h01
+id: E05-TSLA-061fad3b47-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
@@ -32,7 +41,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 14h51
-id: E05-NVDA-d574dcb6bb-2026-12-22 · status: pendente
+id: E05-NVDA-d574dcb6bb-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
 ADVFN · 22/12 13h39 · fonte única · licença: manchete
@@ -41,7 +50,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: AXIA3
 Como falar: 'saiu no ADVFN: Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 22/12 13h39
-id: E05-AXIA3-babbce3b8f-2026-12-22 · status: pendente
+id: E05-AXIA3-babbce3b8f-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns
 Investing.com · 22/12 14h21 · fonte única · licença: manchete
@@ -167,8 +176,23 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (116)
+## OUTRAS NOTÍCIAS (só manchete) (131)
 
+· USDBRL Dólar fecha estável ante o real com exterior e inflação no foco (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/22/dolar-fecha-estavel-ante-o-real-com-exterior-e-inflacao-no-foco.htm
+· USDBRL Dólar cai com cautela fiscal, expectativa por inflação e possíveis mudanças na equipe econômica sob comando de Trabuco (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-cai-com-cautela-fiscal-expectativa-por-inflacao-e-possiveis-mudancas-na-equipe-economica-sob-comando-de-trabuco
+· USDBRL Dólar recua a R$ 5,65 antes de dados de inflação do Brasil e dos EUA (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/fechamento-dolar-e-bolsa-22-de-dezembro-de-2026.ghtm
+· USDBRL Dólar termina estável; Bolsa cai com risco fiscal e exterior (Poder360) https://www.poder360.com.br/poder-economia/dolar-termina-estavel-bolsa-cai-com-risco-fiscal-e-exterior/
+· AMD Advanced Micro Devices declines 7% as tech stocks lose ground (AMD) (Seeking Alpha) https://seekingalpha.com/news/4685927-advanced-micro-devices-declines-7-as-tech-stocks-lose-ground
+· MRVL Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:20f1819ca094b:0-marvell-stock-falls-7-as-china-chip-bill-overshadows-security-win/
+· JPM Fed Gives JPMorgan, BofA Unexpected Capital Reprieve (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:09051f795094b:0-fed-gives-jpmorgan-bofa-unexpected-capital-reprieve/
+· PLTR Michael Burry Makes $208 Bet Against Palantir Stock (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:df273f76c094b:0-michael-burry-makes-208-bet-against-palantir-stock/
+· NVDA Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-already-left-china-ai-201712682.html
+· NVDA Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:2eec9421b094b:0-intel-wins-up-to-22-billion-in-china-ai-chip-pledges-as-nvidia-pauses/
+· AMD Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:72fdfde60094b:0-mizuho-lifts-amd-stock-target-to-620-as-congress-votes-on-chip-exports/
+· AVGO Five Customers Now Bring In Half of Broadcom's Revenue (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0e476641e094b:0-five-customers-now-bring-in-half-of-broadcom-s-revenue/
+· AXIA3 Âmbar e Axia disputam R$ 162 milhões com geradoras da Ceiba Energy (UOL Economia) https://megawhat.uol.com.br/geracao/ambar-e-axia-disputam-r-162-milhoes-com-geradoras-da-ceiba-energy/
+· INTC AI Chip Export Curbs Might Change The Case For Investing In Intel (INTC) (Yahoo Finance) https://ca.finance.yahoo.com/news/ai-chip-export-curbs-might-200842599.html
+· KO Coca-Cola (KO) Stock May Trade Near Fair Value After Nordic Bottling Shift (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxPTWx5UGJpT0FiMFF1TUxQeVFfY3VVWFdQcjVtNDFiSmUteUtVYmF5Q3Q2Z3hEUmpzRzVsTmhYNzltbWhvdUd1WVI3Sk5VYktlN29JZVpMLWFLUm1zTlRaU0VOaEFDM0k3cGtrR3lzampyOUJQeDZ5Z2k1WV8ybmhXMTNtQU1vM1RSOVM0S0l3M3U?oc=5
 · NVDA Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move (Reuters) https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/
 · BRENT Brent Surges to $94 in Pre-Christmas Rally (OilPrice.com) https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html
 · MU Is Micron Stock a Buy on the Dip With Huge Revenue Growth and a Cheap Stock Valuation? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-buy-dip-huge-155501787.html
@@ -214,19 +238,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · AMD AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-draws-higher-target-162030691.html
 · BTC Before the bell: Did Bitcoin take a Christmas break? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bell-did-bitcoin-christmas-break-161824831.html
 · LITE Tech slide sends Lumentum Holdings lower by 10% (LITE) (Seeking Alpha) https://seekingalpha.com/news/4685826-tech-slide-sends-lumentum-holdings-lower-by-10
-· NVDA Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill (Barron's) https://www.barrons.com/articles/ai-chip-stocks-nvidia-amd-congress-export-restrictions-04998907
-· BTC Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-had-brutal-2027-price-153103540.html
-· BTC 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/leverage-not-left-market-bitcoin-151813849.html
-· JPM JPM & BAC Get Capital Relief: Can Shareholder Returns Improve? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:2ac4a3b4c094b:0-jpm-bac-get-capital-relief-can-shareholder-returns-improve/
-· TESOURO Tesouro Direto hoje: títulos de longo prazo pagam mais em meio a nova preocupação fiscal (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-titulos-de-longo-prazo-pagam-mais-em-meio-a-nova-preocupacao-fiscal/
-· USDBRL Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65 (Estadao) https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5
-· COHR Coherent slides 14% amid sector retreat (COHR) (Seeking Alpha) https://seekingalpha.com/news/4685825-coherent-slides-14-amid-sector-retreat
-· ITUB4 Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA (Money Times) https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/
-· TSLA Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:a7fb521a4094b:0-tesla-s-eu-registrations-soar-141-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/
-· BTC Bitcoin: Don't Expect A Bullish Cycle In 2027 (BTC-USD) (Seeking Alpha) https://seekingalpha.com/article/4979684-bitcoin-dont-expect-a-bullish-cycle-in-2027
-· NVDA Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks (Reuters) https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/
-· JPM JPMorgan opens Kinexys blockchain platform to banks in Japan (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/jpmorgan-opens-kinexys-blockchain-platform-143917523.html
-· BTC Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143425963.html
-· AMD AMD Stock Falls — What's at Stake as AI Chip Export Bill Reaches Trump's Desk? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:74ec84b80094b:0-amd-stock-falls-what-s-at-stake-as-ai-chip-export-bill-reaches-trump-s-desk/
-· AMZN Surprisingly, Amazon Is Leading Hyperscaler Returns This Year (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4979658-surprisingly-amazon-is-leading-hyperscaler-returns-this-year
-· (+56 manchetes; lista completa em eventos/noticias.json)
+· (+71 manchetes; lista completa em eventos/noticias.json)

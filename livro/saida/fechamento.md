@@ -1,97 +1,94 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · seg 21/12 · 23h38 BRT
-Relógios: Yahoo 23h38 · DI ajuste D0 · Tesouro base
-  21/12 · UST CMT D0 · PTAX 21/12
+FECHAMENTO DO LIVRO · ter 22/12 · 18h05 BRT
+Relógios: Yahoo 18h05 · DI ajuste D0 · Tesouro base
+  22/12 · UST CMT D0 · PTAX 22/12
 
-ALERTAS DO DIA (26 · 1 crítico)
-[CRÍTICO] C01 A curva ABRIU: F30 7 pregões seguidos
-          (-61 bps) · F32 7 pregões seguidos (-64
-          bps) · F35 7 pregões seguidos (-64 bps)
-          (ajuste B3 21/12)
-[ATENÇÃO] C02 Inclinação da curva DI: F35-F28 -30
-          bps em 5 pregões · F30-F28 -21 bps em 5
+ALERTAS DO DIA (24 · 2 críticos)
+[CRÍTICO] C01 A curva FECHOU: F30 8 pregões seguidos
+          (-73 bps) · F32 8 pregões seguidos (-77
+          bps) · F35 -40 bps em 5 pregões (ajuste B3
+          22/12)
+[CRÍTICO] T08 WQTM entrou em queda de -30% do pico:
+          -33% do pico de 52s (US$ 47,10 em 02/06) a
+          US$ 31,70
+[ATENÇÃO] C05 Pre 2032 FECHA 17 bps (PU +0,8%) (base
+          22/12)
+[ATENÇÃO] C02 Inclinação da curva DI: F35-F28 -34
+          bps em 5 pregões · F30-F28 -24 bps em 5
           pregões
-[ATENÇÃO] T01 COHR fechou abaixo da média de 200
-          dias pela 1ª sessão: US$ 284,48 vs MM200
-          US$ 296,76 (-4,1%)
-[ATENÇÃO] E05 PLTR · Alex Karp Bets on Shorter
-          Contracts as Palantir Stock Tops $500
-          Billion
-[ATENÇÃO] E05 JPM · Weekly Recap: JPMorgan earnings
-          miss estimates and joins banks’ $408
-          million settlement
-[ATENÇÃO] E05 INTC · What Does Intel (INTC) Need To
-          Prove After Its Lawsuit And Fab 28
-          Disruption?
-[ATENÇÃO] E05 BBDC4 · Novo chairman do Bradesco
-          assume cargo e vê cenário difícil para
-          bancos em 2027
-[ATENÇÃO] E05 INTC · What Does Intel (INTC) Need To
-          Prove After Its Lawsuit And Fab 28
-          Disruption?
-(+18 em alertas.md)
+[ATENÇÃO] C03 DI em nível: F30 cruzou 13,50% (para
+          baixo, agora 13,46%)
+[ATENÇÃO] C06 Inflação implícita: implícita 2029
+          +211 bps acima do Focus · implícita 2032
+          -24 bps na semana · implícita 2032 cruzou
+          6,00%
+[ATENÇÃO] T01 MU fechou abaixo da média de 200 dias
+          pela 1ª sessão: US$ 773,91 vs MM200 US$
+          806,34 (-4,0%)
+[ATENÇÃO] T03 VGT formou death cross: MM50 US$
+          110,82 cruzou abaixo da MM200 US$ 111,72
+          pela 2ª sessão; preço US$ 107,10, -4,1% da
+          MM200, +13% em 12m
+(+16 em alertas.md)
 
-ALTAS  AXIA3 +3,2% · ALUP4 +3,2% · MRVE3 +2,9% ·
-       GOOGL +2,7% · AVGO +2,4%
-BAIXAS ETH -4,3% · BTC -3,5% · COHR -3,0% · GFS
-       -1,5% · AMD -1,5%
+ALTAS  BRENT +3,7% · MELI34 +2,0% · CVX +2,0% ·
+       RARA11 +2,0% · REMX +1,4%
+BAIXAS COHR -13% · LITE -8,1% · MRVL -7,6% · AMD
+       -5,8% · MRVE3 -5,5%
 
-NOTÍCIAS E FATOS (14 com materialidade ·
+NOTÍCIAS E FATOS (13 com materialidade ·
   noticias.md)
-· PLTR Alex Karp Bets on Shorter Contracts as
-  Palantir Stock Tops $500 Billion (TradingView
-  (Reuters))
-· JPM Weekly Recap: JPMorgan earnings miss estimates
-  and joins banks’ $408 million settlement
-  (TradingView (Reuters))
-· INTC What Does Intel (INTC) Need To Prove After
-  Its Lawsuit And Fab 28 Disruption? (Yahoo Finance)
-· BBDC4 Novo chairman do Bradesco assume cargo e vê
-  cenário difícil para bancos em 2027 (InfoMoney)
-· INTC What Does Intel (INTC) Need To Prove After
-  Its Lawsuit And Fab 28 Disruption? (Yahoo Finance)
-· NOK Weekly Recap: Nokia's credit outlook raised to
-  Positive and BT partnership extended to 2034
-  (TradingView (Reuters))
-  (+8)
+· TSLA Piper Sandler raises Tesla stock price target
+  to $490 on margin outlook (Investing.com)
+· NVDA Nvidia stock extends losses as S&P cuts chip
+  giant's credit rating (Yahoo Finance)
+· NVDA Nvidia stock extends losses as S&P cuts chip
+  giant's credit rating (Yahoo Finance)
+· AXIA3 Axia Energia conclui emissão de debêntures
+  de R$ 1,1 bilhão (ADVFN)
+· NVDA S&P cuts Nvidia credit rating, slaps negative
+  outlook amid governance concerns (Investing.com)
+· TESOURO Debêntures isentas pagam até IPCA+8,4%
+  após onda de resgates (InfoMoney)
+  (+7)
 
 CURVAS · taxa (Δ bps)
-DI (D0, Δ dia·sem bps) F28 13,57 (+4·-3) F29 13,47
-    (+3·-16) F30 13,59 (+2·-24) F32 13,76 (-0·-29)
-    F35 13,86 (-3·-33)
-    ABRIU; F35-F28 +29 bps (-7)
-TD (base 21/12, site do TD 18h00, Δ desde 18/12) Pre
-    2029 13,57 (+7) · Pre 2031 13,95 (-8) · Pre 2032
-    13,95 (+8) · IPCA+ 2032 7,44 (-2) · IPCA+ 2035
-    7,46 (-6) · IPCA+ 2040 7,16 (+9) · IPCA+ 2050
-    7,15 (+6) · IPCA+ 2029 7,04 (-4)
-    Implícita 2029 6,10% · 2032 6,06% · 2031/32
-    (descasado) 6,06% vs Focus IPCA 2027 5,38%
-UST (D0) 2y 4,86 (+5) · 10y 5,02 (+4) · 30y 5,41
-    (+4) · 2s10s +16 (-1)
-Regime: VIX 17,0 (-2,2%) · score risco 0 de 6 ·
-    regime de vol LIGADO
+DI (D0, Δ dia·sem bps) F28 13,53 (-5·-6) F29 13,37
+    (-10·-23) F30 13,46 (-12·-30) F32 13,63
+    (-13·-36) F35 13,74 (-12·-40)
+    FECHOU; F35-F28 +22 bps (-7)
+TD (base 22/12, site do TD 18h00, Δ desde 21/12) Pre
+    2029 13,49 (-10) · Pre 2031 13,87 (-1) · Pre
+    2032 13,81 (-17) · IPCA+ 2032 7,43 (-4) · IPCA+
+    2035 7,47 (+5) · IPCA+ 2040 7,20 (0) · IPCA+
+    2050 7,15 (-3) · IPCA+ 2029 7,05 (+3)
+    Implícita 2029 6,02% · 2032 5,94% · 2031/32
+    (descasado) 5,99% vs Focus IPCA 2027 5,38%
+UST (D0) 2y 4,85 (-1) · 10y 5,02 (0) · 30y 5,41 (0)
+    · 2s10s +17 (+1)
+Regime: VIX 17,3 (+1,8%) · score risco 0 de 6
 
 LEITURA DA MESA
 <<LEITURA_DA_MESA>>
 
 AGENDA
-ter 22/12 11:00 Leilao do Tesouro: LTN/NTN-F
-ter 22/12 ex-dividendo GFS US$ 0,12 (último
-    provento, Yahoo)
-ter 22/12 ex-dividendo PETR4 R$ 1,19 (último
-    provento, Yahoo)
 qua 23/12 09:00 IPCA-15 de dezembro (IBGE)
 qua 23/12 10:30 PCE de novembro e PIB 3T26 (3a
     estimativa) (BEA) (a confirmar)
 qui 24/12 11:00 Leilao do Tesouro: NTN-B
+seg 28/12 08:25 Relatorio Focus (BCB)
 ter 29/12 ex-dividendo BBDC4 R$ 0,02 (último
     provento, Yahoo)
 seg 04/01 ex-dividendo ITUB4 R$ 0,02 (último
     provento, Yahoo)
 
-LACUNAS: nenhuma perna falhou.
+LACUNAS: BTC: barra de 22/12 não bate com a cotação
+  do Yahoo às 21:06 (45.405,64 contra 47.334,77,
+  +4.25%); variação do dia a confirmar; ETH: barra
+  de 22/12 não bate com a cotação do Yahoo às 21:06
+  (1.479,95 contra 1.531,72, +3.50%); variação do
+  dia a confirmar.
 Fontes: Yahoo Finance · B3 Boletim Diário · site do
   Tesouro Direto · Treasury.gov CMT · BCB
 ```
@@ -100,86 +97,86 @@ BLOCO B
 ```
 VARIAÇÃO %         últ  dia   1s   1m   6m   1a  YTD
 UCITS (USD)
-VWRA   Mundo    181,68 +0,5 +2,8 +3,8 -4,4 +7,6 +6,5
-CSPX   S&P500   792,91 +0,5 +3,7 +4,0 -1,5 +8,3 +7,4
-CNDX   Nasdaq    1.595 +0,1 +5,1 +8,1 -8,3 +9,8 +8,7
-VHYA   AltDiv   102,38  0,0 +0,7 +0,7 -1,4  +11  +10
-WUTI   Utilit    69,62 +0,6 +0,7 +0,3 -1,8 +5,7 +5,2
-RBOT   Robot     18,64  0,0 +4,5 +7,0  -15  +15  +14
-IUAA   RF EUA     5,68 -0,1 -0,7 +0,1 -1,0 -0,8 -1,2
-IB01   T-bill   123,10  0,0 +0,1 +0,3 +1,9 +3,7 +3,5
+VWRA   Mundo    180,90 -0,4 +3,9 +3,4 -3,0 +6,6 +6,0
+CSPX   S&P500   788,77 -0,5 +4,9 +3,5 -0,7 +7,1 +6,8
+CNDX   Nasdaq    1.574 -1,3 +5,1 +6,7 -7,0 +8,4 +7,2
+VHYA   AltDiv   102,86 +0,5 +2,8 +1,1 -0,1  +12  +11
+WUTI   Utilit    70,07 +0,6 +1,8 +1,0 -1,3 +7,5 +5,9
+RBOT   Robot     18,31 -1,8 +4,4 +5,1  -13  +12  +12
+IUAA   RF EUA     5,68 -0,1 -0,7  0,0 -1,2 -0,8 -1,3
+IB01   T-bill   123,08  0,0 +0,1 +0,3 +1,9 +3,7 +3,5
 ETFs EUA (USD)
-SPY    S&P 500  731,48 +0,6 +5,2 +6,4 -1,2 +8,7 +8,5
-QQQ    Nasdaq   677,99 +0,2 +7,5  +12 -7,9  +11  +11
-SMH    Semis    465,93 -0,7  +13  +17  -30  +32  +30
-SOXX   SOXX     147,52 -0,8  +14  +20  -32  +48  +47
-XLK    Tech SP  168,59 +0,3  +10  +13  -12  +17  +18
-VGT    Tech VG  109,47 +0,4 +9,7  +12 -8,9  +16  +17
-IGV    Softwar  104,61 +0,2 +9,0  +14  +20 -2,9 -1,0
-BOTZ   Robotic   31,62 +1,8 +7,6  +16  -17  -12  -13
+SPY    S&P 500  728,57 -0,4 +6,2 +6,0 -0,1 +7,6 +8,0
+QQQ    Nasdaq   669,19 -1,3 +7,0  +10 -6,0 +8,6 +9,5
+SMH    Semis    443,85 -4,7 +8,7  +11  -28  +24  +24
+SOXX   SOXX     140,61 -4,7 +9,5  +14  -30  +39  +41
+XLK    Tech SP  164,79 -2,3 +8,6  +11  -10  +14  +15
+VGT    Tech VG  107,10 -2,2 +8,1 +9,8 -7,4  +13  +14
+IGV    Softwar  103,41 -1,1 +7,0  +13  +18 -5,1 -2,1
+BOTZ   Robotic   31,31 -1,0 +6,7  +15  -15  -14  -14
 Temáticos: quântica e metais (USD)
-QNTM   Quantum   26,10 +2,4  +10  +23  -17 +3,3 +4,0
-QANT   Quantum    5,24 +1,4 +6,1  +16  -20 +2,5 +3,8
-WQTM   Quantum   33,26 +1,5  +11  +30  -22  +10  +11
-WQTMUS Quantum   28,06 -0,4  +13  +33  -26 +6,7 +8,4
-QTUM   Quantum  132,90 -0,8 +9,8  +19  -21  +21  +22
-REMX   TerrasR   45,93 +2,0 +6,2  +12  -52  -34  -36
+QNTM   Quantum   24,94 -4,4 +5,2  +18  -20 -3,4 -0,6
+QANT   Quantum    5,08 -3,0 +4,3  +12  -22 -4,8 +0,6
+WQTM   Quantum   31,70 -4,7 +5,3  +24  -25 +1,1 +5,9
+WQTMUS Quantum   26,75 -4,7 +6,7  +27  -29 -2,1 +3,4
+QTUM   Quantum  128,35 -3,4 +5,7  +15  -21  +15  +18
+REMX   TerrasR   46,57 +1,4 +8,1  +13  -48  -36  -36
 EUA · Semicondutores e óptica
-NVDA   Nvidia   141,44 +0,2  +14  +13  -32  -22  -24
-AMD    AMD      504,94 -1,5  +24  +19 -8,5 +137 +136
-AVGO   Broadco  399,79 +2,4  +15  +32 +2,3  +19  +16
-MRVL   Marvell  174,90 -0,2  +19  +43  -43 +108 +106
-INTC   Intel     59,20 +0,7  +14  +15  -58  +61  +60
-MU     Micron   800,00 -0,8 +8,2  +35  -34 +201 +181
-TSM    TSMC     358,04 +0,8  +11  +13  -23  +25  +19
-GFS    GlobalF   39,50 -1,5  +10  +11  -56 +8,3  +14
-LITE   Lumentu  688,78 -0,3  +20  +50  -23  +85  +87
-COHR   Coheren  284,54 -3,0  +13  +52  -33  +53  +54
-NOK    Nokia      8,37 +0,2  +12  +22  -42  +29  +29
+NVDA   Nvidia   134,93 -4,6  +13 +7,7  -32  -26  -27
+AMD    AMD      475,64 -5,8  +14  +12 -8,5 +121 +122
+AVGO   Broadco  388,94 -2,7  +11  +28 +2,7  +15  +13
+MRVL   Marvell  161,53 -7,6 +8,3  +32  -42  +91  +90
+INTC   Intel     56,87 -3,9  +11  +11  -57  +56  +54
+MU     Micron   773,91 -3,3 +4,1  +30  -26 +180 +171
+TSM    TSMC     347,12 -3,0 +9,4 +9,3  -20  +20  +15
+GFS    GlobalF   37,72 -4,5 +4,9 +6,1  -55 +4,0 +8,4
+LITE   Lumentu  632,87 -8,1 +8,1  +37  -24  +62  +72
+COHR   Coheren  248,48  -13 -1,1  +33  -35  +30  +35
+NOK    Nokia      8,15 -2,6 +9,5  +19  -40  +25  +26
 EUA · Tecnologia e plataformas
-META   Meta     722,49 +1,4 +9,6  +29  +28  +10 +9,8
-GOOGL  Google   290,16 +2,7 +8,8 +9,5  -17 -5,3 -7,0
-AMZN   Amazon   269,62 +2,0 +6,5 +9,2  +16  +19  +17
-PLTR   Palanti  207,04 +1,4  +18  +44  +73 +7,1  +16
-TSLA   Tesla    391,54 -0,5 +8,0  +13 -3,3  -19  -13
-BABA   Alibaba   84,72 +1,3 -0,7 +4,5  -19  -43  -42
+META   Meta     732,04 +1,3  +11  +31  +30  +11  +11
+GOOGL  Google   289,92 -0,1  +10 +9,4  -16 -6,2 -7,1
+AMZN   Amazon   272,83 +1,2 +8,8  +11  +17  +19  +18
+PLTR   Palanti  205,75 -0,6  +16  +43  +76 +6,1  +16
+TSLA   Tesla    392,16 +0,2 +7,1  +13 +2,8  -20  -13
+BABA   Alibaba   84,67 -0,1 +2,1 +4,4  -17  -43  -42
 EUA · Bancos
-JPM    JPM      305,93 +0,6 +4,0 -1,5 -6,8 -1,7 -3,2
-BAC    BofA      46,90 +0,7 +6,0 +0,4  -17  -13  -13
+JPM    JPM      307,60 +0,5 +5,9 -0,9 -7,1 -3,0 -2,7
+BAC    BofA      46,54 -0,8 +5,3 -0,4  -19  -15  -13
 EUA · Consumo, energia e indústria
-KO     Coca      92,78 -0,6 -0,7 -3,8  +18  +36  +36
-CVX    Chevron  204,29 +1,9 +3,8 -2,0  +19  +43  +39
-MMM    3M       185,23 -0,1 +2,0 +4,1  +14  +16  +18
+KO     Coca      93,29 +0,5  0,0 -3,3  +18  +36  +37
+CVX    Chevron  208,34 +2,0 +8,8  0,0  +20  +44  +42
+MMM    3M       184,84 -0,2 +3,7 +3,8  +15  +18  +18
 Hipótese (ETF país, a confirmar)
-EWY    Coreia   127,41 +1,6 +3,3  +17  -34  +58  +48
-MCHI   China     46,76 +0,8 +1,2 +3,0  -10  -21  -21
+EWY    Coreia   124,59 -2,2 +4,4  +14  -27  +53  +45
+MCHI   China     46,90 +0,3 +2,2 +3,3 -8,3  -21  -20
 BR (R$)
-EQTL3  Equatr    35,57 +1,9 +2,3 +8,8 -4,9 -7,2 -7,0
-SAPR4  Sanepar    6,64 +1,8 +2,3 +0,3 -9,4  -11  -14
-KLBN4  Klabin     2,78 +0,7 +1,1  -17  -18  -24  -26
-ALUP4  Alupar    10,76 +3,2 +1,4 +3,0 +6,8  +11 +8,7
-ITUB4  Itau      39,17 +2,0 +2,2 -2,2 -4,1 +4,4 +2,1
-BBDC4  Bradesc   14,20  0,0 +4,3 +2,8  -16  -16  -17
-PETR4  Petro     41,57 +2,2 +5,1 +0,3  +13  +51  +48
-VALE3  Vale      55,75 +1,3 +0,5 -4,7  -29  -19  -20
-MELI34 MeLi      69,81  0,0 +1,4 +3,7 +2,3  -24  -24
-UGPA3  Ultra     32,10 +1,7 +5,2 +5,7  +35  +66  +63
-AXIA3  Axia      49,97 +3,2 +5,1 +8,6 -5,4  -20 -1,3
-ITSA4  Itausa    12,89 +1,7 +2,1 -2,0 -0,2  +15  +13
-BBAS3  BB        14,93 -1,3 -0,9 +4,4  -23  -29  -30
-SBSP3  Sabesp    27,92 +0,9 +0,6 +2,1 +2,9  +11 +8,4
-SMAL11 SmallC   100,51 +1,5 +2,4 +3,0 -4,8 -9,5  -11
-RARA11 TerrasR   11,72 +0,7 +3,0 -0,3    -    -    -
-DIRR3  Direc      9,40 +0,6 +9,3 +7,6  -32  -32  -33
-MRVE3  MRV        4,91 +2,9 -3,2 +7,0 -0,8  -37  -37
-CURY3  Cury      26,95 +1,6 +8,8 +7,8  -17 -9,9  -10
+EQTL3  Equatr    34,81 -2,1 +0,1 +6,5 -8,3 -6,5 -9,0
+SAPR4  Sanepar    6,64  0,0 +0,8 +0,3  -11  -10  -14
+KLBN4  Klabin     2,72 -2,2 -0,7  -19  -19  -27  -28
+ALUP4  Alupar    10,63 -1,2 +1,1 +1,7 +3,8  +13 +7,4
+ITUB4  Itau      38,81 -0,9 +3,2 -3,1 -5,2 +3,2 +1,2
+BBDC4  Bradesc   14,08 -0,8 +4,4 +1,9  -18  -16  -17
+PETR4  Petro     40,67 +0,7 +7,2 +1,0  +13  +52  +49
+VALE3  Vale      54,77 -1,8 -0,8 -6,3  -29  -23  -22
+MELI34 MeLi      71,23 +2,0 +5,6 +5,8 +4,8  -22  -23
+UGPA3  Ultra     32,16 +0,2 +5,3 +5,9  +34  +67  +64
+AXIA3  Axia      49,11 -1,7 +2,0 +6,8 -9,4 +0,9 -3,0
+ITSA4  Itausa    12,69 -1,6 +2,1 -3,5 -2,3  +14  +12
+BBAS3  BB        14,50 -2,9 -2,9 +1,4  -27  -30  -32
+SBSP3  Sabesp    27,38 -1,9 -0,4 +0,1  0,0 +9,0 +6,3
+SMAL11 SmallC    99,13 -1,4 +0,5 +1,6 -6,5 -9,3  -12
+RARA11 TerrasR   11,95 +2,0 +5,5 +1,7    -    -    -
+DIRR3  Direc      9,21 -2,0 +6,2 +5,4  -33  -31  -35
+MRVE3  MRV        4,64 -5,5 -8,1 +1,1 -5,3  -39  -40
+CURY3  Cury      26,44 -1,9 +5,8 +5,7  -20 -9,2  -12
 Macro
-USDBRL USD/BRL  5,6568  0,0 -2,0 -4,9 +9,8 +2,5 +3,3
-DXY    DXY      106,16 -0,1 +0,2 +2,3 +5,1 +7,7 +8,0
-BRENT  Brent     90,61 +0,7 +6,9 -2,1  +16  +50  +49
-BTC    BTC      44.803 -3,5 -2,0  -25  -30  -49  -49
-ETH    ETH       1.474 -4,3 +6,5  -12  -15  -51  -50
-MINER* Minerio   89,51 -0,1 -1,0 -1,3  -11  -16  -16
+USDBRL USD/BRL  5,6540  0,0 -2,0 -5,0 +9,6 +2,1 +3,2
+DXY    DXY      106,12  0,0 +0,4 +2,2 +4,6 +8,0 +8,0
+BRENT  Brent     93,95 +3,7  +13 +1,5  +22  +51  +54
+BTC*   BTC           -    -    -    -    -    -    -
+ETH*   ETH           -    -    -    -    -    -    -
+MINER* Minerio   89,16 -0,4 -0,6 -1,7  -12  -17  -17
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P
@@ -195,6 +192,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 619 CNY/t (2026-12-22).
-Celulose: proxy SHFE SP (fibra longa) 4.596 CNY/t;
+Minério: proxy Dalian 622 CNY/t (2026-12-22).
+Celulose: proxy SHFE SP (fibra longa) 4.534 CNY/t;
 BHKP sem série diária.

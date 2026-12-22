@@ -1,29 +1,29 @@
-ALERTAS · intradia
+ALERTAS · Fechamento 18h
 
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns
-Investing.com · 22/12 14h21 · fonte única · licença: manchete
-Link: https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: NVDA
-Como falar: 'saiu no Investing.com: S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 22/12 14h21
-ids: E05-NVDA-884272609c-2026-12-22
+[CRÍTICO] CURVA · C01 A curva FECHOU: F30 8 pregões seguidos (-73 bps) · F32 8 pregões seguidos (-77 bps) · F35 -40 bps em 5 pregões (ajuste B3 22/12) / C05 Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12) / C02 Inclinação da curva DI: F35-F28 -34 bps em 5 pregões · F30-F28 -24 bps em 5 pregões
+DI F28 13,53 (-5) · F29 13,37 (-10) · F30 13,46 (-12) · F32 13,63 (-13) · F35 13,74 (-12)
+Inclinação F35-F28 +22 bps (-7)
+TD Pre 2029 13,49 (-10) · IPCA+ 2032 7,43 (-4) · IPCA+ 2040 7,20 (0) · IPCA+ 2050 7,15 (-3) PU +0,7% · Pre 2032 13,81 (-17) PU +0,8%
+F35-F28 +21 bps (-7 dia · -34 5 pregões)
+F30-F28 -6 bps (-8 dia · -24 5 pregões)
+Implícita 2029: 6,11% (-13 bps na semana) vs Focus IPCA 2029 4,00% (+211 bps)
+Implícita 2032: 5,94% (-24 bps na semana) vs Focus IPCA 2030 3,95% (+199 bps)
+Implícita 2031/32 (descasado): 5,96% (-23 bps na semana) vs Focus IPCA 2030 3,95% (+201 bps)
+Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
+Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
+Fonte: B3 ajuste 22/12 · Tesouro Transparente base 22/12; BCB Focus · Tesouro Transparente, base 22/12 · ajuste B3 22/12
+Push: [CRÍTICO] DI A curva FECHOU | TESOURO Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12) | DI Inclinação da curva DI +2 · detalhe na sessão
+ids: C01-DI-fechou-2026-12-22, C05-TESOURO-fechou-2026-12-22, C02-DI-inclinacao-2026-12-22, C03-DI-di-2026-12-22, C06-TESOURO-implicita-2026-12-22
 
-(pendente de slot anterior) [ATENÇÃO] E05 · TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
-InfoMoney · 22/12 05h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Publicidade O ano de 2027 promete ser difícil para o mercado de crédito privado, com juros ainda altos e economia mais fraca aumentando o risco de novos casos de inadimplência e exigindo maior seletividade dos investido…
-  – No ano, até novembro, os fundos incentivados registraram resgates líquidos de R$ 32,8 bilhões, com saídas líquidas em sete dos oito meses desde abril, segundo dados da Idex Analytics.
-  – No período, os resgates somaram R$ 147,8 bilhões, contra captação de R$ 115,1 bilhões.
-  – Com isso, o patrimônio dos fundos recuou de R$ 297,8 bilhões em março, o pico da série, para R$ 259,7 bilhões em novembro, queda de 12,8%.
-  – A virada ocorre depois de dois anos de forte expansão, com captação líquida de R$ 194,5 bilhões em 2024 e 2025.
-  – “De maneira geral, o interesse vai aumentar e as taxas fecham e você tem um ganho dos investidores na compra direta e dos fundos de crédito”, diz Rodrigues, que recomenda, porém, bastante seletividade para o investidor…
-Link: https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/
-Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
-Ativos: TESOURO
-Como falar: 'saiu no InfoMoney: Debêntures isentas pagam até IPCA+8,4% após onda de resgates; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 22/12 05h00
-ids: E05-TESOURO-b4ce7f39c4-2026-12-22
+[CRÍTICO] T08 · WQTM entrou em queda de -30% do pico: -33% do pico de 52s (US$ 47,10 em 02/06) a US$ 31,70
+1m +24% · 6m -25% · 12m +1,1%
+S&P 500: 1m +5,9% · 6m -0,6%: a queda é do ativo, não do mercado
+Por que importa: -30% do pico é o limiar que a indústria chama de queda de -30% do pico; recuperar o pico exige +49%
+Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
+Anula/Confirma: rearma acima de -25% do pico
+Fonte: Yahoo Finance fech. 22/12
+Push: [CRÍTICO] WQTM entrou em queda de -30% do pico · detalhe na sessão
+ids: T08-WQTM--30-2026-12-22
 
 (pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
@@ -49,7 +49,7 @@ Como falar: 'saiu no ADVFN: Axia Energia conclui emissão de debêntures de R$ 1
 Fonte: ADVFN 22/12 13h39
 ids: E05-AXIA3-babbce3b8f-2026-12-22
 
-[ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – "NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks," S&P Global Ratings said in a press release on Tuesday.
@@ -62,20 +62,53 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 14h51
-Push: [ATENÇÃO] NVDA · Nvidia stock extends losses as S&P cuts chip giant's  · detalhe na sessão
 ids: E05-NVDA-9d760d9327-2026-12-22
 
-Info (só linha no Fechamento):
-· E05 NVDA · Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move
-· E05 BRENT · Brent Surges to $94 in Pre-Christmas Rally
-· E05 MU · Is Micron Stock a Buy on the Dip With Huge Revenue Growth and a Cheap Stock Valuation?
-· E05 CVX · Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027?
+[ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+Investing.com · 22/12 15h01 · fonte única · licença: manchete
+Link: https://ca.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-5025983
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: TSLA
+Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 22/12 15h01
+Push: [ATENÇÃO] TSLA · Piper Sandler raises Tesla stock price target to $490 · detalhe na sessão
+ids: E05-TSLA-061fad3b47-2026-12-22
 
+Info (só linha no Fechamento):
+· T09 REMX +1,4% com volume 3,1x a mediana de 20 sessões, a US$ 46,57
+· E05 USDBRL · Dólar fecha estável ante o real com exterior e inflação no foco
+· E05 USDBRL · Dólar cai com cautela fiscal, expectativa por inflação e possíveis mudanças na equipe econômica sob comando de Trabuco
+· E05 USDBRL · Dólar recua a R$ 5,65 antes de dados de inflação do Brasil e dos EUA
+· E05 USDBRL · Dólar termina estável; Bolsa cai com risco fiscal e exterior
+· E05 AMD · Advanced Micro Devices declines 7% as tech stocks lose ground (AMD)
+· E05 MRVL · Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
+· E05 JPM · Fed Gives JPMorgan, BofA Unexpected Capital Reprieve
+· E05 PLTR · Michael Burry Makes $208 Bet Against Palantir Stock
+· E05 NVDA · Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast
+· E05 NVDA · Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+· E05 AMD · Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports
+· E05 AVGO · Five Customers Now Bring In Half of Broadcom's Revenue
+· E05 AXIA3 · Âmbar e Axia disputam R$ 162 milhões com geradoras da Ceiba Energy
+· E05 INTC · AI Chip Export Curbs Might Change The Case For Investing In Intel (INTC)
+· E05 KO · Coca-Cola (KO) Stock May Trade Near Fair Value After Nordic Bottling Shift
+· T01 MU fechou abaixo da média de 200 dias pela 1ª sessão: US$ 773,91 vs MM200 US$ 806,34 (-4,0%)
+· T03 VGT formou death cross: MM50 US$ 110,82 cruzou abaixo da MM200 US$ 111,72 pela 2ª sessão; preço US$ 107,10, -4,1% da MM200, +13% em 12m
+
+Suprimidos pelo teto (viram linha do Fechamento): T01-MU-perda-2026-12-22 (teto de atenção), T03-VGT-death-2026-12-22 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· pendente  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) · F32 8 pregões seguidos (-77 b
+· pendente  T08 WQTM — WQTM entrou em queda de -30% do pico: -33% do pico de 52s (US$ 47,10 em 02/06) a
+· pendente  C05 TESOURO — Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12)
+· pendente  C02 DI — Inclinação da curva DI: F35-F28 -34 bps em 5 pregões · F30-F28 -24 bps em 5 preg
+· pendente  C03 DI — DI em nível: F30 cruzou 13,50% (para baixo, agora 13,46%)
+· pendente  C06 TESOURO — Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -24 
+· linha     T01 MU — MU fechou abaixo da média de 200 dias pela 1ª sessão: US$ 773,91 vs MM200 US$ 80
+· linha     T03 VGT — VGT formou death cross: MM50 US$ 110,82 cruzou abaixo da MM200 US$ 111,72 pela 2
+· pendente  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
 · pendente  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
-· pendente  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
-· pendente  E05 AXIA3 — AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
+· expirado  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+· expirado  E05 AXIA3 — AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
 · expirado  E05 NVDA — NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance con
 · expirado  E05 TESOURO — TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
 · expirado  E05 NVDA — NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is 
@@ -85,6 +118,7 @@ Alertas do dia (todos, com status):
 · expirado  E05 MU — MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Bu
 · expirado  E05 PETR4 — PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compr
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B
+· linha     T09 REMX — REMX +1,4% com volume 3,1x a mediana de 20 sessões, a US$ 46,57
 · linha     F06 BTC — BTC sobe a US$ 45.487 (cruzou US$ 45.000) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 93,76 (+3,5% no dia · +13% em 5 sessões) (parcial, intradia)
-· (+117 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent sobe a US$ 93,95 (+3,7% no dia · +13% em 5 sessões)
+· (+132 notícias só manchete, em noticias.md)
