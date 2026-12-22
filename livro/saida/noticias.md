@@ -1,8 +1,23 @@
-NOTÍCIAS E FATOS · 22/12 16h51
+NOTÍCIAS E FATOS · 22/12 17h05
 
-Pernas: noticias ok 9 novas (18 consultas; descartadas: 525 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 5 novas (18 consultas; descartadas: 521 veículo fora da lista, 29 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (11)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – "NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks," S&P Global Ratings said in a press release on Tuesday.
+  – Nvidia shares extended losses, falling by around 5% as the AI trade came under renewed pressure.
+  – Shares of chipmaker AMD (AMD) also fell 7% Tuesday amid an overall sector sell-off.
+  – US chipmaker Intel (INTC) sank 6%, and memory chipmaker Micron Technology (MU) also fell nearly 4%.
+  – Shares of rival SK Hynix (SKHY) dropped 6%.
+Link: https://sg.finance.yahoo.com/news/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 14h51
+id: E05-NVDA-9d760d9327-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
@@ -35,7 +50,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Investing.com: S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 22/12 14h21
-id: E05-NVDA-884272609c-2026-12-22 · status: pendente
+id: E05-NVDA-884272609c-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
 InfoMoney · 22/12 05h00 · fonte única · licença: resumo
@@ -51,7 +66,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: TESOURO
 Como falar: 'saiu no InfoMoney: Debêntures isentas pagam até IPCA+8,4% após onda de resgates; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 22/12 05h00
-id: E05-TESOURO-b4ce7f39c4-2026-12-22 · status: pendente
+id: E05-TESOURO-b4ce7f39c4-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target
 Yahoo Finance · 22/12 13h56 · fonte única · licença: resumo
@@ -152,8 +167,12 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (112)
+## OUTRAS NOTÍCIAS (só manchete) (116)
 
+· NVDA Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move (Reuters) https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/
+· BRENT Brent Surges to $94 in Pre-Christmas Rally (OilPrice.com) https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html
+· MU Is Micron Stock a Buy on the Dip With Huge Revenue Growth and a Cheap Stock Valuation? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-buy-dip-huge-155501787.html
+· CVX Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027? (Yahoo Finance) https://finance.yahoo.com/energy/articles/exxon-vs-chevron-oil-stock-131000894.html
 · PLTR Palantir: Taking The Frontier Labs Head-On With 2x Y/Y Revenue Growth (NASDAQ:PLTR) (Seeking Alpha) https://seekingalpha.com/article/4979776-palantir-taking-the-frontier-labs-head-on-with-2x-yy-revenue-growth?source=google_editors_picks
 · TSLA Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks (Bloomberg) https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/
 · GOOGL GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:a17495ce6094b:0-gm-partners-with-google-cloud-to-bring-gemini-powered-ai-assistant-to-onstar-vehicles/
@@ -210,8 +229,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · BTC Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143425963.html
 · AMD AMD Stock Falls — What's at Stake as AI Chip Export Bill Reaches Trump's Desk? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:74ec84b80094b:0-amd-stock-falls-what-s-at-stake-as-ai-chip-export-bill-reaches-trump-s-desk/
 · AMZN Surprisingly, Amazon Is Leading Hyperscaler Returns This Year (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4979658-surprisingly-amazon-is-leading-hyperscaler-returns-this-year
-· NVDA Nvidia: The Bottom Is Likely In (NVDA) (Seeking Alpha) https://seekingalpha.com/article/4979638-nvidia-the-bottom-is-likely-in
-· CVX Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:0cd8cbbb6094b:0-exxon-vs-chevron-which-oil-stock-offers-better-value-in-2027/
-· DI Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos (Exame) https://exame.com/invest/btg-insights/onde-investir-em-2027-btg-pactual-ve-selic-travada-em-1375-e-lista-acoes-titulos-e-criptos/
-· VALE3 Dólar recua com expectativa por dados de inflação; Bolsa cai 1% com pressão da Vale (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDFpTC1OYTdScDdRV0dhLUNLM1R5QUhCcV9SLS1IdzV0LS1VMmI0dWlZSFh6bnMwczV6QkpuZHJUbXNMdUJaa09MNm1UajgwdnlHWXhYRVhTQ3VKbmFTcGdOLXAtMEZBdkV6ZFBxVjdTU1RKZFpFWXpSQm9kRDFxQjg5ZE5kWVpFZXJVNlZTbnVuVENkZ2stSHFaQ3JMdk5QZnhwaXZacjF4U2tRUFJjUDVOVWpQTkFLMk9V?oc=5
-· (+52 manchetes; lista completa em eventos/noticias.json)
+· (+56 manchetes; lista completa em eventos/noticias.json)

@@ -25,7 +25,7 @@ Como falar: 'saiu no InfoMoney: Debêntures isentas pagam até IPCA+8,4% após o
 Fonte: InfoMoney 22/12 05h00
 ids: E05-TESOURO-b4ce7f39c4-2026-12-22
 
-[ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – "NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks," S&P Global Ratings said in a press release on Tuesday.
@@ -38,10 +38,9 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 14h51
-Push: intradia: 2 alertas de atenção — E05 NVDA, E05 AXIA3 · detalhe na sessão
 ids: E05-NVDA-d574dcb6bb-2026-12-22
 
-[ATENÇÃO] E05 · AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
+(pendente de slot anterior) [ATENÇÃO] E05 · AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
 ADVFN · 22/12 13h39 · fonte única · licença: manchete
 Link: https://br.advfn.com/jornal/2026/12/axia-energia-conclui-emissao-de-debentures-de-r-1-1-bilhao
 Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
@@ -50,21 +49,35 @@ Como falar: 'saiu no ADVFN: Axia Energia conclui emissão de debêntures de R$ 1
 Fonte: ADVFN 22/12 13h39
 ids: E05-AXIA3-babbce3b8f-2026-12-22
 
+[ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – "NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks," S&P Global Ratings said in a press release on Tuesday.
+  – Nvidia shares extended losses, falling by around 5% as the AI trade came under renewed pressure.
+  – Shares of chipmaker AMD (AMD) also fell 7% Tuesday amid an overall sector sell-off.
+  – US chipmaker Intel (INTC) sank 6%, and memory chipmaker Micron Technology (MU) also fell nearly 4%.
+  – Shares of rival SK Hynix (SKHY) dropped 6%.
+Link: https://sg.finance.yahoo.com/news/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 14h51
+Push: [ATENÇÃO] NVDA · Nvidia stock extends losses as S&P cuts chip giant's  · detalhe na sessão
+ids: E05-NVDA-9d760d9327-2026-12-22
+
 Info (só linha no Fechamento):
-· E05 PLTR · Palantir: Taking The Frontier Labs Head-On With 2x Y/Y Revenue Growth (NASDAQ:PLTR)
-· E05 TSLA · Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks
-· E05 GOOGL · GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles
-· E05 BTC · How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?
-· E05 BTC · Schiff Urges Saylor to Admit Bitcoin Failure to Avoid Bankruptcy
-· E05 BAC · Dan Loeb and 4 Other Big Funds Bought Bank of America. It’s 29% Below Its High. Bargain or Trap?
-· E05 INTC · A New Manufacturing Customer Could Change the Way Investors Look at Intel
+· E05 NVDA · Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move
+· E05 BRENT · Brent Surges to $94 in Pre-Christmas Rally
+· E05 MU · Is Micron Stock a Buy on the Dip With Huge Revenue Growth and a Cheap Stock Valuation?
+· E05 CVX · Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027?
 
 
 Alertas do dia (todos, com status):
 · pendente  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+· pendente  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 · pendente  E05 AXIA3 — AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
-· pendente  E05 NVDA — NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance con
-· pendente  E05 TESOURO — TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
+· expirado  E05 NVDA — NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance con
+· expirado  E05 TESOURO — TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
 · expirado  E05 NVDA — NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is 
 · expirado  E05 KO — KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-C
 · expirado  E05 CVX — CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Ber
@@ -73,5 +86,5 @@ Alertas do dia (todos, com status):
 · expirado  E05 PETR4 — PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compr
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B
 · linha     F06 BTC — BTC sobe a US$ 45.487 (cruzou US$ 45.000) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 93,84 (+3,6% no dia · +13% em 5 sessões) (parcial, intradia)
-· (+113 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent sobe a US$ 93,76 (+3,5% no dia · +13% em 5 sessões) (parcial, intradia)
+· (+117 notícias só manchete, em noticias.md)
