@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 21/12/2026 (segunda)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-22T07:01:54Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-22T11:54:09Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -228,7 +228,7 @@ Sem negócio neste pregão e sem taxa indicativa: CRA0240005O.
 **Abriram taxa pela indicativa da ANBIMA:** CPLD15 +40,2 pb contra 18/12, para IPCA+ 3,03% (R$ 7,5 mi); OMGE41 +14,6 pb contra 18/12, para IPCA+ 5,54% (R$ 7,2 mi); PLSB1A +12,2 pb contra 18/12, para IPCA+ 9,65% (R$ 10,4 mi); SERI11 +11,9 pb contra 18/12, para IPCA+ 8,40% (R$ 12,4 mi); PALF38 +8,7 pb contra 18/12, para IPCA+ 5,25% (R$ 3,7 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** SUMI18 -35,3 pb contra 18/12, para IPCA+ 15,96% (R$ 7,3 mi); ORIG11 -26,9 pb contra 18/12, para IPCA+ 12,76% (R$ 4,8 mi); CONX12 -19,6 pb contra 18/12, para IPCA+ 13,46% (R$ 17,0 mi); CEEBC0 -19,5 pb contra 18/12, para 14,14% pré (R$ 9,5 mi); CJEN13 -17,6 pb contra 18/12, para IPCA+ 8,09% (R$ 9,5 mi).
 **Abriram taxa pelos negócios da B3:** 23F2455004 +141 pb contra 18/12, para 17,54% pré (R$ 4,3 mi); 24E1462380 +95 pb contra 17/12, para IPCA+ 11,02% (R$ 6,6 mi); CRA0220073P +24 pb contra 18/12, para IPCA+ 14,96% (R$ 4,8 mi); 26H2819095 +17 pb contra 18/12, para CDI+ 0,80% (R$ 25,2 mi); 23C0247702 +12 pb contra 14/12, para CDI+ 0,43% (R$ 13,5 mi).
-**Fecharam taxa pelos negócios da B3:** RODT12 -124 pb contra 09/12, para IPCA+ 8,87% (R$ 9,8 mi); CRA0230020A -84 pb contra 25/11, para 12,76% pré (R$ 3,2 mi); 24A2721829 -48 pb contra 09/12, para 18,55% pré (R$ 4,3 mi); CRA02300HWK -33 pb contra 18/12, para 13,18% pré (R$ 4,5 mi); CESE11 -32 pb contra 18/12, para IPCA+ 8,27% (R$ 18,3 mi).
+**Fecharam taxa pelos negócios da B3:** RODT12 -124 pb contra 09/12, para IPCA+ 8,87% (R$ 9,8 mi); CRA0230020A -84 pb contra 25/11, para 12,76% pré (R$ 3,2 mi); 24A2721829 -48 pb contra 09/12, para 18,55% pré (R$ 4,3 mi); CRA02300HWK -33 pb contra 18/12, para 13,18% pré (R$ 4,5 mi); 22D1289009 -32 pb contra 18/12, para CDI+ 0,11% (R$ 3,7 mi).
 **Prêmio alto:** 21K0001812 a IPCA+ 23,78% (B3 negócios de 21/12), +1.643 pb no vencimento, R$ 4,2 mi; SUMI18 a IPCA+ 15,96% (ANBIMA indicativa de 21/12), +875 pb na duration, R$ 7,3 mi; CRA0220073P a IPCA+ 14,96% (B3 negócios de 21/12), +796 pb no vencimento, R$ 4,8 mi; CONX12 a IPCA+ 13,46% (ANBIMA indicativa de 21/12), +680 pb na duration, R$ 17,0 mi; ELPLA7 a IPCA+ 13,80% (ANBIMA indicativa de 21/12), +657 pb na duration, R$ 4,5 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
@@ -260,10 +260,10 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 - aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
-- Register: aguardando
-- RepurchaseDealings: aguardando
-- Stock: aguardando
+- RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 21/12 de MELI nas séries do livro.
+
+Boletim completo em PDF (B3): https://arquivos.b3.com.br/bdi/download/bdi/2026-12-21/BDI_00_20261221.pdf
