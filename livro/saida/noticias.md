@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 22/12 10h06
+NOTÍCIAS E FATOS · 22/12 11h05
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 520 veículo fora da lista, 24 sem ativo, 1 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 531 veículo fora da lista, 25 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (1)
+## NOTÍCIAS COM MATERIALIDADE (2)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4
+InfoMoney · 22/12 10h55 · + TradingView (Reuters) · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade O Itaú BBA manteve recomendação de compra para as ações preferenciais da Petrobras (PETR4), mesmo após a queda de 19% desde outubro, e reduziu o preço-alvo de R$ 64 para R$ 60 ao fim de 2027.
+  – O novo valor representa potencial de valorização de 44,3% em relação à cotação de fechamento de segunda-feira (21) de R$ 41,57.
+  – Segundo a equipe de analistas liderada por Monique Greco, o aumento dos investimentos previstos no Plano Estratégico 2027-2031 reduziu a folga financeira da estatal e deixou os dividendos mais vulneráveis às oscilações…
+  – Para 2027, estimam retorno de fluxo de caixa livre ao acionista (FCFE yield) de 20% e dividend yield de aproximadamente 15%, considerando o Brent a US$ 75 por barril e spreads do diesel de US$ 40 por barril.
+  – O banco revisou para cima as projeções de investimentos em caixa, para US$ 23,6 bilhões em 2027 e US$ 22,5 bilhões em 2028.
+  – As estimativas anteriores eram de US$ 18,9 bilhões e US$ 18,6 bilhões, respectivamente.
+Link: https://www.infomoney.com.br/mercados/petrobras-bba-corta-preco-alvo-mas-ve-potencial-de-alta-e-mantem-compra-para-petr4/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: PETR4
+Como falar: 'saiu no InfoMoney: Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 22/12 10h55
+id: E05-PETR4-f9bd110373-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees
 TradingView (Reuters) · 22/12 05h00 · fonte única · licença: manchete
@@ -11,11 +27,22 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AVGO
 Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 22/12 05h00
-id: E05-AVGO-e52f1fe774-2026-12-22 · status: pendente
+id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (29)
+## OUTRAS NOTÍCIAS (só manchete) (40)
 
+· NVDA Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
+· USDBRL Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,66 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-tem-decisao-do-stf-sobre-reforma-tributaria-e-confianca-do-consumidor-no-radar/
+· BTC Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoins-decline-spread-stocks-2027-134003862.html
+· PLTR Palantir Is Playing a Bigger Game as Wall Street Watches Closely (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-playing-bigger-game-wall-133333564.html
+· PETR4 Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/petrobras-cai-19-desde-outubro-mas-itau-bba-ainda-ve-espaco-para-alta-de-quase-50/
+· JPM JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-stock-still-130946735.html
+· ETH Current price of Ethereum for Dec. 22, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-22-2026/
+· NVDA Gene Munster Names Nvidia His Top 2027 Pick, Sees Over 75% Revenue Growth Despite ‘Whisper Numbers’ of 55%-65% (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:51bafa081094b:0-gene-munster-names-nvidia-his-top-2027-pick-sees-over-75-revenue-growth-despite-whisper-numbers-of-55-65/
+· NVDA Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-investors-just-got-100801470.html
+· USDBRL Economia brasileira não vai muito longe em 2027: veja as projeções para PIB, inflação, Selic e dólar no ano que vem (Seu Dinheiro) https://www.seudinheiro.com/2026/economia/economia-brasileira-nao-vai-muito-longe-em-2027-veja-as-projecoes-para-pib-inflacao-selic-e-dolar-no-ano-que-vem-jcav/
+· BTC Bitcoin pinned at $45,000 as ETF outflows continue (Investing.com) https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550
 · MRVL LRCX, MRVL, and LITE compared: valuation, growth, and risk (Investing.com) https://www.investing.com/news/stock-market-news/lrcx-mrvl-and-lite-compared-valuation-growth-and-risk-93CH-5100144
 · JPM Fed maintains 2027 GSIB surcharges for JPMorgan, BofA at 2026 levels (JPM) (Seeking Alpha) https://seekingalpha.com/news/4685634-fed-maintains-2027-gsib-surcharges-for-jpmorgan-bofa-at-2026-levels
 · NVDA Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds (The Wall Street Journal) https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5
