@@ -1,8 +1,32 @@
-NOTÍCIAS E FATOS · 22/12 16h05
+NOTÍCIAS E FATOS · 22/12 16h51
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 489 veículo fora da lista, 22 sem ativo, 4 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 9 novas (18 consultas; descartadas: 525 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – "NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks," S&P Global Ratings said in a press release on Tuesday.
+  – Nvidia shares extended losses, falling by around 5% as the AI trade came under renewed pressure.
+  – Shares of chipmaker AMD (AMD) also fell 7% Tuesday amid an overall sector sell-off.
+  – US chipmaker Intel (INTC) sank 6%, and memory chipmaker Micron Technology (MU) also fell nearly 4%.
+  – Shares of rival SK Hynix (SKHY) dropped 6%.
+Link: https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 14h51
+id: E05-NVDA-d574dcb6bb-2026-12-22 · status: pendente
+
+[ATENÇÃO] E05 · AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
+ADVFN · 22/12 13h39 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/axia-energia-conclui-emissao-de-debentures-de-r-1-1-bilhao
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: AXIA3
+Como falar: 'saiu no ADVFN: Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 22/12 13h39
+id: E05-AXIA3-babbce3b8f-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns
 Investing.com · 22/12 14h21 · fonte única · licença: manchete
@@ -128,8 +152,15 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (105)
+## OUTRAS NOTÍCIAS (só manchete) (112)
 
+· PLTR Palantir: Taking The Frontier Labs Head-On With 2x Y/Y Revenue Growth (NASDAQ:PLTR) (Seeking Alpha) https://seekingalpha.com/article/4979776-palantir-taking-the-frontier-labs-head-on-with-2x-yy-revenue-growth?source=google_editors_picks
+· TSLA Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks (Bloomberg) https://www.bloomberg.com/features/2026-tesla-autopilot-trucks/
+· GOOGL GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:a17495ce6094b:0-gm-partners-with-google-cloud-to-bring-gemini-powered-ai-assistant-to-onstar-vehicles/
+· BTC How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/often-bitcoin-outperformed-p-500-170714893.html
+· BTC Schiff Urges Saylor to Admit Bitcoin Failure to Avoid Bankruptcy (TradingView (Reuters)) https://www.tradingview.com/news/u_today:002d05d0d094b:0-schiff-urges-saylor-to-admit-bitcoin-failure-to-avoid-bankruptcy/
+· BAC Dan Loeb and 4 Other Big Funds Bought Bank of America. It’s 29% Below Its High. Bargain or Trap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/dan-loeb-4-other-big-162454782.html
+· INTC A New Manufacturing Customer Could Change the Way Investors Look at Intel (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/manufacturing-customer-could-change-way-130330723.html
 · NVDA S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (Reuters) https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/
 · DI Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027 (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/risco-fiscal-e-taxa-selic-lideram-preocupacoes-dos-gestores-de-fiis-para-2027/
 · NVDA Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question. (MarketWatch) https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024
@@ -183,11 +214,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · CVX Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:0cd8cbbb6094b:0-exxon-vs-chevron-which-oil-stock-offers-better-value-in-2027/
 · DI Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos (Exame) https://exame.com/invest/btg-insights/onde-investir-em-2027-btg-pactual-ve-selic-travada-em-1375-e-lista-acoes-titulos-e-criptos/
 · VALE3 Dólar recua com expectativa por dados de inflação; Bolsa cai 1% com pressão da Vale (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDFpTC1OYTdScDdRV0dhLUNLM1R5QUhCcV9SLS1IdzV0LS1VMmI0dWlZSFh6bnMwczV6QkpuZHJUbXNMdUJaa09MNm1UajgwdnlHWXhYRVhTQ3VKbmFTcGdOLXAtMEZBdkV6ZFBxVjdTU1RKZFpFWXpSQm9kRDFxQjg5ZE5kWVpFZXJVNlZTbnVuVENkZ2stSHFaQ3JMdk5QZnhwaXZacjF4U2tRUFJjUDVOVWpQTkFLMk9V?oc=5
-· VALE3 Ibovespa recua em dia de ajustes e pressão de Vale (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/
-· BTC Are Bitcoin’s Biggest Gains Already Behind It? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-biggest-gains-already-behind-140353683.html
-· AMD AMD Has “the Best Shot” at Getting Back to Its High, per Josh Brown. Anthropic’s Compute Is the Reason (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-best-shot-getting-back-135237988.html
-· BTC Bitcoin’s Longest Bear Market Could Get Much Worse in 2027 (Barron's) https://www.barrons.com/articles/bitcoin-crypto-price-coinbase-stock-bullish-4eb13916
-· AMD Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-amd-cathie-wood-133905548.html
-· BTC Largest Crypto Market Maker Cautious on Bitcoin Below $48,000 as Ethereum Takes the Lead (TradingView (Reuters)) https://www.tradingview.com/news/u_today:16c875543094b:0-largest-crypto-market-maker-cautious-on-bitcoin-below-48-000-as-ethereum-takes-the-lead/
-· PLTR Here's the One Thing Stopping Me From Investing in Palantir for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-one-thing-stopping-investing-125501472.html
-· (+45 manchetes; lista completa em eventos/noticias.json)
+· (+52 manchetes; lista completa em eventos/noticias.json)
