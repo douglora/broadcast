@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 21/12 18h36
+NOTÍCIAS E FATOS · 21/12 23h38
 
-Pernas: noticias ok 3 novas (18 consultas; descartadas: 506 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 1 novos de 6 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 513 veículo fora da lista, 29 sem ativo, 17 teto) · cvm ok 1 novos de 7 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 21/12/2026 19:32 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1603478
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 21/12
+id: E03-AXIA3-1603478-2026-12-21 · status: linha
 
 [INFO] E03 · SBSP3 · Aviso aos Acionistas: Outros avisos
 CVM · entregue 21/12/2026 18:12 · Outros avisos
@@ -273,8 +282,22 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (111)
+## OUTRAS NOTÍCIAS (só manchete) (125)
 
+· NVDA US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC) https://www.bbc.com/news/articles/ckq66r34m9z0o
+· BBDC4 Credibilidade de Trabuco ajuda o governo, diz novo chairman do Bradesco (Brazil Journal) https://braziljournal.com/credibilidade-de-trabuco-ajuda-o-governo-diz-novo-chairman-do-bradesco
+· USDBRL Ibovespa sobe acompanhando exterior; dólar fecha estável em dia de liquidez reduzida (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47W12W:0/
+· UST Gold drops again as U.S. 10-year Treasury yield rises to near two-week high (GLD:NYSEARCA) (Seeking Alpha) https://seekingalpha.com/news/4685527-gold-drops-again-as-us-10-year-treasury-yields-rise-to-near-two-week-high
+· KO What Is Coca-Cola (KO) Planning With Its New Exclusive Sprite Launch? (Yahoo Finance) https://uk.finance.yahoo.com/news/coca-cola-ko-planning-exclusive-220654870.html
+· MU Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy (MU) (Seeking Alpha) https://seekingalpha.com/article/4979521-micron-investors-are-selling-for-the-wrong-reasons-making-it-an-even-stronger-buy
+· NVDA US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition (Reuters) https://www.reuters.com/legal/litigation/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-2026-12-21/
+· USDBRL Ibovespa fecha em alta de 1,41% com otimismo no exterior; dólar cai a R$ 5,65 (Exame) https://exame.com/invest/mercados/ibovespa-hoje-21-12-2026/
+· NVDA House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk (Yahoo Finance) https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html
+· NVDA Prediction: Nvidia Stock Will Be Here 1 Year From Now (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-1-now-213501961.html
+· TSLA UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:e3aed9c81094b:0-uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/
+· USDBRL Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/
+· MINERIO Australia forecasts 25% drop in iron ore export value to $50 billion by 2031 (Mining.com) https://www.mining.com/web/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031/
+· AVGO Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html
 · USDBRL Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65 (Money Times) https://www.moneytimes.com.br/ibovespa-21-12-26-lils/
 · USDBRL Dólar fecha estável ante o real em dia de liquidez reduzida nos mercados Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-fecha-estavel-ante-o-real-em-dia-de-liquidez-reduzida-nos-mercados-2159143
 · GOOGL Alphabet vs Anthropic stock: Why a top analyst favours Google (TradingView (Reuters)) https://www.tradingview.com/news/invezz:8960da674094b:0-alphabet-vs-anthropic-stock-why-a-top-analyst-favours-google/
@@ -321,18 +344,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · AMZN Amazon (AMZN) Strengthens on AWS Backlog and Cloud Demand (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-strengthens-aws-backlog-171022273.html
 · NVDA Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html
 · KLBN4 Klabin reforça caixa em R$ 1,2 bilhão com negócio envolvendo ativos florestais no Paraná (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/klabin-reforca-caixa-em-r-12-bilhao-com-negocio-envolvendo-ativos-florestais-no-parana/
-· TSLA Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-cars-shrink-160901246.html
-· MU Here's why Jim Cramer sees a buying opportunity as Micron shares slide (CNBC) https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html
-· GOOGL Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:99f023a99094b:0-google-s-cheaper-gemini-helium-lifts-alphabet-stock-as-cloud-backlog-hits-561-billion/
-· INTC Intel: An Awkward 2027 Before A Strong 2028 (NASDAQ:INTC) (Seeking Alpha) https://seekingalpha.com/article/4979429-intel-an-awkward-2027-before-a-strong-2028
-· USDBRL Dólar acima de R$ 4: ganhadores e perdedores (O Globo) https://oglobo.globo.com/economia/dolar-acima-de-4-ganhadores-perdedores-17569501?li_source=LI&li_medium=news-page-widget
-· NVDA AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ai-sentiment-never-more-negative-150657510.html
-· BTC Strategy Buys More Bitcoin as Saylor Downplays Quantum Threat (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-21/strategy-buys-more-bitcoin-as-saylor-downplays-quantum-threat
-· BRENT Oil prices advance as Middle East attacks outweigh supply expectations (Reuters) https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5
-· BTC Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:04d9bc97e094b:0-coinbase-says-92-of-the-bitcoin-it-holds-is-now-quantum-resistant/
-· USDBRL Dólar sobe com inflação e adiamento da reforma tributária em foco (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-com-inflacao-e-adiamento-da-reforma-tributaria-em-foco/
-· USDBRL Cobre sobe com suspensão das operações de mina chilena e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0GD:0/
-· ETH Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:00918bc90094b:0-bitmine-hits-alchemy-of-5-goal-tom-lee-claims-bmnr-plays-an-important-leadership-role-in-ethereum/
-· NVDA Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs (Barron's) https://www.barrons.com/articles/nvidia-stock-price-chip-exports-congress-7a4ad169
-· MINERIO Iron ore price hits over 4-year low on concerns over swelling stocks (Mining.com) https://www.mining.com/web/iron-ore-price-hits-over-4-year-low-on-concerns-over-swelling-stocks/
-· (+51 manchetes; lista completa em eventos/noticias.json)
+· (+65 manchetes; lista completa em eventos/noticias.json)
