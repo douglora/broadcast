@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 22/12 13h05
+NOTÍCIAS E FATOS · 22/12 14h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 523 veículo fora da lista, 26 sem ativo, 3 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 523 veículo fora da lista, 27 sem ativo, 3 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (6)
+
+[ATENÇÃO] E05 · KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?
+Yahoo Finance · 22/12 01h20 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – Continue » Which stock has the greater appeal and presents the better buying opportunity before the calendar turns to 2027?
+  – That's because the company, in existence since 1886, sells its products, including soda, water, and juice, in more than 200 countries.
+  – It has done so for 64 straight years, and it's safe to assume that it'll extend the streak in February, when it typically announces dividend increases.
+  – These companies have raised dividends for at least 50 straight years.
+  – Earlier this year, it boosted the quarterly payout by 3.9%, from $0.51 per share to $0.53 per share.
+Link: https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-buy-end-042002928.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 01h20
+id: E05-KO-a7ee97c690-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From
 Yahoo Finance · 22/12 11h17 · fonte única · licença: resumo
@@ -27,7 +43,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: TSLA
 Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 22/12 11h34
-id: E05-TSLA-fa8f488440-2026-12-22 · status: pendente
+id: E05-TSLA-fa8f488440-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec. 28 Dividend
 Yahoo Finance · 22/12 10h56 · fonte única · licença: resumo
@@ -43,7 +59,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: MU
 Como falar: 'saiu no Yahoo Finance: Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 10h56
-id: E05-MU-ec8d9f3554-2026-12-22 · status: pendente
+id: E05-MU-ec8d9f3554-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4
 InfoMoney · 22/12 10h55 · + TradingView (Reuters) · licença: resumo
@@ -71,8 +87,21 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (65)
+## OUTRAS NOTÍCIAS (só manchete) (78)
 
+· LITE Why is Lumentum stock sliding today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5100672
+· COHR Why is Coherent stock tumbling today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-coherent-stock-tumbling-today-93CH-5100670
+· GOOGL Google Says GM Is Building Its New In-Car Onstar Assistant With Google Cloud And Gemini (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0AP:0-google-says-gm-is-building-its-new-in-car-onstar-assistant-with-google-cloud-and-gemini/
+· VALE3 Ibovespa cai com ajustes e pressão da Vale; dólar ronda estabilidade em linha com exterior (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47X0H2:0/
+· AMD AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-draws-higher-target-162030691.html
+· BTC Before the bell: Did Bitcoin take a Christmas break? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bell-did-bitcoin-christmas-break-161824831.html
+· LITE Tech slide sends Lumentum Holdings lower by 10% (LITE) (Seeking Alpha) https://seekingalpha.com/news/4685826-tech-slide-sends-lumentum-holdings-lower-by-10
+· NVDA Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill (Barron's) https://www.barrons.com/articles/ai-chip-stocks-nvidia-amd-congress-export-restrictions-04998907
+· BTC Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-had-brutal-2027-price-153103540.html
+· BTC 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/leverage-not-left-market-bitcoin-151813849.html
+· JPM JPM & BAC Get Capital Relief: Can Shareholder Returns Improve? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:2ac4a3b4c094b:0-jpm-bac-get-capital-relief-can-shareholder-returns-improve/
+· TESOURO Tesouro Direto hoje: títulos de longo prazo pagam mais em meio a nova preocupação fiscal (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/tesouro-direto-hoje-titulos-de-longo-prazo-pagam-mais-em-meio-a-nova-preocupacao-fiscal/
+· USDBRL Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65 (Estadao) https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5
 · COHR Coherent slides 14% amid sector retreat (COHR) (Seeking Alpha) https://seekingalpha.com/news/4685825-coherent-slides-14-amid-sector-retreat
 · ITUB4 Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA (Money Times) https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/
 · TSLA Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:a7fb521a4094b:0-tesla-s-eu-registrations-soar-141-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/
@@ -120,17 +149,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · BTC Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-heads-for-worst-quarter-since-the-2022-crypto-winter
 · BTC Bitcoin rebounds above $45K as Asian stocks slide on US chip bill (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:e55e96b74094b:0-bitcoin-rebounds-above-45k-as-asian-stocks-slide-on-us-chip-bill/
 · UST 10-year yield remains above 5% as investors look ahead to a key inflation gauge (CNBC) https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html
-· JPM Key facts: CarMax Q3 revenue rises 15.3%, earnings beat; JPMorgan upgrades, peers lift targets (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:69409e631eb1f:0-key-facts-carmax-q3-revenue-rises-15-3-earnings-beat-jpmorgan-upgrades-peers-lift-targets/
-· UST SPX: S&P 500 Extends Winning Streak to Four Days Despite Treasury Yields Crossing 5% (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:ccc331e6d094b:0-spx-s-p-500-extends-winning-streak-to-four-days-despite-treasury-yields-crossing-5/
-· USDBRL Dólar sobe a R$ 5,66, ainda influenciado por dúvidas da reforma tributária (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/dolar-bolsa-abre-hoje-22-de-dezembro-de-2026.ghtm
-· USDBRL Dólar abre com adiamento da reforma tributária e dados de inflação no radar (g1) https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml
-· BTC Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:fe83da05125ac:0-key-facts-bitcoin-strategy-bought-btc-bitmax-plans-btc-sale-spot-etfs-saw-outflows/
-· INTC PODCAST: Intel's China push, US chip export vote and Eisenkot-Trump meet (Reuters) https://www.reuters.com/podcasts/intels-china-push-us-chip-export-vote-eisenkot-trump-meet-2026-12-22/
-· AXIA3 Momento B3: Axia Energia, Petrorecôncavo, Localiza, Multiplan e os principais destaques desta terça-feira (22) (ADVFN) https://br.advfn.com/jornal/2026/12/momento-b3-axia-energia-petroreconcavo-localiza-multiplan-e-os-principais-destaques-desta-terca-feira-22
-· AXIA3 Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/
-· BBAS3 Seu saldo é negativo em R$ 11 bi: BB (BBAS3) vê valor de mercado derreter e ação recuar para 2023; o que pode destravar ação? (Money Times) https://www.moneytimes.com.br/seu-saldo-e-negativo-em-r-11-bi-bb-bbsa3-ve-valor-de-mercado-derreter-e-acao-recuar-para-2023-o-que-pode-destravar-acao-rnda/
-· USDBRL Ouro cai abaixo de US$ 3.600 com dólar forte e expectativa de alta dos juros do Fed (ADVFN) https://br.advfn.com/jornal/2026/12/ouro-recua-terceiro-pregao-alta-juros-eua
-· BTC Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-holiday-liquidity-squeeze-103428082.html
-· USDBRL Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22) (Money Times) https://www.moneytimes.com.br/mercado-entra-em-ritmo-de-natal-com-agenda-esvaziada-e-reforma-tributaria-no-radar-ibovespa-em-dolar-sobe-hoje-22-igdl/
-· ETH Ethereum Loses Another Layer 2 as Eclipse Shuts Down Its Network (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-loses-another-layer-2-100110361.html
-· (+5 manchetes; lista completa em eventos/noticias.json)
+· (+18 manchetes; lista completa em eventos/noticias.json)
