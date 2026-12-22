@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 21/12 23h38
+NOTÍCIAS E FATOS · 22/12 09h13
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 513 veículo fora da lista, 29 sem ativo, 17 teto) · cvm ok 1 novos de 7 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 485 veículo fora da lista, 20 sem ativo, 37 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -38,7 +38,16 @@ Fonte: SEC EDGAR 2026-12-21
 id: E04-NOK-26139382-2026-12-21 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (19)
+## NOTÍCIAS COM MATERIALIDADE (20)
+
+[ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees
+TradingView (Reuters) · 22/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:56083a5dcf494:0-key-facts-broadcom-lifts-ai-outlook-reportedly-backs-openai-about-50b-lease-guarantees/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 22/12 05h00
+id: E05-AVGO-e52f1fe774-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
 TradingView (Reuters) · 21/12 16h26 · fonte única · licença: manchete
@@ -282,8 +291,23 @@ Fonte: CNN Brasil 20/12 17h57
 id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (125)
+## OUTRAS NOTÍCIAS (só manchete) (140)
 
+· USDBRL Dólar sobe a R$ 5,66, ainda influenciado por dúvidas da reforma tributária (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/dolar-bolsa-abre-hoje-22-de-dezembro-de-2026.ghtm
+· USDBRL Dólar abre com adiamento da reforma tributária e dados de inflação no radar (g1) https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml
+· BTC Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:fe83da05125ac:0-key-facts-bitcoin-strategy-bought-btc-bitmax-plans-btc-sale-spot-etfs-saw-outflows/
+· INTC PODCAST: Intel's China push, US chip export vote and Eisenkot-Trump meet (Reuters) https://www.reuters.com/podcasts/intels-china-push-us-chip-export-vote-eisenkot-trump-meet-2026-12-22/
+· AXIA3 Momento B3: Axia Energia, Petrorecôncavo, Localiza, Multiplan e os principais destaques desta terça-feira (22) (ADVFN) https://br.advfn.com/jornal/2026/12/momento-b3-axia-energia-petroreconcavo-localiza-multiplan-e-os-principais-destaques-desta-terca-feira-22
+· AXIA3 Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje (InfoMoney) https://www.infomoney.com.br/mercados/casas-bahia-cemig-petroreconcavo-axia-isa-e-mais-acoes-para-acompanhar-hoje/
+· BBAS3 Seu saldo é negativo em R$ 11 bi: BB (BBAS3) vê valor de mercado derreter e ação recuar para 2023; o que pode destravar ação? (Money Times) https://www.moneytimes.com.br/seu-saldo-e-negativo-em-r-11-bi-bb-bbsa3-ve-valor-de-mercado-derreter-e-acao-recuar-para-2023-o-que-pode-destravar-acao-rnda/
+· USDBRL Ouro cai abaixo de US$ 3.600 com dólar forte e expectativa de alta dos juros do Fed (ADVFN) https://br.advfn.com/jornal/2026/12/ouro-recua-terceiro-pregao-alta-juros-eua
+· BTC Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-holiday-liquidity-squeeze-103428082.html
+· USDBRL Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22) (Money Times) https://www.moneytimes.com.br/mercado-entra-em-ritmo-de-natal-com-agenda-esvaziada-e-reforma-tributaria-no-radar-ibovespa-em-dolar-sobe-hoje-22-igdl/
+· ETH Ethereum Loses Another Layer 2 as Eclipse Shuts Down Its Network (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-loses-another-layer-2-100110361.html
+· BTC Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:dca92e29d094b:0-ether-etfs-notch-3-day-inflow-streak-as-bitcoin-outflows-resume/
+· NVDA INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intc-nvda-stocks-focus-nvidia-092725147.html
+· AVGO Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4979595-broadcom-forget-margin-fears-the-real-story-is-just-beginning-upgrade
+· MRVL Marvell's Lumentum Deal Is Beginning To Look Better - For Lumentum Shareholders (MRVL) (Seeking Alpha) https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEV0OGFCbndhM19pUHp3ZDNHa1Y1dkpuNGtyY0FpRW5wSEZ5VV9LSEhNWlhGZjBTZXVWSDFUR1RCUEl3Q1cyQ0xMcmNRY3duazl4TVNzclZsTTlYME9DcEY4c3BhVHJIdjBIUnptN3lZQmNFcGx0Mk5qRFdnSmNoc0pxWWpQbm1xYU40WVdYWlVhTDAyWWVCWUNycFdxSnlCWlpURENFUDl6LXNjR0lXd2dIUDJ4ZHM?oc=5
 · NVDA US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC) https://www.bbc.com/news/articles/ckq66r34m9z0o
 · BBDC4 Credibilidade de Trabuco ajuda o governo, diz novo chairman do Bradesco (Brazil Journal) https://braziljournal.com/credibilidade-de-trabuco-ajuda-o-governo-diz-novo-chairman-do-bradesco
 · USDBRL Ibovespa sobe acompanhando exterior; dólar fecha estável em dia de liquidez reduzida (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N47W12W:0/
@@ -329,19 +353,4 @@ id: E05-VALE3-b1b1487997-2026-12-20 · status: linha
 · BBDC4 Bradesco pós-Trabuco: Alexandre Glüher prepara banco mais digital, enxuto e seletivo no crédito (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/bradesco-pos-trabuco-alexandre-gluher-prepara-banco-mais-digital-enxuto-e-seletivo-no-credito-miql/
 · BBDC4 Novo chairman do Bradesco vê 2027 mais desafiador que 2026, mas confia em trabalho de Trabuco (UOL Economia) https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/21/novo-chairman-do-bradesco-ve-2027-mais-desafiador-que-2026-mas-confia-em-trabalho-de-trabuco.htm
 · BBDC4 “Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027 (Money Times) https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/
-· PLTR Why Palantir Stock Climbed Today (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:ba541c7cb094b:0-why-palantir-stock-climbed-today/
-· KO Coca-Cola Stock Hit an All-Time High in November. Is It Too Late to Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-stock-hit-time-175501478.html
-· GOOGL Ingram Micro Expands Google Cloud Alliance: A New Growth Catalyst? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/ingram-micro-expands-google-cloud-172400319.html
-· GOOGL JCB and Google team on AI-powered shopping in Japan (Nikkei Asia) https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan
-· NVDA Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce. (MarketWatch) https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26
-· MU Micron’s Revenue More Than Quadrupled. Here’s Where The Stock is Headed (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-revenue-more-quadrupled-where-141712525.html
-· GOOGL NowVertical Group Inc. (NOW) Plans 2027 Launch of Google Cloud Fraud Solution (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b570ae1997cea:0-nowvertical-group-inc-now-plans-2027-launch-of-google-cloud-fraud-solution/
-· PETR4 Momento B3: BB Seguridade, Klabin, Petrobras, Movida e os principais destaques desta segunda-feira (21) (ADVFN) https://br.advfn.com/jornal/2026/12/momento-b3-bb-seguridade-klabin-petrobras-movida-e-os-principais-destaques-desta-segunda-feira-21
-· ITUB4 O freio dos investimentos já virou cancelamento de projetos, alerta Itaú (NeoFeed) https://neofeed.com.br/economia/o-freio-dos-investimentos-ja-virou-cancelamento-de-projetos-alerta-itau/
-· USDBRL Cobre sobe com suspensão de mina no Chile e dólar mais fraco (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47W0IL:0/
-· TSLA America’s Chinese Car Ban Could Cost Tesla More Than BYD (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4979461-americas-chinese-car-ban-could-cost-tesla-more-than-byd
-· NVDA Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-stock-alternatives-ai-chips-171103907.html
-· AMZN Amazon (AMZN) Strengthens on AWS Backlog and Cloud Demand (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-strengthens-aws-backlog-171022273.html
-· NVDA Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html
-· KLBN4 Klabin reforça caixa em R$ 1,2 bilhão com negócio envolvendo ativos florestais no Paraná (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/klabin-reforca-caixa-em-r-12-bilhao-com-negocio-envolvendo-ativos-florestais-no-parana/
-· (+65 manchetes; lista completa em eventos/noticias.json)
+· (+80 manchetes; lista completa em eventos/noticias.json)

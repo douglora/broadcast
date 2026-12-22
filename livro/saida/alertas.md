@@ -1,38 +1,37 @@
-ALERTAS · Fechamento 18h
+ALERTAS · Manhã 08h30
 
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva ABRIU: F30 7 pregões seguidos (-61 bps) · F32 7 pregões seguidos (-64 bps) · F35 7 pregões seguidos (-64 bps) (ajuste B3 21/12) / C02 Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -21 bps em 5 pregões
-DI F28 13,57 (+4) · F29 13,47 (+3) · F30 13,59 (+2) · F32 13,76 (-0) · F35 13,86 (-3)
-Inclinação F35-F28 +29 bps (-7)
-F35-F28 +29 bps (-7 dia · -30 5 pregões)
-F30-F28 +1 bps (-2 dia · -21 5 pregões)
-Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
-Como falar: 'o prefixado longo marcou a mercado para baixo; quem carrega até o vencimento não mudou de taxa'
-Fonte: B3 ajuste 21/12 · ajuste B3 21/12
-ids: C01-DI-abriu-2026-12-21, C02-DI-inclinacao-2026-12-21
+[ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees
+TradingView (Reuters) · 22/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:56083a5dcf494:0-key-facts-broadcom-lifts-ai-outlook-reportedly-backs-openai-about-50b-lease-guarantees/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 22/12 05h00
+Push: [ATENÇÃO] AVGO · Key facts · detalhe na sessão
+ids: E05-AVGO-e52f1fe774-2026-12-22
 
 Info (só linha no Fechamento):
-· T09 BOTZ +1,8% com volume 2,7x a mediana de 20 sessões, a US$ 31,62
-· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 NVDA · US Congress passes AI chip export restrictions in wake of Nvidia scandal
-· E05 BBDC4 · Credibilidade de Trabuco ajuda o governo, diz novo chairman do Bradesco
-· E05 USDBRL · Ibovespa sobe acompanhando exterior; dólar fecha estável em dia de liquidez reduzida
-· E05 UST · Gold drops again as U.S. 10-year Treasury yield rises to near two-week high (GLD:NYSEARCA)
-· E05 KO · What Is Coca-Cola (KO) Planning With Its New Exclusive Sprite Launch?
-· E05 MU · Micron: Investors Are Selling For The Wrong Reasons, Making It An Even Stronger Buy (MU)
-· E05 NVDA · US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition
-· E05 USDBRL · Ibovespa fecha em alta de 1,41% com otimismo no exterior; dólar cai a R$ 5,65
-· E05 NVDA · House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk
-· E05 NVDA · Prediction: Nvidia Stock Will Be Here 1 Year From Now
-· E05 TSLA · UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target
-· E05 USDBRL · Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez
-· E05 MINERIO · Australia forecasts 25% drop in iron ore export value to $50 billion by 2031
-· E05 AVGO · Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run
-· T01 COHR fechou abaixo da média de 200 dias pela 1ª sessão: US$ 284,48 vs MM200 US$ 296,76 (-4,1%)
+· M01 Agenda: IPCA-15 de dezembro (IBGE) amanhã às 09:00 (23/12)
+· E05 USDBRL · Dólar sobe a R$ 5,66, ainda influenciado por dúvidas da reforma tributária
+· E05 USDBRL · Dólar abre com adiamento da reforma tributária e dados de inflação no radar
+· E05 BTC · Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows
+· E05 INTC · PODCAST: Intel's China push, US chip export vote and Eisenkot-Trump meet
+· E05 AXIA3 · Momento B3: Axia Energia, Petrorecôncavo, Localiza, Multiplan e os principais destaques desta terça-feira (22)
+· E05 AXIA3 · Casas Bahia, Cemig, PetroRecôncavo, Axia, Isa e mais ações para acompanhar hoje
+· E05 BBAS3 · Seu saldo é negativo em R$ 11 bi: BB (BBAS3) vê valor de mercado derreter e ação recuar para 2023; o que pode destravar ação?
+· E05 USDBRL · Ouro cai abaixo de US$ 3.600 com dólar forte e expectativa de alta dos juros do Fed
+· E05 BTC · Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M
+· E05 USDBRL · Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22)
+· E05 ETH · Ethereum Loses Another Layer 2 as Eclipse Shuts Down Its Network
+· E05 BTC · Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+· E05 NVDA · INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel
+· E05 AVGO · Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade)
+· E05 MRVL · Marvell's Lumentum Deal Is Beginning To Look Better - For Lumentum Shareholders (MRVL)
 
-Suprimidos pelo teto (viram linha do Fechamento): T01-COHR-perda-2026-12-21 (teto de atenção)
 
 Alertas do dia (todos, com status):
 · expirado  C01 DI — A curva ABRIU: F30 7 pregões seguidos (-61 bps) · F32 7 pregões seguidos (-64 bp
+· pendente  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B
 · expirado  C02 DI — Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -21 bps em 5 preg
 · linha     T01 COHR — COHR fechou abaixo da média de 200 dias pela 1ª sessão: US$ 284,48 vs MM200 US$ 
 · expirado  E05 PLTR — PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
@@ -58,4 +57,4 @@ Alertas do dia (todos, com status):
 · linha     T02 NOK — NOK retomou a MM50 pela 2ª sessão: US$ 8,36, ainda abaixo da MM200 (repique dent
 · linha     T10 AXIA3 — AXIA3 no máximo de força relativa em 63 sessões contra IBOV: +10% vs +1,6% em 20
 · linha     F06 ETH — ETH cai a US$ 1.474 (cruzou US$ 1.500)
-· (+136 notícias só manchete, em noticias.md)
+· (+152 notícias só manchete, em noticias.md)
