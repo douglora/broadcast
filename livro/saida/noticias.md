@@ -1,8 +1,33 @@
-NOTÍCIAS E FATOS · 22/12 15h05
+NOTÍCIAS E FATOS · 22/12 16h05
 
-Pernas: noticias ok 1 novas (18 consultas; descartadas: 524 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 489 veículo fora da lista, 22 sem ativo, 4 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (9)
+
+[ATENÇÃO] E05 · NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns
+Investing.com · 22/12 14h21 · fonte única · licença: manchete
+Link: https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Investing.com: S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 22/12 14h21
+id: E05-NVDA-884272609c-2026-12-22 · status: pendente
+
+[ATENÇÃO] E05 · TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
+InfoMoney · 22/12 05h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade O ano de 2027 promete ser difícil para o mercado de crédito privado, com juros ainda altos e economia mais fraca aumentando o risco de novos casos de inadimplência e exigindo maior seletividade dos investido…
+  – No ano, até novembro, os fundos incentivados registraram resgates líquidos de R$ 32,8 bilhões, com saídas líquidas em sete dos oito meses desde abril, segundo dados da Idex Analytics.
+  – No período, os resgates somaram R$ 147,8 bilhões, contra captação de R$ 115,1 bilhões.
+  – Com isso, o patrimônio dos fundos recuou de R$ 297,8 bilhões em março, o pico da série, para R$ 259,7 bilhões em novembro, queda de 12,8%.
+  – A virada ocorre depois de dois anos de forte expansão, com captação líquida de R$ 194,5 bilhões em 2024 e 2025.
+  – “De maneira geral, o interesse vai aumentar e as taxas fecham e você tem um ganho dos investidores na compra direta e dos fundos de crédito”, diz Rodrigues, que recomenda, porém, bastante seletividade para o investidor…
+Link: https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: TESOURO
+Como falar: 'saiu no InfoMoney: Debêntures isentas pagam até IPCA+8,4% após onda de resgates; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 22/12 05h00
+id: E05-TESOURO-b4ce7f39c4-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target
 Yahoo Finance · 22/12 13h56 · fonte única · licença: resumo
@@ -18,7 +43,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA · AMD
 Como falar: 'saiu no Yahoo Finance: Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 13h56
-id: E05-NVDA-7b0cc32d05-2026-12-22 · status: pendente
+id: E05-NVDA-7b0cc32d05-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?
 Yahoo Finance · 22/12 01h20 · fonte única · licença: resumo
@@ -103,8 +128,22 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (91)
+## OUTRAS NOTÍCIAS (só manchete) (105)
 
+· NVDA S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny (Reuters) https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/
+· DI Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027 (Estadao) https://www.estadao.com.br/em-alta/einvestidor/cenarios-e-mercado/risco-fiscal-e-taxa-selic-lideram-preocupacoes-dos-gestores-de-fiis-para-2027/
+· NVDA Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question. (MarketWatch) https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024
+· NVDA Nvidia is trading at a steep discount. I'm not passing up this opportunity (CNBC) https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html
+· NVDA Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world' (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html
+· JPM JPMorgan Asset Management (Canada) Inc. Exchange Traded Funds 2026 Estimated Annual Reinvested Capital Gain Distributions (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-asset-management-canada-inc-175200433.html
+· JPM JPMorgan Announces Estimated Cash Distributions for the JPMorgan ETFs (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-announces-estimated-cash-distributions-175200224.html
+· AMD AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History” (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-sinks-8-chip-export-174914620.html
+· NVDA Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a974b5345094b:0-nvidia-and-amd-slide-as-congress-tightens-ai-chip-export-rules/
+· NVDA Opinion | How Trump Fed the Nvidia Scandal (The Wall Street Journal) https://www.wsj.com/opinion/how-trump-fed-the-nvidia-scandal-5dbcbec0
+· COHR COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/cohr-stock-plunges-chip-export-171944063.html
+· MMM 3M (MMM) Stock May Be 20% Undervalued Following Safety And Industrial Strength (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3m-mmm-stock-may-20-170842200.html
+· GOOGL Google voluntarily dismisses lawsuit against SerpApi (PR Newswire) https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDZQSUxSNVQtZ2Rtd2FWZEs2cHpwczhNNmdnUU93eVlOSmg5c2E2YzJWTmZOU0J0VEppdnFRUF9lVnFkWG40elhacFJEelQ0ZktOcm1MWEJYZkc1YXlvUjZaWlkyQ2NGU0F1enpmYkRBV0ZTSklzNEc3Q3g5YTRTc0UyNDZvdnBralVISGMwUFptSjkxNmwxS2FJNTZsZUlTSktDRnlidUpmenJJ?oc=5
+· USDBRL Dólar oscila a R$ 5,66 e Bolsa cai 1% com restrição de chips no exterior (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHc1Ni1Od1MtX25Cd0hhS2FYdm1KLVVpR194NEdsV3VWZ0lrRnp0S3J6V0NmczdxUXcyWVVsbTN5aWV6Y3kxLUxrdDVLQldsNW5McFhFcm0zNjlmcVVUNHQ0U1lTOUVZbnRfcEc1Ry0yM3VMazQxTEZOVUV1M3QzMGJmQjQ4c2tLYmV2VjZIcWVKeXJVUzFqNmNJTHZ1TVJQRWRoMEZHZkU2MEltdHlXbVR1T1E?oc=5
 · BAC BofA Ups AI Defense Spending by $200 Million a Quarter, CEO Says (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-22/bofa-ups-ai-defense-spending-by-200-million-a-quarter-ceo-says
 · PETR4 Petrobras tem nova concorrência pelo dinheiro dos investidores: as distribuidoras de combustíveis (Estadao) https://www.estadao.com.br/einvestidor/onde-investir/petrobras-tem-nova-concorrencia-pelo-dinheiro-dos-investidores-as-distribuidoras-de-combustiveis/
 · KO PepsiCo Vs. Coca-Cola: Buy The Coke Hiding Inside Pepsi (NASDAQ:PEP) (Seeking Alpha) https://seekingalpha.com/article/4979742-pepsico-vs-coca-cola-buy-the-coke-hiding-inside-pepsi
@@ -151,18 +190,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · AMD Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-amd-cathie-wood-133905548.html
 · BTC Largest Crypto Market Maker Cautious on Bitcoin Below $48,000 as Ethereum Takes the Lead (TradingView (Reuters)) https://www.tradingview.com/news/u_today:16c875543094b:0-largest-crypto-market-maker-cautious-on-bitcoin-below-48-000-as-ethereum-takes-the-lead/
 · PLTR Here's the One Thing Stopping Me From Investing in Palantir for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-one-thing-stopping-investing-125501472.html
-· BTC Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:633c30539094b:0-ethereum-etfs-snap-11-week-outflow-streak-as-bitcoin-etfs-bleed/
-· BTC Current price of Bitcoin for Dec. 22, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-22-2026/
-· USDBRL Dólar sobe ante real com exterior e dados no radar Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-real-com-menor-liquidez-e-dados-no-radar-2159596
-· INTC Intel wins China purchase commitments for AI chips worth up to $22B: report (INTC) (Seeking Alpha) https://seekingalpha.com/news/4685615-intel-wins-china-purchase-commitments-for-ai-chips-worth-up-to-22b-report
-· GOOGL Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud (Business Wire) https://www.businesswire.com/news/home/20261221113037/en/Revolgy-a-Leading-Google-Cloud-Partner-Is-Acquired-by-Sela-Cloud?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa
-· NVDA Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
-· USDBRL Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,66 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-tem-decisao-do-stf-sobre-reforma-tributaria-e-confianca-do-consumidor-no-radar/
-· BTC Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoins-decline-spread-stocks-2027-134003862.html
-· PLTR Palantir Is Playing a Bigger Game as Wall Street Watches Closely (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-playing-bigger-game-wall-133333564.html
-· PETR4 Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50% (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/petrobras-cai-19-desde-outubro-mas-itau-bba-ainda-ve-espaco-para-alta-de-quase-50/
-· JPM JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-stock-still-130946735.html
-· ETH Current price of Ethereum for Dec. 22, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-22-2026/
-· NVDA Gene Munster Names Nvidia His Top 2027 Pick, Sees Over 75% Revenue Growth Despite ‘Whisper Numbers’ of 55%-65% (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:51bafa081094b:0-gene-munster-names-nvidia-his-top-2027-pick-sees-over-75-revenue-growth-despite-whisper-numbers-of-55-65/
-· NVDA Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-investors-just-got-100801470.html
-· (+31 manchetes; lista completa em eventos/noticias.json)
+· (+45 manchetes; lista completa em eventos/noticias.json)
