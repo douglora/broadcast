@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 18/12/2026 (sexta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-22T00:54:07Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-22T07:01:09Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -24,11 +24,11 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 
 **Já vinham de pregões anteriores**
 
-- **Aluguel alto.** BBAS3: saldo alugado de 435,3 mi de ações, 15,3% da quantidade teórica do índice e 8,9 pregões de giro; taxa média do tomador de 0,32% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 70º pregão seguido)_
+- **Aluguel alto.** BBAS3: saldo alugado de 435,3 mi de ações, 15,3% da quantidade teórica do índice e 8,9 pregões de giro; taxa média do tomador de 0,32% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 69º pregão seguido)_
 - **Aluguel alto.** BBDC4: saldo alugado de 422,6 mi de ações, 8,3% da quantidade teórica do índice e 6,3 pregões de giro; taxa média do tomador de 0,39% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 8º pregão seguido)_
-- **Aluguel alto.** CURY3: saldo alugado de 23,5 mi de ações, 14,6% da quantidade teórica do índice e 5,3 pregões de giro; taxa média do tomador de 0,93% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 70º pregão seguido)_
-- **Aluguel alto.** DIRR3: saldo alugado de 62,1 mi de ações, 19,0% da quantidade teórica do índice e 5,4 pregões de giro; taxa média do tomador de 2,59% ao ano. O preço subiu 6,7% em 5 pregões: aluguel alto e caro com preço subindo é o quadro em que o vendido costuma ser forçado a recomprar. _(B3, BTBLendingOpenPosition, 18/12 · 70º pregão seguido)_
-- **Aluguel alto.** MRVE3: saldo alugado de 70,2 mi de ações, 18,7% da quantidade teórica do índice e 4,1 pregões de giro; taxa média do tomador de 0,38% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 70º pregão seguido)_
+- **Aluguel alto.** CURY3: saldo alugado de 23,5 mi de ações, 14,6% da quantidade teórica do índice e 5,3 pregões de giro; taxa média do tomador de 0,93% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 69º pregão seguido)_
+- **Aluguel alto.** DIRR3: saldo alugado de 62,1 mi de ações, 19,0% da quantidade teórica do índice e 5,4 pregões de giro; taxa média do tomador de 2,59% ao ano. O preço subiu 6,7% em 5 pregões: aluguel alto e caro com preço subindo é o quadro em que o vendido costuma ser forçado a recomprar. _(B3, BTBLendingOpenPosition, 18/12 · 69º pregão seguido)_
+- **Aluguel alto.** MRVE3: saldo alugado de 70,2 mi de ações, 18,7% da quantidade teórica do índice e 4,1 pregões de giro; taxa média do tomador de 0,38% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 69º pregão seguido)_
 - **Aluguel alto.** PETR4: saldo alugado de 392,5 mi de ações, 8,9% da quantidade teórica do índice e 7,0 pregões de giro; taxa média do tomador de 0,54% ao ano. _(B3, BTBLendingOpenPosition, 18/12 · 19º pregão seguido)_
 - **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 18/12 · 14º pregão seguido)_
 - **Paridade.** RARA11 fez -0,68% contra -2,59% de REMX em reais (-0,93% lá fora, câmbio -1,68%): descolamento de +1,91 ponto no dia. _(B3, TradeInformationConsolidated + series do livro, 18/12 · 2º pregão seguido)_
