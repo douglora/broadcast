@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 22/12 14h58
+NOTÍCIAS E FATOS · 22/12 15h05
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 524 veículo fora da lista, 28 sem ativo, 1 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 1 novas (18 consultas; descartadas: 524 veículo fora da lista, 28 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (7)
 
@@ -34,7 +34,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 01h20
-id: E05-KO-a7ee97c690-2026-12-22 · status: pendente
+id: E05-KO-a7ee97c690-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From
 Yahoo Finance · 22/12 11h17 · fonte única · licença: resumo
@@ -103,8 +103,9 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (90)
+## OUTRAS NOTÍCIAS (só manchete) (91)
 
+· BAC BofA Ups AI Defense Spending by $200 Million a Quarter, CEO Says (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-22/bofa-ups-ai-defense-spending-by-200-million-a-quarter-ceo-says
 · PETR4 Petrobras tem nova concorrência pelo dinheiro dos investidores: as distribuidoras de combustíveis (Estadao) https://www.estadao.com.br/einvestidor/onde-investir/petrobras-tem-nova-concorrencia-pelo-dinheiro-dos-investidores-as-distribuidoras-de-combustiveis/
 · KO PepsiCo Vs. Coca-Cola: Buy The Coke Hiding Inside Pepsi (NASDAQ:PEP) (Seeking Alpha) https://seekingalpha.com/article/4979742-pepsico-vs-coca-cola-buy-the-coke-hiding-inside-pepsi
 · GOOGL GM taps Google Cloud and Gemini for next-generation OnStar AI assistant (Investing.com) https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722
@@ -164,5 +165,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · ETH Current price of Ethereum for Dec. 22, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-22-2026/
 · NVDA Gene Munster Names Nvidia His Top 2027 Pick, Sees Over 75% Revenue Growth Despite ‘Whisper Numbers’ of 55%-65% (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:51bafa081094b:0-gene-munster-names-nvidia-his-top-2027-pick-sees-over-75-revenue-growth-despite-whisper-numbers-of-55-65/
 · NVDA Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-investors-just-got-100801470.html
-· USDBRL Economia brasileira não vai muito longe em 2027: veja as projeções para PIB, inflação, Selic e dólar no ano que vem (Seu Dinheiro) https://www.seudinheiro.com/2026/economia/economia-brasileira-nao-vai-muito-longe-em-2027-veja-as-projecoes-para-pib-inflacao-selic-e-dolar-no-ano-que-vem-jcav/
-· (+30 manchetes; lista completa em eventos/noticias.json)
+· (+31 manchetes; lista completa em eventos/noticias.json)
