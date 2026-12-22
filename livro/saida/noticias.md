@@ -1,8 +1,33 @@
-NOTÍCIAS E FATOS · 22/12 11h05
+NOTÍCIAS E FATOS · 22/12 12h05
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 531 veículo fora da lista, 25 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 530 veículo fora da lista, 25 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (2)
+## NOTÍCIAS COM MATERIALIDADE (4)
+
+[ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+Investing.com · 22/12 11h34 · fonte única · licença: manchete
+Link: https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-5100440
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: TSLA
+Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 22/12 11h34
+id: E05-TSLA-fa8f488440-2026-12-22 · status: pendente
+
+[ATENÇÃO] E05 · MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec. 28 Dividend
+Yahoo Finance · 22/12 10h56 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec.
+  – 28 Dividend Quick Read - Micron (MU) fell $53 after beating estimates for a ninth straight quarter, even as HBM is sold out for 2027 and demand exceeds supply.
+  – - Micron holds $114 billion in net cash and trades near 5x fiscal 2027 consensus EPS, while buybacks, not its tiny dividend, return the cash.
+  – - SanDisk pays no dividend and depends entirely on NAND, while Western Digital's higher dividend comes with just $1 billion in cash versus Micron's far larger balance sheet.
+  – On earnings day the stock closed at $806.37, down from $859.81.
+  – That is a $53.44 drop, coming right after Micron beat estimates for the 9th consecutive quarter.
+Link: https://finance.yahoo.com/markets/stocks/articles/micron-fell-53-single-day-135649363.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: MU
+Como falar: 'saiu no Yahoo Finance: Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 10h56
+id: E05-MU-ec8d9f3554-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4
 InfoMoney · 22/12 10h55 · + TradingView (Reuters) · licença: resumo
@@ -30,8 +55,20 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (40)
+## OUTRAS NOTÍCIAS (só manchete) (52)
 
+· VALE3 Ibovespa recua em dia de ajustes e pressão de Vale (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/
+· BTC Are Bitcoin’s Biggest Gains Already Behind It? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-biggest-gains-already-behind-140353683.html
+· AMD AMD Has “the Best Shot” at Getting Back to Its High, per Josh Brown. Anthropic’s Compute Is the Reason (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-best-shot-getting-back-135237988.html
+· BTC Bitcoin’s Longest Bear Market Could Get Much Worse in 2027 (Barron's) https://www.barrons.com/articles/bitcoin-crypto-price-coinbase-stock-bullish-4eb13916
+· AMD Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-amd-cathie-wood-133905548.html
+· BTC Largest Crypto Market Maker Cautious on Bitcoin Below $48,000 as Ethereum Takes the Lead (TradingView (Reuters)) https://www.tradingview.com/news/u_today:16c875543094b:0-largest-crypto-market-maker-cautious-on-bitcoin-below-48-000-as-ethereum-takes-the-lead/
+· PLTR Here's the One Thing Stopping Me From Investing in Palantir for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/heres-one-thing-stopping-investing-125501472.html
+· BTC Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:633c30539094b:0-ethereum-etfs-snap-11-week-outflow-streak-as-bitcoin-etfs-bleed/
+· BTC Current price of Bitcoin for Dec. 22, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-22-2026/
+· USDBRL Dólar sobe ante real com exterior e dados no radar Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-real-com-menor-liquidez-e-dados-no-radar-2159596
+· INTC Intel wins China purchase commitments for AI chips worth up to $22B: report (INTC) (Seeking Alpha) https://seekingalpha.com/news/4685615-intel-wins-china-purchase-commitments-for-ai-chips-worth-up-to-22b-report
+· GOOGL Revolgy, a Leading Google Cloud Partner, Is Acquired by Sela Cloud (Business Wire) https://www.businesswire.com/news/home/20261221113037/en/Revolgy-a-Leading-Google-Cloud-Partner-Is-Acquired-by-Sela-Cloud?feedref=JjAwJuNHiystnCoBq_hl-bV7DTIYheT0D-1vT4_bKFzt_EW40VMdK6eG-WLfRGUE1fJraLPL1g6AeUGJlCTYs7Oafol48Kkc8KJgZoTHgMu0w8LYSbRdYOj2VdwnuKwa
 · NVDA Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk (Yahoo Finance) https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
 · USDBRL Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,66 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-tem-decisao-do-stf-sobre-reforma-tributaria-e-confianca-do-consumidor-no-radar/
 · BTC Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoins-decline-spread-stocks-2027-134003862.html
