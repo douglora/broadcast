@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 22/12 14h05
+NOTÍCIAS E FATOS · 22/12 14h58
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 523 veículo fora da lista, 27 sem ativo, 3 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 524 veículo fora da lista, 28 sem ativo, 1 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (6)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target
+Yahoo Finance · 22/12 13h56 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target Quick Read - AMD tumbles 7% as Congress sends a China chip export ban to Trump, yet Mizuho lifts its target to $620 on AI server demand.
+  – - Cathie Wood's ARKK trimmed NVIDIA by 52% while adding to AMD, which is up 119% this year as NVIDIA sinks 27%.
+  – - AMD's data center revenue nearly doubled last quarter, and 39 upward EPS revisions versus 4 downward support the bull case despite China retaliation risk.
+  – AMD stock is at $469.26 in midday trading, down 7%, even though Mizuho raised its price target on the stock on December 22.
+  – The shares are still up 119% year to date (YTD) after a powerful run.
+  – ARK Invest's fund holdings data show that the ARK Innovation ETF (NYSEARCA:ARKK) raised its AMD share count 2.5% to 304,667.
+Link: https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-adding-amd-165652982.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA · AMD
+Como falar: 'saiu no Yahoo Finance: Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 13h56
+id: E05-NVDA-7b0cc32d05-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?
 Yahoo Finance · 22/12 01h20 · fonte única · licença: resumo
@@ -34,7 +50,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CVX
 Como falar: 'saiu no Yahoo Finance: How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 11h17
-id: E05-CVX-c6019613e2-2026-12-22 · status: pendente
+id: E05-CVX-c6019613e2-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
 Investing.com · 22/12 11h34 · fonte única · licença: manchete
@@ -87,8 +103,20 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (78)
+## OUTRAS NOTÍCIAS (só manchete) (90)
 
+· PETR4 Petrobras tem nova concorrência pelo dinheiro dos investidores: as distribuidoras de combustíveis (Estadao) https://www.estadao.com.br/einvestidor/onde-investir/petrobras-tem-nova-concorrencia-pelo-dinheiro-dos-investidores-as-distribuidoras-de-combustiveis/
+· KO PepsiCo Vs. Coca-Cola: Buy The Coke Hiding Inside Pepsi (NASDAQ:PEP) (Seeking Alpha) https://seekingalpha.com/article/4979742-pepsico-vs-coca-cola-buy-the-coke-hiding-inside-pepsi
+· GOOGL GM taps Google Cloud and Gemini for next-generation OnStar AI assistant (Investing.com) https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722
+· COHR COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0ac20a312094b:0-cohr-stock-plunges-as-chip-export-curbs-rattle-ai-infrastructure-trade-lite-axti-aaoi-also-fall/
+· NVDA Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’ (CNBC) https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
+· AMZN Amazon: I'll Gladly Buy Your FCF Fears (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4979711-amazon-ill-gladly-buy-your-fcf-fears
+· LITE Lumentum Holdings, Inc. Market Cap – HAM:LU2 (TradingView (Reuters)) https://www.tradingview.com/symbols/HAM-LU2/financials-market-cap/
+· INTC Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-slides-6-congress-sends-150654001.html
+· AVGO Broadcom: One Of The Best Picks For 2027 (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4979671-broadcom-stock-one-of-the-best-picks-for-2027
+· USDBRL Dólar sobe com adiamento da reforma tributária (g1) https://g1.globo.com/videos-curtos/video/dolar-sobe-com-adiamento-da-reforma-tributaria-15355370.ghtml
+· BTC Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMDkwQ3ctV3FCZldqb1d6QmRVM2RjN0FpdTJOZlFEUXFPS3dxenIwYkVkYzRpblVaa0JHWXBVUVlmYmdvLTBTY1M3T2R5MnIwbjAtVUN6MllJelVvcHRfQmFuNVRJTkxzRThFLWhUOU9qU2VnMWpDWnE4OGNxcEZzYTEwSVhlUVphZGhJcmlLZWdrVFFMY214WUpxbG9pcWNjTEtBSnNIVGJTUktCU1owX0ViMFpoWDg0NERfU2EzRGJDQUVQZlQycGQ4QjV1aUJvUWhxdFJGSV9TdndpWENMazYxODBnSDlEaHVnVQ?oc=5
+· BBAS3 Banco do Brasil (BBAS3): Pressão de crédito não está mais restrita ao agro, aponta XP (Money Times) https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlowSHBxcGpZYnhRb1Q2cG1aYmJTTFVUOFZhS0FfNGJuTURham5mR1p4Zjd0UUZMVFJlZDBya0VIak8tVEtXUGRmdzN4TVJSQ0FWa2F0b2ozNUJicEVZYi11RElKcVBObDlhN1RfZ0ZxT3N6NlVhbkpCdThzY0NwRUx6V0szUk5nV296Zy00clRpLVlDSFJ6VUlocXNrWDE1VjZZRFRMcl94d3BxTUNpWXFWTGg4NXFK?oc=5
 · LITE Why is Lumentum stock sliding today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5100672
 · COHR Why is Coherent stock tumbling today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-coherent-stock-tumbling-today-93CH-5100670
 · GOOGL Google Says GM Is Building Its New In-Car Onstar Assistant With Google Cloud And Gemini (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0AP:0-google-says-gm-is-building-its-new-in-car-onstar-assistant-with-google-cloud-and-gemini/
@@ -137,16 +165,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · NVDA Gene Munster Names Nvidia His Top 2027 Pick, Sees Over 75% Revenue Growth Despite ‘Whisper Numbers’ of 55%-65% (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:51bafa081094b:0-gene-munster-names-nvidia-his-top-2027-pick-sees-over-75-revenue-growth-despite-whisper-numbers-of-55-65/
 · NVDA Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-investors-just-got-100801470.html
 · USDBRL Economia brasileira não vai muito longe em 2027: veja as projeções para PIB, inflação, Selic e dólar no ano que vem (Seu Dinheiro) https://www.seudinheiro.com/2026/economia/economia-brasileira-nao-vai-muito-longe-em-2027-veja-as-projecoes-para-pib-inflacao-selic-e-dolar-no-ano-que-vem-jcav/
-· BTC Bitcoin pinned at $45,000 as ETF outflows continue (Investing.com) https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-45000-as-etf-outflows-continue-5099550
-· MRVL LRCX, MRVL, and LITE compared: valuation, growth, and risk (Investing.com) https://www.investing.com/news/stock-market-news/lrcx-mrvl-and-lite-compared-valuation-growth-and-risk-93CH-5100144
-· JPM Fed maintains 2027 GSIB surcharges for JPMorgan, BofA at 2026 levels (JPM) (Seeking Alpha) https://seekingalpha.com/news/4685634-fed-maintains-2027-gsib-surcharges-for-jpmorgan-bofa-at-2026-levels
-· NVDA Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds (The Wall Street Journal) https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5
-· USDBRL Dólar abre em alta com exterior e expectativa por dados de inflação (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-com-exterior-e-expectativa-por-dados-de-inflacao.shtml
-· USDBRL Dólar hoje sobe ante real com menor liquidez e dados no radar (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/
-· USDBRL Dólar sobe enquanto nova lei americana sobre exportação de chips pressiona mercados (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-22-dezembro-2026/
-· NVDA Jensen Huang Told Congress That Nvidia May Rent Chips to Some Customers Instead of Selling Them. Here's the Risk for Shareholders. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-congress-nvidia-115002503.html
-· BBAS3 De Banco do Brasil (BBAS3) a Sabesp (SBSP3): Os cavalos em que esta gestora de ricaços aposta para lucrar no 2º turno (Money Times) https://www.moneytimes.com.br/de-banco-do-brasil-bbsa3-a-sabesp-sbsp3-os-cavalos-que-esta-gestora-de-ricacos-aposta-para-lucrar-no-2o-turno-rnda/
-· BTC Bitcoin Heads for Worst Quarter Since the 2022 Crypto Winter (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-heads-for-worst-quarter-since-the-2022-crypto-winter
-· BTC Bitcoin rebounds above $45K as Asian stocks slide on US chip bill (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:e55e96b74094b:0-bitcoin-rebounds-above-45k-as-asian-stocks-slide-on-us-chip-bill/
-· UST 10-year yield remains above 5% as investors look ahead to a key inflation gauge (CNBC) https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html
-· (+18 manchetes; lista completa em eventos/noticias.json)
+· (+30 manchetes; lista completa em eventos/noticias.json)

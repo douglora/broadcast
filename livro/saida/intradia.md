@@ -1,30 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
-Investing.com · 22/12 11h34 · fonte única · licença: manchete
-Link: https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-5100440
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: TSLA
-Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 22/12 11h34
-ids: E05-TSLA-fa8f488440-2026-12-22
-
-(pendente de slot anterior) [ATENÇÃO] E05 · MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec. 28 Dividend
-Yahoo Finance · 22/12 10h56 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec.
-  – 28 Dividend Quick Read - Micron (MU) fell $53 after beating estimates for a ninth straight quarter, even as HBM is sold out for 2027 and demand exceeds supply.
-  – - Micron holds $114 billion in net cash and trades near 5x fiscal 2027 consensus EPS, while buybacks, not its tiny dividend, return the cash.
-  – - SanDisk pays no dividend and depends entirely on NAND, while Western Digital's higher dividend comes with just $1 billion in cash versus Micron's far larger balance sheet.
-  – On earnings day the stock closed at $806.37, down from $859.81.
-  – That is a $53.44 drop, coming right after Micron beat estimates for the 9th consecutive quarter.
-Link: https://finance.yahoo.com/markets/stocks/articles/micron-fell-53-single-day-135649363.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: MU
-Como falar: 'saiu no Yahoo Finance: Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 22/12 10h56
-ids: E05-MU-ec8d9f3554-2026-12-22
-
 (pendente de slot anterior) [ATENÇÃO] E05 · CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From
 Yahoo Finance · 22/12 11h17 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -41,7 +16,7 @@ Como falar: 'saiu no Yahoo Finance: How to Build $1,000 a Month in Dividend Inco
 Fonte: Yahoo Finance 22/12 11h17
 ids: E05-CVX-c6019613e2-2026-12-22
 
-[ATENÇÃO] E05 · KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?
 Yahoo Finance · 22/12 01h20 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
@@ -55,36 +30,50 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 01h20
-Push: [ATENÇÃO] KO · Better Dividend Stock to Buy Before the End of the Year · detalhe na sessão
 ids: E05-KO-a7ee97c690-2026-12-22
 
-Info (só linha no Fechamento):
-· E05 LITE · Why is Lumentum stock sliding today?
-· E05 COHR · Why is Coherent stock tumbling today?
-· E05 GOOGL · Google Says GM Is Building Its New In-Car Onstar Assistant With Google Cloud And Gemini
-· E05 VALE3 · Ibovespa cai com ajustes e pressão da Vale; dólar ronda estabilidade em linha com exterior
-· E05 AMD · AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts
-· E05 BTC · Before the bell: Did Bitcoin take a Christmas break?
-· E05 LITE · Tech slide sends Lumentum Holdings lower by 10% (LITE)
-· E05 NVDA · Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill
-· E05 BTC · Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein
-· E05 BTC · 'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K
-· E05 JPM · JPM & BAC Get Capital Relief: Can Shareholder Returns Improve?
-· E05 TESOURO · Tesouro Direto hoje: títulos de longo prazo pagam mais em meio a nova preocupação fiscal
-· E05 USDBRL · Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65
-· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+[ATENÇÃO] E05 · NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target
+Yahoo Finance · 22/12 13h56 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Today AMD Is Dropping 7% Even as Mizuho Raises Its Price Target Quick Read - AMD tumbles 7% as Congress sends a China chip export ban to Trump, yet Mizuho lifts its target to $620 on AI server demand.
+  – - Cathie Wood's ARKK trimmed NVIDIA by 52% while adding to AMD, which is up 119% this year as NVIDIA sinks 27%.
+  – - AMD's data center revenue nearly doubled last quarter, and 39 upward EPS revisions versus 4 downward support the bull case despite China retaliation risk.
+  – AMD stock is at $469.26 in midday trading, down 7%, even though Mizuho raised its price target on the stock on December 22.
+  – The shares are still up 119% year to date (YTD) after a powerful run.
+  – ARK Invest's fund holdings data show that the ARK Innovation ETF (NYSEARCA:ARKK) raised its AMD share count 2.5% to 304,667.
+Link: https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-adding-amd-165652982.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA · AMD
+Como falar: 'saiu no Yahoo Finance: Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is Dropping 7% Even…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 13h56
+Push: [ATENÇÃO] NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting N · detalhe na sessão
+ids: E05-NVDA-7b0cc32d05-2026-12-22
 
-Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-22 (teto de atenção)
+Info (só linha no Fechamento):
+· E05 PETR4 · Petrobras tem nova concorrência pelo dinheiro dos investidores: as distribuidoras de combustíveis
+· E05 KO · PepsiCo Vs. Coca-Cola: Buy The Coke Hiding Inside Pepsi (NASDAQ:PEP)
+· E05 GOOGL · GM taps Google Cloud and Gemini for next-generation OnStar AI assistant
+· E05 COHR · COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall
+· E05 NVDA · Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’
+· E05 AMZN · Amazon: I'll Gladly Buy Your FCF Fears (NASDAQ:AMZN)
+· E05 LITE · Lumentum Holdings, Inc. Market Cap – HAM:LU2
+· E05 INTC · Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year
+· E05 AVGO · Broadcom: One Of The Best Picks For 2027 (NASDAQ:AVGO)
+· E05 USDBRL · Dólar sobe com adiamento da reforma tributária
+· E05 BTC · Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M
+· E05 BBAS3 · Banco do Brasil (BBAS3): Pressão de crédito não está mais restrita ao agro, aponta XP
+
 
 Alertas do dia (todos, com status):
+· pendente  E05 NVDA — NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is 
 · pendente  E05 KO — KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-C
 · linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· pendente  E05 CVX — CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Ber
+· expirado  E05 CVX — CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Ber
 · expirado  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
 · expirado  E05 MU — MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Bu
 · expirado  E05 PETR4 — PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compr
 · expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B
 · linha     F06 BTC — BTC sobe a US$ 45.487 (cruzou US$ 45.000) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 93,16 (+12% em 5 sessões) (parcial, intradia)
-· (+79 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent sobe a US$ 93,46 (+3,1% no dia · +12% em 5 sessões) (parcial, intradia)
+· (+91 notícias só manchete, em noticias.md)
 
