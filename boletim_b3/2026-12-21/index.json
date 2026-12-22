@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-21",
- "coletado_em": "2026-12-22T11:53:19Z",
+ "coletado_em": "2026-12-22T18:14:27Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-22T08:42:46.763",
+   "atualizado_em": "2026-12-22T10:53:13.417",
    "sla": "8:00:00",
    "linhas": 439,
    "truncada": false
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-21T22:40:34.14",
+   "atualizado_em": "2026-12-22T10:52:27.477",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -365,9 +365,9 @@
   "Trade": {
    "titulo": "Negócio a negócio",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-21T20:25:14.59",
+   "atualizado_em": "2026-12-22T12:23:57.537",
    "sla": "18:00:00",
-   "linhas": 44131,
+   "linhas": 44243,
    "truncada": false
   },
   "BTBTrade": {
@@ -403,13 +403,13 @@
   "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
-  "papeis_no_dia": 1638,
-  "consultados": 0,
-  "achados": 0,
+  "papeis_no_dia": 1708,
+  "consultados": 73,
+  "achados": 73,
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
-  "no_cache": 4162
+  "no_cache": 4235
  },
  "anbima": {
   "situacao": "publicado",
