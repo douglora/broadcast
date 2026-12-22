@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-18",
+ "pregao": "2026-12-21",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-19T07:52:06.063",
+ "atualizado_em": "2026-12-21T20:49:23.803",
  "truncada": false,
  "linhas": [
-  ["VALE        ON      NM", "ON      NM", 32, 55.82, 70200, 3918.564, 1.7676439572260376],
-  ["VIBRA       ON      NM", "ON      NM", 122, 33.8, 100000, 3379.9999999999995, 2.5180113350798257],
-  ["COPASA      ON      NM", "ON      NM", 90, 60.96, 100000, 6096, 2.518011335079826],
-  ["FII TRX REALCI", "CI", 45, 47.92, 120000, 5750.4, 3.021613602095791],
-  ["SLC AGRICOLAON      NM", "ON      NM", 180, 18.27, 180000, 3288.6, 4.5324204031436865]
+  ["XPETFUSTECH CI", "CI", 360, 33.57, 46330, 1555.2981000000002, 2.4731928423140714],
+  ["FII TRX REALCI", "CI", 45, 48.42, 60000, 2905.2, 3.202926193370263],
+  ["MOURA DUBEUXON      NM", "ON      NM", 23, 16.44, 98300, 1616.0520000000001, 5.247460746804948],
+  ["ORIZON      ON      NM", "ON      NM", 30, 18.67, 200000, 3734.0000000000005, 10.676420644567543],
+  ["MAGAZ LUIZA ON      NM", "ON      NM", 16, 9.01, 200000, 1802, 10.676420644567543]
  ]
 }

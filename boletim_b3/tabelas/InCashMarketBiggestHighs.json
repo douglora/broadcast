@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-18",
+ "pregao": "2026-12-21",
  "nome": "InCashMarketBiggestHighs",
  "titulo": "Mercado à vista - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores valorizações de ativos no mercado à vista, destacando as melhores performances."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-18T19:00:23.053",
+ "atualizado_em": "2026-12-21T19:00:25.437",
  "truncada": false,
  "linhas": [
-  ["RGTI34", "DRN", 73.5, 15.67],
-  ["AZTE11", "BNS ORD", 0.07, 16.66],
-  ["PMAM3", "ON      NM", 0.13, 18.18],
-  ["P1PG34", "DRN", 327, 19.28],
-  ["CARE11", "CI", 6, 20],
-  ["VRSN34", "DRN", 473, 26.93],
-  ["C2HP34", "DRN", 22, 31.65],
-  ["EDGA11", "CI", 15.99, 32.47],
-  ["C1AB34", "DRN", 22.89, 64.55],
-  ["GARE12", "DIR", 0.09, 800]
+  ["GFSA12", "BNS ORD NM", 0.07, 16.66],
+  ["WDCN3", "ON      NM", 2.5, 19.04],
+  ["RCSL3", "ON", 1.7, 21.42],
+  ["P2ST34", "DRN", 194.06, 24.97],
+  ["TOKY11", "BNS ORD NM", 0.25, 25],
+  ["V1ST34", "DRN ED", 59.7, 27.18],
+  ["AZEV3", "ON", 14.25, 31.7],
+  ["RAIZ53", "ON  P   N2", 14.01, 33.68],
+  ["A2FY34", "DRN", 40.01, 40.09],
+  ["XRXB34", "DRN", 6.1, 46.28]
  ]
 }
