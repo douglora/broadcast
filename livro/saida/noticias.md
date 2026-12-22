@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 22/12 12h05
+NOTÍCIAS E FATOS · 22/12 13h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 530 veículo fora da lista, 25 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 523 veículo fora da lista, 26 sem ativo, 3 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (4)
+## NOTÍCIAS COM MATERIALIDADE (5)
+
+[ATENÇÃO] E05 · CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From
+Yahoo Finance · 22/12 11h17 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Chevron needs about $344,000 invested at a 3.5% yield to produce $12,000 a year, but its 39th straight annual dividend raise helps income grow.
+  – Berkshire Hathaway (NYSE:BRK-B) reported owning 84,375,856 Chevron (NYSE:CVX) shares as of Sept.
+  – At Chevron's annualized dividend of $7.12 per share, that stake would pay about $601 million a year.
+  – A retiree needs a much smaller share of that: $1,000 a month, or $12,000 a year.
+  – How Much Chevron Stock Pays $1,000 a Month Chevron trades at $203.80 and yields 3.49%.
+  – To collect $12,000 a year, you would need about 1,685 shares, which cost roughly $343,500.
+Link: https://finance.yahoo.com/markets/stocks/articles/build-1-000-month-dividend-141700059.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: CVX
+Como falar: 'saiu no Yahoo Finance: How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 11h17
+id: E05-CVX-c6019613e2-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
 Investing.com · 22/12 11h34 · fonte única · licença: manchete
@@ -43,7 +59,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: PETR4
 Como falar: 'saiu no InfoMoney: Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compra para PETR4; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 22/12 10h55
-id: E05-PETR4-f9bd110373-2026-12-22 · status: pendente
+id: E05-PETR4-f9bd110373-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B lease guarantees
 TradingView (Reuters) · 22/12 05h00 · fonte única · licença: manchete
@@ -55,8 +71,21 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (52)
+## OUTRAS NOTÍCIAS (só manchete) (65)
 
+· COHR Coherent slides 14% amid sector retreat (COHR) (Seeking Alpha) https://seekingalpha.com/news/4685825-coherent-slides-14-amid-sector-retreat
+· ITUB4 Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA (Money Times) https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/
+· TSLA Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:a7fb521a4094b:0-tesla-s-eu-registrations-soar-141-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/
+· BTC Bitcoin: Don't Expect A Bullish Cycle In 2027 (BTC-USD) (Seeking Alpha) https://seekingalpha.com/article/4979684-bitcoin-dont-expect-a-bullish-cycle-in-2027
+· NVDA Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks (Reuters) https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/
+· JPM JPMorgan opens Kinexys blockchain platform to banks in Japan (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/jpmorgan-opens-kinexys-blockchain-platform-143917523.html
+· BTC Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143425963.html
+· AMD AMD Stock Falls — What's at Stake as AI Chip Export Bill Reaches Trump's Desk? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:74ec84b80094b:0-amd-stock-falls-what-s-at-stake-as-ai-chip-export-bill-reaches-trump-s-desk/
+· AMZN Surprisingly, Amazon Is Leading Hyperscaler Returns This Year (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4979658-surprisingly-amazon-is-leading-hyperscaler-returns-this-year
+· NVDA Nvidia: The Bottom Is Likely In (NVDA) (Seeking Alpha) https://seekingalpha.com/article/4979638-nvidia-the-bottom-is-likely-in
+· CVX Exxon vs. Chevron: Which Oil Stock Offers Better Value in 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:0cd8cbbb6094b:0-exxon-vs-chevron-which-oil-stock-offers-better-value-in-2027/
+· DI Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos (Exame) https://exame.com/invest/btg-insights/onde-investir-em-2027-btg-pactual-ve-selic-travada-em-1375-e-lista-acoes-titulos-e-criptos/
+· VALE3 Dólar recua com expectativa por dados de inflação; Bolsa cai 1% com pressão da Vale (Folha de S.Paulo) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDFpTC1OYTdScDdRV0dhLUNLM1R5QUhCcV9SLS1IdzV0LS1VMmI0dWlZSFh6bnMwczV6QkpuZHJUbXNMdUJaa09MNm1UajgwdnlHWXhYRVhTQ3VKbmFTcGdOLXAtMEZBdkV6ZFBxVjdTU1RKZFpFWXpSQm9kRDFxQjg5ZE5kWVpFZXJVNlZTbnVuVENkZ2stSHFaQ3JMdk5QZnhwaXZacjF4U2tRUFJjUDVOVWpQTkFLMk9V?oc=5
 · VALE3 Ibovespa recua em dia de ajustes e pressão de Vale (InfoMoney) https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/
 · BTC Are Bitcoin’s Biggest Gains Already Behind It? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-biggest-gains-already-behind-140353683.html
 · AMD AMD Has “the Best Shot” at Getting Back to Its High, per Josh Brown. Anthropic’s Compute Is the Reason (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-best-shot-getting-back-135237988.html
@@ -104,8 +133,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · BTC Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-holiday-liquidity-squeeze-103428082.html
 · USDBRL Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22) (Money Times) https://www.moneytimes.com.br/mercado-entra-em-ritmo-de-natal-com-agenda-esvaziada-e-reforma-tributaria-no-radar-ibovespa-em-dolar-sobe-hoje-22-igdl/
 · ETH Ethereum Loses Another Layer 2 as Eclipse Shuts Down Its Network (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/ethereum-loses-another-layer-2-100110361.html
-· BTC Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:dca92e29d094b:0-ether-etfs-notch-3-day-inflow-streak-as-bitcoin-outflows-resume/
-· NVDA INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intc-nvda-stocks-focus-nvidia-092725147.html
-· AVGO Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4979595-broadcom-forget-margin-fears-the-real-story-is-just-beginning-upgrade
-· MRVL Marvell's Lumentum Deal Is Beginning To Look Better - For Lumentum Shareholders (MRVL) (Seeking Alpha) https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEV0OGFCbndhM19pUHp3ZDNHa1Y1dkpuNGtyY0FpRW5wSEZ5VV9LSEhNWlhGZjBTZXVWSDFUR1RCUEl3Q1cyQ0xMcmNRY3duazl4TVNzclZsTTlYME9DcEY4c3BhVHJIdjBIUnptN3lZQmNFcGx0Mk5qRFdnSmNoc0pxWWpQbm1xYU40WVdYWlVhTDAyWWVCWUNycFdxSnlCWlpURENFUDl6LXNjR0lXd2dIUDJ4ZHM?oc=5
-· NVDA US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC) https://www.bbc.com/news/articles/ckq66r34m9z0o
+· (+5 manchetes; lista completa em eventos/noticias.json)
