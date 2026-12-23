@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 14h54
+NOTÍCIAS E FATOS · 23/12 15h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 494 veículo fora da lista, 35 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 3 novas (18 consultas; descartadas: 491 veículo fora da lista, 35 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -42,7 +42,23 @@ Fonte: SEC EDGAR 2026-12-23
 id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (6)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · PETR4 · Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?
+InfoMoney · 23/12 15h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade Quem começou 2026 com R$ 10 mil investidos em ações da Petrobras (PETR3; PETR4) teria acumulado ganhos expressivos até 18 de dezembro, segundo levantamento da Quantum elaborado para o InfoMoney.
+  – Considerando a valorização dos papéis e os proventos, o investimento nas ações ordinárias (PETR3) teria alcançado R$ 15.267,54, um retorno de 52,68%, enquanto a mesma aplicação nas preferenciais (PETR4) teria chegado a…
+  – Na prática, o investidor teria embolsado R$ 5.267,54 com PETR3 ou R$ 4.452,81 com PETR4, considerando o retorno total calculado pela Quantum.
+  – Em setembro, por exemplo, o UBS BB elevou seu preço-alvo para as ações da Petrobras de R$ 60 para R$ 62, reiterando recomendação de compra.
+  – Leia também: O que esperar da Petrobras (PETR3; PETR4) em 2027?
+  – Na ocasião, os analistas projetavam produção média de 2,73 milhões de barris por dia em 2026, acima da meta de 2,5 milhões de barris apresentada pela companhia.
+Link: https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PETR4
+Como falar: 'saiu no InfoMoney: Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 23/12 15h00
+id: E05-PETR4-49b1e0b201-2026-12-23 · status: pendente
 
 [ATENÇÃO] E05 · AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
 TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
@@ -126,8 +142,10 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (81)
+## OUTRAS NOTÍCIAS (só manchete) (83)
 
+· BTC 10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) (Seeking Alpha) https://seekingalpha.com/article/4979903-10-years-in-crypto-and-i-had-never-seen-anything-like-this-on-bitcoin
+· BAC Weekly Recap: Bank of America acquisition approved and joins chip plant financing (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:6d130f754edee:0-weekly-recap-bank-of-america-acquisition-approved-and-joins-chip-plant-financing/
 · NVDA After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Reuters) https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/
 · NVDA NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html
 · BTC Bitcoin trades near $47K as US inflation fuels rate hike expectations (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:61525b855094b:0-bitcoin-trades-near-47k-as-us-inflation-fuels-rate-hike-expectations/
@@ -186,6 +204,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · INTC Intel’s 58% Slide vs. Rocket Lab’s $3.57B Backlog: Here’s Which Turnaround Breaks First in 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-58-slide-vs-rocket-132308750.html
 · BTC Simplify Bitcoin Strategy ETF declares monthly distribution of $0.2000 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:0c382ddd4094b:0-simplify-bitcoin-strategy-etf-declares-monthly-distribution-of-0-2000/
 · AXIA3 Painel S.A.: Axia, ex-Eletrobras, terá de pagar pensão a família de trabalhadores mortos em queda de torre (Folha de S.Paulo) https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-tera-de-pagar-pensao-a-familia-de-trabalhadores-mortos-em-queda-de-torre.shtml
-· MRVE3 Escola de Vendas MRV: a capacitação que já formou milhares de corretores (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/escola-de-vendas-mrv-a-capacitacao-que-ja-formou-milhares-de-corretores/
-· USDBRL Tempo real: Ibovespa cai com dados de inflação e equipe econômica no radar; dólar sobe (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/
-· (+21 manchetes; lista completa em eventos/noticias.json)
+· (+23 manchetes; lista completa em eventos/noticias.json)
