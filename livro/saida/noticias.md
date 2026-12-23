@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 12h06
+NOTÍCIAS E FATOS · 23/12 13h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 494 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 425 veículo fora da lista, 32 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -58,7 +58,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBAS3
 Como falar: 'saiu no Suno Noticias: Banco do Brasil (BBAS3) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 23/12 10h00
-id: E05-BBAS3-3ac0221787-2026-12-23 · status: pendente
+id: E05-BBAS3-3ac0221787-2026-12-23 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23)
 CNN Brasil · 23/12 10h02 · fonte única · licença: resumo
@@ -117,8 +117,21 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (45)
+## OUTRAS NOTÍCIAS (só manchete) (58)
 
+· SBSP3 Sabesp supera metas de expansão de água e esgoto e avança na universalização do saneamento (ADVFN) https://news.google.com/rss/articles/CBMixAFBVV95cUxNamZ2OTZKWTlOQ1RRUmpLekxZQkZjd1ZMOWQ2MkdORVVqc3BpOHNrX09MUFRBSzBvQVB2SjhzYUxGMVlwU09sY2diMTZublg3WkpBUHdKeTZEbjIwaS1QQkZENUtfeWVrTXE1SU1ZNEZCN3JVaEliQlpTOGlUY3Q4UGlaOVVrNHh4OEhzV2VmMzN0dHZOV0JBendIMVl5WFFrUHlUZGpBOVk1UHBFY1dNdC1NaXB2NHY1a0pidGN4SG1oM0Nv?oc=5
+· USDBRL Dólar sobe a R$ 5,66 e Bolsa oscila com IPCA-15 e equipe econômica (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDRaSzExTVVGRGJoTWttNVRMNDQtbUJvOHRoZV9UY1E3SXhzQWlIR3BPcUVydnFvek9RNlRDUUpfNnVYeHhlWjY3OTFkUllCOTBtWnBxbzYxbjJnVlg4VVNnNUNsX3oybEdEdGlHY2RGc0lCWUlGY1Nrc2tKUWVUQmhuNUx3Z184M3JyTUZPTjVjQzVCM09GQjlGaHJUUE9hMG1reVJHYmE2c2NObFdjUXhCNUU?oc=5
+· JPM JPMorgan's death cross arrives just as shares bounce (JPM) (Seeking Alpha) https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2REVWpjUU9LSjFuYzRBRDc4YkxxTGwyVGpiR2twUHZ3dlc1LTRuSlpVdklWUm1jVVVBTm12SkMwc0xxbG5RVHZnbkpaQjQ0ejVmOEFhYzlaU2xRV3NQenJicS14bldtQUNINUZlTjE2ZzJjWW1WWGZHdy11ZzUxUzQwLWpsV19ydVpmQ2ozTy1JWlk?oc=5
+· USDBRL Dólar sobe após dados de inflação e crescimento reforçarem apostas em alta de juros pelo Fed (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTFBXeHhEcEw2UEI0UVpuWEdLNW5scXhrTGVUTlZYci1mZU03Q3F0RFNCMGFuSm1zbmgzS0NaX2RHTjFnX2drYWVPNjZJYmx2Qm5MOXR3RWJWN09jLU1vOWVuRXRITnIxOEdUd1NscXR6V1dUeTBJN0E0?oc=5
+· AVGO Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPelNjMWJMeGxNVXlQZHhtVUs5THBTeEVQMmlFSGRPdmFPbDJlQ2E4aGRkOURrdTJFRlhnTFdTTkgtTUUzOWFSYXNyc1VNQXVCRFZTcm5EbEJBUDMtRnpuS1lEM1dsanZ4emg1dHY2YnB1WWhncVI5cFBDQTZHQl9GSzUyWVhOLWZmQ3VvQTZJZ05FeW9XNHc?oc=5
+· AVGO Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy. (Barron's) https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWhzeGpTZlpKWjVRYjhzZ3ltSWU5dmJLemFkcGNoWWI1Uy1VNWpIcmN0X2wzZm5rOTFTSFItdVcwODg2ZUI4TXRtMW5TOHZ4TXZfN2xpQ0YzUTRxNzFTbmJVQWtkRmhlYnlyZHVqSnBHUFZFYXJ1aVc5RG8xSGdxaVRrSEpGdi11VkdJ?oc=5
+· JPM JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDRkT1huaVh6dGlydUhTTG9aZzZpdnpvWmRsM2hMeVI1SUhiVG5MalRmalVCUTlEU3NEVGNULU84ZGdNM0dUcjRVaHEyVnNsUWRlUDNLa2VTOUY3S0ljX3BrV2FPeWMwNHAxbnF0YTJlLUFtMlZ1eDFPbjdOemhzYl82Y2pZbG9iRFhEdmtXaVlWQTNBTnlNb2NfUHJPQ3Bjc0NOT2ZwRzlCQzdtcjAwSw?oc=5
+· JPM JPMorgan Chase & Co. (JPM) is Attracting Investor Attention: Here is What You Should Know (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxQUU5mODE5YzJkTW1LVk5zUmJEcjV0bndiOElVUnVXQ1hpVFdGYlFnVlZKOE5qRWZBeDg1QUJCb0Y3Vk0wRzE2Q2ROV0ZtVTZuclVHYUNMZERfeF9NTjExblJjTDRsSm9WVmFzcVRxb3c5TGl0UE1aWk9MMlM5NFpyeFVUa0dabVF5S1k2U25sMnpsNFgxWkJ6TVFOTDVfQQ?oc=5
+· AXIA3 Painel S.A.: Axia, ex-Eletrobras, terá que pagar pensão a família de trabalhadores mortos em queda de torre (Folha de S.Paulo) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR2tuMnVhcTc0NlA1cThWNF83bUoyYkpjVHo5SWJjeDltcGJab1B4QnJIdXFmeTdDcGMtOUJqZWU3T2djVmZPbVpxdHpUQUNneUxoVnktaG02a3lqYkduYVNUSURIT0s4Wm1kclJJRXNmUWkxa0NsTks4eDB6NjVDcnNocFlSMzlYY19zYVZuOXZEQURHZWVMMXlZY0JXWFFnOWtjaGZaWGdKSGc5djdDQVYzTjlKanNFRUp1UGpwMm02TE45WTVnajZibG5TR1ExcjZsU2s2Rl9JQndyZXZzRGRienJza0E?oc=5
+· BABA After a brutal 2026, can Alibaba stock bounce back in 2027? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEJweEx0bm9ZUlRvM0dGZnBsSGxfZUMxX28zY2R1Rk9Pa2ZVQTJXYmQ4dS1QRW9oZFFEczVyakUzWVFWV0VRN0liTW9pUjhram1wQ2VsREZZQjRwRXItc0EzM25BZ18zRzE2OWhiUThTRzg3TjNFbHBnZTNJUWM1VVNsRnpQYWYtTG9OSDVTY1I4bGo3M1lLSU5vN0UydEpiVmFOUGVOVHM1WVpLYlJrekxWX0k?oc=5
+· PETR4 Petrobras amplia prazo para avaliar estratégia de preços de combustíveis em meio à volatilidade internacional (ADVFN) https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSnlrZE5HVURZSmVOOTg0OVFveFpyZVVOWmI0VXBBcDYwS2ZGSXBBdTBZbUw2WTJKWTBwdWN0OWsyZE92eFdOTkNOZ0s4bDBKODRDSFhjR1R2bUJIbnljY0xnbGk5dWkzWGJuTlZOSFJRQ1VZVnVtZDZZMWF5LV9mcERJNllWTEhQOWZFTll5d2hqMXE3Y3BGRUJReUtld01EYVdNUlVGWllFOXNkRmNiTjZDYW81TV9jUXp5NVpqcm95cWRjU0NhQzY5WEJhbDVqZ0NzSU1Ob29jNkFzZkE?oc=5
+· JPM The Zacks Analyst Blog Highlights JPMorgan, Palantir, Caterpillar, Kingsway and ImmuCell (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUlUVGNQbE90dzJuM0M5ZHIzbU5MaXh1S2Zib2tfZXhMU1VRQ0Rpa09zRFUtdERjN1BpVlVkekk4SUpfcHNNaThYWFJPZkw2T1RNemlBNGM1U2lpekpDQ2RsZ1pzN2RYbDNYWDVrQzJnYWlDSnBsV2RHZVgtWjBMVkFvUWZHb3FzdkZ1TlVjTjZBQ1hSOUdvZzVUS3hQRENmbFNyS0dn?oc=5
+· PLTR Is Palantir Stock a Buy as It Nears a Record High? (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUxLdXNPM1BFVFFtMzBHdkV2dnltaXRQb2pDX09zYnFHeXplcnFpeUxIdExnTkVsWlVuVnBhOWpvOXY5YkdIWjFWck5aaUtyOXZrMXd4a0xvaUJuRzJCZVM0MzltcXRJWkdJOFpIX0lZWXNhMkxUTzlDcmRGR2wxa2s4VG1PT3lSWUdwc1hBTjliSmtSQ2JQMy1fMXQ?oc=5
 · ETH Ethereum Foundation tests whether AI can handle the network's future upgrades (The Block) https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWQwNjF2eTdPRXFEejlJTGF1VEt1cEZuX0xiQm9QZzdHSFhsdkVGSk0tdFpDMG1kbTB1X0tHT2JSTFptQVpNT3NfRC02REZlcTVfZlZnX1MtMzJVX3pRSWdoZG1ibDJfSzJFeTBnaXBIb0prQ1pwUVlOSDYySjVwUU9OZmliSFlMOWdCT3B3eGZ2d19NeVNoaW1jTm5UQXBYOTg4eW0xTlA0czlnV3lzbmxfQ0FQOGR5SUZQX0JWVVNpSlY4cDY1azhB?oc=5
 · NVDA Broadcom: Forget Nvidia (Rating Upgrade) (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMihAFBVV95cUxOeTNiYlAxNHlvbmFwbzhYWU94NUxBMEtlck1Bejl5UGVldGFveXhXVUMzRHVOb1hENk5RN1ZMUlIyQlBNcV83d1VTZF9UeThRRWlkOENWSzZPVTNwdnRuaFdEajVWd1JxN0NqdkQ1czFpTmltQVdOd0FKUGd6MVlEYTZ5TFU?oc=5
 · BTC Bitcoin Faces $9.6 Billion Options Expiry On Christmas (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxQMkNFY3A3NXBqWW84VS1QUy12Z0xIcmY5akVaejN6cnRqN0NDVTc0SXJ0OWFDUUVEQ3RiN0lmMkMtUllsZVJVMkhIYWlVdl9EQTdXNzNodXM4a05JMGEtNXhNNkhxcWtpWmNNVHVQMnNaNVVON0JCckVEOW92TnlBUjFVX29kRUxDb29jUDRMSTBjVzFH?oc=5
