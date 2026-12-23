@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 11h05
+NOTÍCIAS E FATOS · 23/12 12h06
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 410 veículo fora da lista, 29 sem ativo, 0 teto); 3 falhas · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 494 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -74,7 +74,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4
 Como falar: 'saiu no CNN Brasil: Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23); confirmar o número no texto antes de repassar'
 Fonte: CNN Brasil 23/12 10h02
-id: E05-PETR4-c2a9bc9f54-2026-12-23 · status: pendente
+id: E05-PETR4-c2a9bc9f54-2026-12-23 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
 Suno Noticias · 23/12 09h55 · fonte única · licença: resumo
@@ -89,7 +89,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4
 Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 23/12 09h55
-id: E05-PETR4-c1bfc9a4d7-2026-12-23 · status: pendente
+id: E05-PETR4-c1bfc9a4d7-2026-12-23 · status: expirado
 
 [ATENÇÃO] E05 · AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infringement suit
 TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
@@ -98,7 +98,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: AVGO
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI revenue outlook and faces patent infringement suit; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 23/12 07h00
-id: E05-AVGO-06d84a4d08-2026-12-23 · status: pendente
+id: E05-AVGO-06d84a4d08-2026-12-23 · status: expirado
 
 [ATENÇÃO] E05 · TSLA · Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
 Yahoo Finance · 22/12 21h30 · fonte única · licença: resumo
@@ -117,8 +117,23 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (45)
 
+· ETH Ethereum Foundation tests whether AI can handle the network's future upgrades (The Block) https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWQwNjF2eTdPRXFEejlJTGF1VEt1cEZuX0xiQm9QZzdHSFhsdkVGSk0tdFpDMG1kbTB1X0tHT2JSTFptQVpNT3NfRC02REZlcTVfZlZnX1MtMzJVX3pRSWdoZG1ibDJfSzJFeTBnaXBIb0prQ1pwUVlOSDYySjVwUU9OZmliSFlMOWdCT3B3eGZ2d19NeVNoaW1jTm5UQXBYOTg4eW0xTlA0czlnV3lzbmxfQ0FQOGR5SUZQX0JWVVNpSlY4cDY1azhB?oc=5
+· NVDA Broadcom: Forget Nvidia (Rating Upgrade) (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMihAFBVV95cUxOeTNiYlAxNHlvbmFwbzhYWU94NUxBMEtlck1Bejl5UGVldGFveXhXVUMzRHVOb1hENk5RN1ZMUlIyQlBNcV83d1VTZF9UeThRRWlkOENWSzZPVTNwdnRuaFdEajVWd1JxN0NqdkQ1czFpTmltQVdOd0FKUGd6MVlEYTZ5TFU?oc=5
+· BTC Bitcoin Faces $9.6 Billion Options Expiry On Christmas (Yahoo Finance) https://news.google.com/rss/articles/CBMilAFBVV95cUxQMkNFY3A3NXBqWW84VS1QUy12Z0xIcmY5akVaejN6cnRqN0NDVTc0SXJ0OWFDUUVEQ3RiN0lmMkMtUllsZVJVMkhIYWlVdl9EQTdXNzNodXM4a05JMGEtNXhNNkhxcWtpWmNNVHVQMnNaNVVON0JCckVEOW92TnlBUjFVX29kRUxDb29jUDRMSTBjVzFH?oc=5
+· PETR4 Petrobras ganha mais tempo para ajustar preços, mas gasolina entra no radar para 2027 (Estadao) https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNnZQanZfZmFta2ZWMWlDV2x5RUJOU0FIQXVqd21nczFyZW1FR01NYjJoRWNVUzh0ZTlrWVJUZy1KUEVnTlo4ZUhiSDlEZl9WMzMwV3RpOG9qUHdhUUdsaVZJd21FR2VuTXNnUHFsbXIwTTk1dm9lbThhT1N1d0I0UjQtRkhSa1p3T1djM1BkSDR0OEp3cTNxdlZuNm9zT2xVdjI0M3Jod2l4blltbU1veUV5eXFJcjZ5cjdWN2lQeGwwd0xqbXBKYW5rdnlRdUUzVkZ2TndkYUNoNTDSAeABQVVfeXFMT0NnV1p0Q2FLMGxCel9DZjZxNDdBd3dhNXI0TWYyQ3h4NFBQMHVaVnJDWTg3V2kyenJsbnhUTUFIZ1dzd3pjUTIwQ2x5UlFMYS01MzVDczZqUFBCTE1UWk91M3FPRHZPMmhaNmtpM2xtWkVrbXZ2b3pPQVB2aTBHVGR1YWQ0b0h4LTRudGdHZkdhYy1nX25yeVUxelhfWEJITWliVFcwMERxTlhhcTl4Q2paSXJtWENXZV9iaHNWWUJZX3hxX0cxUWx0c3J3SXp5WWs1M3RUQnpZb2NfQmh0UHQ?oc=5
+· BTC Bitcoin ETFs are on track for their first year of net outflows (Yahoo Finance) https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3NCT0I0SGdYa2taZ3pJX0ZvcFpuUEdOb2JSTmNpQjIxeW9HQjZNTDNuME5vT1gyd09FMzFOaXVUQzByQTF1ZkRYT2M4T0hpMFJYVHpIdlRIV1VGQUxvLW5adC1IV01tcklocHVZM2lJMWNLN2sxQzNlQjBHczl4LUtnX3BGUjRvQTNQTVZRMUZ0cHkzNGlJUGtVWXRCODhwQXdWbENxT05LYjRCMmc?oc=5
+· ETH Ethereum Price Hits a Wall Just $10 Short of $1,600. What’s Holding ETH Back? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiywFBVV95cUxQVDNyWkZKVm9WdXB6dnNFX1k2cTd2ZVZBSjNEclRqb1RUSmM0OXduNlBiWFl3VGY4cTgxNVlSVXF5cFNabHZPT0xhYjduVHYwMUVkQUFldWFrTTdRWHEtenMwUlFMQ3NEak5MUXBpRnh5Y3ZaTmhBWG9TYjBhUlk3VnU3aTdLRExLaUJhNnBLZ2FYNVYzcVQ1RUR2cC10MVZFYXZmQUhsM09GcS1mSU1BV1dweHdNMEVXa21pWFJaRy1rTW8zdWozamYzUQ?oc=5
+· MU Two Memory Cycles, One Verdict: Owning Micron or SanDisk Into Q2 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxNU21OM29Rd0hmZTZXUXVtemsxeWpLUVExd2VsSUJzZ1hsMDVKX05VckQ3U1UxcDlTU1BxOFktR2JPcjdIWDVQMkVSbEpxQnZKYkc4enQ2bHA2bWJpZTNCQWVqUnlwLXZteEpYcXY0dVdoRmZlSzhnWDhUdUpBSVBfaERnT29KdF83QkdqQUxUczJmLXJnMkpOb01R?oc=5
+· TSLA Tesla: European Momentum, But A Valuation In Overdrive (Rating Downgrade) (NASDAQ:TSLA) (Seeking Alpha) https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc3pmcHljZGozZXQ3QllldVh5S3YtRVBHalU0TkxLVmptdUpCOUpFN2UwUEtfeFBWbGpTM1ItRzRmYV9UaHo0QlFEWGFCdm5Ld2dTNk5JbVlPZHg5VDJ2S29WSHR3R2ZoZlMtUmtnQU5mVjM1U1hQWERBNzR5NmdheGdCVjdaZjRhWVVxMmpLa2FMM3lRMWpLZUFzZTJwTWhwNXdOaFdXRi1tTFlUb29OOEpfb0tFZTRIN193Q1h2bnB1eHYzQVF3Yg?oc=5
+· JPM JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJkclJhbVlId3hrVk9aSUFLcncwUURiNjdTTVBRNkNqb1ZuM0RNaXc3eGE2emtobW9vSDBKNDQzbTlSSWhBVlJQVFpUVXJvdW1adElHRXpJV25Fa2ZWT2hPMUxZbU5URUZQRkhuMEFfSW92WlE5cVJSd3gweUdweEFUdndjamRtN2t4T2duUFMwZw?oc=5
+· PETR4 Petrobras assina contrato com a Yinson para construção da P-88 (InfoMoney) https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ09vTW9ieDdodHF6U3YyQmxvUUJzaVktX1dlYTg0ZllieWRVLURYR0hyTzJ3WkxqQVFhMGxmS29URHVFd2dpT0RsQklSdlFSRmYya2h6RncwdkltaW9nYjJpRHJYYU9xTUctYUc4LV9CRW1QS0d0Z1lUMDI0SjI2TDV2S2d4QnAwNzVjRVVJWHozSEs2LWNEODV2Sl9oMkJBbXFV0gGoAUFVX3lxTE83bG80X2JmeUIwU2NrV2xvLXBPVXVjWkRINjlVZ3JIaFJPYVhzTlhtWWxJYk1QU2hRRUh4eEg2UUlqc0p2MjlERXUwajdvV2l1b2tnQXh4d0gwODQyQkhxcnBNZm12Z0xXcnlwaU1NajZKek5YUmQ3QWxXTEstNEhVZkZTOENVdzRCNjZKci1JSFBoaEp0ZFFERGpidC03YmRQaV9kVXA1WQ?oc=5
+· USDBRL Dólar sobe com dados de inflação do Brasil e dos EUA; Bolsa recua (Folha de S.Paulo) https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1pVQ1gzd0tVVG1TZ25OYjFCd3UwMmVhLV9UOHlVUmVCeWhBckE3ZHczSFBPNHUxYWZEaU8teGFUMTZnRjZSUDQ3QUQxZjMwMEplcXkwcEdBMkphTTZ5ODE5amo3a3R0NVZTSnVCZlc5SXltdFZ0cmhZZ1l1R0c4WkdsVXhDSGJ0YlB2TEd2dkF2RmFPcDVVNXd3RVliMTFmNE5kS002RHBXekVqN21lY0VlREl4QW9Da3pLemVhdUxtdnczSGlFNzc2UldLR01rX2lhbFdsQTZ6Q0JhYkE?oc=5
+· PETR4 Momento B3: Axia Energia, Petrobras, ABC Brasil, Wiz e os principais destaque desta quarta-feira (23) (ADVFN) https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0NtR2wxbXlqeTU1dDlXUmFySXdnZGlvcnpNTGl4dW9pSExOVjViMUYxMS1wRXNBSGZ5cjJOZjNYdnJRZ2RmSlk3LXNkTWU3ZVJDNTIxelVVSmxPanlsU2tfd2tyUFdXQ0tfdjhIU3hOazB3bEZSaXhsVG91c2dOWUJCZGFPZllMdkg0OU42OWs5OFdxZXJUVERmSTlpaWFNUDJRZXowZk5UN1pETER2cnlyb3k5MVN4c0gwNGxVc1J3ekpFVFg4d3Qwbw?oc=5
+· NVDA Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5
+· LITE Form 4 Lumentum Holdings Inc: Michael E. Hurlston (Director, President and CEO) For: 21 December (Investing.com) https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2szQnFpbHRGekdhSmdVU1lIZzNPR1NmTHBYRHlxdmlkZ1VscUJsNjh2UF9yNUZqNEN1NHpyT2Z1Z0FoNG9lNWVPRUpsaXJjRTZ4dGpVakJnMFFnbkpQcHJYZ19sVkNqWlFjSWRzUktFbUQteldhUFlBOVpHanJtaTlCNEl4bjhkUjNZTGdEZUU0NGlFQmJFLXZnXzlQQkxDbFNROGJZX0ZUTGptSm9uVjU1elo5dndRYnB2Uk00UmtiM2N4UnNNOFRINnZWdXlxdUJvMXZQelNVVWpNLUl2TXN3RU5Vdw?oc=5
+· BTC Bitcoin rallies above $49,000 as Anthropic research eases quantum fears (Yahoo Finance) https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5
 · AVGO Broadcom Stock Falls on Chip Export Curbs. Why It Just Got Upgraded to Buy. (Barron's) https://www.barrons.com/articles/broadcom-stock-price-upgrade-chip-selloff-d87703e6
 · DI Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros (InfoMoney) https://www.infomoney.com.br/economia/projecoes-selic-2027-corte-juros/
 · AVGO Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste (Seeking Alpha) https://seekingalpha.com/news/4686109-broadcom-upgraded-to-buy-as-revenue-surges-margins-remain-stable-erste

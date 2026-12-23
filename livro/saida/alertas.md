@@ -1,14 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
-Investing.com · 22/12 12h56 · fonte única · licença: manchete
-Link: https://za.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-4640702
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: TSLA
-Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 22/12 12h56
-ids: E05-TSLA-641e0d4424-2026-12-22
-
 (pendente de slot anterior) [ATENÇÃO] M01 · Agenda: PCE de novembro e PIB 3T26 (3a estimativa) (BEA) hoje às 10:30 (23/12)
 O que está no preço: F28 13,53% · F35 13,74% · Focus IPCA 2027 5,38%
 Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
@@ -57,7 +48,7 @@ Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI rev
 Fonte: TradingView (Reuters) 23/12 07h00
 ids: E05-AVGO-06d84a4d08-2026-12-23
 
-[ATENÇÃO] E05 · BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
+(pendente de slot anterior) [ATENÇÃO] E05 · BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
 Suno Noticias · 23/12 10h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Mercado Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
@@ -71,30 +62,32 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBAS3
 Como falar: 'saiu no Suno Noticias: Banco do Brasil (BBAS3) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 23/12 10h00
-Push: [ATENÇÃO] BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027 · detalhe na sessão
 ids: E05-BBAS3-3ac0221787-2026-12-23
 
 Info (só linha no Fechamento):
-· E05 AVGO · Broadcom Stock Falls on Chip Export Curbs. Why It Just Got Upgraded to Buy.
-· E05 DI · Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros
-· E05 AVGO · Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste
-· E05 AXIA3 · Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões
-· E05 INTC · Intel’s 58% Slide vs. Rocket Lab’s $3.57B Backlog: Here’s Which Turnaround Breaks First in 2027
-· E05 BTC · Simplify Bitcoin Strategy ETF declares monthly distribution of $0.2000
-· E05 AXIA3 · Painel S.A.: Axia, ex-Eletrobras, terá de pagar pensão a família de trabalhadores mortos em queda de torre
-· E05 MRVE3 · Escola de Vendas MRV: a capacitação que já formou milhares de corretores
-· E05 USDBRL · Tempo real: Ibovespa cai com dados de inflação e equipe econômica no radar; dólar sobe
-· E05 SBSP3 · Sabesp (SBSP3) supera metas de expansão de água e esgoto previstas para 2026
-· E05 UST · 10-year Treasury yield rises above 5.02% as inflation remains elevated
-· E05 BBAS3 · Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores
-· E05 BTC · Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 — Here’s What Analysts Found
-· E05 ITUB4 · Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA
+· F03 Brent cai a US$ 90,77 (-3,3% no dia) (parcial, intradia)
+· E05 ETH · Ethereum Foundation tests whether AI can handle the network's future upgrades
+· E05 NVDA · Broadcom: Forget Nvidia (Rating Upgrade) (NASDAQ:AVGO)
+· E05 BTC · Bitcoin Faces $9.6 Billion Options Expiry On Christmas
+· E05 PETR4 · Petrobras ganha mais tempo para ajustar preços, mas gasolina entra no radar para 2027
+· E05 BTC · Bitcoin ETFs are on track for their first year of net outflows
+· E05 ETH · Ethereum Price Hits a Wall Just $10 Short of $1,600. What’s Holding ETH Back?
+· E05 MU · Two Memory Cycles, One Verdict: Owning Micron or SanDisk Into Q2 2027
+· E05 TSLA · Tesla: European Momentum, But A Valuation In Overdrive (Rating Downgrade) (NASDAQ:TSLA)
+· E05 JPM · JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027?
+· E05 PETR4 · Petrobras assina contrato com a Yinson para construção da P-88
+· E05 USDBRL · Dólar sobe com dados de inflação do Brasil e dos EUA; Bolsa recua
+· E05 PETR4 · Momento B3: Axia Energia, Petrobras, ABC Brasil, Wiz e os principais destaque desta quarta-feira (23)
+· E05 NVDA · Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports
+· E05 LITE · Form 4 Lumentum Holdings Inc: Michael E. Hurlston (Director, President and CEO) For: 21 December
+· E05 BTC · Bitcoin rallies above $49,000 as Anthropic research eases quantum fears
 
 
 Alertas do dia (todos, com status):
 · pendente  E05 BBAS3 — BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
-· pendente  M01 MACRO — Agenda: PCE de novembro e PIB 3T26 (3a estimativa) (BEA) hoje às 10:30 (23/12)
-· pendente  E05 PETR4 — PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (
-· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
-· pendente  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infring
-· (+34 notícias só manchete, em noticias.md)
+· expirado  M01 MACRO — Agenda: PCE de novembro e PIB 3T26 (3a estimativa) (BEA) hoje às 10:30 (23/12)
+· expirado  E05 PETR4 — PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (
+· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
+· expirado  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infring
+· linha     F03 BRENT — Brent cai a US$ 90,77 (-3,3% no dia) (parcial, intradia)
+· (+49 notícias só manchete, em noticias.md)
