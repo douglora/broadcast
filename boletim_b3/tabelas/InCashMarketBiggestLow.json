@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-21",
+ "pregao": "2026-12-22",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-21T19:00:24.93",
+ "atualizado_em": "2026-12-22T18:51:47.147",
  "truncada": false,
  "linhas": [
-  ["GARE12", "DIR", 0.05, -44.44],
-  ["OSXB3", "ON      NM", 1, -38.27],
-  ["VVRI11", "CI  ER", 5.5, -18.27],
-  ["C1AB34", "DRN", 19.04, -16.81],
-  ["AZTE11", "BNS ORD", 0.06, -14.28],
-  ["G2WR34", "DRN", 62.66, -13.32],
-  ["GILD34", "DRN ED", 73.01, -12.02],
-  ["W1SO34", "DRN", 62.83, -11.56],
-  ["B1SX34", "DRN", 64.5, -11.42],
-  ["RAIZ55", "PNA P   N2", 12.3, -10.86]
+  ["OSXB3", "ON      NM", 0.49, -51],
+  ["AZUL99", "UNT     N2", 0.35, -23.91],
+  ["GSHP3", "ON", 2.76, -23.33],
+  ["F1MC34", "DRN", 9.56, -20.26],
+  ["GARE12", "DIR", 0.04, -20],
+  ["DTCY3", "ON", 1.6, -20],
+  ["ORVR11", "BNS ORD NM", 24.31, -17.36],
+  ["EDGA11", "CI  ER", 14, -15.35],
+  ["U2PS34", "DRN", 4.48, -14.82],
+  ["GFSA12", "BNS ORD NM", 0.06, -14.28]
  ]
 }

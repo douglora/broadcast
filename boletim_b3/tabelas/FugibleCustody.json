@@ -1,13 +1,13 @@
 {
- "pregao": "2026-12-21",
+ "pregao": "2026-12-22",
  "nome": "FugibleCustody",
  "titulo": "Custódia fungível",
  "sla": "00:00:00",
  "paginas": 1,
  "colunas": [{"nome": "SbscrptnDeadline", "titulo": "Prazo final subscrição"}, {"nome": "DeadlineAssgnmnt", "titulo": "Prazo final cessão"}, {"nome": "TckrSymb", "titulo": "Emissor"}, {"nome": "IsinOrigin", "titulo": "Código ISIN origem"}, {"nome": "IsinRight", "titulo": "Código ISIN direito"}, {"nome": "IsinSbscrptn", "titulo": "Código ISIN subscrição"}],
  "texto": ["Informações sobre ativos que estão sob custódia, mas não são de propriedade do investidor. O objetivo é fornecer transparência sobre a gestão de ativos que pertencem a terceiros, garantindo controle e rastreabilidade. Os agentes de custódia que pretenderem exercer o direito de subscrição e/ou solicitar cessão de direitos da(s) empresa(s) abaixo relacionada(s) deverão manifestar-se nos prazos mencionados."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-21T00:00:29.693",
+ "situacao": "republicado",
+ "atualizado_em": "2026-12-22T21:10:46.497",
  "truncada": false,
  "linhas": [
   ["2026-12-28", "2026-12-28", "CAPITÂNIA LOGÍSTICA FDO DE INV IMOB - RESP LIM", "BRCPLGCTF006 127", "BRCPLGD04M13 127", "BRCPLGR07M14 128"],
@@ -17,6 +17,7 @@
   ["2027-01-05", "2027-01-05", "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.", "BRSMFTACNOR1 121", "BRSMFTD05OR7 121", "BRSMFTR05OR7 121"],
   ["2027-01-07", "2027-01-07", "SUNO INFRA DEBÊNTURES FIC. FDO. INC. IE. RF", "BRSNIDCTF018 149", "BRSNIDD02M17 149", "BRSNIDR03M10 150"],
   ["2027-03-17", "2027-03-17", "SENDAS DISTRIBUIDORA S.A.", "BRASAIACNOR0 109", "BRASAID01OR5 109", "BRASAIR01OR5 109"],
-  ["2027-06-11", "2027-06-11", "FII REC RECEBIVEIS IMOBILIARIOS RESP LIM", "BRRECRCTF004 183", "BRRECRD08M13 183", "BRRECRR17M16 184"]
+  ["2027-06-11", "2027-06-11", "FII REC RECEBIVEIS IMOBILIARIOS RESP LIM", "BRRECRCTF004 183", "BRRECRD08M13 183", "BRRECRR17M16 184"],
+  ["2027-03-09", "2027-03-09", "EMPREENDIMENTOS PAGUE MENOS S.A.", "BRPGMNACNOR8 106", "BRPGMND06OR2 106", "BRPGMNR07OR0 106"]
  ]
 }

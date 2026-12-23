@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-21",
+ "pregao": "2026-12-22",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-21T20:49:23.803",
+ "atualizado_em": "2026-12-22T19:01:24.287",
  "truncada": false,
  "linhas": [
-  ["XPETFUSTECH CI", "CI", 360, 33.57, 46330, 1555.2981000000002, 2.4731928423140714],
-  ["FII TRX REALCI", "CI", 45, 48.42, 60000, 2905.2, 3.202926193370263],
-  ["MOURA DUBEUXON      NM", "ON      NM", 23, 16.44, 98300, 1616.0520000000001, 5.247460746804948],
-  ["ORIZON      ON      NM", "ON      NM", 30, 18.67, 200000, 3734.0000000000005, 10.676420644567543],
-  ["MAGAZ LUIZA ON      NM", "ON      NM", 16, 9.01, 200000, 1802, 10.676420644567543]
+  ["BRASIL      ON      NM", "ON      NM", 62, 14.83, 282100, 4183.543, 2.443926146128591],
+  ["XPETFACWI   CI", "CI", 181, 19.24, 313200, 6025.967999999999, 2.7133557921569467],
+  ["XPETFUSTECH CI", "CI", 62, 29.75, 373945, 11124.86375, 3.239609935179212],
+  ["AXIA ENERGIAON      NM", "ON      NM", 60, 50.08, 1120200, 56099.616, 9.70466525662264],
+  ["ASSAI       ON  EJS NM", "ON  EJS NM", 90, 10.57, 6800000, 71876, 58.91066215410995]
  ]
 }
