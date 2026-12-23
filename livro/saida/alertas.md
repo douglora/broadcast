@@ -1,36 +1,4 @@
-ALERTAS · Fechamento 18h
-
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F30 8 pregões seguidos (-73 bps) · F32 8 pregões seguidos (-77 bps) · F35 -40 bps em 5 pregões (ajuste B3 22/12) / C05 Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12) / C02 Inclinação da curva DI: F35-F28 -34 bps em 5 pregões · F30-F28 -24 bps em 5 pregões
-DI F28 13,53 (-5) · F29 13,37 (-10) · F30 13,46 (-12) · F32 13,63 (-13) · F35 13,74 (-12)
-Inclinação F35-F28 +22 bps (-7)
-TD Pre 2029 13,49 (-10) · IPCA+ 2032 7,43 (-4) · IPCA+ 2040 7,20 (0) · IPCA+ 2050 7,15 (-3) PU +0,7% · Pre 2032 13,81 (-17) PU +0,8%
-F35-F28 +21 bps (-7 dia · -34 5 pregões)
-F30-F28 -6 bps (-8 dia · -24 5 pregões)
-Implícita 2029: 6,11% (-13 bps na semana) vs Focus IPCA 2029 4,00% (+211 bps)
-Implícita 2032: 5,94% (-24 bps na semana) vs Focus IPCA 2030 3,95% (+199 bps)
-Implícita 2031/32 (descasado): 5,96% (-23 bps na semana) vs Focus IPCA 2030 3,95% (+201 bps)
-Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
-Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
-Fonte: B3 ajuste 22/12 · Tesouro Transparente base 22/12; BCB Focus · Tesouro Transparente, base 22/12 · ajuste B3 22/12
-ids: C01-DI-fechou-2026-12-22, C05-TESOURO-fechou-2026-12-22, C02-DI-inclinacao-2026-12-22, C03-DI-di-2026-12-22, C06-TESOURO-implicita-2026-12-22
-
-(pendente de slot anterior) [CRÍTICO] T08 · WQTM entrou em queda de -30% do pico: -33% do pico de 52s (US$ 47,10 em 02/06) a US$ 31,70
-1m +24% · 6m -25% · 12m +1,1%
-S&P 500: 1m +5,9% · 6m -0,6%: a queda é do ativo, não do mercado
-Por que importa: -30% do pico é o limiar que a indústria chama de queda de -30% do pico; recuperar o pico exige +49%
-Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
-Anula/Confirma: rearma acima de -25% do pico
-Fonte: Yahoo Finance fech. 22/12
-ids: T08-WQTM--30-2026-12-22
-
-(pendente de slot anterior) [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
-Investing.com · 22/12 15h01 · fonte única · licença: manchete
-Link: https://ca.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-5025983
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: TSLA
-Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 22/12 15h01
-ids: E05-TSLA-061fad3b47-2026-12-22
+ALERTAS · intradia
 
 (pendente de slot anterior) [ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
 CVM · entregue 22/12/2026 19:18
@@ -70,55 +38,90 @@ Como falar: 'saiu no Estadao: Petrobras paga dividendos na semana do Natal junto
 Fonte: Estadao 22/12 19h08
 ids: E05-PETR4-b510923256-2026-12-22
 
-[ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+(pendente de slot anterior) [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
 Investing.com · 22/12 12h56 · fonte única · licença: manchete
 Link: https://za.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-4640702
 Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
 Ativos: TSLA
 Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 22/12 12h56
-Push: [ATENÇÃO] TSLA · Piper Sandler raises Tesla stock price target to $490 · detalhe na sessão
 ids: E05-TSLA-641e0d4424-2026-12-22
 
-Info (só linha no Fechamento):
-· E05 PETR4 · Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina
-· E05 NVDA · Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario
-· E05 BTC · Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave
-· E05 AMZN · US judge blocks New York City delivery driver protection law in win for Amazon, Uber
-· E05 BTC · Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes
-· E05 TSLA · Why is Tesla stock falling despite Europe sales growth?
-· T01 MU fechou abaixo da média de 200 dias pela 1ª sessão: US$ 773,91 vs MM200 US$ 806,34 (-4,0%)
-· T03 VGT formou death cross: MM50 US$ 110,82 cruzou abaixo da MM200 US$ 111,72 pela 2ª sessão; preço US$ 107,10, -4,1% da MM200, +13% em 12m
+[ATENÇÃO] M01 · Agenda: IPCA-15 de dezembro (IBGE) hoje às 09:00 (23/12)
+O que está no preço: F28 13,53% · F35 13,74% · Focus IPCA 2027 5,38%
+Por que importa: evento macro de alta relevância reprecifica a curva inteira; o que importa é a surpresa contra o que está no preço
+Ativos: DI · Tesouro · USD/BRL
+Como falar: 'IPCA-15 de dezembro sai hoje; o mercado já precifica o consenso, a reação vem da surpresa'
+Fonte: config/calendario.yaml
+Push: intradia: 4 alertas de atenção — M01 MACRO, E05 PETR4, E05 PETR4, E05 AVGO · detalhe na sessão
+ids: M01-MACRO-D0_2312-2026-12-23
 
-Suprimidos pelo teto (viram linha do Fechamento): T01-MU-perda-2026-12-22 (teto de atenção), T03-VGT-death-2026-12-22 (teto de atenção)
+[ATENÇÃO] E05 · PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23)
+CNN Brasil · 23/12 10h02 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A Petrobras vai pagar R$ 15,6 bilhões em dividendos extras aos acionistas nesta quarta-feira (23), em parcela única.
+  – O montante equivale a R$ 1,21 por ação ordinária e preferencia em circulação.
+  – Terão direito ao pagamento os investidores que estiverem na base de acionistas da companhia na B3 em 7 de dezembro.
+  – A partir do dia 8, as ações foram negociadas ex-direitos, ou seja, quem comprar os papéis a partir dessa data não terá direito a essa distribuição.
+  – O montante será abatido da remuneração aos acionistas referente ao exercício de 2026 que será submetida à Assembleia Geral Ordinária de 2027.
+  – Para esse cálculo, o valor será corrigido pela taxa Selic entre a data do pagamento e o encerramento de 2026.
+Link: https://www.cnnbrasil.com.br/economia/money/mercado/petrobras-paga-r-156-bilhoes-em-dividendos-extras-nesta-quarta-feira-23/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no CNN Brasil: Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23); confirmar o número no texto antes de repassar'
+Fonte: CNN Brasil 23/12 10h02
+ids: E05-PETR4-c2a9bc9f54-2026-12-23
+
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
+Suno Noticias · 23/12 09h55 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Os valores a serem pagos aos investidores são de R$ 1,2103 por ação em dividendos da Petrobras e de R$ 0,1711 por ação em dividendos por ação do Banco Banrisul.
+  – Junto com estas duas empresas, a Mitre (MTRE3) também distribuirá proventos hoje (23/12).
+  – Têm direito aos dividendos da a Petrobras os investidores com ações PETR4 no dia 7 de dezembro.
+  – Já para receber os dividendos da o Banco Banrisul, os acionistas tinham que deter papéis da empresa em 11 de dezembro.
+  – Já os juros sobre capital próprio têm 15% de imposto.
+Link: https://www.suno.com.br/noticias/a-petrobras-petr4-agenda-dividendos-23122026/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 23/12 09h55
+ids: E05-PETR4-c1bfc9a4d7-2026-12-23
+
+[ATENÇÃO] E05 · AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infringement suit
+TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:37093ec62f94d:0-weekly-recap-broadcom-raises-ai-revenue-outlook-and-faces-patent-infringement-suit/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: AVGO
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI revenue outlook and faces patent infringement suit; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 23/12 07h00
+ids: E05-AVGO-06d84a4d08-2026-12-23
+
+Info (só linha no Fechamento):
+· E03 PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E03 PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E04 TSM · 6-K: 6-K
+· E05 USDBRL · Dólar abre perto da estabilidade com aceleração do IPCA-15 e expectativa por inflação dos EUA
+· E05 BTC · CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings
+· E05 DI · Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada
+· E05 NVDA · Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.
+· E05 USDBRL · Dólar sobe ante real enquanto mercado monitora dados de inflação do Brasil e dos EUA Por Reuters
+· E05 ETH · Current price of Ethereum for Dec. 23, 2026
+· E05 BTC · Current price of Bitcoin for Dec. 23, 2026
+· E05 INTC · Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide
+· E05 USDBRL · Dólar abre a R$ 5,66, influenciado por IPCA-15, no Brasil, e PIB, nos EUA
+· E05 TSLA · Tesla faces a wrongful death lawsuit in Illinois over Autopilot (TSLA)
+· E05 USDBRL · Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027
+· E05 MU · Micron at $775: Why HBM4 Pricing Points to $1,200
+· E05 USDBRL · Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco
+· E05 PETR4 · CSN, Petrobras, Sabesp, Axia, Banrisul e mais ações para acompanhar hoje
+· E05 CVX · Should You Buy Chevron Stock For Its Cash?
+· E05 TSLA · Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
+
+Suprimidos pelo teto (viram linha do Fechamento): E05-TSLA-2cd120f95c-2026-12-23 (teto de noticias)
 
 Alertas do dia (todos, com status):
-· expirado  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) · F32 8 pregões seguidos (-77 b
-· expirado  T08 WQTM — WQTM entrou em queda de -30% do pico: -33% do pico de 52s (US$ 47,10 em 02/06) a
-· pendente  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
-· pendente  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44
-· pendente  E03 PETR4 — PETR4 · Fato Relevante: Sua Diretoria Executiva aprovou, em caráter excepcional 
-· pendente  E05 PETR4 — PETR4 · Petrobras paga dividendos na semana do Natal junto com Isa Energia e Ene
-· expirado  C05 TESOURO — Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12)
-· expirado  C02 DI — Inclinação da curva DI: F35-F28 -34 bps em 5 pregões · F30-F28 -24 bps em 5 preg
-· expirado  C03 DI — DI em nível: F30 cruzou 13,50% (para baixo, agora 13,46%)
-· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -24 
-· linha     T01 MU — MU fechou abaixo da média de 200 dias pela 1ª sessão: US$ 773,91 vs MM200 US$ 80
-· linha     T03 VGT — VGT formou death cross: MM50 US$ 110,82 cruzou abaixo da MM200 US$ 111,72 pela 2
-· expirado  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
-· expirado  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
-· expirado  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
-· expirado  E05 AXIA3 — AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
-· expirado  E05 NVDA — NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance con
-· expirado  E05 TESOURO — TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
-· expirado  E05 NVDA — NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is 
-· expirado  E05 KO — KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-C
-· expirado  E05 CVX — CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Ber
-· expirado  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
-· expirado  E05 MU — MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Bu
-· expirado  E05 PETR4 — PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compr
-· expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B
-· linha     T09 REMX — REMX +1,4% com volume 3,1x a mediana de 20 sessões, a US$ 46,57
-· linha     F06 BTC — BTC sobe a US$ 45.487 (cruzou US$ 45.000) (parcial, intradia)
-· linha     F03 BRENT — Brent sobe a US$ 93,90 (+3,6% no dia · +13% em 5 sessões)
-· (+157 notícias só manchete, em noticias.md)
+· pendente  M01 MACRO — Agenda: PCE de novembro e PIB 3T26 (3a estimativa) (BEA) hoje às 10:30 (23/12)
+· pendente  E05 PETR4 — PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (
+· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
+· pendente  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infring
+· (+20 notícias só manchete, em noticias.md)
