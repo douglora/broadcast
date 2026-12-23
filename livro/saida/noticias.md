@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 14h06
+NOTÍCIAS E FATOS · 23/12 14h54
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 485 veículo fora da lista, 34 sem ativo, 1 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 494 veículo fora da lista, 35 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -42,7 +42,16 @@ Fonte: SEC EDGAR 2026-12-23
 id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (6)
+
+[ATENÇÃO] E05 · AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
+TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:ba3aeed016a56:0-weekly-recap-amd-faces-china-export-ban-proposal-and-expects-quarterly-ai-growth-in-2027/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: AMD
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 23/12 07h00
+id: E05-AMD-fb52cf1708-2026-12-23 · status: pendente
 
 [ATENÇÃO] E05 · BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
 Suno Noticias · 23/12 10h00 · fonte única · licença: resumo
@@ -117,8 +126,17 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (72)
+## OUTRAS NOTÍCIAS (só manchete) (81)
 
+· NVDA After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Reuters) https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/
+· NVDA NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html
+· BTC Bitcoin trades near $47K as US inflation fuels rate hike expectations (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:61525b855094b:0-bitcoin-trades-near-47k-as-us-inflation-fuels-rate-hike-expectations/
+· PETR4 PETR3: Petrobras conclui duas aquisições na Bacia de Campos (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-conclui-aquisicao-tartaruga-verde/
+· AMD AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:727c30630094b:0-amd-stock-forecast-tight-cpu-supply-meets-export-control-risks/
+· MRVE3 Feirão MRV e ações especiais criam oportunidades de vendas para corretores (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/feirao-mrv-e-acoes-especiais-criam-oportunidades-de-vendas-para-corretores/
+· BRENT Soja mantém leves altas em Chicago nesta 4ª, mas óleo cai mais de 1% acompanhando petróleo (TradingView (Reuters)) https://br.tradingview.com/news/noticiasagricolas:00600b4e1bc81:0/
+· BAC BAC Ramps Up AI Investments: Should You Buy the Stock for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:cb228a181094b:0-bac-ramps-up-ai-investments-should-you-buy-the-stock-for-2027/
+· BTC Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-strategys-lower-bitcoin-floor-112002178.html
 · MELI34 Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi (InfoMoney) https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/
 · NVDA ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (CNBC) https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
 · PETR4 Petrobras contrata Yinson para construir plataforma da revitalização de Albacora (eixos) https://eixos.com.br/petroleo-e-gas/petrobras-contrata-yinson-para-construir-plataforma-da-revitalizacao-de-albacora/
@@ -170,13 +188,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · AXIA3 Painel S.A.: Axia, ex-Eletrobras, terá de pagar pensão a família de trabalhadores mortos em queda de torre (Folha de S.Paulo) https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-tera-de-pagar-pensao-a-familia-de-trabalhadores-mortos-em-queda-de-torre.shtml
 · MRVE3 Escola de Vendas MRV: a capacitação que já formou milhares de corretores (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/escola-de-vendas-mrv-a-capacitacao-que-ja-formou-milhares-de-corretores/
 · USDBRL Tempo real: Ibovespa cai com dados de inflação e equipe econômica no radar; dólar sobe (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/
-· SBSP3 Sabesp (SBSP3) supera metas de expansão de água e esgoto previstas para 2026 (InfoMoney) https://www.infomoney.com.br/mercados/sabesp-sbsp3-supera-metas-de-expansao-de-agua-e-esgoto-previstas-para-2026/
-· UST 10-year Treasury yield rises above 5.02% as inflation remains elevated (CNBC) https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html
-· BBAS3 Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbas3-2026-foi-a-coroacao-do-desastre-e-2027-pode-ser-ainda-pior-dizem-gestores/
-· BTC Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 — Here’s What Analysts Found (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-crowd-optimism-preceded-7-095610415.html
-· ITUB4 Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-atinge-patamar-que-antecedeu-fortes-altas-no-passado-aponta-itau-bba/
-· USDBRL Dólar abre perto da estabilidade com aceleração do IPCA-15 e expectativa por inflação dos EUA (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-aceleracao-do-ipca-15-e-expectativa-por-inflacao-dos-eua.shtml
-· BTC CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings (Seeking Alpha) https://seekingalpha.com/article/4979914-cleanspark-is-decoupling-from-btc-as-it-sells-half-its-holdings
-· DI Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-tem-alta-apos-ipca-15-mostrar-inflacao-de-servicos-pressionada.ghtml
-· NVDA Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet. (MarketWatch) https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639
-· (+12 manchetes; lista completa em eventos/noticias.json)
+· (+21 manchetes; lista completa em eventos/noticias.json)

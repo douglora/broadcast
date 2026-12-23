@@ -1,28 +1,33 @@
 ALERTAS · intradia
 
-Nenhum alerta novo neste slot.
+[ATENÇÃO] E05 · AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
+TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:ba3aeed016a56:0-weekly-recap-amd-faces-china-export-ban-proposal-and-expects-quarterly-ai-growth-in-2027/
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: AMD
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 23/12 07h00
+Push: [ATENÇÃO] AMD · Weekly Recap · detalhe na sessão
+ids: E05-AMD-fb52cf1708-2026-12-23
+
 Info (só linha no Fechamento):
-· E05 MELI34 · Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi
-· E05 NVDA · ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
-· E05 PETR4 · Petrobras contrata Yinson para construir plataforma da revitalização de Albacora
-· E05 BTC · Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks
-· E05 NVDA · AMD Could Win Big Even if It Never Becomes the Next Nvidia
-· E05 MU · Micron: The Memory Rally Has More Fuel In 2027, Don't Miss Out (Rating Upgrade)
-· E05 NVDA · Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030
-· E05 NVDA · Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia
-· E05 UST · Treasury, European Bond Yields Climb After U.S. PCE Data
-· E05 PETR4 · Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas
-· E05 KO · Why A Slice Of Coca-Cola Steadies A Tech Portfolio
-· E05 BTC · Bitcoin Rallies After Anthropic Research on Quantum Threat
-· E05 USDBRL · Dólar sobe após dados de inflação acima do esperado nos EUA
-· E05 AMZN · Judge blocks New York City delivery driver protection law in win for Amazon, Uber
+· E05 NVDA · After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions
+· E05 NVDA · NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues
+· E05 BTC · Bitcoin trades near $47K as US inflation fuels rate hike expectations
+· E05 PETR4 · PETR3: Petrobras conclui duas aquisições na Bacia de Campos
+· E05 AMD · AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks
+· E05 MRVE3 · Feirão MRV e ações especiais criam oportunidades de vendas para corretores
+· E05 BRENT · Soja mantém leves altas em Chicago nesta 4ª, mas óleo cai mais de 1% acompanhando petróleo
+· E05 BAC · BAC Ramps Up AI Investments: Should You Buy the Stock for 2027?
+· E05 BTC · Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 AMD — AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI
 · expirado  E05 BBAS3 — BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
 · expirado  M01 MACRO — Agenda: PCE de novembro e PIB 3T26 (3a estimativa) (BEA) hoje às 10:30 (23/12)
 · expirado  E05 PETR4 — PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (
 · expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
 · expirado  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infring
-· linha     F03 BRENT — Brent cai a US$ 90,59 (-3,5% no dia) (parcial, intradia)
-· (+76 notícias só manchete, em noticias.md)
+· linha     F03 BRENT — Brent cai a US$ 90,89 (-3,2% no dia) (parcial, intradia)
+· (+85 notícias só manchete, em noticias.md)
