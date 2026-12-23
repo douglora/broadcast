@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 15h05
+NOTÍCIAS E FATOS · 23/12 16h05
 
-Pernas: noticias ok 3 novas (18 consultas; descartadas: 491 veículo fora da lista, 35 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 492 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -67,7 +67,7 @@ Por que importa: tarifa ou sancao muda margem e acesso a mercado
 Ativos: AMD
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 23/12 07h00
-id: E05-AMD-fb52cf1708-2026-12-23 · status: pendente
+id: E05-AMD-fb52cf1708-2026-12-23 · status: expirado
 
 [ATENÇÃO] E05 · BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
 Suno Noticias · 23/12 10h00 · fonte única · licença: resumo
@@ -142,8 +142,18 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (83)
+## OUTRAS NOTÍCIAS (só manchete) (93)
 
+· USDBRL Ouro fecha em leve alta com inflação dos EUA e dólar no radar (Money Times) https://www.moneytimes.com.br/ouro-23-12-26-lils/
+· PETR4 PETR3: Petrobras assina contrato para FPSO de Albacora (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-contrato-fpso-albacora/
+· TSLA Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:1611db882094b:0-musk-claims-a-2-million-car-pace-tesla-built-1-76-million-over-four-quarters/
+· BTC Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 (Seeking Alpha) https://seekingalpha.com/news/4686397-bitcoin-slides-46-in-2026-and-is-on-pace-for-worst-year-since-2022
+· MU SA Asks: Is Micron a buy, sell or hold right now? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:9661fb340094b:0-sa-asks-is-micron-a-buy-sell-or-hold-right-now/
+· TSLA Tesla delivers first Cybercab to private individual (Yahoo Finance) https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html
+· NVDA Nvidia chips in enemy drone report could increase regulatory scrutiny: analysts (Seeking Alpha) https://seekingalpha.com/news/4686272-nvidia-chips-in-enemy-drone-report-could-increase-regulatory-scrutiny-analysts
+· MRVL Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security (Yahoo Finance) https://uk.finance.yahoo.com/news/marvell-technology-mrvl-receives-nist-160811660.html
+· AMZN Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:59423d88c094b:0-walmart-vs-amazon-which-retail-stock-offers-better-value-for-2027/
+· AMD Why Is AMD Stock Falling? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-amd-stock-falling-135012680.html
 · BTC 10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) (Seeking Alpha) https://seekingalpha.com/article/4979903-10-years-in-crypto-and-i-had-never-seen-anything-like-this-on-bitcoin
 · BAC Weekly Recap: Bank of America acquisition approved and joins chip plant financing (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:6d130f754edee:0-weekly-recap-bank-of-america-acquisition-approved-and-joins-chip-plant-financing/
 · NVDA After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Reuters) https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/
@@ -194,14 +204,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · PETR4 Petrobras assina contrato com a Yinson para construção da P-88 (InfoMoney) https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ09vTW9ieDdodHF6U3YyQmxvUUJzaVktX1dlYTg0ZllieWRVLURYR0hyTzJ3WkxqQVFhMGxmS29URHVFd2dpT0RsQklSdlFSRmYya2h6RncwdkltaW9nYjJpRHJYYU9xTUctYUc4LV9CRW1QS0d0Z1lUMDI0SjI2TDV2S2d4QnAwNzVjRVVJWHozSEs2LWNEODV2Sl9oMkJBbXFV0gGoAUFVX3lxTE83bG80X2JmeUIwU2NrV2xvLXBPVXVjWkRINjlVZ3JIaFJPYVhzTlhtWWxJYk1QU2hRRUh4eEg2UUlqc0p2MjlERXUwajdvV2l1b2tnQXh4d0gwODQyQkhxcnBNZm12Z0xXcnlwaU1NajZKek5YUmQ3QWxXTEstNEhVZkZTOENVdzRCNjZKci1JSFBoaEp0ZFFERGpidC03YmRQaV9kVXA1WQ?oc=5
 · USDBRL Dólar sobe com dados de inflação do Brasil e dos EUA; Bolsa recua (Folha de S.Paulo) https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1pVQ1gzd0tVVG1TZ25OYjFCd3UwMmVhLV9UOHlVUmVCeWhBckE3ZHczSFBPNHUxYWZEaU8teGFUMTZnRjZSUDQ3QUQxZjMwMEplcXkwcEdBMkphTTZ5ODE5amo3a3R0NVZTSnVCZlc5SXltdFZ0cmhZZ1l1R0c4WkdsVXhDSGJ0YlB2TEd2dkF2RmFPcDVVNXd3RVliMTFmNE5kS002RHBXekVqN21lY0VlREl4QW9Da3pLemVhdUxtdnczSGlFNzc2UldLR01rX2lhbFdsQTZ6Q0JhYkE?oc=5
 · PETR4 Momento B3: Axia Energia, Petrobras, ABC Brasil, Wiz e os principais destaque desta quarta-feira (23) (ADVFN) https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0NtR2wxbXlqeTU1dDlXUmFySXdnZGlvcnpNTGl4dW9pSExOVjViMUYxMS1wRXNBSGZ5cjJOZjNYdnJRZ2RmSlk3LXNkTWU3ZVJDNTIxelVVSmxPanlsU2tfd2tyUFdXQ0tfdjhIU3hOazB3bEZSaXhsVG91c2dOWUJCZGFPZllMdkg0OU42OWs5OFdxZXJUVERmSTlpaWFNUDJRZXowZk5UN1pETER2cnlyb3k5MVN4c0gwNGxVc1J3ekpFVFg4d3Qwbw?oc=5
-· NVDA Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5
-· LITE Form 4 Lumentum Holdings Inc: Michael E. Hurlston (Director, President and CEO) For: 21 December (Investing.com) https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY2szQnFpbHRGekdhSmdVU1lIZzNPR1NmTHBYRHlxdmlkZ1VscUJsNjh2UF9yNUZqNEN1NHpyT2Z1Z0FoNG9lNWVPRUpsaXJjRTZ4dGpVakJnMFFnbkpQcHJYZ19sVkNqWlFjSWRzUktFbUQteldhUFlBOVpHanJtaTlCNEl4bjhkUjNZTGdEZUU0NGlFQmJFLXZnXzlQQkxDbFNROGJZX0ZUTGptSm9uVjU1elo5dndRYnB2Uk00UmtiM2N4UnNNOFRINnZWdXlxdUJvMXZQelNVVWpNLUl2TXN3RU5Vdw?oc=5
-· BTC Bitcoin rallies above $49,000 as Anthropic research eases quantum fears (Yahoo Finance) https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5
-· AVGO Broadcom Stock Falls on Chip Export Curbs. Why It Just Got Upgraded to Buy. (Barron's) https://www.barrons.com/articles/broadcom-stock-price-upgrade-chip-selloff-d87703e6
-· DI Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros (InfoMoney) https://www.infomoney.com.br/economia/projecoes-selic-2027-corte-juros/
-· AVGO Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste (Seeking Alpha) https://seekingalpha.com/news/4686109-broadcom-upgraded-to-buy-as-revenue-surges-margins-remain-stable-erste
-· AXIA3 Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões (Money Times) https://www.moneytimes.com.br/axia-energia-axia3-aprova-resgate-de-100-das-acoes-pnc-em-operacao-de-r-22-bilhoes-lmrs/
-· INTC Intel’s 58% Slide vs. Rocket Lab’s $3.57B Backlog: Here’s Which Turnaround Breaks First in 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-58-slide-vs-rocket-132308750.html
-· BTC Simplify Bitcoin Strategy ETF declares monthly distribution of $0.2000 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:0c382ddd4094b:0-simplify-bitcoin-strategy-etf-declares-monthly-distribution-of-0-2000/
-· AXIA3 Painel S.A.: Axia, ex-Eletrobras, terá de pagar pensão a família de trabalhadores mortos em queda de torre (Folha de S.Paulo) https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-tera-de-pagar-pensao-a-familia-de-trabalhadores-mortos-em-queda-de-torre.shtml
-· (+23 manchetes; lista completa em eventos/noticias.json)
+· (+33 manchetes; lista completa em eventos/noticias.json)
