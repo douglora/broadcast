@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 10h05
+NOTÍCIAS E FATOS · 23/12 11h05
 
-Pernas: noticias ok 19 novas (18 consultas; descartadas: 420 veículo fora da lista, 31 sem ativo, 49 teto); 2 falhas · cvm ok 2 novos de 10 (3 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 410 veículo fora da lista, 29 sem ativo, 0 teto); 3 falhas · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -42,7 +42,23 @@ Fonte: SEC EDGAR 2026-12-23
 id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (4)
+## NOTÍCIAS COM MATERIALIDADE (5)
+
+[ATENÇÃO] E05 · BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
+Suno Noticias · 23/12 10h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Mercado Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
+  – Depois de um 2026 marcado por queda no lucro líquido e pela inadimplência em setores como o agronegócio, o Banco do Brasil (BBAS3) já anunciou aos acionistas o que esperar no próximo ano.
+  – Em fato relevante divulgado em 11 de novembro, junto com o balanço do terceiro trimestre, o Banco do Brasil comunicou ao mercado que vai distribuir menos lucro aos acionistas em 2026 e em 2027.
+  – O banco também deixará de pagar dividendos intermediários em 2027.
+  – Com a campanha Eu Invisto, da Suno, você conhece em 15 minutos as ações e os fundos imobiliários recomendados pelos analistas, com o preço indicado de cada ativo.
+  – O que muda nos dividendos do Banco do Brasil em 2026 e 2027 Em 2026: o chamado payout, que é a proporção do lucro líquido ajustado repassada aos investidores na forma de proventos, caiu de 30% para 25%.
+Link: https://www.suno.com.br/noticias/banco-do-brasil-bbas3-dividendos-2027-81227/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: BBAS3
+Como falar: 'saiu no Suno Noticias: Banco do Brasil (BBAS3) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 23/12 10h00
+id: E05-BBAS3-3ac0221787-2026-12-23 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23)
 CNN Brasil · 23/12 10h02 · fonte única · licença: resumo
@@ -101,8 +117,22 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (16)
+## OUTRAS NOTÍCIAS (só manchete) (30)
 
+· AVGO Broadcom Stock Falls on Chip Export Curbs. Why It Just Got Upgraded to Buy. (Barron's) https://www.barrons.com/articles/broadcom-stock-price-upgrade-chip-selloff-d87703e6
+· DI Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros (InfoMoney) https://www.infomoney.com.br/economia/projecoes-selic-2027-corte-juros/
+· AVGO Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste (Seeking Alpha) https://seekingalpha.com/news/4686109-broadcom-upgraded-to-buy-as-revenue-surges-margins-remain-stable-erste
+· AXIA3 Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões (Money Times) https://www.moneytimes.com.br/axia-energia-axia3-aprova-resgate-de-100-das-acoes-pnc-em-operacao-de-r-22-bilhoes-lmrs/
+· INTC Intel’s 58% Slide vs. Rocket Lab’s $3.57B Backlog: Here’s Which Turnaround Breaks First in 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-58-slide-vs-rocket-132308750.html
+· BTC Simplify Bitcoin Strategy ETF declares monthly distribution of $0.2000 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:0c382ddd4094b:0-simplify-bitcoin-strategy-etf-declares-monthly-distribution-of-0-2000/
+· AXIA3 Painel S.A.: Axia, ex-Eletrobras, terá de pagar pensão a família de trabalhadores mortos em queda de torre (Folha de S.Paulo) https://www1.folha.uol.com.br/colunas/painelsa/2026/12/axia-ex-eletrobras-tera-de-pagar-pensao-a-familia-de-trabalhadores-mortos-em-queda-de-torre.shtml
+· MRVE3 Escola de Vendas MRV: a capacitação que já formou milhares de corretores (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/escola-de-vendas-mrv-a-capacitacao-que-ja-formou-milhares-de-corretores/
+· USDBRL Tempo real: Ibovespa cai com dados de inflação e equipe econômica no radar; dólar sobe (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/
+· SBSP3 Sabesp (SBSP3) supera metas de expansão de água e esgoto previstas para 2026 (InfoMoney) https://www.infomoney.com.br/mercados/sabesp-sbsp3-supera-metas-de-expansao-de-agua-e-esgoto-previstas-para-2026/
+· UST 10-year Treasury yield rises above 5.02% as inflation remains elevated (CNBC) https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html
+· BBAS3 Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores (Money Times) https://www.moneytimes.com.br/banco-do-brasil-bbas3-2026-foi-a-coroacao-do-desastre-e-2027-pode-ser-ainda-pior-dizem-gestores/
+· BTC Bitcoin Crowd Optimism Preceded 7% Corrections in 2026 — Here’s What Analysts Found (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-crowd-optimism-preceded-7-095610415.html
+· ITUB4 Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-atinge-patamar-que-antecedeu-fortes-altas-no-passado-aponta-itau-bba/
 · USDBRL Dólar abre perto da estabilidade com aceleração do IPCA-15 e expectativa por inflação dos EUA (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-aceleracao-do-ipca-15-e-expectativa-por-inflacao-dos-eua.shtml
 · BTC CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings (Seeking Alpha) https://seekingalpha.com/article/4979914-cleanspark-is-decoupling-from-btc-as-it-sells-half-its-holdings
 · DI Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-tem-alta-apos-ipca-15-mostrar-inflacao-de-servicos-pressionada.ghtml
