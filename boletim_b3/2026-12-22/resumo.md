@@ -1,11 +1,11 @@
 # Boletim da B3: pregão de 22/12/2026 (terça)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-23T00:57:19Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-23T06:31:40Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (11)
+## Sinais do dia (12)
 
 **Novos hoje**
 
@@ -16,13 +16,38 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: prêmio alto.** 22K0934871 (Riza Securitizadora, CRI): negociada a CDI+ 17,24%, em R$ 5,9 mi. _(B3, Trade + InstrumentRegistration (preliminar), 22/12)_
 - **Fluxo estrangeiro.** Estrangeiro comprou R$ 2.556 mi líquidos em 18/12; no mês, até 18/12, saldo de -R$ 16.146 mi. _(B3, SharesInvesVolum, 18/12)_
 - **Juros.** A curva de juros fechou: DI1F29 −10 pb, para 13,37%, DI1F30 −12 pb, para 13,46%, DI1F32 −13 pb, para 13,63%, DI1F35 −12 pb, para 13,74%. _(B3, TradeInformationConsolidated, 22/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), AXIA3 (4º), BBDC4 (5º); puts mais negociadas: BBDCM147 (3º), BBDCM155 (4º), PETRN443 (5º). _(B3, tabelas de maiores oscilacoes, 22/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: UGPA3 (3º), PETR4 (4º); maiores baixas do Ibovespa: MRVE3 (2º), BBAS3 (9º); mais negociadas à vista: PETR4 (1º), ITUB4 (2º), VALE3 (3º), AXIA3 (4º), BBDC4 (5º); puts mais negociadas: BBDCM147 (3º), BBDCM155 (4º), PETRN443 (5º). _(B3, tabelas de maiores oscilacoes, 22/12)_
 
 **Já vinham de pregões anteriores**
 
 - **Crédito: prêmio alto.** CONX12 (Alares Internet Participacoes, debênture incentivada): taxa indicativa da ANBIMA de 22/12 a IPCA+ 13,38%, 678 pb acima do juro real de mercado na duration de 1,5 anos; na B3, negócios de 22/12 a IPCA+ 13,54% em R$ 10,0 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 22/12 · 2º pregão seguido)_
 - **Provento.** PETR4: dividendo com prazo de depósito de títulos em 23/12. _(B3, DeadlineDepositSecurities, 22/12 · 2º pregão seguido)_
 - **Provento.** PETR4: juros sobre capital próprio com prazo de depósito de títulos em 23/12. _(B3, DeadlineDepositSecurities, 22/12 · 2º pregão seguido)_
+- **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 22/12 · 16º pregão seguido)_
+
+## Índices
+
+| Índice | Fechamento | Dia | No mês |
+|---|---:|---:|---:|
+| Ibovespa | 165.944 | -0,86% | -6,95% |
+| Small caps (SMLL) | 2.009 | -1,27% | -10,89% |
+| Financeiro (IFNC) | 16.544 | -1,06% | -11,08% |
+| Utilidade pública (UTIL) | 18.033 | -1,50% | -7,25% |
+| Imobiliário (IMOB) | 1.138 | -1,20% | -10,85% |
+| Dividendos (IDIV) | 11.656 | -0,95% | -7,28% |
+| Energia elétrica (IEE) | 124.416 | -1,44% | -7,08% |
+| Materiais básicos (IMAT) | 5.660 | -0,86% | -9,45% |
+| Fundos imobiliários (IFIX) | 3.561 | +0,36% | -3,52% |
+| BDRs (BDRX) | 28.342 | -0,37% | +1,08% |
+
+## Giro do mercado de ações
+
+|  | Dia | Média do mês | Dia / média |
+|---|---:|---:|---:|
+| Volume (R$ mi) | 21.510 | 29.909 | 0,72x |
+| Negócios (mil) | 3.537 | 3.938 | - |
+
+Mercado de ações = à vista, opções e termo (médias diárias da B3). No dia: à vista R$ 18.676 mi, opções R$ 636 mi, termo R$ 186 mi.
 
 ## Fluxo por tipo de investidor (acumulado no mês até 18/12)
 
@@ -40,16 +65,16 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,655% | +0,1 pb | - |
-| DI1F28 | 13,528% | -4,6 pb | - |
-| DI1F29 | 13,371% | -10,0 pb | - |
-| DI1F30 | 13,464% | -12,2 pb | - |
-| DI1F32 | 13,627% | -12,9 pb | - |
-| DI1F35 | 13,743% | -11,9 pb | - |
-| DAPQ28 | 6,745% | -6,5 pb | - |
-| DAPQ30 | 7,175% | -5,5 pb | - |
-| DOLF27 | 5.655,49 | -0,28% | - |
-| INDG27 | 168.445,00 | -1,20% | - |
+| DI1F27 | 13,655% | +0,1 pb | 8.873.936 |
+| DI1F28 | 13,528% | -4,6 pb | 5.203.663 |
+| DI1F29 | 13,371% | -10,0 pb | 3.861.705 |
+| DI1F30 | 13,464% | -12,2 pb | 1.962.644 |
+| DI1F32 | 13,627% | -12,9 pb | 1.388.348 |
+| DI1F35 | 13,743% | -11,9 pb | 822.079 |
+| DAPQ28 | 6,745% | -6,5 pb | 542.965 |
+| DAPQ30 | 7,175% | -5,5 pb | 466.650 |
+| DOLF27 | 5.655,49 | -0,28% | 978.462 |
+| INDG27 | 168.445,00 | -1,20% | 164.731 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
 
@@ -99,7 +124,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 99,27 | -0,44% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 +1,53% contra REMX em reais +1,09% (lá fora +1,39%, câmbio -0,30%); desvio de +0,44%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 +1,53% contra REMX em reais +0,76% (lá fora +1,39%, câmbio -0,63%); desvio de +0,77%. Fechamentos em horários diferentes: é aproximação.
 
 ## Renda fixa: debêntures incentivadas, CRI e CRA
 
@@ -153,7 +178,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 22/12) foi I
 | CEEBD1 (Cia. De Eletric. Do Est. Da ) | 13,87% pré (ANBIMA indicativa de 22/12) | 13,72% pré, R$ 32,8 mi | - |
 
 **Abriram taxa pela indicativa da ANBIMA:** IRJS14 +71,6 pb contra 21/12, para IPCA+ 13,56% (R$ 6,5 mi); ENGI39 +56,3 pb contra 21/12, para IPCA+ 4,56% (R$ 3,4 mi); OMGE41 +13,1 pb contra 21/12, para IPCA+ 5,67% (R$ 5,3 mi); ENEV15 +9,2 pb contra 21/12, para IPCA+ 7,62% (R$ 8,1 mi); HARG11 +5,7 pb contra 21/12, para IPCA+ 9,32% (R$ 34,4 mi).
-**Fecharam taxa pela indicativa da ANBIMA:** BTEL13 -24,6 pb contra 21/12, para 16,51% pré (R$ 4,0 mi); CPLD15 -22 pb contra 21/12, para IPCA+ 2,81% (R$ 8,1 mi); PLSB1A -13,5 pb contra 21/12, para IPCA+ 9,52% (R$ 7,8 mi); APFD19 -12,2 pb contra 21/12, para IPCA+ 7,34% (R$ 25,0 mi); EGIEA4 -12,2 pb contra 21/12, para 13,75% pré (R$ 9,7 mi).
+**Fecharam taxa pela indicativa da ANBIMA:** BTEL13 -24,6 pb contra 21/12, para 16,51% pré (R$ 4,0 mi); CPLD15 -22 pb contra 21/12, para IPCA+ 2,81% (R$ 8,1 mi); PLSB1A -13,5 pb contra 21/12, para IPCA+ 9,52% (R$ 7,8 mi); EGIEA4 -12,2 pb contra 21/12, para 13,75% pré (R$ 9,7 mi); APFD19 -12,2 pb contra 21/12, para IPCA+ 7,34% (R$ 25,0 mi).
 **Abriram taxa pelos negócios da B3:** CRA0220073P +84 pb contra 21/12, para IPCA+ 15,80% (R$ 3,3 mi); CRA02300JG5 +58 pb contra 18/12, para IPCA+ 9,81% (R$ 6,5 mi); CECO12 +32 pb contra 12/11, para IPCA+ 9,91% (R$ 18,0 mi); 22K0934871 +25 pb contra 21/12, para CDI+ 17,24% (R$ 5,9 mi); CESE11 +21 pb contra 21/12, para IPCA+ 8,34% (R$ 17,3 mi).
 **Fecharam taxa pelos negócios da B3:** ARTRB7 -168 pb contra 14/12, para 14,05% pré (R$ 6,0 mi); CRA021004NU -114 pb contra 17/12, para IPCA+ 7,68% (R$ 4,4 mi); TEPA12 -90 pb contra 18/12, para IPCA+ 28,15% (R$ 6,6 mi); CRA022000XF -83 pb contra 18/12, para IPCA+ 13,17% (R$ 3,8 mi); 23F2455004 -41 pb contra 21/12, para 17,11% pré (R$ 4,5 mi).
 **Prêmio alto:** TEPA12 a IPCA+ 28,15% (B3 negócios de 22/12), +2.091 pb no vencimento, R$ 6,6 mi; 22K0934871 a CDI+ 17,24% (B3 negócios de 22/12), R$ 5,9 mi; CRA0220073P a IPCA+ 15,80% (B3 negócios de 22/12), +885 pb no vencimento, R$ 3,3 mi; CONX12 a IPCA+ 13,38% (ANBIMA indicativa de 22/12), +678 pb na duration, R$ 10,0 mi; IRJS14 a IPCA+ 13,56% (ANBIMA indicativa de 22/12), +622 pb na duration, R$ 6,5 mi.
@@ -170,29 +195,31 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (21/12): 219º LEILÃO ESPECIAL DO FINAM - Valor da Cota
 - Comunicado (21/12): LEILÃO DE VENDA DE AÇÕES
 - Comunicado (22/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
+- 2ª prévia do Ibovespa: entram ninguém; saem ninguém
+
+## Renda fixa na plataforma eletrônica (87 papéis, R$ 226,6 mi)
+
+| Papel | Último | Negócios | Volume (R$ mil) |
+|---|---:|---:|---:|
+| LFTB11 | 130,95 | 11.260 | 47.411 |
+| B5P211 | 117,35 | 1.892 | 25.854 |
+| AUPO11 | 114,01 | 2.187 | 15.657 |
+| LTBX11 | 27,50 | 5.568 | 14.791 |
+| LFTS11 | 165,07 | 2.622 | 14.433 |
+| IB5M11 | 133,25 | 199 | 12.583 |
 
 ## Lacunas e pendências
 
 - quadro de posições em aberto: aguardando
 - saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
+- aluguel por corretora: ignorado
 - Custody: aguardando
-- DIover: aguardando
-- DailyAverageStocks: aguardando
-- DebenturesBusiness: aguardando
-- posições em aberto (opções e futuros): aguardando
-- ForwardMarket: aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
 - cadastro de instrumentos: aguardando
-- ProventionCreditVariable: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
-- StocksOperationSummary: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 21/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 22/12 de MELI nas séries do livro.
