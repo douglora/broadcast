@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 22/12 21h17
+NOTÍCIAS E FATOS · 22/12 22h14
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 516 veículo fora da lista, 18 sem ativo, 18 teto) · cvm ok 6 novos de 8 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 7 novas (18 consultas; descartadas: 518 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 0 novos de 8 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
@@ -70,7 +70,16 @@ Fonte: CVM 22/12
 id: E03-AXIA3-1604007-2026-12-22 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (14)
+## NOTÍCIAS COM MATERIALIDADE (15)
+
+[ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+Investing.com · 22/12 12h56 · fonte única · licença: manchete
+Link: https://za.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-4640702
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: TSLA
+Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 22/12 12h56
+id: E05-TSLA-641e0d4424-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · PETR4 · Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário
 Estadao · 22/12 19h08 · fonte única · licença: manchete
@@ -88,7 +97,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: TSLA
 Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 22/12 15h01
-id: E05-TSLA-061fad3b47-2026-12-22 · status: pendente
+id: E05-TSLA-061fad3b47-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
@@ -253,8 +262,14 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (146)
+## OUTRAS NOTÍCIAS (só manchete) (152)
 
+· PETR4 Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/22/petrobras-estende-prazo-para-avaliar-defasagem-de-precos-do-diesel-e-da-gasolina.htm
+· NVDA Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-estimates-likely-too-235626409.html
+· BTC Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-jumps-10-600-235503363.html
+· AMZN US judge blocks New York City delivery driver protection law in win for Amazon, Uber (Reuters) https://www.reuters.com/legal/government/us-judge-blocks-new-york-city-delivery-driver-protection-law-win-amazon-uber-2026-12-22/
+· BTC Ethereum Price Prediction: ETH Could Outpace BTC During a Recovery as Dominance Changes (Yahoo Finance) https://uk.finance.yahoo.com/news/ethereum-price-prediction-eth-could-194857323.html
+· TSLA Why is Tesla stock falling despite Europe sales growth? (TradingView (Reuters)) https://www.tradingview.com/news/invezz:973aef26f094b:0-why-is-tesla-stock-falling-despite-europe-sales-growth/
 · NVDA S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade (Reuters) https://www.reuters.com/video/watch/idRW715522122026RP1/
 · PETR4 Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina (Estadao) https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/
 · SBSP3 Patrick Cruz: Sabesp faz primeira entrega de saneamento universal. Faltam 370 cidades (UOL Economia) https://economia.uol.com.br/colunas/patrick-cruz/2026/12/22/sabesp-faz-primeira-entrega-de-saneamento-universal-faltam-370-cidades.htm
@@ -309,10 +324,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · COHR COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/cohr-stock-plunges-chip-export-171944063.html
 · MMM 3M (MMM) Stock May Be 20% Undervalued Following Safety And Industrial Strength (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3m-mmm-stock-may-20-170842200.html
 · GOOGL Google voluntarily dismisses lawsuit against SerpApi (PR Newswire) https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDZQSUxSNVQtZ2Rtd2FWZEs2cHpwczhNNmdnUU93eVlOSmg5c2E2YzJWTmZOU0J0VEppdnFRUF9lVnFkWG40elhacFJEelQ0ZktOcm1MWEJYZkc1YXlvUjZaWlkyQ2NGU0F1enpmYkRBV0ZTSklzNEc3Q3g5YTRTc0UyNDZvdnBralVISGMwUFptSjkxNmwxS2FJNTZsZUlTSktDRnlidUpmenJJ?oc=5
-· USDBRL Dólar oscila a R$ 5,66 e Bolsa cai 1% com restrição de chips no exterior (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHc1Ni1Od1MtX25Cd0hhS2FYdm1KLVVpR194NEdsV3VWZ0lrRnp0S3J6V0NmczdxUXcyWVVsbTN5aWV6Y3kxLUxrdDVLQldsNW5McFhFcm0zNjlmcVVUNHQ0U1lTOUVZbnRfcEc1Ry0yM3VMazQxTEZOVUV1M3QzMGJmQjQ4c2tLYmV2VjZIcWVKeXJVUzFqNmNJTHZ1TVJQRWRoMEZHZkU2MEltdHlXbVR1T1E?oc=5
-· BAC BofA Ups AI Defense Spending by $200 Million a Quarter, CEO Says (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-22/bofa-ups-ai-defense-spending-by-200-million-a-quarter-ceo-says
-· PETR4 Petrobras tem nova concorrência pelo dinheiro dos investidores: as distribuidoras de combustíveis (Estadao) https://www.estadao.com.br/einvestidor/onde-investir/petrobras-tem-nova-concorrencia-pelo-dinheiro-dos-investidores-as-distribuidoras-de-combustiveis/
-· KO PepsiCo Vs. Coca-Cola: Buy The Coke Hiding Inside Pepsi (NASDAQ:PEP) (Seeking Alpha) https://seekingalpha.com/article/4979742-pepsico-vs-coca-cola-buy-the-coke-hiding-inside-pepsi
-· GOOGL GM taps Google Cloud and Gemini for next-generation OnStar AI assistant (Investing.com) https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722
-· COHR COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0ac20a312094b:0-cohr-stock-plunges-as-chip-export-curbs-rattle-ai-infrastructure-trade-lite-axti-aaoi-also-fall/
-· (+86 manchetes; lista completa em eventos/noticias.json)
+· (+92 manchetes; lista completa em eventos/noticias.json)
