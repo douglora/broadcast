@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 16h05
+NOTÍCIAS E FATOS · 23/12 16h30
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 492 veículo fora da lista, 36 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 1 novas (18 consultas; descartadas: 495 veículo fora da lista, 38 sem ativo, 0 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -58,7 +58,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: PETR4
 Como falar: 'saiu no InfoMoney: Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 23/12 15h00
-id: E05-PETR4-49b1e0b201-2026-12-23 · status: pendente
+id: E05-PETR4-49b1e0b201-2026-12-23 · status: expirado
 
 [ATENÇÃO] E05 · AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
 TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
@@ -142,8 +142,9 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (93)
+## OUTRAS NOTÍCIAS (só manchete) (94)
 
+· AVGO Broadcom: Downgrading To Hold Until I See A Clearer 2028 Picture (Seeking Alpha) https://seekingalpha.com/article/4979916-broadcom-downgrading-to-hold-until-i-see-a-clearer-2028-picture
 · USDBRL Ouro fecha em leve alta com inflação dos EUA e dólar no radar (Money Times) https://www.moneytimes.com.br/ouro-23-12-26-lils/
 · PETR4 PETR3: Petrobras assina contrato para FPSO de Albacora (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-contrato-fpso-albacora/
 · TSLA Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:1611db882094b:0-musk-claims-a-2-million-car-pace-tesla-built-1-76-million-over-four-quarters/
@@ -203,5 +204,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · JPM JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkJkclJhbVlId3hrVk9aSUFLcncwUURiNjdTTVBRNkNqb1ZuM0RNaXc3eGE2emtobW9vSDBKNDQzbTlSSWhBVlJQVFpUVXJvdW1adElHRXpJV25Fa2ZWT2hPMUxZbU5URUZQRkhuMEFfSW92WlE5cVJSd3gweUdweEFUdndjamRtN2t4T2duUFMwZw?oc=5
 · PETR4 Petrobras assina contrato com a Yinson para construção da P-88 (InfoMoney) https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ09vTW9ieDdodHF6U3YyQmxvUUJzaVktX1dlYTg0ZllieWRVLURYR0hyTzJ3WkxqQVFhMGxmS29URHVFd2dpT0RsQklSdlFSRmYya2h6RncwdkltaW9nYjJpRHJYYU9xTUctYUc4LV9CRW1QS0d0Z1lUMDI0SjI2TDV2S2d4QnAwNzVjRVVJWHozSEs2LWNEODV2Sl9oMkJBbXFV0gGoAUFVX3lxTE83bG80X2JmeUIwU2NrV2xvLXBPVXVjWkRINjlVZ3JIaFJPYVhzTlhtWWxJYk1QU2hRRUh4eEg2UUlqc0p2MjlERXUwajdvV2l1b2tnQXh4d0gwODQyQkhxcnBNZm12Z0xXcnlwaU1NajZKek5YUmQ3QWxXTEstNEhVZkZTOENVdzRCNjZKci1JSFBoaEp0ZFFERGpidC03YmRQaV9kVXA1WQ?oc=5
 · USDBRL Dólar sobe com dados de inflação do Brasil e dos EUA; Bolsa recua (Folha de S.Paulo) https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1pVQ1gzd0tVVG1TZ25OYjFCd3UwMmVhLV9UOHlVUmVCeWhBckE3ZHczSFBPNHUxYWZEaU8teGFUMTZnRjZSUDQ3QUQxZjMwMEplcXkwcEdBMkphTTZ5ODE5amo3a3R0NVZTSnVCZlc5SXltdFZ0cmhZZ1l1R0c4WkdsVXhDSGJ0YlB2TEd2dkF2RmFPcDVVNXd3RVliMTFmNE5kS002RHBXekVqN21lY0VlREl4QW9Da3pLemVhdUxtdnczSGlFNzc2UldLR01rX2lhbFdsQTZ6Q0JhYkE?oc=5
-· PETR4 Momento B3: Axia Energia, Petrobras, ABC Brasil, Wiz e os principais destaque desta quarta-feira (23) (ADVFN) https://news.google.com/rss/articles/CBMiywFBVV95cUxOR0NtR2wxbXlqeTU1dDlXUmFySXdnZGlvcnpNTGl4dW9pSExOVjViMUYxMS1wRXNBSGZ5cjJOZjNYdnJRZ2RmSlk3LXNkTWU3ZVJDNTIxelVVSmxPanlsU2tfd2tyUFdXQ0tfdjhIU3hOazB3bEZSaXhsVG91c2dOWUJCZGFPZllMdkg0OU42OWs5OFdxZXJUVERmSTlpaWFNUDJRZXowZk5UN1pETER2cnlyb3k5MVN4c0gwNGxVc1J3ekpFVFg4d3Qwbw?oc=5
-· (+33 manchetes; lista completa em eventos/noticias.json)
+· (+34 manchetes; lista completa em eventos/noticias.json)
