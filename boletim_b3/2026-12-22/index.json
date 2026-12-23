@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-22",
- "coletado_em": "2026-12-23T06:31:09Z",
+ "coletado_em": "2026-12-23T11:52:53Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-23T03:22:54.93",
+   "atualizado_em": "2026-12-23T08:47:56.04",
    "sla": "8:00:00",
    "linhas": 440,
    "truncada": false
@@ -132,8 +132,8 @@
   },
   "Forward": {
    "titulo": "Ações mais negociadas - a termo",
-   "situacao": "publicado",
-   "atualizado_em": "2026-12-22T19:01:24.287",
+   "situacao": "republicado",
+   "atualizado_em": "2026-12-23T05:33:11.373",
    "sla": "8:00:00",
    "linhas": 5,
    "truncada": false
@@ -157,7 +157,7 @@
   "DailyAverageDerivatives2": {
    "titulo": "Derivativos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-22T21:40:20.5",
+   "atualizado_em": "2026-12-23T03:41:59.01",
    "sla": "6:00:00",
    "linhas": 9,
    "truncada": false
@@ -165,9 +165,9 @@
   "DerivativesOperation2": {
    "titulo": "Derivativos - resumo das operações",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-22T21:41:01.4",
+   "atualizado_em": "2026-12-23T03:42:49.463",
    "sla": "8:00:00",
-   "linhas": 88,
+   "linhas": 99,
    "truncada": false
   },
   "DerivativesMtM": {
@@ -180,10 +180,10 @@
   },
   "AnalyticalFramework2": {
    "titulo": "Quadro analítico das posições em aberto",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-23T05:10:41.243",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 466,
    "truncada": false
   },
   "SwapFlex": {
@@ -244,10 +244,10 @@
   },
   "Custody": {
    "titulo": "Ações custodiadas - programa de ADR",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-23T04:12:34.593",
    "sla": "7:00:00",
-   "linhas": 0,
+   "linhas": 66,
    "truncada": false
   },
   "FugibleCustody": {
@@ -300,24 +300,24 @@
   },
   "Stock": {
    "titulo": "Estoque",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-23T06:13:20.543",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 43,
    "truncada": false
   },
   "Register": {
    "titulo": "Registro",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-23T05:33:27.167",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 18,
    "truncada": false
   },
   "RepurchaseDealings": {
    "titulo": "Negociações compromissadas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-23T08:04:02.107",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false
@@ -332,18 +332,18 @@
   },
   "BTBLendingOpenPosition": {
    "titulo": "Posições em aberto",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-23T04:42:38.483",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 2965,
    "truncada": false
   },
   "BTBLoanBalance": {
    "titulo": "Empréstimos registrados",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-22T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-23T04:13:26.26",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 4755,
    "truncada": false
   },
   "PreviaQuadrimestral": {
@@ -394,8 +394,8 @@
   },
   "DerivativesOpenPosition": {
    "arquivo": "DerivativesOpenPositionFile_20261222_1",
-   "bytes": 124799,
-   "linhas": 1715,
+   "bytes": 2619279,
+   "linhas": 32931,
    "estado": null
   }
  },
