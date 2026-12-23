@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 13h05
+NOTÍCIAS E FATOS · 23/12 14h06
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 425 veículo fora da lista, 32 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 485 veículo fora da lista, 34 sem ativo, 1 teto) · cvm ok 0 novos de 10 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -117,8 +117,22 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (58)
+## OUTRAS NOTÍCIAS (só manchete) (72)
 
+· MELI34 Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi (InfoMoney) https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/
+· NVDA ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (CNBC) https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
+· PETR4 Petrobras contrata Yinson para construir plataforma da revitalização de Albacora (eixos) https://eixos.com.br/petroleo-e-gas/petrobras-contrata-yinson-para-construir-plataforma-da-revitalizacao-de-albacora/
+· BTC Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html
+· NVDA AMD Could Win Big Even if It Never Becomes the Next Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-could-win-big-even-153300050.html
+· MU Micron: The Memory Rally Has More Fuel In 2027, Don't Miss Out (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4979962-micron-the-memory-rally-has-more-fuel-in-2027-dont-miss-out-upgrade
+· NVDA Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-152002904.html
+· NVDA Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia (Yahoo Finance) https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html
+· UST Treasury, European Bond Yields Climb After U.S. PCE Data (The Wall Street Journal) https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a
+· PETR4 Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-inflacao-no-brasil-e-nos-eua-da-o-tom-do-ultimo-pregao-antes-do-natal/
+· KO Why A Slice Of Coca-Cola Steadies A Tech Portfolio (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-slice-coca-cola-steadies-134004801.html
+· BTC Bitcoin Rallies After Anthropic Research on Quantum Threat (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html
+· USDBRL Dólar sobe após dados de inflação acima do esperado nos EUA (Investing.com) https://br.investing.com/news/forex-news/moedas-asiaticas-estaveis-enquanto-dolar-se-mantem-perto-de-maxima-de-21-meses-2160291
+· AMZN Judge blocks New York City delivery driver protection law in win for Amazon, Uber (CNBC) https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html
 · SBSP3 Sabesp supera metas de expansão de água e esgoto e avança na universalização do saneamento (ADVFN) https://news.google.com/rss/articles/CBMixAFBVV95cUxNamZ2OTZKWTlOQ1RRUmpLekxZQkZjd1ZMOWQ2MkdORVVqc3BpOHNrX09MUFRBSzBvQVB2SjhzYUxGMVlwU09sY2diMTZublg3WkpBUHdKeTZEbjIwaS1QQkZENUtfeWVrTXE1SU1ZNEZCN3JVaEliQlpTOGlUY3Q4UGlaOVVrNHh4OEhzV2VmMzN0dHZOV0JBendIMVl5WFFrUHlUZGpBOVk1UHBFY1dNdC1NaXB2NHY1a0pidGN4SG1oM0Nv?oc=5
 · USDBRL Dólar sobe a R$ 5,66 e Bolsa oscila com IPCA-15 e equipe econômica (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDRaSzExTVVGRGJoTWttNVRMNDQtbUJvOHRoZV9UY1E3SXhzQWlIR3BPcUVydnFvek9RNlRDUUpfNnVYeHhlWjY3OTFkUllCOTBtWnBxbzYxbjJnVlg4VVNnNUNsX3oybEdEdGlHY2RGc0lCWUlGY1Nrc2tKUWVUQmhuNUx3Z184M3JyTUZPTjVjQzVCM09GQjlGaHJUUE9hMG1reVJHYmE2c2NObFdjUXhCNUU?oc=5
 · JPM JPMorgan's death cross arrives just as shares bounce (JPM) (Seeking Alpha) https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2REVWpjUU9LSjFuYzRBRDc4YkxxTGwyVGpiR2twUHZ3dlc1LTRuSlpVdklWUm1jVVVBTm12SkMwc0xxbG5RVHZnbkpaQjQ0ejVmOEFhYzlaU2xRV3NQenJicS14bldtQUNINUZlTjE2ZzJjWW1WWGZHdy11ZzUxUzQwLWpsV19ydVpmQ2ozTy1JWlk?oc=5
@@ -165,15 +179,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · BTC CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings (Seeking Alpha) https://seekingalpha.com/article/4979914-cleanspark-is-decoupling-from-btc-as-it-sells-half-its-holdings
 · DI Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-tem-alta-apos-ipca-15-mostrar-inflacao-de-servicos-pressionada.ghtml
 · NVDA Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet. (MarketWatch) https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639
-· USDBRL Dólar sobe ante real enquanto mercado monitora dados de inflação do Brasil e dos EUA Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-real-enquanto-mercado-monitora-dados-de-inflacao-do-brasil-e-dos-eua-2160476
-· ETH Current price of Ethereum for Dec. 23, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-23-2026/
-· BTC Current price of Bitcoin for Dec. 23, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-23-2026/
-· INTC Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/buy-intel-57-3-tranche-121109152.html
-· USDBRL Dólar abre a R$ 5,66, influenciado por IPCA-15, no Brasil, e PIB, nos EUA (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-bolsa-abre-hoje-23-de-dezembro-de-2026.ghtm
-· TSLA Tesla faces a wrongful death lawsuit in Illinois over Autopilot (TSLA) (Seeking Alpha) https://seekingalpha.com/news/4686053-tesla-faces-a-wrongful-death-lawsuit-in-illinois-over-autopilot
-· USDBRL Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027 (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/23/alta-dxy-pressiona-cambio-a-frente.ghtm
-· MU Micron at $775: Why HBM4 Pricing Points to $1,200 (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHNVMDlBY2xyV2szZXNCU0pGcDdFRndUT05ETjF1aFFlTWQ1TjMwT0FWbVNJZFlkRXFnVU95RTRnQVc0alg4UWM5SFFYMEhuTUNEQzNzSjV0S0x0TVIyT25lTE5jbE1NcGpScVhvZWlqaURtN2JHdjc2S1VnTUM2VnRIc2tlQXJLMksyM0hITEw4TENDQzZj?oc=5
-· USDBRL Dólar abre com mercado à espera de dados de inflação e anúncio da equipe econômica de Trabuco (g1) https://news.google.com/rss/articles/CBMieEFVX3lxTFBwbkllamFDMXNxV01fQWthTTBPdHd2T0JGLV9OMEJvbmxOcGQzTjU1RXBZbnV5elhIRnRERU1UM0FIZUhMb3lpb01MbWlJZl9kTUFTR3laSUVOWGttTnNYSUgtY01yUktyclJIMnpoR3FGOFkyZm5HcdIBhwFBVV95cUxPSzVMSjNHdENHWEQyYXJJRndHXzNzRTcySlFmM2lfakZJcWJJLXBmNEhoSTh3d01JeExaamtIQVV4U2VoTXVfa3FtMTZBb0pJdExLb0RHdDZmZTZLV2RMMThFOFNLd0FnQ3l6UHVZbk9RbGFYa0VYaDdrTnN4djlWcExidDFqbGc?oc=5
-· PETR4 CSN, Petrobras, Sabesp, Axia, Banrisul e mais ações para acompanhar hoje (InfoMoney) https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUxMS01HRXptUVZTYlBmbHZUekxGR0p5UHZkNzliSHVZZWdDUXNyVTNFZ0tQNTRMU2QxeElyZ2VuanBfcFdXVk1qaEdfd1lXLW9RY1BQNi1zbTVNTGhyUklGckw1UzZTdUhCN2p1VnNhZ081QlJyOTF0VEQ5LTZBWEY0UFcwTGRWXzB1RTF1aS1MMlFMbENKajVxQ1dxZl9BOWFTZHhoRFNNdE3SAbABQVVfeXFMTXd2Nk5OZEE4TzRnSjgxdzZfajE1V3E1d1VIUmtQT2VobUlnZXd6YkMtWVhoZmpheEdWNTAyT1RoakVxalR0amkzdWVCazRvLUlQTldkcmdTcDlUY185UnZUamZ0SmZZbXVIazBTTjVJYXRTVkJVNk5LbDZoUkh5WTlOVEg0NUc0bWczM24yNzRYRnp1YVRtZzFyVnpnMW10TDQ5LWlHUWpya2M5VjZhaXA?oc=5
-· CVX Should You Buy Chevron Stock For Its Cash? (Yahoo Finance) https://news.google.com/rss/articles/CBMikAFBVV95cUxPekpHYXRNelktbXV4eUVubjhpZkNXWHU1cHRoQTRKOWh0bEhLMkxhT1djRUNkS0MtbkNzRnFIS1kweV9qODNEX1BMcDQxVlpBV0lWeUNsd20za0pqNklySHBNekRkUUZSQy1STFZsYk45a0hVVzRCeURFVEpIWXQ1WkRySXB5azluUXRWN1M1Vmw?oc=5
-· PETR4 Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/22/petrobras-estende-prazo-para-avaliar-defasagem-de-precos-do-diesel-e-da-gasolina.htm
+· (+12 manchetes; lista completa em eventos/noticias.json)
