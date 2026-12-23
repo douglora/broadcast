@@ -1,67 +1,143 @@
 ALERTAS · eventos
 
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva ABRIU: F30 7 pregões seguidos (-61 bps) · F32 7 pregões seguidos (-64 bps) · F35 7 pregões seguidos (-64 bps) (ajuste B3 21/12) / C02 Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -21 bps em 5 pregões
-DI F28 13,57 (+4) · F29 13,47 (+3) · F30 13,59 (+2) · F32 13,76 (-0) · F35 13,86 (-3)
-Inclinação F35-F28 +29 bps (-7)
-F35-F28 +29 bps (-7 dia · -30 5 pregões)
-F30-F28 +1 bps (-2 dia · -21 5 pregões)
+(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F30 8 pregões seguidos (-73 bps) · F32 8 pregões seguidos (-77 bps) · F35 -40 bps em 5 pregões (ajuste B3 22/12) / C05 Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12) / C02 Inclinação da curva DI: F35-F28 -34 bps em 5 pregões · F30-F28 -24 bps em 5 pregões
+DI F28 13,53 (-5) · F29 13,37 (-10) · F30 13,46 (-12) · F32 13,63 (-13) · F35 13,74 (-12)
+Inclinação F35-F28 +22 bps (-7)
+TD Pre 2029 13,49 (-10) · IPCA+ 2032 7,43 (-4) · IPCA+ 2040 7,20 (0) · IPCA+ 2050 7,15 (-3) PU +0,7% · Pre 2032 13,81 (-17) PU +0,8%
+F35-F28 +21 bps (-7 dia · -34 5 pregões)
+F30-F28 -6 bps (-8 dia · -24 5 pregões)
+Implícita 2029: 6,11% (-13 bps na semana) vs Focus IPCA 2029 4,00% (+211 bps)
+Implícita 2032: 5,94% (-24 bps na semana) vs Focus IPCA 2030 3,95% (+199 bps)
+Implícita 2031/32 (descasado): 5,96% (-23 bps na semana) vs Focus IPCA 2030 3,95% (+201 bps)
 Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
-Como falar: 'o prefixado longo marcou a mercado para baixo; quem carrega até o vencimento não mudou de taxa'
-Fonte: B3 ajuste 21/12 · ajuste B3 21/12
-ids: C01-DI-abriu-2026-12-21, C02-DI-inclinacao-2026-12-21
+Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
+Fonte: B3 ajuste 22/12 · Tesouro Transparente base 22/12; BCB Focus · Tesouro Transparente, base 22/12 · ajuste B3 22/12
+ids: C01-DI-fechou-2026-12-22, C05-TESOURO-fechou-2026-12-22, C02-DI-inclinacao-2026-12-22, C03-DI-di-2026-12-22, C06-TESOURO-implicita-2026-12-22
 
-(pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
-TradingView (Reuters) · 21/12 16h26 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/gurufocus:26f9eec65094b:0-alex-karp-bets-on-shorter-contracts-as-palantir-stock-tops-500-billion/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PLTR
-Como falar: 'saiu no TradingView (Reuters): Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 21/12 16h26
-ids: E05-PLTR-bfbeea372a-2026-12-21
+(pendente de slot anterior) [CRÍTICO] T08 · WQTM entrou em queda de -30% do pico: -33% do pico de 52s (US$ 47,10 em 02/06) a US$ 31,70
+1m +24% · 6m -25% · 12m +1,1%
+S&P 500: 1m +5,9% · 6m -0,6%: a queda é do ativo, não do mercado
+Por que importa: -30% do pico é o limiar que a indústria chama de queda de -30% do pico; recuperar o pico exige +49%
+Como falar: 'o cliente sente a queda no extrato; a conversa é sobre a tese, não sobre o preço de hoje'
+Anula/Confirma: rearma acima de -25% do pico
+Fonte: Yahoo Finance fech. 22/12
+ids: T08-WQTM--30-2026-12-22
 
-(pendente de slot anterior) [ATENÇÃO] E05 · JPM · Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement
-TradingView (Reuters) · 21/12 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:d13a35fb6c5f7:0-weekly-recap-jpmorgan-earnings-miss-estimates-and-joins-banks-408-million-settlement/
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: JPM
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 million settlement; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 21/12 08h00
-ids: E05-JPM-53db234928-2026-12-21
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – "NVIDIA's business and financial fundamentals remain strong, but potential export-control violations and ongoing investigations pose downside credit risks," S&P Global Ratings said in a press release on Tuesday.
+  – Nvidia shares extended losses, falling by around 5% as the AI trade came under renewed pressure.
+  – Shares of chipmaker AMD (AMD) also fell 7% Tuesday amid an overall sector sell-off.
+  – US chipmaker Intel (INTC) sank 6%, and memory chipmaker Micron Technology (MU) also fell nearly 4%.
+  – Shares of rival SK Hynix (SKHY) dropped 6%.
+Link: https://sg.finance.yahoo.com/news/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 22/12 14h51
+ids: E05-NVDA-9d760d9327-2026-12-22
+
+(pendente de slot anterior) [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+Investing.com · 22/12 15h01 · fonte única · licença: manchete
+Link: https://ca.investing.com/news/stock-market-news/piper-sandler-raises-tesla-stock-price-target-to-490-on-margin-outlook-93CH-5025983
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: TSLA
+Como falar: 'saiu no Investing.com: Piper Sandler raises Tesla stock price target to $490 on margin outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 22/12 15h01
+ids: E05-TSLA-061fad3b47-2026-12-22
+
+[ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
+CVM · entregue 22/12/2026 19:18
+Do documento:
+  – Os principais termos e condições da operação são os seguintes:  • Data de corte da B3: 28 de dezembro de 2026.
+  – • Data ex-direitos: a partir de 29 de dezembro de 2026 as ações PNC passarão a ser negociadas ex- direitos.
+  – • Valor total do resgate: R$ 2,2 bilhões.
+  – • Valor do resgate da ação PNC: R$ 49,97 por ação, correspondente a cotação de fechamento das  ações ordinárias de emissão da Companhia no pregão do dia 21 de dezembro de 2026.
+  – • Tratamento tributário para investidores não residentes: informações sobre o tratamento tributário  aplicável ao resgate, em especial para investidores não residentes (“INRs”), encontram-se detalhadas no  Aviso aos Aci…
+  – O período para  manifestação será de 4 a 6 de janeiro de 2027 inclusive.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604113
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
+Fonte: CVM 22/12
+Push: eventos: 3 alertas de atenção — E03 AXIA3, E03 PETR4, E05 PETR4 · detalhe na sessão
+ids: E03-AXIA3-1604113-2026-12-22
+
+[ATENÇÃO] E03 · PETR4 · Fato Relevante: Sua Diretoria Executiva aprovou, em caráter excepcional e temporário, a extensão do período de apuração da execução de sua Estratégia Comercial para…
+CVM · entregue 22/12/2026 18:29
+Do documento:
+  – A decisão considera o choque extraordinário e inédito de preços nos mercados internacionais de petróleo e  derivados em 2026, a persistência dos riscos geopolíticos e a robustez dos resultados e indicadores financeiros…
+  – A apuração regular do ano calendário de 2027 permanece inalterada, considerando os valores médios  acumulados de janeiro a dezembro, individualmente para cada derivado.
+  – Também será acompanhado o  resultado acumulado do biênio 2026-2027, independentemente da data de encerramento da extensão  excepcional.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604024
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: PETR4
+Como falar: 'a Petrobras publicou fato relevante sobre Sua Diretoria Executiva aprovou, em caráter excepcional e temporário,…'
+Fonte: CVM 22/12
+ids: E03-PETR4-1604024-2026-12-22
+
+[ATENÇÃO] E05 · PETR4 · Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário
+Estadao · 22/12 19h08 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/em-alta/einvestidor/onde-investir/petrobras-paga-dividendos-na-semana-do-natal-junto-com-isa-energia-e-enel-veja-o-calendario/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Estadao: Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendá…; confirmar o número no texto antes de repassar'
+Fonte: Estadao 22/12 19h08
+ids: E05-PETR4-b510923256-2026-12-22
 
 Info (só linha no Fechamento):
-· E03 SBSP3 · Aviso aos Acionistas: Outros avisos
-· E05 USDBRL · Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65
-· E05 USDBRL · Dólar fecha estável ante o real em dia de liquidez reduzida nos mercados Por Reuters
-· E05 GOOGL · Alphabet vs Anthropic stock: Why a top analyst favours Google
-· T01 COHR fechou abaixo da média de 200 dias pela 1ª sessão: US$ 284,48 vs MM200 US$ 296,76 (-4,1%)
+· E03 AXIA3 · Aviso aos Acionistas: Outros avisos
+· E03 PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E03 SBSP3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E03 AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+· E05 NVDA · S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade
+· E05 PETR4 · Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina
+· E05 SBSP3 · Patrick Cruz: Sabesp faz primeira entrega de saneamento universal. Faltam 370 cidades
+· E05 BTC · Bitcoin rallies after Anthropic research appears to temper quantum jitters
+· E05 BABA · Kirby McInerney LLP Alerts Investors Who Acquired Alibaba
+· E05 BRENT · Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
+· E05 CVX · Chevron Offers A Dividend And Energy Exposure At Eleven Times Earnings
+· E05 PETR4 · Petrobras elege diretor de Transição Energética e Sustentabilidade
+· E05 PETR4 · Petrobras (PETR4) estende prazo de avaliação dos preços dos combustíveis e elege diretor
+· E05 BTC · Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge
+· E05 AMD · Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights
+· E05 AVGO · Broadcom: Still In The Early Innings Of The Custom Chip Boom (NASDAQ:AVGO)
+· E05 USDBRL · Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65
+· E05 BTC · Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
+· E05 BAC · BofA CEO Says Bank Is Spending $200M More Than Two Quarters Ago To Defend Against AI-Related Cyber Threats
+· T01 MU fechou abaixo da média de 200 dias pela 1ª sessão: US$ 773,91 vs MM200 US$ 806,34 (-4,0%)
+· T03 VGT formou death cross: MM50 US$ 110,82 cruzou abaixo da MM200 US$ 111,72 pela 2ª sessão; preço US$ 107,10, -4,1% da MM200, +13% em 12m
 
-Suprimidos pelo teto (viram linha do Fechamento): T01-COHR-perda-2026-12-21 (teto de atenção)
+Suprimidos pelo teto (viram linha do Fechamento): T01-MU-perda-2026-12-22 (teto de atenção), T03-VGT-death-2026-12-22 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  C01 DI — A curva ABRIU: F30 7 pregões seguidos (-61 bps) · F32 7 pregões seguidos (-64 bp
-· pendente  C02 DI — Inclinação da curva DI: F35-F28 -30 bps em 5 pregões · F30-F28 -21 bps em 5 preg
-· linha     T01 COHR — COHR fechou abaixo da média de 200 dias pela 1ª sessão: US$ 284,48 vs MM200 US$ 
-· expirado  E05 PLTR — PLTR · Alex Karp Bets on Shorter Contracts as Palantir Stock Tops $500 Billion
-· expirado  E05 JPM — JPM · Weekly Recap: JPMorgan earnings miss estimates and joins banks’ $408 milli
-· expirado  E05 INTC — INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disrupt
-· expirado  E05 BBDC4 — BBDC4 · Novo chairman do Bradesco assume cargo e vê cenário difícil para bancos 
-· expirado  E05 INTC — INTC · What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disrupt
-· expirado  E05 NOK — NOK · Weekly Recap: Nokia's credit outlook raised to Positive and BT partnership
-· expirado  E05 CVX — CVX · Chevron or Avient: I Can Only Pick One Dividend Stock for the Next 20 Year
-· expirado  E05 DI — DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
-· expirado  E05 NVDA — NVDA · China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probabl
-· expirado  E05 JPM — JPM · JPMorgan Asia Dividend Feeder Eq-FoF A (K55237B49945.KS) Seasonal Returns 
-· expirado  E05 JPM — JPM · JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yi
-· expirado  E05 KLBN4 — KLBN4 · Klabin recebe aporte de R$ 1,2 bilhão em operação com investidor institu
-· expirado  E05 DI — DI · Analistas reduzem projeção para Selic em 2027 a 12,75%
-· expirado  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 0 de 5 séries (faltar
-· expirado  C03 TESOURO — Prefixado em nível: Pre 2031 cruzou 14,00% (agora 13,95%)
-· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +218 bps acima do Focus · implícita 2032 -25 
-· expirado  M03 MACRO — Focus de 18/12: IPCA: 2026 5,20% (+0 bps) · 2027 5,38% (+2 bps)
-· linha     T02 IGV — IGV retomou a MM50 pela 2ª sessão: US$ 104,67, acima da MM200 (tendência longa p
-· linha     T02 QTUM — QTUM retomou a MM50 pela 2ª sessão: US$ 132,90, ainda abaixo da MM200 (repique d
-· linha     T02 NOK — NOK retomou a MM50 pela 2ª sessão: US$ 8,36, ainda abaixo da MM200 (repique dent
-· linha     T10 AXIA3 — AXIA3 no máximo de força relativa em 63 sessões contra IBOV: +10% vs +1,6% em 20
-· linha     F06 ETH — ETH cai a US$ 1.474 (cruzou US$ 1.500)
-· (+121 notícias só manchete, em noticias.md)
+· pendente  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) · F32 8 pregões seguidos (-77 b
+· pendente  T08 WQTM — WQTM entrou em queda de -30% do pico: -33% do pico de 52s (US$ 47,10 em 02/06) a
+· pendente  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44
+· pendente  E03 PETR4 — PETR4 · Fato Relevante: Sua Diretoria Executiva aprovou, em caráter excepcional 
+· pendente  E05 PETR4 — PETR4 · Petrobras paga dividendos na semana do Natal junto com Isa Energia e Ene
+· pendente  C05 TESOURO — Pre 2032 FECHA 17 bps (PU +0,8%) (base 22/12)
+· pendente  C02 DI — Inclinação da curva DI: F35-F28 -34 bps em 5 pregões · F30-F28 -24 bps em 5 preg
+· pendente  C03 DI — DI em nível: F30 cruzou 13,50% (para baixo, agora 13,46%)
+· pendente  C06 TESOURO — Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -24 
+· linha     T01 MU — MU fechou abaixo da média de 200 dias pela 1ª sessão: US$ 773,91 vs MM200 US$ 80
+· linha     T03 VGT — VGT formou death cross: MM50 US$ 110,82 cruzou abaixo da MM200 US$ 111,72 pela 2
+· pendente  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+· expirado  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+· expirado  E05 NVDA — NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
+· expirado  E05 AXIA3 — AXIA3 · Axia Energia conclui emissão de debêntures de R$ 1,1 bilhão
+· expirado  E05 NVDA — NVDA · S&P cuts Nvidia credit rating, slaps negative outlook amid governance con
+· expirado  E05 TESOURO — TESOURO · Debêntures isentas pagam até IPCA+8,4% após onda de resgates
+· expirado  E05 NVDA — NVDA · Cathie Wood’s ARK Has Been Adding AMD While Cutting NVIDIA. Today AMD Is 
+· expirado  E05 KO — KO · Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-C
+· expirado  E05 CVX — CVX · How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Ber
+· expirado  E05 TSLA — TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
+· expirado  E05 MU — MU · Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Bu
+· expirado  E05 PETR4 — PETR4 · Petrobras: BBA corta preço-alvo, mas vê potencial de alta e mantém compr
+· expirado  E05 AVGO — AVGO · Key facts: Broadcom lifts AI outlook; reportedly backs OpenAI; about $50B
+· linha     T09 REMX — REMX +1,4% com volume 3,1x a mediana de 20 sessões, a US$ 46,57
+· linha     F06 BTC — BTC sobe a US$ 45.487 (cruzou US$ 45.000) (parcial, intradia)
+· linha     F03 BRENT — Brent sobe a US$ 93,95 (+3,7% no dia · +13% em 5 sessões)
+· (+151 notícias só manchete, em noticias.md)
 

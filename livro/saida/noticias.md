@@ -1,8 +1,85 @@
-NOTÍCIAS E FATOS · 22/12 18h05
+NOTÍCIAS E FATOS · 22/12 21h17
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 517 veículo fora da lista, 26 sem ativo, 17 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 516 veículo fora da lista, 18 sem ativo, 18 teto) · cvm ok 6 novos de 8 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
+
+[ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
+CVM · entregue 22/12/2026 19:18
+Do documento:
+  – Os principais termos e condições da operação são os seguintes:  • Data de corte da B3: 28 de dezembro de 2026.
+  – • Data ex-direitos: a partir de 29 de dezembro de 2026 as ações PNC passarão a ser negociadas ex- direitos.
+  – • Valor total do resgate: R$ 2,2 bilhões.
+  – • Valor do resgate da ação PNC: R$ 49,97 por ação, correspondente a cotação de fechamento das  ações ordinárias de emissão da Companhia no pregão do dia 21 de dezembro de 2026.
+  – • Tratamento tributário para investidores não residentes: informações sobre o tratamento tributário  aplicável ao resgate, em especial para investidores não residentes (“INRs”), encontram-se detalhadas no  Aviso aos Aci…
+  – O período para  manifestação será de 4 a 6 de janeiro de 2027 inclusive.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604113
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
+Fonte: CVM 22/12
+id: E03-AXIA3-1604113-2026-12-22 · status: pendente · íntegra disponível
+
+[ATENÇÃO] E03 · PETR4 · Fato Relevante: Sua Diretoria Executiva aprovou, em caráter excepcional e temporário, a extensão do período de apuração da execução de sua Estratégia Comercial para…
+CVM · entregue 22/12/2026 18:29
+Do documento:
+  – A decisão considera o choque extraordinário e inédito de preços nos mercados internacionais de petróleo e  derivados em 2026, a persistência dos riscos geopolíticos e a robustez dos resultados e indicadores financeiros…
+  – A apuração regular do ano calendário de 2027 permanece inalterada, considerando os valores médios  acumulados de janeiro a dezembro, individualmente para cada derivado.
+  – Também será acompanhado o  resultado acumulado do biênio 2026-2027, independentemente da data de encerramento da extensão  excepcional.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604024
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: PETR4
+Como falar: 'a Petrobras publicou fato relevante sobre Sua Diretoria Executiva aprovou, em caráter excepcional e temporário,…'
+Fonte: CVM 22/12
+id: E03-PETR4-1604024-2026-12-22 · status: pendente · íntegra disponível
+
+[INFO] E03 · AXIA3 · Aviso aos Acionistas: Outros avisos
+CVM · entregue 22/12/2026 19:19 · Outros avisos
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604115
+Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou aviso aos acionistas sobre Outros avisos'
+Fonte: CVM 22/12
+id: E03-AXIA3-1604115-2026-12-22 · status: linha
+
+[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 22/12/2026 18:31 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604025
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: PETR4
+Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 22/12
+id: E03-PETR4-1604025-2026-12-22 · status: linha
+
+[INFO] E03 · SBSP3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 22/12/2026 18:15 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604013
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: SBSP3
+Como falar: 'a Sabesp publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 22/12
+id: E03-SBSP3-1604013-2026-12-22 · status: linha
+
+[INFO] E03 · AXIA3 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 22/12/2026 18:12 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604007
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 22/12
+id: E03-AXIA3-1604007-2026-12-22 · status: linha
+
+
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · PETR4 · Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendário
+Estadao · 22/12 19h08 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/em-alta/einvestidor/onde-investir/petrobras-paga-dividendos-na-semana-do-natal-junto-com-isa-energia-e-enel-veja-o-calendario/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Estadao: Petrobras paga dividendos na semana do Natal junto com Isa Energia e Enel; veja o calendá…; confirmar o número no texto antes de repassar'
+Fonte: Estadao 22/12 19h08
+id: E05-PETR4-b510923256-2026-12-22 · status: pendente
 
 [ATENÇÃO] E05 · TSLA · Piper Sandler raises Tesla stock price target to $490 on margin outlook
 Investing.com · 22/12 15h01 · fonte única · licença: manchete
@@ -26,7 +103,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: Nvidia stock extends losses as S&P cuts chip giant's credit rating; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 22/12 14h51
-id: E05-NVDA-9d760d9327-2026-12-22 · status: pendente
+id: E05-NVDA-9d760d9327-2026-12-22 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia stock extends losses as S&P cuts chip giant's credit rating
 Yahoo Finance · 22/12 14h51 · fonte única · licença: resumo
@@ -176,8 +253,23 @@ Fonte: TradingView (Reuters) 22/12 05h00
 id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (131)
+## OUTRAS NOTÍCIAS (só manchete) (146)
 
+· NVDA S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade (Reuters) https://www.reuters.com/video/watch/idRW715522122026RP1/
+· PETR4 Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina (Estadao) https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/
+· SBSP3 Patrick Cruz: Sabesp faz primeira entrega de saneamento universal. Faltam 370 cidades (UOL Economia) https://economia.uol.com.br/colunas/patrick-cruz/2026/12/22/sabesp-faz-primeira-entrega-de-saneamento-universal-faltam-370-cidades.htm
+· BTC Bitcoin rallies after Anthropic research appears to temper quantum jitters (CNBC) https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
+· BABA Kirby McInerney LLP Alerts Investors Who Acquired Alibaba (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/22/3426525/937/en/kirby-mcinerney-llp-alerts-investors-who-acquired-alibaba-group-holding-limited-baba-securities-between-may-23-2024-and-november-11-2026-of-pending-lawsuit.html
+· BRENT Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:a002f631a094b:0-gold-slips-below-3-600-as-rising-oil-prices-reinforce-fed-rate-hike-bets/
+· CVX Chevron Offers A Dividend And Energy Exposure At Eleven Times Earnings (Yahoo Finance) https://finance.yahoo.com/video/chevron-offers-dividend-energy-exposure-222131375.html
+· PETR4 Petrobras elege diretor de Transição Energética e Sustentabilidade (UOL Economia) https://economia.uol.com.br/noticias/redacao/2026/12/22/petrobras-elege-william-vella-nozaki-diretor-executivo-de-transicao-energetica-e-sustentabilidade.ghtm
+· PETR4 Petrobras (PETR4) estende prazo de avaliação dos preços dos combustíveis e elege diretor (Suno Noticias) https://www.suno.com.br/noticias/petrobras-petr4-estrategia-precos-combustiveis-novo-diretor/
+· BTC Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge (Seeking Alpha) https://seekingalpha.com/news/4685968-bitcoins-quantum-worries-ease-anthropics-research-sparks-6-surge
+· AMD Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights (Yahoo Finance) https://uk.finance.yahoo.com/news/advanced-micro-devices-amd-suffers-214502324.html
+· AVGO Broadcom: Still In The Early Innings Of The Custom Chip Boom (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4979794-broadcom-still-in-the-early-innings-of-the-custom-chip-boom
+· USDBRL Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65 (Money Times) https://www.moneytimes.com.br/ibovespa-22-12-26-lils/
+· BTC Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes (The Block) https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611
+· BAC BofA CEO Says Bank Is Spending $200M More Than Two Quarters Ago To Defend Against AI-Related Cyber Threats (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaklsdlJPSy01ell2ZzdUQUpJbmpzVWUxdERUd2VaWWVDNjlwY0YySlBBSXVBRHZZNFJ2Y3p3a0VGS3lWY3BnVEM3ZmhQN0RIaWZuWWRZcjNYZ2h0eFZpQ2NQVzlpWVBjbGZUelBwZXVwWktHNVlCMTlGVS1RaWlXRkxGcEEtYi1LLV9yNDZzVUJqMEVtZWt5VVY5WTJ1YWk2NlJObEs2NmFoV183emlwSnRIRU1jR3JORGhYdks0N0FoUXpzTVg2X3kwRlY3Q0h0aVNUd3hhWXZXVUk5MkVyYVRDMVVaVkQwWnRFdkRIS0gwV05oT1czeHN3?oc=5
 · USDBRL Dólar fecha estável ante o real com exterior e inflação no foco (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/22/dolar-fecha-estavel-ante-o-real-com-exterior-e-inflacao-no-foco.htm
 · USDBRL Dólar cai com cautela fiscal, expectativa por inflação e possíveis mudanças na equipe econômica sob comando de Trabuco (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-cai-com-cautela-fiscal-expectativa-por-inflacao-e-possiveis-mudancas-na-equipe-economica-sob-comando-de-trabuco
 · USDBRL Dólar recua a R$ 5,65 antes de dados de inflação do Brasil e dos EUA (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/fechamento-dolar-e-bolsa-22-de-dezembro-de-2026.ghtm
@@ -223,19 +315,4 @@ id: E05-AVGO-e52f1fe774-2026-12-22 · status: expirado
 · KO PepsiCo Vs. Coca-Cola: Buy The Coke Hiding Inside Pepsi (NASDAQ:PEP) (Seeking Alpha) https://seekingalpha.com/article/4979742-pepsico-vs-coca-cola-buy-the-coke-hiding-inside-pepsi
 · GOOGL GM taps Google Cloud and Gemini for next-generation OnStar AI assistant (Investing.com) https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722
 · COHR COHR Stock Plunges As Chip Export Curbs Rattle AI Infrastructure Trade — LITE, AXTI, AAOI Also Fall (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0ac20a312094b:0-cohr-stock-plunges-as-chip-export-curbs-rattle-ai-infrastructure-trade-lite-axti-aaoi-also-fall/
-· NVDA Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’ (CNBC) https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
-· AMZN Amazon: I'll Gladly Buy Your FCF Fears (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4979711-amazon-ill-gladly-buy-your-fcf-fears
-· LITE Lumentum Holdings, Inc. Market Cap – HAM:LU2 (TradingView (Reuters)) https://www.tradingview.com/symbols/HAM-LU2/financials-market-cap/
-· INTC Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-slides-6-congress-sends-150654001.html
-· AVGO Broadcom: One Of The Best Picks For 2027 (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4979671-broadcom-stock-one-of-the-best-picks-for-2027
-· USDBRL Dólar sobe com adiamento da reforma tributária (g1) https://g1.globo.com/videos-curtos/video/dolar-sobe-com-adiamento-da-reforma-tributaria-15355370.ghtml
-· BTC Bitcoin Faces Holiday Liquidity Squeeze As Network Fees Sink To 2020 Lows, ETF Outflows Top $900M (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMDkwQ3ctV3FCZldqb1d6QmRVM2RjN0FpdTJOZlFEUXFPS3dxenIwYkVkYzRpblVaa0JHWXBVUVlmYmdvLTBTY1M3T2R5MnIwbjAtVUN6MllJelVvcHRfQmFuNVRJTkxzRThFLWhUOU9qU2VnMWpDWnE4OGNxcEZzYTEwSVhlUVphZGhJcmlLZWdrVFFMY214WUpxbG9pcWNjTEtBSnNIVGJTUktCU1owX0ViMFpoWDg0NERfU2EzRGJDQUVQZlQycGQ4QjV1aUJvUWhxdFJGSV9TdndpWENMazYxODBnSDlEaHVnVQ?oc=5
-· BBAS3 Banco do Brasil (BBAS3): Pressão de crédito não está mais restrita ao agro, aponta XP (Money Times) https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlowSHBxcGpZYnhRb1Q2cG1aYmJTTFVUOFZhS0FfNGJuTURham5mR1p4Zjd0UUZMVFJlZDBya0VIak8tVEtXUGRmdzN4TVJSQ0FWa2F0b2ozNUJicEVZYi11RElKcVBObDlhN1RfZ0ZxT3N6NlVhbkpCdThzY0NwRUx6V0szUk5nV296Zy00clRpLVlDSFJ6VUlocXNrWDE1VjZZRFRMcl94d3BxTUNpWXFWTGg4NXFK?oc=5
-· LITE Why is Lumentum stock sliding today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-sliding-today-93CH-5100672
-· COHR Why is Coherent stock tumbling today? (Investing.com) https://www.investing.com/news/stock-market-news/why-is-coherent-stock-tumbling-today-93CH-5100670
-· GOOGL Google Says GM Is Building Its New In-Car Onstar Assistant With Google Cloud And Gemini (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0AP:0-google-says-gm-is-building-its-new-in-car-onstar-assistant-with-google-cloud-and-gemini/
-· VALE3 Ibovespa cai com ajustes e pressão da Vale; dólar ronda estabilidade em linha com exterior (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47X0H2:0/
-· AMD AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-draws-higher-target-162030691.html
-· BTC Before the bell: Did Bitcoin take a Christmas break? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bell-did-bitcoin-christmas-break-161824831.html
-· LITE Tech slide sends Lumentum Holdings lower by 10% (LITE) (Seeking Alpha) https://seekingalpha.com/news/4685826-tech-slide-sends-lumentum-holdings-lower-by-10
-· (+71 manchetes; lista completa em eventos/noticias.json)
+· (+86 manchetes; lista completa em eventos/noticias.json)
