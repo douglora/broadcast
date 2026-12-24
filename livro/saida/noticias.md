@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 23/12 22h20
+NOTÍCIAS E FATOS · 24/12 14h45
 
-Pernas: noticias ok 5 novas (18 consultas; descartadas: 485 veículo fora da lista, 39 sem ativo, 0 teto) · cvm ok 0 novos de 14 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 20 novas (18 consultas; descartadas: 444 veículo fora da lista, 24 sem ativo, 44 teto); 2 falhas · cvm ok 1 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
 [ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
 CVM · entregue 23/12/2026 19:03
@@ -19,6 +19,15 @@ Ativos: AXIA3
 Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
 Fonte: CVM 23/12
 id: E03-AXIA3-1604549-2026-12-23 · status: expirado · íntegra disponível
+
+[INFO] E03 · KLBN4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 24/12/2026 10:17 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604611
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: KLBN4
+Como falar: 'a Klabin publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 24/12
+id: E03-KLBN4-1604611-2026-12-24 · status: linha
 
 [INFO] E03 · ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 23/12/2026 18:49 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -85,7 +94,71 @@ Fonte: SEC EDGAR 2026-12-23
 id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (13)
+
+[ATENÇÃO] E05 · VALE3 · VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?
+InfoMoney · 24/12 14h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Publicidade Quem investiu R$ 10 mil em ações da Vale (VALE3) no início de 2026 teria encerrado o período até 18 de dezembro com R$ 7.860,46, segundo levantamento da Quantum para o InfoMoney.
+  – O resultado representa uma perda de R$ 2.139,54, equivalente a uma desvalorização de 21,40%, mesmo considerando os proventos.
+  – Depois de começar 2026 embalada pela recuperação do minério de ferro, a companhia passou a enfrentar preocupações crescentes com a economia chinesa, principal destino de suas exportações.
+  – As ações da Vale acumulavam valorização de quase 10% nas primeiras semanas do ano, impulsionadas pelo minério próximo de US$ 110 por tonelada e pelas expectativas de estímulos econômicos na China.
+  – O PIB do país avançou 4,3% no segundo trimestre, desacelerando em relação aos 5% registrados nos três primeiros meses do ano.
+  – A deterioração ficou mais evidente em setembro, quando VALE3 acumulou queda superior a 10% e apagou os ganhos que ainda registrava no ano.
+Link: https://www.infomoney.com.br/mercados/vale3-quanto-valeriam-r-10-mil-investidos-na-vale-em-janeiro-de-2026/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: VALE3
+Como falar: 'saiu no InfoMoney: VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 24/12 14h00
+id: E05-VALE3-1cc55caa8c-2026-12-24 · status: pendente
+
+[ATENÇÃO] E05 · ITUB4 · Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue
+Estadao · 24/12 14h00 · fonte única · licença: manchete
+Link: https://www.estadao.com.br/economia/entrevista-roberto-lee-avenue-itau/
+Por que importa: troca no comando reabre a discussao de estrategia e de alocacao de capital
+Ativos: ITUB4
+Como falar: 'saiu no Estadao: Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da…; confirmar o número no texto antes de repassar'
+Fonte: Estadao 24/12 14h00
+id: E05-ITUB4-2ed49a816e-2026-12-24 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative
+Fortune · 24/12 13h20 · fonte única · licença: manchete
+Link: https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: NVDA
+Como falar: 'saiu no Fortune: Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its d…; confirmar o número no texto antes de repassar'
+Fonte: Fortune 24/12 13h20
+id: E05-NVDA-16c69124d7-2026-12-24 · status: pendente
+
+[ATENÇÃO] E05 · PETR4 · Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa
+Seu Dinheiro · 24/12 08h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – O acionista da Petrobras (PETR4) vai passar o Natal com a conta mais gorda.
+  – Só nesta semana, a estatal deposita R$ 24,3 bilhões em proventos, quase metade de toda a distribuição de 2026.
+  – No ano, são R$ 50,4 bilhões, o que coloca a petroleira com folga no topo da lista das empresas que mais pagaram dividendos em 2026.
+  – Ao todo, 51 empresas do índice somam R$ 130,2 bilhões em pagamentos no ano, pelo critério da consultoria.
+  – A conta reúne dividendos, juros sobre capital próprio (JCP) e outras formas de remuneração em dinheiro, e inclui o que ainda cai na conta até 31 de dezembro.
+  – As empresas que mais pagaram dividendos em 2026 O presente de Natal da Petrobras A liderança da Petrobras ganhou corpo na reta final de 2026.
+Link: https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: PETR4
+Como falar: 'saiu no Seu Dinheiro: Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª…; confirmar o número no texto antes de repassar'
+Fonte: Seu Dinheiro 24/12 08h00
+id: E05-PETR4-4d59c9a69e-2026-12-24 · status: linha
+
+[ATENÇÃO] E05 · AMD · AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure
+Yahoo Finance · 24/12 05h11 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – The stocks below are only a taste of the tariff exposed semiconductor and AI hardware universe, and the full screen on Simply Wall St surfaced 41 more globally listed chip related companies with equally compelling narra…
+  – Advanced Micro Devices designs CPUs, GPUs and AI accelerators for PCs, gaming, data centres and embedded systems, with Data Center bringing in about US$26.4b of revenue, Client US$12b, Embedded US$3.9b and Gaming US$3.1…
+  – The stock carries a market value near US$787.8b.
+  – The business generated about US$755.8 million from semiconductors and carries a market value near US$31.1b.
+Link: https://finance.yahoo.com/technology/ai/articles/amd-stock-2-ai-chip-081153627.html
+Por que importa: tarifa ou sancao muda margem e acesso a mercado
+Ativos: AMD
+Como falar: 'saiu no Yahoo Finance: AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 24/12 05h11
+id: E05-AMD-95eda199a6-2026-12-24 · status: linha
 
 [ATENÇÃO] E05 · CURY3 · Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito
 Money Times · 23/12 18h34 · fonte única · licença: integral
@@ -201,8 +274,23 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (128)
+## OUTRAS NOTÍCIAS (só manchete) (143)
 
+· AVGO Broadcom's Latest Upgrade Reveals an Overlooked Strength (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bdfbde27d094b:0-broadcom-s-latest-upgrade-reveals-an-overlooked-strength/
+· BTC Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-predicted-250-000-164139684.html
+· BTC Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:b2ad6af2d094b:0-bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks/
+· NVDA Nvidia's 2026: A roller coaster of record highs and damaging lows (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html
+· BTC Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/buying-strategy-while-bitcoin-bleeds-155708426.html
+· TSLA Tesla's Cybercab: Myth Vs. Reasonable Estimates Of The Numbers (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4980214-teslas-cybercab-myth-vs-reasonable-estimates-of-the-numbers
+· TSLA Robinhood Plots a Tesla-Style Payout—How Many Billions the CEO Could Get (Barron's) https://www.barrons.com/articles/robinhood-stock-price-tesla-ceo-pay-8e18bd9a
+· NVDA Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-made-94-billion-more-153729050.html
+· GOOGL Alphabet: Heads I Win, Tails I Win (NASDAQ:GOOGL) (Seeking Alpha) https://seekingalpha.com/article/4980210-alphabet-heads-i-win-tails-i-win
+· NVDA I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/own-nvidia-alphabet-heres-buy-152402898.html
+· AVGO Broadcom: The $50 Billion Red Flag Doesn't Scare Me (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTlFOExmYlNaV1FPMFo0TTE4dFJ5SlFJWE9Bd0s5RDdaaTBvY2pqbUFqVEhncXdGRVlyN21pX215TDFTQ0lMRjcwN1pGbUNMamlCcDdHbUx5Q3hYWEdJdUJPT19ObzdDd2lzSXdHdXRaSWM3S3JkVVlTSy12R0lvVFFkUUxVUUZnWTAwNUQwbFQ3NDg?oc=5
+· TSLA Tesla's Cybercab turns a $29,990 car into recurring revenue (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUJybnVFcExURUNRV3hjOG11Z3RzX0RRTU9mZ2Uxak93dy1LR3hpYlBTem80djJFcmtsMVJsY09IcmhlOWtnMnJlcXIyN3g5WTMyYmcyUWgtZjZDbjNXMEt5dVMwR2lIY0ZhZkNvWW11V3U1Mjg4VEUwYmJNYk9LTjlTNEk3SDlITmltSzFFUUtDZE80VjFheWZJWUktenUyV1dReGtn?oc=5
+· MU Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1p2NWkxZVdpZG42cnVLZUFVQW9FYTM5RW1ZQzJCQ2dpelpqZ3ppS1kyVTBJTGlGWGdKbVM1bVZod2hhX0lMYTExeGtWel9hU2VuT3AtdEtLS1dqOC1iZG5FVmtCbEFUeFI2cERkYWc3ZEkzSkxLQVBZcER2N0lQYzJmMi15N0VDME4zY09hMEdiYnRyaEE?oc=5
+· AMD Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHJOWFFiblRZb1ppQWxIaEYtcDcwQ1MtWVlyV01NcU53TnhzRWxRYjBYdkhFSjM5YjFEQ1FnQjM4cFZJeDdzQTNTam1pVkJDbDBaYzRYNVVpQWtMc1NUVlp3MU5GMTVkSDliM2JaMUlaMElyeHZSYUVwa2dadTFtc2pnYXBCVHpGcU5WdEFSRi1aNS1VY3VQVG9B?oc=5
+· BTC Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2hZQ00yRXoyTG5Jc1BEVVI2NF9GZXViZ1V3a2tpR0lOcFRDUExjY0VCVnhIcUZvMndha0w2cnJWTHJmYzAwUkxXbHBLb2IxUmxVSXhPRnktaGVGWUJwODJkTnNwaURrRTJkN2N2aGpQa1dndDdsUHdfYmtwZlBKUmNmYjlwcFhQZFFiQVdKMkVOX1BPUUNualJBSUtRWjVD?oc=5
 · NVDA Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/taiwan-worst-december-26-years-003133516.html
 · AVGO Broadcom CEO Hock Tan sells $17.2M in company stock (Investing.com) https://www.investing.com/news/insider-trading-news/broadcom-ceo-hock-tan-sells-172m-in-company-stock-93CH-5103373
 · BBDC4 CMN regulamenta medida que beneficia BB, Bradesco e outros bancos com créditos tributários gerados por inadimplência (O Globo) https://oglobo.globo.com/economia/noticia/2026/12/23/cmn-regulamenta-medida-que-beneficia-bb-bradesco-e-outros-bancos-com-creditos-tributarios-gerados-por-inadimplencia.ghtml
@@ -248,19 +336,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · MRVL Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security (Yahoo Finance) https://uk.finance.yahoo.com/news/marvell-technology-mrvl-receives-nist-160811660.html
 · AMZN Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:59423d88c094b:0-walmart-vs-amazon-which-retail-stock-offers-better-value-for-2027/
 · AMD Why Is AMD Stock Falling? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-amd-stock-falling-135012680.html
-· BTC 10 Years In Crypto And I Had Never Seen Anything Like This On Bitcoin (BTC-USD) (Seeking Alpha) https://seekingalpha.com/article/4979903-10-years-in-crypto-and-i-had-never-seen-anything-like-this-on-bitcoin
-· BAC Weekly Recap: Bank of America acquisition approved and joins chip plant financing (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:6d130f754edee:0-weekly-recap-bank-of-america-acquisition-approved-and-joins-chip-plant-financing/
-· NVDA After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions (Reuters) https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/
-· NVDA NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html
-· BTC Bitcoin trades near $47K as US inflation fuels rate hike expectations (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:61525b855094b:0-bitcoin-trades-near-47k-as-us-inflation-fuels-rate-hike-expectations/
-· PETR4 PETR3: Petrobras conclui duas aquisições na Bacia de Campos (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-conclui-aquisicao-tartaruga-verde/
-· AMD AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:727c30630094b:0-amd-stock-forecast-tight-cpu-supply-meets-export-control-risks/
-· MRVE3 Feirão MRV e ações especiais criam oportunidades de vendas para corretores (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/feirao-mrv-e-acoes-especiais-criam-oportunidades-de-vendas-para-corretores/
-· BRENT Soja mantém leves altas em Chicago nesta 4ª, mas óleo cai mais de 1% acompanhando petróleo (TradingView (Reuters)) https://br.tradingview.com/news/noticiasagricolas:00600b4e1bc81:0/
-· BAC BAC Ramps Up AI Investments: Should You Buy the Stock for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:cb228a181094b:0-bac-ramps-up-ai-investments-should-you-buy-the-stock-for-2027/
-· BTC Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-strategys-lower-bitcoin-floor-112002178.html
-· MELI34 Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi (InfoMoney) https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/
-· NVDA ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (CNBC) https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
-· PETR4 Petrobras contrata Yinson para construir plataforma da revitalização de Albacora (eixos) https://eixos.com.br/petroleo-e-gas/petrobras-contrata-yinson-para-construir-plataforma-da-revitalizacao-de-albacora/
-· BTC Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html
-· (+68 manchetes; lista completa em eventos/noticias.json)
+· (+83 manchetes; lista completa em eventos/noticias.json)
