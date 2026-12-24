@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T18:09:50Z",
+ "gerado_em": "2026-12-24T00:51:10Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -23,44 +23,6 @@
   "CURY3"
  ],
  "pregoes": {
-  "2026-12-21": {
-   "completo": false,
-   "faltam": [
-    "InstrumentsConsolidated"
-   ],
-   "boletim": "publicado",
-   "sinais": 17,
-   "tabelas": 47,
-   "arquivos": [
-    "DerivativesOpenPosition",
-    "TradeInformationConsolidated",
-    "TradeInformationConsolidatedAfterHours"
-   ],
-   "rf_cadastro": {
-    "papeis_no_dia": 1708,
-    "consultados": 0,
-    "achados": 0,
-    "sem_cadastro": 0,
-    "erros": 0,
-    "ficaram_para_depois": 0,
-    "no_cache": 4249
-   },
-   "anbima": {
-    "situacao": "publicado",
-    "data": "2026-12-21",
-    "papeis": 1252,
-    "publicado_em": "2026-12-21T19:41:01",
-    "comparado_com": "2026-12-18",
-    "tentativas": {
-     "2026-12-21": "publicado",
-     "2026-12-18": "publicado"
-    }
-   },
-   "falhas": {
-    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
-   },
-   "segundos": 29
-  },
   "2026-12-22": {
    "completo": false,
    "faltam": [
@@ -89,10 +51,52 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 23
+   "segundos": 197
+  },
+  "2026-12-23": {
+   "completo": false,
+   "faltam": [
+    "InstrumentsConsolidated",
+    "DerivativesOpenPosition",
+    "BTBLendingOpenPosition",
+    "BTBLoanBalance",
+    "AnalyticalFramework2"
+   ],
+   "boletim": "publicando",
+   "sinais": 8,
+   "tabelas": 47,
+   "arquivos": [
+    "TradeInformationConsolidated",
+    "TradeInformationConsolidatedAfterHours"
+   ],
+   "rf_cadastro": {
+    "papeis_no_dia": 1729,
+    "consultados": 19,
+    "achados": 18,
+    "sem_cadastro": 1,
+    "erros": 0,
+    "ficaram_para_depois": 0,
+    "no_cache": 4262
+   },
+   "anbima": {
+    "situacao": "publicado",
+    "data": "2026-12-23",
+    "papeis": 1250,
+    "publicado_em": "2026-12-23T19:45:14",
+    "comparado_com": "2026-12-22",
+    "tentativas": {
+     "2026-12-23": "publicado",
+     "2026-12-22": "publicado"
+    }
+   },
+   "falhas": {
+    "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400",
+    "DerivativesOpenPosition": "arquivo DerivativesOpenPosition: token HTTP 400"
+   },
+   "segundos": 151
   }
  },
  "falhas": [],
  "versao": 2,
- "ultimo_pregao": "2026-12-22"
+ "ultimo_pregao": "2026-12-23"
 }

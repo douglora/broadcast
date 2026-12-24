@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-22",
+ "pregao": "2026-12-23",
  "nome": "InCashMarketBiggestHighs",
  "titulo": "Mercado à vista - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores valorizações de ativos no mercado à vista, destacando as melhores performances."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-22T18:51:46.483",
+ "atualizado_em": "2026-12-23T19:00:21.807",
  "truncada": false,
  "linhas": [
-  ["CTKA4", "PN", 28.24, 8.28],
-  ["FIVN11", "CI", 2.87, 8.3],
-  ["PDGR3", "ON      NM", 0.13, 8.33],
-  ["NUTR3", "ON      MP", 2.88, 9.09],
-  ["VIVR3", "ON      NM", 2.71, 11.98],
-  ["M2PM34", "DRN", 46.03, 13.59],
-  ["D1RI34", "DRN", 346.08, 15.36],
-  ["VVRI11", "CI  ER", 6.39, 16.18],
-  ["XRXB34", "DRN", 7.2, 18.03],
-  ["JFEN3", "ON", 2.73, 28.16]
+  ["HDOF11", "CI", 85, 13.33],
+  ["JFEN3", "ON", 3.1, 13.55],
+  ["U2PS34", "DRN", 5.23, 16.74],
+  ["AZEV3", "ON", 17.22, 18.67],
+  ["ESTR4", "PN", 1.79, 19.33],
+  ["PLRI11", "CI", 6.99, 36.52],
+  ["IVCI11", "CI", 101.2, 43.91],
+  ["TOKY11", "BNS ORD NM", 0.35, 59.09],
+  ["GPRO34", "DRN", 4.35, 65.39],
+  ["PICE11", "CI", 58.15, 102.75]
  ]
 }
