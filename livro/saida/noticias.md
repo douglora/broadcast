@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 21h06
+NOTÍCIAS E FATOS · 23/12 22h20
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 482 veículo fora da lista, 39 sem ativo, 1 teto) · cvm ok 0 novos de 14 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 5 novas (18 consultas; descartadas: 485 veículo fora da lista, 39 sem ativo, 0 teto) · cvm ok 0 novos de 14 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
@@ -18,7 +18,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: AXIA3
 Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
 Fonte: CVM 23/12
-id: E03-AXIA3-1604549-2026-12-23 · status: pendente · íntegra disponível
+id: E03-AXIA3-1604549-2026-12-23 · status: expirado · íntegra disponível
 
 [INFO] E03 · ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 23/12/2026 18:49 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -101,7 +101,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CURY3
 Como falar: 'saiu no Money Times: Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito; confirmar o número no texto antes de repassar'
 Fonte: Money Times 23/12 18h34
-id: E05-CURY3-e5bea469b9-2026-12-23 · status: pendente · íntegra disponível
+id: E05-CURY3-e5bea469b9-2026-12-23 · status: expirado · íntegra disponível
 
 [ATENÇÃO] E05 · PETR4 · Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?
 InfoMoney · 23/12 15h00 · fonte única · licença: resumo
@@ -201,8 +201,13 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (123)
+## OUTRAS NOTÍCIAS (só manchete) (128)
 
+· NVDA Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/taiwan-worst-december-26-years-003133516.html
+· AVGO Broadcom CEO Hock Tan sells $17.2M in company stock (Investing.com) https://www.investing.com/news/insider-trading-news/broadcom-ceo-hock-tan-sells-172m-in-company-stock-93CH-5103373
+· BBDC4 CMN regulamenta medida que beneficia BB, Bradesco e outros bancos com créditos tributários gerados por inadimplência (O Globo) https://oglobo.globo.com/economia/noticia/2026/12/23/cmn-regulamenta-medida-que-beneficia-bb-bradesco-e-outros-bancos-com-creditos-tributarios-gerados-por-inadimplencia.ghtml
+· BABA Deadline Alert: Alibaba Group Holding Limited Investors (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/23/3427146/34548/en/deadline-alert-alibaba-group-holding-limited-investors-have-until-january-19-2027-to-seek-lead-plaintiff-role-in-securities-fraud-class-action-glancy-prongay-wolke-rotter-llp-remin.html
+· TSLA Tesla delivers first Cybercab to private buyer (Yahoo Finance) https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html
 · USDBRL Dólar cai para R$ 5,64 após confirmação de equipe econômica (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica
 · COHR Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html
 · NVDA Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html
@@ -258,9 +263,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · NVDA ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia (CNBC) https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
 · PETR4 Petrobras contrata Yinson para construir plataforma da revitalização de Albacora (eixos) https://eixos.com.br/petroleo-e-gas/petrobras-contrata-yinson-para-construir-plataforma-da-revitalizacao-de-albacora/
 · BTC Final US Inflation Report of 2026 Doesn’t Look Good For Bitcoin and Stocks (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html
-· NVDA AMD Could Win Big Even if It Never Becomes the Next Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-could-win-big-even-153300050.html
-· MU Micron: The Memory Rally Has More Fuel In 2027, Don't Miss Out (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4979962-micron-the-memory-rally-has-more-fuel-in-2027-dont-miss-out-upgrade
-· NVDA Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-152002904.html
-· NVDA Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia (Yahoo Finance) https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html
-· UST Treasury, European Bond Yields Climb After U.S. PCE Data (The Wall Street Journal) https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a
-· (+63 manchetes; lista completa em eventos/noticias.json)
+· (+68 manchetes; lista completa em eventos/noticias.json)

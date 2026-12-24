@@ -14,9 +14,9 @@ SPY    S&P 50 734,44 +0,8 +5,8 +2,0 +8,9
 QQQ    Nasdaq 677,26 +1,2 +6,2 +4,2  +11
 SMH    Semis  451,68 +1,8 +4,8 -1,6  +26
 SOXX   SOXX   143,13 +1,8 +4,6 +2,2  +43
-XLK    Tech S 166,81 +1,2 +6,7 +2,9  +16
+XLK    Tech S 166,81 +1,3 +6,7 +2,9  +16
 VGT    Tech V 108,37 +1,2 +6,5 +1,9  +15
-IGV    Softwa 103,58 +0,2 +5,8 +8,7 -2,0
+IGV    Softwa 103,58 +0,1 +5,8 +8,7 -2,0
 BOTZ   Roboti  31,32  0,0 +5,1 +6,5  -14
 Temáticos: quântica e metais (USD)
 QNTM   Quantu  24,62 -1,3 +5,7  +10 -1,9
@@ -33,20 +33,20 @@ MRVL   Marvel 164,58 +1,9 +3,4  +14  +94
 INTC   Intel   58,00 +2,0 +8,1 -2,8  +57
 MU     Micron 771,03 -0,4 -3,8 +8,9 +170
 TSM    TSMC   349,85 +0,8 +4,9 -3,5  +16
-GFS    Global  38,04 +0,8 +1,2 -2,3 +9,4
+GFS    Global  38,04 +0,8 +1,5 -2,0 +9,7
 LITE   Lument 643,99 +1,8 +2,1  +18  +75
 COHR   Cohere 261,73 +5,3 +1,1  +21  +42
-NOK    Nokia    8,29 +1,7 +7,8 +9,8  +28
+NOK    Nokia    8,29 +1,6 +7,8 +9,8  +28
 EUA · Tecnologia e plataformas
 META   Meta   730,22 -0,2 +7,7  +22  +11
 GOOGL  Google 289,42 -0,2 +8,8 +2,7 -7,3
 AMZN   Amazon 273,24 +0,2 +9,2 +7,0  +18
 PLTR   Palant 207,83 +1,0  +14  +30  +17
 TSLA   Tesla  394,02 +0,5 +8,4 +2,2  -12
-BABA   Alibab  85,12 +0,5 +2,7 -1,1  -41
+BABA   Alibab  85,12 +0,6 +2,7 -1,1  -41
 EUA · Bancos
 JPM    JPM    308,99 +0,5 +5,8 -2,4 -2,3
-BAC    BofA    46,89 +0,7 +4,7 -1,9  -13
+BAC    BofA    46,89 +0,8 +4,7 -1,9  -13
 EUA · Consumo, energia e indústria
 KO     Coca    93,59 +0,3 +0,5 -1,8  +37
 CVX    Chevro 208,50 +0,1 +8,1 +1,1  +42
@@ -76,11 +76,11 @@ MRVE3  MRV      4,73 +1,5 -8,3 +5,8  -39
 CURY3  Cury    26,75 +1,1 +1,3 +5,3  -11
 Macro
 USDBRL USD/BR 5,6473 -0,1 -2,2 -4,7 +3,1
-DXY    DXY    106,34 +0,2 -0,3 +1,9 +8,2
-BRENT  Brent   90,39 -3,7 +4,9 +4,3  +49
-BTC*   BTC    47.085 -1,9 +7,0  -23  -46
-ETH*   ETH     1.525 -1,3  +12  -11  -49
-MINER* Mineri  89,00 -0,2 -0,9 -1,8  -17
+DXY*   DXY    106,11  0,0 +0,4 +2,2 +8,0
+BRENT  Brent   90,65 -3,5 +5,2 +4,6  +49
+BTC    BTC    47.085 -1,9 +7,0  -23  -46
+ETH    ETH     1.525 -1,3  +12  -11  -49
+MINER* Mineri  88,89 -0,1 -0,7 -2,0  -17
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P
