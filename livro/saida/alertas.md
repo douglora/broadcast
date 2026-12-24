@@ -1,6 +1,6 @@
-ALERTAS · Fechamento 18h
+ALERTAS · eventos
 
-[CRÍTICO] CURVA · C01 A curva ABRIU: F30 8 pregões seguidos (-73 bps) (ajuste B3 23/12) / C02 Inclinação da curva DI: F35-F28 -22 bps em 5 pregões / C06 Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -20 bps na semana · implícita 2031/32 (descasado) -23 bps na semana
+(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva ABRIU: F30 8 pregões seguidos (-73 bps) (ajuste B3 23/12) / C02 Inclinação da curva DI: F35-F28 -22 bps em 5 pregões / C06 Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -20 bps na semana · implícita 2031/32 (descasado) -23 bps na semana
 DI F28 13,49 (-4) · F29 13,35 (-2) · F30 13,47 (+0) · F32 13,66 (+3) · F35 13,77 (+3)
 Inclinação F35-F28 +28 bps (+7)
 F35-F28 +29 bps (+7 dia · -22 5 pregões)
@@ -11,10 +11,9 @@ Implícita 2031/32 (descasado): 5,96% (-23 bps na semana) vs Focus IPCA 2030 3,9
 Por que importa: a curva é o preço do dinheiro no Brasil; longo abrindo com curto parado é prêmio de risco, não Selic
 Como falar: 'o prefixado longo marcou a mercado para baixo; quem carrega até o vencimento não mudou de taxa'
 Fonte: B3 ajuste 23/12 · Tesouro Transparente base 23/12; BCB Focus · ajuste B3 23/12
-Push: [CRÍTICO] DI A curva ABRIU | DI Inclinação da curva DI | TESOURO Inflação implícita · detalhe na sessão
 ids: C01-DI-abriu-2026-12-23, C02-DI-inclinacao-2026-12-23, C06-TESOURO-implicita-2026-12-23
 
-[ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
+(pendente de slot anterior) [ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
 CVM · entregue 23/12/2026 19:03
 Do documento:
   – Os principais termos e condições da operação são os seguintes:  • Data de corte da B3: 28 de dezembro de 2026.
@@ -28,10 +27,9 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: AXIA3
 Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
 Fonte: CVM 23/12
-Push: Fechamento 18h: 2 alertas de atenção — E03 AXIA3, E05 CURY3 · detalhe na sessão
 ids: E03-AXIA3-1604549-2026-12-23
 
-[ATENÇÃO] E05 · CURY3 · Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito
+(pendente de slot anterior) [ATENÇÃO] E05 · CURY3 · Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito
 Money Times · 23/12 18h34 · fonte única · licença: integral
 Do texto:
   – Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito A Cury (CURY3) anunciou nesta quarta-feira (23) a distribuição de R$ 120 milhões em dividendos intercalares, conforme decisão aprovada pelo consel…
@@ -48,29 +46,20 @@ Fonte: Money Times 23/12 18h34
 ids: E05-CURY3-e5bea469b9-2026-12-23
 
 Info (só linha no Fechamento):
-· T01 IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 5,68 vs MM200 US$ 5,70 (-0,3%)
-· T02 SOXX perdeu a MM50 pela 2ª sessão: US$ 143,13, já abaixo da MM200 (confirma tendência de baixa)
-· T02 COHR perdeu a MM100 pela 2ª sessão: US$ 261,73, já abaixo da MM200 (confirma tendência de baixa)
-· T12 JPM: 6 altas seguidas (+6,4% acumulado) a US$ 308,99
-· T12 CVX: 6 altas seguidas (+8,9% acumulado) a US$ 208,50
-· E03 ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E03 CURY3 · Aviso aos Acionistas: Outros avisos
-· E03 PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-· E05 NVDA · ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades
-· E05 PETR4 · Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia
-· E05 BRENT · Petróleo cai 3% após Trump descartar ação militar imediata contra Irã
-· E05 NVDA · Elon Musk's Massive Chip Spending Puts Nvidia in a Bind
-· E05 NVDA · Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution
-· E05 MU · Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028
-· E05 USDBRL · Dólar firma queda a R$ 5,65 com anúncio de equipe de Trabuco antes do Natal
-· E05 USDBRL · Dólar fecha em queda de 0,13% após Lula anunciar ministros
-· E05 NVDA · Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China
-· E05 USDBRL · Dólar fecha em queda no Brasil, apesar de avanço no exterior, com IPCA-15 e equipe econômica no radar
-· E05 NVDA · Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value
-· E05 USDBRL · Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco
-· E05 TSLA · Tesla delivers its first Cybercab to a private customer
-· E05 USDBRL · Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar
-· E05 GOOGL · Google Tackles a Hidden Threat to Its AI Ambitions
+· E05 USDBRL · Dólar cai para R$ 5,64 após confirmação de equipe econômica
+· E05 COHR · Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking
+· E05 NVDA · Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order
+· E05 TSLA · Did Tesla Really Sell 75% of Its Bitcoin?
+· E05 PETR4 · Petrobras fecha acordo com EDF para construir usina eólica de R$ 1,2 bilhão na Bahia
+· E05 NVDA · Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer
+· E05 NVDA · Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades
+· E05 NVDA · Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?
+· E05 MU · Micron vs. NVIDIA: Which Is the Best AI Investment for 2027?
+· E05 NVDA · ‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside
+· E05 GFS · Globalfoundries Inc. R (76J.HA) Q2 FY2026 earnings call transcript
+· E05 MU · SA Asks: Is Micron a buy, sell or hold right now? (MU)
+· E05 AVGO · Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345
+· E05 USDBRL · Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63%
 · T01 CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 792,88 vs MM200 US$ 797,24 (-0,5%)
 
 Suprimidos pelo teto (viram linha do Fechamento): T01-CSPX-perda-2026-12-23 (teto de atenção)
@@ -95,4 +84,4 @@ Alertas do dia (todos, com status):
 · linha     T12 JPM — JPM: 6 altas seguidas (+6,4% acumulado) a US$ 308,99
 · linha     T12 CVX — CVX: 6 altas seguidas (+8,9% acumulado) a US$ 208,50
 · linha     F03 BRENT — Brent cai a US$ 90,39 (-3,7% no dia)
-· (+116 notícias só manchete, em noticias.md)
+· (+130 notícias só manchete, em noticias.md)

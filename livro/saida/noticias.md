@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 23/12 19h22
+NOTÍCIAS E FATOS · 23/12 21h06
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 478 veículo fora da lista, 41 sem ativo, 13 teto) · cvm ok 4 novos de 14 (5 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 482 veículo fora da lista, 39 sem ativo, 1 teto) · cvm ok 0 novos de 14 (5 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
@@ -201,8 +201,22 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (109)
+## OUTRAS NOTÍCIAS (só manchete) (123)
 
+· USDBRL Dólar cai para R$ 5,64 após confirmação de equipe econômica (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica
+· COHR Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html
+· NVDA Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html
+· TSLA Did Tesla Really Sell 75% of Its Bitcoin? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/did-tesla-really-sell-75-223903743.html
+· PETR4 Petrobras fecha acordo com EDF para construir usina eólica de R$ 1,2 bilhão na Bahia (O Globo) https://oglobo.globo.com/economia/negocios/noticia/2026/12/23/petrobras-fecha-acordo-com-edf-para-construir-usina-eolica-de-r-12-bilhao-na-bahia.ghtml
+· NVDA Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html
+· NVDA Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
+· NVDA Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-now-trades-15-times-210401178.html
+· MU Micron vs. NVIDIA: Which Is the Best AI Investment for 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/micron-vs-nvidia-best-ai-190500909.html
+· NVDA ‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/remain-long-term-bearish-company-185447659.html
+· GFS Globalfoundries Inc. R (76J.HA) Q2 FY2026 earnings call transcript (Yahoo Finance) https://finance.yahoo.com/quote/76J.HA/earnings/76J.HA-Q2-2026-earnings_call-635688.html
+· MU SA Asks: Is Micron a buy, sell or hold right now? (MU) (Seeking Alpha) https://seekingalpha.com/news/4686388-sa-asks-is-micron-a-buy-sell-or-hold-right-now
+· AVGO Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-broadcom-near-391-hock-173805094.html
+· USDBRL Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63% (g1) https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml
 · NVDA ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
 · PETR4 Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/autoproducao/petrobras-e-edf-fecham-parceria-de-r-12-bilhao-para-usina-eolica-na-bahia/
 · BRENT Petróleo cai 3% após Trump descartar ação militar imediata contra Irã (Money Times) https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/
@@ -249,18 +263,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · NVDA Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-152002904.html
 · NVDA Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia (Yahoo Finance) https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html
 · UST Treasury, European Bond Yields Climb After U.S. PCE Data (The Wall Street Journal) https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a
-· PETR4 Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-hoje-inflacao-no-brasil-e-nos-eua-da-o-tom-do-ultimo-pregao-antes-do-natal/
-· KO Why A Slice Of Coca-Cola Steadies A Tech Portfolio (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-slice-coca-cola-steadies-134004801.html
-· BTC Bitcoin Rallies After Anthropic Research on Quantum Threat (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html
-· USDBRL Dólar sobe após dados de inflação acima do esperado nos EUA (Investing.com) https://br.investing.com/news/forex-news/moedas-asiaticas-estaveis-enquanto-dolar-se-mantem-perto-de-maxima-de-21-meses-2160291
-· AMZN Judge blocks New York City delivery driver protection law in win for Amazon, Uber (CNBC) https://www.cnbc.com/2026/12/22/judge-blocks-nyc-delivery-driver-protection-law-amazon-uber.html
-· SBSP3 Sabesp supera metas de expansão de água e esgoto e avança na universalização do saneamento (ADVFN) https://news.google.com/rss/articles/CBMixAFBVV95cUxNamZ2OTZKWTlOQ1RRUmpLekxZQkZjd1ZMOWQ2MkdORVVqc3BpOHNrX09MUFRBSzBvQVB2SjhzYUxGMVlwU09sY2diMTZublg3WkpBUHdKeTZEbjIwaS1QQkZENUtfeWVrTXE1SU1ZNEZCN3JVaEliQlpTOGlUY3Q4UGlaOVVrNHh4OEhzV2VmMzN0dHZOV0JBendIMVl5WFFrUHlUZGpBOVk1UHBFY1dNdC1NaXB2NHY1a0pidGN4SG1oM0Nv?oc=5
-· USDBRL Dólar sobe a R$ 5,66 e Bolsa oscila com IPCA-15 e equipe econômica (UOL Economia) https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDRaSzExTVVGRGJoTWttNVRMNDQtbUJvOHRoZV9UY1E3SXhzQWlIR3BPcUVydnFvek9RNlRDUUpfNnVYeHhlWjY3OTFkUllCOTBtWnBxbzYxbjJnVlg4VVNnNUNsX3oybEdEdGlHY2RGc0lCWUlGY1Nrc2tKUWVUQmhuNUx3Z184M3JyTUZPTjVjQzVCM09GQjlGaHJUUE9hMG1reVJHYmE2c2NObFdjUXhCNUU?oc=5
-· JPM JPMorgan's death cross arrives just as shares bounce (JPM) (Seeking Alpha) https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2REVWpjUU9LSjFuYzRBRDc4YkxxTGwyVGpiR2twUHZ3dlc1LTRuSlpVdklWUm1jVVVBTm12SkMwc0xxbG5RVHZnbkpaQjQ0ejVmOEFhYzlaU2xRV3NQenJicS14bldtQUNINUZlTjE2ZzJjWW1WWGZHdy11ZzUxUzQwLWpsV19ydVpmQ2ozTy1JWlk?oc=5
-· USDBRL Dólar sobe após dados de inflação e crescimento reforçarem apostas em alta de juros pelo Fed (TradingView (Reuters)) https://news.google.com/rss/articles/CBMid0FVX3lxTFBXeHhEcEw2UEI0UVpuWEdLNW5scXhrTGVUTlZYci1mZU03Q3F0RFNCMGFuSm1zbmgzS0NaX2RHTjFnX2drYWVPNjZJYmx2Qm5MOXR3RWJWN09jLU1vOWVuRXRITnIxOEdUd1NscXR6V1dUeTBJN0E0?oc=5
-· AVGO Broadcom (AVGO) After The House AI Chip Ban And $50 Billion Financing Exposure (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxPelNjMWJMeGxNVXlQZHhtVUs5THBTeEVQMmlFSGRPdmFPbDJlQ2E4aGRkOURrdTJFRlhnTFdTTkgtTUUzOWFSYXNyc1VNQXVCRFZTcm5EbEJBUDMtRnpuS1lEM1dsanZ4emg1dHY2YnB1WWhncVI5cFBDQTZHQl9GSzUyWVhOLWZmQ3VvQTZJZ05FeW9XNHc?oc=5
-· AVGO Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy. (Barron's) https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWhzeGpTZlpKWjVRYjhzZ3ltSWU5dmJLemFkcGNoWWI1Uy1VNWpIcmN0X2wzZm5rOTFTSFItdVcwODg2ZUI4TXRtMW5TOHZ4TXZfN2xpQ0YzUTRxNzFTbmJVQWtkRmhlYnlyZHVqSnBHUFZFYXJ1aVc5RG8xSGdxaVRrSEpGdi11VkdJ?oc=5
-· JPM JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (TradingView (Reuters)) https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDRkT1huaVh6dGlydUhTTG9aZzZpdnpvWmRsM2hMeVI1SUhiVG5MalRmalVCUTlEU3NEVGNULU84ZGdNM0dUcjRVaHEyVnNsUWRlUDNLa2VTOUY3S0ljX3BrV2FPeWMwNHAxbnF0YTJlLUFtMlZ1eDFPbjdOemhzYl82Y2pZbG9iRFhEdmtXaVlWQTNBTnlNb2NfUHJPQ3Bjc0NOT2ZwRzlCQzdtcjAwSw?oc=5
-· JPM JPMorgan Chase & Co. (JPM) is Attracting Investor Attention: Here is What You Should Know (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxQUU5mODE5YzJkTW1LVk5zUmJEcjV0bndiOElVUnVXQ1hpVFdGYlFnVlZKOE5qRWZBeDg1QUJCb0Y3Vk0wRzE2Q2ROV0ZtVTZuclVHYUNMZERfeF9NTjExblJjTDRsSm9WVmFzcVRxb3c5TGl0UE1aWk9MMlM5NFpyeFVUa0dabVF5S1k2U25sMnpsNFgxWkJ6TVFOTDVfQQ?oc=5
-· AXIA3 Painel S.A.: Axia, ex-Eletrobras, terá que pagar pensão a família de trabalhadores mortos em queda de torre (Folha de S.Paulo) https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR2tuMnVhcTc0NlA1cThWNF83bUoyYkpjVHo5SWJjeDltcGJab1B4QnJIdXFmeTdDcGMtOUJqZWU3T2djVmZPbVpxdHpUQUNneUxoVnktaG02a3lqYkduYVNUSURIT0s4Wm1kclJJRXNmUWkxa0NsTks4eDB6NjVDcnNocFlSMzlYY19zYVZuOXZEQURHZWVMMXlZY0JXWFFnOWtjaGZaWGdKSGc5djdDQVYzTjlKanNFRUp1UGpwMm02TE45WTVnajZibG5TR1ExcjZsU2s2Rl9JQndyZXZzRGRienJza0E?oc=5
-· (+49 manchetes; lista completa em eventos/noticias.json)
+· (+63 manchetes; lista completa em eventos/noticias.json)
