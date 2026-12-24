@@ -1,11 +1,11 @@
 # Boletim da B3: pregão de 23/12/2026 (quarta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-24T00:56:59Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-24T06:41:42Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (8)
+## Sinais do dia (10)
 
 **Novos hoje**
 
@@ -16,7 +16,12 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 - **Crédito: prêmio alto.** 22B0006022 (MRV (CRI em IPCA, única série), CRI): negociada a IPCA+ 12,60%, 578 pb acima do juro real de mercado de prazo equivalente, em R$ 10,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 23/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 408 mi líquidos em 21/12; no mês, até 21/12, saldo de -R$ 16.554 mi. _(B3, SharesInvesVolum, 21/12)_
 - **ETF fora do valor da cota.** SMAL11 fechou a R$ 98,77, desconto de 0,51% sobre o valor de referência da cota (R$ 99,28). _(B3, IOPV, 23/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), BBDC4 (3º). _(B3, tabelas de maiores oscilacoes, 23/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: DIRR3 (1º); maiores baixas do Ibovespa: UGPA3 (5º); mais negociadas à vista: PETR4 (1º), BBDC4 (3º); calls mais negociadas: PETRA318 (1º), PETRA299 (2º), PETRA447 (3º); puts mais negociadas: BBASM260 (1º), BBASN259 (2º), BBDCM153 (4º). _(B3, tabelas de maiores oscilacoes, 23/12)_
+
+**Já vinham de pregões anteriores**
+
+- **Provento.** PETR4: crédito de dividendo de R$ 1,2104 por ação em 23/12. _(B3, ProventionCreditVariable, 23/12 · 3º pregão seguido)_
+- **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 23/12 · 17º pregão seguido)_
 
 ## Índices
 
@@ -58,16 +63,16 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,654% | -0,1 pb | - |
-| DI1F28 | 13,488% | -4,0 pb | - |
-| DI1F29 | 13,350% | -2,1 pb | - |
-| DI1F30 | 13,466% | +0,2 pb | - |
-| DI1F32 | 13,657% | +3,0 pb | - |
-| DI1F35 | 13,773% | +3,0 pb | - |
-| DAPQ28 | 6,690% | -5,5 pb | - |
-| DAPQ30 | 7,165% | -1,0 pb | - |
-| DOLF27 | 5.652,70 | -0,05% | - |
-| INDG27 | 169.707,00 | +0,75% | - |
+| DI1F27 | 13,654% | -0,1 pb | 8.872.922 |
+| DI1F28 | 13,488% | -4,0 pb | 5.154.534 |
+| DI1F29 | 13,350% | -2,1 pb | 3.847.952 |
+| DI1F30 | 13,466% | +0,2 pb | 1.965.840 |
+| DI1F32 | 13,657% | +3,0 pb | 1.387.930 |
+| DI1F35 | 13,773% | +3,0 pb | 819.396 |
+| DAPQ28 | 6,690% | -5,5 pb | 543.837 |
+| DAPQ30 | 7,165% | -1,0 pb | 466.396 |
+| DOLF27 | 5.652,70 | -0,05% | 983.982 |
+| INDG27 | 169.707,00 | +0,75% | 165.086 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
 
@@ -117,7 +122,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 99,28 | -0,51% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 +2,01% contra REMX em reais +2,21% (lá fora +2,13%, câmbio +0,09%); desvio de -0,20%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 +2,01% contra REMX em reais +2,40% (lá fora +2,08%, câmbio +0,32%); desvio de -0,39%. Fechamentos em horários diferentes: é aproximação.
 
 **Volume fora do padrão no mercado:** BRSR6 6,2x (+5,77%), AUAU3 3,8x (+4,26%), LOGG3 3,5x (-0,41%), TGMA3 3,5x (+0,38%), FLRY3 2,6x (-0,50%), VBBR3 2,4x (+0,00%), ASAI3 2,1x (-1,10%).
 
@@ -183,8 +188,10 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Eventos e comunicados
 
+- PETR4: dividendo de R$ 1,2104, crédito em 23/12
 - Comunicado (21/12): LEILÃO DE VENDA DE AÇÕES
 - Comunicado (22/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
+- 2ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (87 papéis, R$ 311,5 mi)
 
@@ -202,23 +209,13 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - quadro de posições em aberto: aguardando
 - saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
-- Custody: aguardando
-- DIover: aguardando
+- aluguel por corretora: ignorado
 - DeadlineDepositSecurities: aguardando
-- posições em aberto (opções e futuros): aguardando
-- Forward: aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
 - cadastro de instrumentos: aguardando
-- OptionsPurshase: aguardando
-- OptionsSelling: aguardando
-- ProventionCreditVariable: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 22/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 23/12 de MELI nas séries do livro.

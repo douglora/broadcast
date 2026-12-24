@@ -2,7 +2,7 @@
  "pregao": "2026-12-23",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-23T21:50:14.1",
+ "atualizado_em": "2026-12-24T03:35:38.117",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -14,7 +14,7 @@
    "pai": null,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-23T20:59:05.927",
+   "atualizado_em": "2026-12-24T02:12:36.99",
    "arquivo": "",
    "pdf": ""
   },
@@ -34,7 +34,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-23T21:05:38.01",
+   "atualizado_em": "2026-12-23T23:15:38.007",
    "arquivo": "BDI_02-1_20261223.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-23/BDI_02-1_20261223.pdf"
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-23T21:45:38.013",
+   "atualizado_em": "2026-12-24T03:35:38.117",
    "arquivo": "BDI_02_20261223.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-23/BDI_02_20261223.pdf"
   },
@@ -52,11 +52,11 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-23T21:00:28.053",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-23T23:35:38.01",
+   "arquivo": "BDI_02-3_20261223.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-23/BDI_02-3_20261223.pdf"
   },
   {
    "id": 31,
@@ -64,7 +64,7 @@
    "pai": 3,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-23T21:50:38.01",
+   "atualizado_em": "2026-12-24T00:00:44.103",
    "arquivo": "BDI_03-1_20261223.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-23/BDI_03-1_20261223.pdf"
   },
@@ -74,7 +74,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-23T00:00:38.013",
+   "atualizado_em": "2026-12-24T01:53:02.507",
    "arquivo": "",
    "pdf": ""
   },
@@ -84,7 +84,7 @@
    "pai": 3,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-23T21:50:14.1",
+   "atualizado_em": "2026-12-24T01:03:19.97",
    "arquivo": "",
    "pdf": ""
   },
@@ -94,7 +94,7 @@
    "pai": 4,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-23T00:00:38.013",
+   "atualizado_em": "2026-12-24T02:02:03.84",
    "arquivo": "",
    "pdf": ""
   },
@@ -112,11 +112,11 @@
    "id": 43,
    "nome": "COE",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-23T00:00:38.013",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-24T01:55:38.1",
+   "arquivo": "BDI_04-3_20261223.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-23/BDI_04-3_20261223.pdf"
   }
  ]
 }

@@ -6,8 +6,8 @@
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "TckrSymb"}, {"nome": "Category", "titulo": "Categoria"}, {"nome": "Market", "titulo": "Mercado"}, {"nome": "Derivatives", "titulo": "Commodity"}, {"nome": "Tipo", "titulo": "Tipo de contrato"}, {"nome": "NmbrTradesDay", "titulo": "Número de negócios"}, {"nome": "NmbrCntrctsDay", "titulo": "Contratos negociados"}, {"nome": "TotalVlmRS", "titulo": "Volume total (R$)"}, {"nome": "TotalVlmUS", "titulo": "Volume total (US$)"}, {"nome": "OrderCol", "titulo": "Ordem"}],
  "texto": ["Resume as transações realizadas em derivativos, incluindo detalhes sobre volumes e preços em um período específico."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-23T19:40:58.893",
+ "situacao": "republicado",
+ "atualizado_em": "2026-12-23T21:51:13.013",
  "truncada": false,
  "linhas": [
   ["BGI: BOI GORDO - FUTURO", "PREGÃO ELETRÔNICO", "COMMODITIES", "BGI: BOI GORDO", "FUTURO", 1976, 2886, 383873668, 67995194, 1],

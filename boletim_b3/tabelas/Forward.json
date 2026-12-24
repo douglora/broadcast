@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-22",
+ "pregao": "2026-12-23",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-23T05:33:11.373",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-23T23:10:31.09",
  "truncada": false,
  "linhas": [
-  ["BRASIL      ON      NM", "ON      NM", 62, 14.83, 282100, 4183.543, 2.4438838017718294],
-  ["XPETFACWI   CI", "CI", 181, 19.24, 313200, 6025.967999999999, 2.7133087795637603],
-  ["XPETFUSTECH CI", "CI", 62, 29.75, 373945, 11124.86375, 3.239553804514592],
-  ["AXIA ENERGIAON      NM", "ON      NM", 60, 50.08, 1120200, 56099.616, 9.704497110048926],
-  ["ASSAI       ON  EJS NM", "ON  EJS NM", 90, 10.57, 6800000, 71876, 58.90964144646733]
+  ["XPETFUSTECH CI", "CI", 360, 33.12, 179352, 5940.138239999999, 6.966405867951665],
+  ["AXIA ENERGIAON      NM", "ON      NM", 61, 50.84, 250000, 12710, 9.710521583187901],
+  ["TESLA INC   DRN", "DRN", 62, 71.06, 310000, 22028.6, 12.041046763152998],
+  ["ITAUUNIBANCOPN      N1", "PN      N1", 61, 40.01, 326700, 13071.267, 12.689709604909952],
+  ["KLABIN S/A  UNT     N2", "UNT     N2", 16, 13.97, 600000, 8382, 23.305251799650968]
  ]
 }

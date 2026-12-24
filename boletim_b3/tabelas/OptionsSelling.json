@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-22",
+ "pregao": "2026-12-23",
  "nome": "OptionsSelling",
  "titulo": "Ações mais negociadas - opções de venda",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Opções"}, {"nome": "DueDate", "titulo": "Vencimento"}, {"nome": "ExerPric", "titulo": "Preço exercício (R$)"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Apresenta as opções de venda mais ativas, refletindo as ações que atraem maior volume de negociação."],
- "situacao": "republicado",
- "atualizado_em": "2026-12-22T19:30:57.843",
+ "situacao": "publicado",
+ "atualizado_em": "2026-12-23T23:10:56.917",
  "truncada": false,
  "linhas": [
-  ["BOVAM220", "2027-01-15T20:59:59", 220, 42114.981490000006, 7.532083906828362],
-  ["BOVAM210", "2027-01-15T20:59:59", 210, 34637.99353, 6.194856661496727],
-  ["BBDCM147", "2027-01-15T20:59:59", 14.41, 17566.257, 3.1416497638572523],
-  ["BBDCM155", "2027-01-15T20:59:59", 14.82, 9313.063, 1.665601395603953],
-  ["PETRN443", "2028-02-18T20:59:59", 40.44, 8716.8, 1.558962314031435]
+  ["BBASM260", "2027-01-15T20:59:59", 25.95, 29211.744, 4.968182397301069],
+  ["BBASN259", "2027-02-19T20:59:59", 25.76, 26871.26, 4.570124978683241],
+  ["BRSRM132", "2027-01-15T20:59:59", 12.92, 15729.241, 2.67514799044885],
+  ["BBDCM153", "2027-01-15T20:59:59", 14.57, 14911.359, 2.5360468482688625],
+  ["RENTM309", "2027-01-15T20:59:59", 30.97, 9391.32, 1.5972271532785398]
  ]
 }
