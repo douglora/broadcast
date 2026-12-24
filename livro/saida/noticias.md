@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 24/12 14h45
+NOTÍCIAS E FATOS · 24/12 16h27
 
-Pernas: noticias ok 20 novas (18 consultas; descartadas: 444 veículo fora da lista, 24 sem ativo, 44 teto); 2 falhas · cvm ok 1 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 500 veículo fora da lista, 37 sem ativo, 11 teto) · cvm ok 0 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
@@ -274,8 +274,23 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (143)
+## OUTRAS NOTÍCIAS (só manchete) (158)
 
+· BTC Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/prediction-bitcoin-worth-captured-25-190117723.html
+· PETR4 Petrobras (PETR4) fecha parceria de R$ 1,2 bilhão com gigante francesa e mira energia eólica (Suno Noticias) https://www.suno.com.br/noticias/petrobras-petr4-parceria-edf-eolica-bahia/
+· USDBRL Ouro fecha em alta com dólar fraco, mas acumula queda na semana (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/24/ouro-fecha-em-alta-com-dolar-fraco-mas-acumula-queda-na-semana.ghtml
+· LITE Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html
+· AVGO Michael Burry Bets Big on Broadcom Stock After Rival Exit (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:48af0d40f094b:0-michael-burry-bets-big-on-broadcom-stock-after-rival-exit/
+· GOOGL Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0f93aff9f094b:0-dan-ives-sees-38-upside-for-alphabet-stock-on-ai-chip-growth/
+· TSLA Tesla Delivers First $29,990 Cybercab to Private Customer (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a8f2c1c07094b:0-tesla-delivers-first-29-990-cybercab-to-private-customer/
+· GOOGL Dan Ives' Bold Google Stock Forecast Hinges on Two Bets (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html
+· MRVL Marvell's $6.1 Billion Data Center Business Fuels AI Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:00ffcfe88094b:0-marvell-s-6-1-billion-data-center-business-fuels-ai-growth/
+· BTC Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge (Bloomberg) https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge
+· TSLA Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-first-cybercab-delivery-highlights-163148024.html
+· NVDA Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-top-162002162.html
+· NVDA Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:fb0d2e485094b:0-broadcom-s-ai-growth-accelerates-can-nvda-and-mrvl-slow-it/
+· MRVL Marvell (MRVL) Upgraded to Strong Buy: Here's Why (Yahoo Finance) https://au.finance.yahoo.com/news/marvell-mrvl-upgraded-strong-buy-160004201.html
+· INTC Intel Corp (INTC.F) | Stock Price & Latest News (Reuters) https://www.reuters.com/markets/companies/INTC.F/key-details/
 · AVGO Broadcom's Latest Upgrade Reveals an Overlooked Strength (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bdfbde27d094b:0-broadcom-s-latest-upgrade-reveals-an-overlooked-strength/
 · BTC Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-predicted-250-000-164139684.html
 · BTC Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:b2ad6af2d094b:0-bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks/
@@ -321,19 +336,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · NVDA Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e75755d63094b:0-trump-questions-the-chip-bill-but-nvidia-s-130-billion-forecast-already-excludes-china/
 · USDBRL Dólar fecha em queda no Brasil, apesar de avanço no exterior, com IPCA-15 e equipe econômica no radar (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-no-brasil-apesar-de-avanco-no-exterior-com-ipca-15-e-equipe-economica-no-radar
 · NVDA Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value (Yahoo Finance) https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html
-· USDBRL Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco (Money Times) https://www.moneytimes.com.br/dolar-23-12-26-lils/
-· TSLA Tesla delivers its first Cybercab to a private customer (TechCrunch) https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
-· USDBRL Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar (InfoMoney) https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/
-· GOOGL Google Tackles a Hidden Threat to Its AI Ambitions (TradingView (Reuters)) https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9rMGhDcWM3NWdGUjZ0U1JiVUg3SVp3Y1V5cWV5VnZzMWR2SUd1c2RKRkozN3dhajAxY2pEeFNmV2haenZEN2pFaWg4eG92OV9ZZS02dkZ3NWxaZ2U0eGxiR2ViVWlacHBRbEV0SF80NFZscXloUTJOZjV5cmpxY3kzV1Fmb3ZXaEcwZGlLb3dKaFN4R2x0UmVOaU5WaFd1bjZGMXUtZmlQT2pibjFn?oc=5
-· AVGO Broadcom: Downgrading To Hold Until I See A Clearer 2028 Picture (Seeking Alpha) https://seekingalpha.com/article/4979916-broadcom-downgrading-to-hold-until-i-see-a-clearer-2028-picture
-· USDBRL Ouro fecha em leve alta com inflação dos EUA e dólar no radar (Money Times) https://www.moneytimes.com.br/ouro-23-12-26-lils/
-· PETR4 PETR3: Petrobras assina contrato para FPSO de Albacora (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-contrato-fpso-albacora/
-· TSLA Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:1611db882094b:0-musk-claims-a-2-million-car-pace-tesla-built-1-76-million-over-four-quarters/
-· BTC Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 (Seeking Alpha) https://seekingalpha.com/news/4686397-bitcoin-slides-46-in-2026-and-is-on-pace-for-worst-year-since-2022
-· MU SA Asks: Is Micron a buy, sell or hold right now? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:9661fb340094b:0-sa-asks-is-micron-a-buy-sell-or-hold-right-now/
-· TSLA Tesla delivers first Cybercab to private individual (Yahoo Finance) https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html
-· NVDA Nvidia chips in enemy drone report could increase regulatory scrutiny: analysts (Seeking Alpha) https://seekingalpha.com/news/4686272-nvidia-chips-in-enemy-drone-report-could-increase-regulatory-scrutiny-analysts
-· MRVL Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security (Yahoo Finance) https://uk.finance.yahoo.com/news/marvell-technology-mrvl-receives-nist-160811660.html
-· AMZN Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:59423d88c094b:0-walmart-vs-amazon-which-retail-stock-offers-better-value-for-2027/
-· AMD Why Is AMD Stock Falling? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-amd-stock-falling-135012680.html
-· (+83 manchetes; lista completa em eventos/noticias.json)
+· (+98 manchetes; lista completa em eventos/noticias.json)
