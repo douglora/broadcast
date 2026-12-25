@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 24/12 16h27
+NOTÍCIAS E FATOS · 24/12 21h00
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 500 veículo fora da lista, 37 sem ativo, 11 teto) · cvm ok 0 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 489 veículo fora da lista, 35 sem ativo, 4 teto) · cvm ok 0 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
@@ -110,7 +110,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: VALE3
 Como falar: 'saiu no InfoMoney: VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 24/12 14h00
-id: E05-VALE3-1cc55caa8c-2026-12-24 · status: pendente
+id: E05-VALE3-1cc55caa8c-2026-12-24 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue
 Estadao · 24/12 14h00 · fonte única · licença: manchete
@@ -119,7 +119,7 @@ Por que importa: troca no comando reabre a discussao de estrategia e de alocacao
 Ativos: ITUB4
 Como falar: 'saiu no Estadao: Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da…; confirmar o número no texto antes de repassar'
 Fonte: Estadao 24/12 14h00
-id: E05-ITUB4-2ed49a816e-2026-12-24 · status: pendente
+id: E05-ITUB4-2ed49a816e-2026-12-24 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative
 Fortune · 24/12 13h20 · fonte única · licença: manchete
@@ -128,7 +128,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: NVDA
 Como falar: 'saiu no Fortune: Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its d…; confirmar o número no texto antes de repassar'
 Fonte: Fortune 24/12 13h20
-id: E05-NVDA-16c69124d7-2026-12-24 · status: pendente
+id: E05-NVDA-16c69124d7-2026-12-24 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa
 Seu Dinheiro · 24/12 08h00 · fonte única · licença: resumo
@@ -274,8 +274,23 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (158)
+## OUTRAS NOTÍCIAS (só manchete) (173)
 
+· JPM ETF League Tables: JPMorgan ETFs Take In $454M (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/etf-league-tables-jpmorgan-etfs-231227546.html
+· PLTR Palantir Stock Hinges On Contracts, Not Sales Growth (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-hinges-contracts-not-194515946.html
+· USDBRL Wall Street sobe, dólar cai com Trump prestes a assinar repressão ao setor de chips (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0FW:0/
+· AXIA3 AXIA3: conselho aprova resgate de ações PNC por R$ 2,2 bi (Suno Noticias) https://www.suno.com.br/noticias/axia3-resgate-conversao-acoes-pnc/
+· INTC Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:c2e9f3dd3094b:0-intel-has-up-to-22-billion-in-ai-chip-commitments-can-it-deliver/
+· NVDA Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 (Yahoo Finance) https://sg.finance.yahoo.com/news/forget-nvidia-3-reasons-marvell-190000229.html
+· NVDA Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-gave-spacex-bigger-185055277.html
+· GOOGL Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:33c967439094b:0-alphabet-stock-dan-ives-sees-400-ahead-as-google-s-ai-chip-business-takes-off/
+· BTC Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-kept-buying-165026270.html
+· NVDA SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/spacex-could-spend-250-billion-164230610.html
+· AMD AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-155104049.html
+· TSLA Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html
+· LITE Lumentum Holdings Inc. (LITE) Stock forecasts (Yahoo Finance) https://au.finance.yahoo.com/research/reports/ARGUS_4688_QuantitativeReport_1797984000000
+· JPM JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-calls-palantir-top-2027-131516549.html
+· BTC Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-48-000-111344547.html
 · BTC Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/prediction-bitcoin-worth-captured-25-190117723.html
 · PETR4 Petrobras (PETR4) fecha parceria de R$ 1,2 bilhão com gigante francesa e mira energia eólica (Suno Noticias) https://www.suno.com.br/noticias/petrobras-petr4-parceria-edf-eolica-bahia/
 · USDBRL Ouro fecha em alta com dólar fraco, mas acumula queda na semana (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/24/ouro-fecha-em-alta-com-dolar-fraco-mas-acumula-queda-na-semana.ghtml
@@ -321,19 +336,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · NVDA Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-now-trades-15-times-210401178.html
 · MU Micron vs. NVIDIA: Which Is the Best AI Investment for 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/micron-vs-nvidia-best-ai-190500909.html
 · NVDA ‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/remain-long-term-bearish-company-185447659.html
-· GFS Globalfoundries Inc. R (76J.HA) Q2 FY2026 earnings call transcript (Yahoo Finance) https://finance.yahoo.com/quote/76J.HA/earnings/76J.HA-Q2-2026-earnings_call-635688.html
-· MU SA Asks: Is Micron a buy, sell or hold right now? (MU) (Seeking Alpha) https://seekingalpha.com/news/4686388-sa-asks-is-micron-a-buy-sell-or-hold-right-now
-· AVGO Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-broadcom-near-391-hock-173805094.html
-· USDBRL Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63% (g1) https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml
-· NVDA ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
-· PETR4 Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/autoproducao/petrobras-e-edf-fecham-parceria-de-r-12-bilhao-para-usina-eolica-na-bahia/
-· BRENT Petróleo cai 3% após Trump descartar ação militar imediata contra Irã (Money Times) https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/
-· NVDA Elon Musk's Massive Chip Spending Puts Nvidia in a Bind (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0050abf75094b:0-elon-musk-s-massive-chip-spending-puts-nvidia-in-a-bind/
-· NVDA Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution (Reuters) https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/
-· MU Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-micron-203502716.html
-· USDBRL Dólar firma queda a R$ 5,65 com anúncio de equipe de Trabuco antes do Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm
-· USDBRL Dólar fecha em queda de 0,13% após Lula anunciar ministros (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-de-013-apos-lula-anunciar-ministros/
-· NVDA Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e75755d63094b:0-trump-questions-the-chip-bill-but-nvidia-s-130-billion-forecast-already-excludes-china/
-· USDBRL Dólar fecha em queda no Brasil, apesar de avanço no exterior, com IPCA-15 e equipe econômica no radar (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-no-brasil-apesar-de-avanco-no-exterior-com-ipca-15-e-equipe-economica-no-radar
-· NVDA Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value (Yahoo Finance) https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html
-· (+98 manchetes; lista completa em eventos/noticias.json)
+· (+113 manchetes; lista completa em eventos/noticias.json)

@@ -1,11 +1,4 @@
-ALERTAS · intradia
-
-(pendente de slot anterior) [ATENÇÃO] CURVA · C05 Pre 2029 FECHA 16 bps (PU +0,4%) · Pre 2032 FECHA 16 bps (PU +0,8%) (base 23/12) / C03 Prefixado em nível: Pre 2029 cruzou 13,50% (agora 13,39%)
-TD Pre 2029 13,39 (-16) · IPCA+ 2032 7,37 (-6) · IPCA+ 2040 7,19 (-3) PU +0,6% · IPCA+ 2050 7,15 (-2) PU +0,6% · Pre 2032 13,75 (-16) PU +0,8%
-Por que importa: fechamento de taxa é ganho de marcação; quem carrega até o vencimento não mudou de rentabilidade
-Como falar: 'a marcação a mercado veio a favor; o rendimento contratado segue igual'
-Fonte: Tesouro Transparente, base 23/12
-ids: C05-TESOURO-fechou-2026-12-23, C03-TESOURO-td-2026-12-23
+ALERTAS · eventos
 
 (pendente de slot anterior) [ATENÇÃO] E05 · VALE3 · VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?
 InfoMoney · 24/12 14h00 · fonte única · licença: resumo
@@ -42,30 +35,30 @@ Fonte: Fortune 24/12 13h20
 ids: E05-NVDA-16c69124d7-2026-12-24
 
 Info (só linha no Fechamento):
-· E05 BTC · Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value?
-· E05 PETR4 · Petrobras (PETR4) fecha parceria de R$ 1,2 bilhão com gigante francesa e mira energia eólica
-· E05 USDBRL · Ouro fecha em alta com dólar fraco, mas acumula queda na semana
-· E05 LITE · Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny
-· E05 AVGO · Michael Burry Bets Big on Broadcom Stock After Rival Exit
-· E05 GOOGL · Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth
-· E05 TSLA · Tesla Delivers First $29,990 Cybercab to Private Customer
-· E05 GOOGL · Dan Ives' Bold Google Stock Forecast Hinges on Two Bets
-· E05 MRVL · Marvell's $6.1 Billion Data Center Business Fuels AI Growth
-· E05 BTC · Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge
-· E05 TSLA · Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year
-· E05 NVDA · Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027
-· E05 NVDA · Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it?
-· E05 MRVL · Marvell (MRVL) Upgraded to Strong Buy: Here's Why
-· E05 INTC · Intel Corp (INTC.F) | Stock Price & Latest News
+· E05 JPM · ETF League Tables: JPMorgan ETFs Take In $454M
+· E05 PLTR · Palantir Stock Hinges On Contracts, Not Sales Growth
+· E05 USDBRL · Wall Street sobe, dólar cai com Trump prestes a assinar repressão ao setor de chips
+· E05 AXIA3 · AXIA3: conselho aprova resgate de ações PNC por R$ 2,2 bi
+· E05 INTC · Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?
+· E05 NVDA · Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027
+· E05 NVDA · Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?
+· E05 GOOGL · Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off
+· E05 BTC · Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week
+· E05 NVDA · SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year
+· E05 AMD · AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year
+· E05 TSLA · Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors
+· E05 LITE · Lumentum Holdings Inc. (LITE) Stock forecasts
+· E05 JPM · JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now
+· E05 BTC · Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease
 · T01 CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 792,88 vs MM200 US$ 797,24 (-0,5%)
 
 Suprimidos pelo teto (viram linha do Fechamento): T01-CSPX-perda-2026-12-23 (teto de atenção)
 
 Alertas do dia (todos, com status):
 · expirado  C01 DI — A curva ABRIU: F30 8 pregões seguidos (-73 bps) (ajuste B3 23/12)
-· pendente  E05 VALE3 — VALE3 · VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?
-· pendente  E05 ITUB4 — ITUB4 · Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 
-· pendente  E05 NVDA — NVDA · Nvidia put its name behind $118 billion in guarantees for the AI boom. S&
+· expirado  E05 VALE3 — VALE3 · VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?
+· expirado  E05 ITUB4 — ITUB4 · Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 
+· expirado  E05 NVDA — NVDA · Nvidia put its name behind $118 billion in guarantees for the AI boom. S&
 · expirado  C05 TESOURO — Pre 2029 FECHA 16 bps (PU +0,4%) · Pre 2032 FECHA 16 bps (PU +0,8%) (base 23/12)
 · expirado  C03 TESOURO — Prefixado em nível: Pre 2029 cruzou 13,50% (agora 13,39%)
 · linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 4 de 5 séries (falt
@@ -87,4 +80,4 @@ Alertas do dia (todos, com status):
 · linha     T12 JPM — JPM: 6 altas seguidas (+6,4% acumulado) a US$ 308,99
 · linha     T12 CVX — CVX: 6 altas seguidas (+8,9% acumulado) a US$ 208,50
 · linha     F03 BRENT — Brent cai a US$ 90,65 (-3,5% no dia)
-· (+168 notícias só manchete, em noticias.md)
+· (+183 notícias só manchete, em noticias.md)
