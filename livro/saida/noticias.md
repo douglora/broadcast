@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 24/12 21h00
+NOTÍCIAS E FATOS · 24/12 22h13
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 489 veículo fora da lista, 35 sem ativo, 4 teto) · cvm ok 0 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 8 novas (18 consultas; descartadas: 475 veículo fora da lista, 30 sem ativo, 0 teto) · cvm ok 0 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
 
@@ -274,8 +274,16 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (173)
+## OUTRAS NOTÍCIAS (só manchete) (181)
 
+· UST The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:82e63f25c094b:0-the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/
+· CVX Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News (Yahoo Finance) https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html
+· NVDA Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html
+· JPM JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jpmorgan-says-broadcom-top-semiconductor-174248442.html
+· NOK Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/qualcomm-pays-more-earns-more-125554400.html
+· BABA Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/9988.HK/
+· AVGO Michael Burry Has a Bullish Message for Broadcom Stock Fans (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/michael-burry-bullish-message-broadcom-112710780.html
+· MINERIO China allows some deliveries of Fortescue's portside iron ore, sources say (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z02S:0-china-allows-some-deliveries-of-fortescue-s-portside-iron-ore-sources-say/
 · JPM ETF League Tables: JPMorgan ETFs Take In $454M (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/etf-league-tables-jpmorgan-etfs-231227546.html
 · PLTR Palantir Stock Hinges On Contracts, Not Sales Growth (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-hinges-contracts-not-194515946.html
 · USDBRL Wall Street sobe, dólar cai com Trump prestes a assinar repressão ao setor de chips (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0FW:0/
@@ -328,12 +336,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · TSLA Tesla delivers first Cybercab to private buyer (Yahoo Finance) https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html
 · USDBRL Dólar cai para R$ 5,64 após confirmação de equipe econômica (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica
 · COHR Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html
-· NVDA Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html
-· TSLA Did Tesla Really Sell 75% of Its Bitcoin? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/did-tesla-really-sell-75-223903743.html
-· PETR4 Petrobras fecha acordo com EDF para construir usina eólica de R$ 1,2 bilhão na Bahia (O Globo) https://oglobo.globo.com/economia/negocios/noticia/2026/12/23/petrobras-fecha-acordo-com-edf-para-construir-usina-eolica-de-r-12-bilhao-na-bahia.ghtml
-· NVDA Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html
-· NVDA Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
-· NVDA Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-now-trades-15-times-210401178.html
-· MU Micron vs. NVIDIA: Which Is the Best AI Investment for 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/micron-vs-nvidia-best-ai-190500909.html
-· NVDA ‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/remain-long-term-bearish-company-185447659.html
-· (+113 manchetes; lista completa em eventos/noticias.json)
+· (+121 manchetes; lista completa em eventos/noticias.json)
