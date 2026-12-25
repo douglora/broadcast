@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 24/12 22h13
+NOTÍCIAS E FATOS · 25/12 14h47
 
-Pernas: noticias ok 8 novas (18 consultas; descartadas: 475 veículo fora da lista, 30 sem ativo, 0 teto) · cvm ok 0 novos de 15 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 20 novas (18 consultas; descartadas: 483 veículo fora da lista, 33 sem ativo, 27 teto) · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (7)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
 [ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
 CVM · entregue 23/12/2026 19:03
@@ -19,15 +19,6 @@ Ativos: AXIA3
 Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
 Fonte: CVM 23/12
 id: E03-AXIA3-1604549-2026-12-23 · status: expirado · íntegra disponível
-
-[INFO] E03 · KLBN4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 24/12/2026 10:17 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604611
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: KLBN4
-Como falar: 'a Klabin publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 24/12
-id: E03-KLBN4-1604611-2026-12-24 · status: linha
 
 [INFO] E03 · ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 23/12/2026 18:49 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -96,69 +87,73 @@ id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
 
 ## NOTÍCIAS COM MATERIALIDADE (13)
 
-[ATENÇÃO] E05 · VALE3 · VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?
-InfoMoney · 24/12 14h00 · fonte única · licença: resumo
+[ATENÇÃO] E05 · BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?
+InfoMoney · 25/12 14h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – Publicidade Quem investiu R$ 10 mil em ações da Vale (VALE3) no início de 2026 teria encerrado o período até 18 de dezembro com R$ 7.860,46, segundo levantamento da Quantum para o InfoMoney.
-  – O resultado representa uma perda de R$ 2.139,54, equivalente a uma desvalorização de 21,40%, mesmo considerando os proventos.
-  – Depois de começar 2026 embalada pela recuperação do minério de ferro, a companhia passou a enfrentar preocupações crescentes com a economia chinesa, principal destino de suas exportações.
-  – As ações da Vale acumulavam valorização de quase 10% nas primeiras semanas do ano, impulsionadas pelo minério próximo de US$ 110 por tonelada e pelas expectativas de estímulos econômicos na China.
-  – O PIB do país avançou 4,3% no segundo trimestre, desacelerando em relação aos 5% registrados nos três primeiros meses do ano.
-  – A deterioração ficou mais evidente em setembro, quando VALE3 acumulou queda superior a 10% e apagou os ganhos que ainda registrava no ano.
-Link: https://www.infomoney.com.br/mercados/vale3-quanto-valeriam-r-10-mil-investidos-na-vale-em-janeiro-de-2026/
+  – Publicidade Quem investiu no Banco do Brasil (BBAS3) ao longo do ano de 2026 não teve motivos para comemorar, conforme mostra levantamento da Quantum.
+  – Quem aplicou R$ 10 mil nas ações no início do ano teria apenas R$ 7.073,66 em 18 de dezembro, considerando a variação dos papéis e os proventos.
+  – O resultado representa uma perda de R$ 2.926,34, equivalente a um retorno negativo de 29,26%.
+  – O Banco do Brasil já havia começado 2026 sob pressão.
+  – Depois de apresentar resultados robustos entre 2021 e 2024, a instituição passou a enfrentar dificuldades decorrentes da piora das condições financeiras de produtores rurais, com impactos sobre a inadimplência e a geraç…
+  – Naquele momento, a pontualidade dos pagamentos estava próxima de 75%, muito abaixo dos níveis históricos de 97% a 98%.
+Link: https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: VALE3
-Como falar: 'saiu no InfoMoney: VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026?; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 24/12 14h00
-id: E05-VALE3-1cc55caa8c-2026-12-24 · status: expirado
+Ativos: BBAS3
+Como falar: 'saiu no InfoMoney: BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 25/12 14h00
+id: E05-BBAS3-ed51bdd380-2026-12-25 · status: pendente
 
-[ATENÇÃO] E05 · ITUB4 · Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue
-Estadao · 24/12 14h00 · fonte única · licença: manchete
-Link: https://www.estadao.com.br/economia/entrevista-roberto-lee-avenue-itau/
-Por que importa: troca no comando reabre a discussao de estrategia e de alocacao de capital
-Ativos: ITUB4
-Como falar: 'saiu no Estadao: Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da…; confirmar o número no texto antes de repassar'
-Fonte: Estadao 24/12 14h00
-id: E05-ITUB4-2ed49a816e-2026-12-24 · status: expirado
-
-[ATENÇÃO] E05 · NVDA · Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative
-Fortune · 24/12 13h20 · fonte única · licença: manchete
-Link: https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: NVDA
-Como falar: 'saiu no Fortune: Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its d…; confirmar o número no texto antes de repassar'
-Fonte: Fortune 24/12 13h20
-id: E05-NVDA-16c69124d7-2026-12-24 · status: expirado
-
-[ATENÇÃO] E05 · PETR4 · Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa
-Seu Dinheiro · 24/12 08h00 · fonte única · licença: resumo
+[ATENÇÃO] E05 · MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index ETF (159545.SZ)
+Yahoo Finance · 25/12 10h51 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – O acionista da Petrobras (PETR4) vai passar o Natal com a conta mais gorda.
-  – Só nesta semana, a estatal deposita R$ 24,3 bilhões em proventos, quase metade de toda a distribuição de 2026.
-  – No ano, são R$ 50,4 bilhões, o que coloca a petroleira com folga no topo da lista das empresas que mais pagaram dividendos em 2026.
-  – Ao todo, 51 empresas do índice somam R$ 130,2 bilhões em pagamentos no ano, pelo critério da consultoria.
-  – A conta reúne dividendos, juros sobre capital próprio (JCP) e outras formas de remuneração em dinheiro, e inclui o que ainda cai na conta até 31 de dezembro.
-  – As empresas que mais pagaram dividendos em 2026 O presente de Natal da Petrobras A liderança da Petrobras ganhou corpo na reta final de 2026.
-Link: https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/
+  – 1 6 % ) :where(number-flow-svelte){line-height:1}number-flow-svelte > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} (+0.16%) At cl…
+Link: https://ca.finance.yahoo.com/quote/159545.SZ/chart/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: MCHI
+Como falar: 'saiu no Yahoo Finance: E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 25/12 10h51
+id: E05-MCHI-90285f9bc4-2026-12-25 · status: pendente
+
+[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
+Suno Noticias · 25/12 10h00 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Mercado Petrobras (PETR4) vai pagar dividendos em 2027?
+  – Para quem investe na Petrobras (PETR4), uma das maiores empresas do país, os dividendos da estatal devem seguir em volumes relevantes em 2027, de acordo com projeções de analistas do mercado.
+  – O Bank of America (BofA) projeta um retorno de 14,2% em dividendos para a estatal em 2027.
+  – Já a XP projeta que o fluxo de caixa livre para o acionista equivalha a 15,8% do valor de mercado da empresa no mesmo ano, indicador que mostra quanto sobra para remunerar os investidores.
+  – Com a campanha Eu Invisto, da Suno, você conhece em 15 minutos as ações e os fundos imobiliários recomendados pelos analistas, com o preço indicado de cada ativo.
+  – As duas casas reduziram o preço-alvo da ação depois de analisar o Plano de Negócios 2027-2031 da estatal, divulgado em 23 de novembro.
+Link: https://www.suno.com.br/noticias/petrobras-petr4-dividendos-2027/
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
 Ativos: PETR4
-Como falar: 'saiu no Seu Dinheiro: Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª…; confirmar o número no texto antes de repassar'
-Fonte: Seu Dinheiro 24/12 08h00
-id: E05-PETR4-4d59c9a69e-2026-12-24 · status: linha
+Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 25/12 10h00
+id: E05-PETR4-f18e11f0e7-2026-12-25 · status: pendente
 
-[ATENÇÃO] E05 · AMD · AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure
-Yahoo Finance · 24/12 05h11 · fonte única · licença: resumo
+[ATENÇÃO] E05 · PETR4 · Petrobras investirá R$ 30 mi em pesquisa de combustível sustentável
+Poder360 · 25/12 08h58 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – The stocks below are only a taste of the tariff exposed semiconductor and AI hardware universe, and the full screen on Simply Wall St surfaced 41 more globally listed chip related companies with equally compelling narra…
-  – Advanced Micro Devices designs CPUs, GPUs and AI accelerators for PCs, gaming, data centres and embedded systems, with Data Center bringing in about US$26.4b of revenue, Client US$12b, Embedded US$3.9b and Gaming US$3.1…
-  – The stock carries a market value near US$787.8b.
-  – The business generated about US$755.8 million from semiconductors and carries a market value near US$31.1b.
-Link: https://finance.yahoo.com/technology/ai/articles/amd-stock-2-ai-chip-081153627.html
-Por que importa: tarifa ou sancao muda margem e acesso a mercado
-Ativos: AMD
-Como falar: 'saiu no Yahoo Finance: AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 24/12 05h11
-id: E05-AMD-95eda199a6-2026-12-24 · status: linha
+  – O projeto foi selecionado no 1º edital do Ecossistema Tecnológico de Biorrefino, iniciativa da estatal em parceria com a Finep (Financiadora de Estudos e Projetos).
+  – Segundo comunicado da Petrobras, a pesquisa terá duração de 3 anos.
+  – O projeto prevê o desenvolvimento de uma biorrefinaria modular capaz de transformar matérias-primas como bagaço de cana-de-açúcar, resíduos florestais e óleo de milho em biocombustíveis.
+  – Ao final do projeto, a previsão é produzir um lote de pelo menos 50 litros de combustível para testes e validação no centro de pesquisas da Petrobras.
+  – INVESTIMENTOS EM TRANSIÇÃO ENERGÉTICA A Petrobras prevê investir US$ 13,5 bilhões em iniciativas de transição energética até 2031, conforme o Plano de Negócios 2027-2031.
+  – Desse montante, US$ 2 bilhões serão destinados a pesquisa, desenvolvimento e inovação em tecnologias de baixo carbono.
+Link: https://www.poder360.com.br/poder-energia/petrobras-investira-r-30-mi-em-pesquisa-de-combustivel-sustentavel/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PETR4
+Como falar: 'saiu no Poder360: Petrobras investirá R$ 30 mi em pesquisa de combustível sustentável; confirmar o número no texto antes de repassar'
+Fonte: Poder360 25/12 08h58
+id: E05-PETR4-0c13f76290-2026-12-25 · status: linha
+
+[ATENÇÃO] E05 · GOOGL · Key facts: Alphabet Cloud revenue rose; 2026 spending guidance set; Search revenue rose
+TradingView (Reuters) · 25/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:d38042c611216:0-key-facts-alphabet-cloud-revenue-rose-2026-spending-guidance-set-search-revenue-rose/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: GOOGL
+Como falar: 'saiu no TradingView (Reuters): Key facts: Alphabet Cloud revenue rose; 2026 spending guidance set; Search revenue rose; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 25/12 05h00
+id: E05-GOOGL-da87beb680-2026-12-25 · status: linha
 
 [ATENÇÃO] E05 · CURY3 · Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito
 Money Times · 23/12 18h34 · fonte única · licença: integral
@@ -274,61 +269,25 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (181)
+## OUTRAS NOTÍCIAS (só manchete) (145)
 
+· TSLA Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY) (Seeking Alpha) https://seekingalpha.com/news/4686607-catalyst-watch-santa-claus-rally-hopes-tesla-deliveries-and-ma-votes
+· MU Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU) (Seeking Alpha) https://seekingalpha.com/news/4686719-insider-trades-micron-broadcom-crowdstrike-among-notable-names
+· BTC Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:9ed6dc468094b:0-bitcoin-taps-50k-but-glassnode-warns-the-market-bottom-may-not-be-in/
+· BTC What Has Bitcoin Historically Done in the 30 Days After Christmas? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-historically-done-30-days-142551132.html
+· SAPR4 Sem água da Sanepar em Cascavel, moradora toma banho em lago público em pleno Natal (UOL Economia) https://tnonline.uol.com.br/noticias/parana/sem-agua-da-sanepar-em-cascavel-moradora-toma-banho-em-lago-publico-em-pleno-natal-1185147
+· AVGO Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980303-broadcom-could-miss-my-2028-eps-estimate-by-3-and-still-be-a-500-stock
+· AVGO The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/brutal-choice-between-intel-broadcom-134931559.html
+· BTC Russia’s largest bank opens bitcoin and ether trading to all clients (CoinDesk) https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients
+· BTC We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/asked-ai-1-000-bitcoin-120716553.html
+· NVDA Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tech-tops-40-market-craig-120705214.html
+· ETH Key facts: Ethereum Bitmine hits 5% supply; Sberbank starts ruble trade; ETFs draw $36.4 million (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWVl6ZW9vQXJKb3NKS0RzYXBwa2dlTS0yNjZwUjVSc1BPeDdMWDQtQVpkS3VhQkRvblFMdE5QTWFiN0xIeXpjRnoxM1BSTjRJRnNTbnRMekFWcVNfTzBGaEVlSUlERWdkUlBFUjFsQ3BFVTdYcHF2T0dIeF8tV1gtQnRqTnZoUHZ0MFhWdVNQQkpyR18xM0NGZWVhUDUwcUNwYUU4aXJteDNYNG9ienNfWTIzS2VLRkd4UWdLUldRcnExREhEZzQybE1RY0x0cEt0ZlZkSlc2aExPLVpNTkFJeFlQZXROdFZv?oc=5
+· NVDA AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWlfMVhvSFN4WVRTVUhhYlNFLTU3R1RPXzdXRFNLVFpzTGRUTnRBcVJ4Y3pmS3Z4SGhOc0dVbHBRZDk1MElRT0l2V0RraEw0RUxNaGI3aWJDQWRDOV9qRm1oR3dPVVY1MUlhSF9TWDZMbmNDOGxja3YyME9Xd2RwcExSazJkSF9GRldqT1ZvdE9ETVdjN3Zv?oc=5
+· BTC BTC price news: Bitcoin zooms above $50,000 in Christmas rally (CoinDesk) https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5
+· JPM JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxORjVWRl9oWndMRThMY0NmV09YZHNhZVN0N0dBbWdkNXZCaERlM2hFTXJLQXVsUGpXNHQ0Y3ZSN0tEUzgzdWdkZjNrbFlEdGJ0UE03N011WHZNZzZpU2Q1clpsUDdvblBabUVhMHNCSzJzTmhGM1ZkXzBRai0xZFIydFJUN2FDVW5mS0dTM3JVM2JIZTVxT1MzX2hNTUJfZw?oc=5
+· NVDA Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkJFazh0elV3bmZTMk1VQk1XZUZlMm9yZ3h2X1Bma0pieHBTc1h1dnlPb2diTk9OdFdNSl9pMFg5ZHp2djBvMlRUNmlTXzlDak4zb2xTSEg5Qk8wbk50Q3p6OTIwM3lDM05WTldWUGdfRFJoY3Vfc3I1ZVZGaTVVOG5CY1VHWFVERFFiVWdfX21sSm8?oc=5
 · UST The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:82e63f25c094b:0-the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/
 · CVX Chevron (CVX) Could Be 50% Undervalued On Kazakhstan Gas Deal News (Yahoo Finance) https://finance.yahoo.com/energy/articles/chevron-cvx-could-50-undervalued-001144319.html
-· NVDA Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html
-· JPM JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/jpmorgan-says-broadcom-top-semiconductor-174248442.html
-· NOK Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/qualcomm-pays-more-earns-more-125554400.html
-· BABA Alibaba Group Holding Limited (9988.HK) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/9988.HK/
-· AVGO Michael Burry Has a Bullish Message for Broadcom Stock Fans (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/michael-burry-bullish-message-broadcom-112710780.html
-· MINERIO China allows some deliveries of Fortescue's portside iron ore, sources say (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z02S:0-china-allows-some-deliveries-of-fortescue-s-portside-iron-ore-sources-say/
-· JPM ETF League Tables: JPMorgan ETFs Take In $454M (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/etf-league-tables-jpmorgan-etfs-231227546.html
-· PLTR Palantir Stock Hinges On Contracts, Not Sales Growth (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-hinges-contracts-not-194515946.html
-· USDBRL Wall Street sobe, dólar cai com Trump prestes a assinar repressão ao setor de chips (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0FW:0/
-· AXIA3 AXIA3: conselho aprova resgate de ações PNC por R$ 2,2 bi (Suno Noticias) https://www.suno.com.br/noticias/axia3-resgate-conversao-acoes-pnc/
-· INTC Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:c2e9f3dd3094b:0-intel-has-up-to-22-billion-in-ai-chip-commitments-can-it-deliver/
-· NVDA Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027 (Yahoo Finance) https://sg.finance.yahoo.com/news/forget-nvidia-3-reasons-marvell-190000229.html
-· NVDA Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-reportedly-gave-spacex-bigger-185055277.html
-· GOOGL Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:33c967439094b:0-alphabet-stock-dan-ives-sees-400-ahead-as-google-s-ai-chip-business-takes-off/
-· BTC Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-kept-buying-165026270.html
-· NVDA SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia’s Entire Revenue Last Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/spacex-could-spend-250-billion-164230610.html
-· AMD AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-155104049.html
-· TSLA Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors (Yahoo Finance) https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html
-· LITE Lumentum Holdings Inc. (LITE) Stock forecasts (Yahoo Finance) https://au.finance.yahoo.com/research/reports/ARGUS_4688_QuantitativeReport_1797984000000
-· JPM JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-calls-palantir-top-2027-131516549.html
-· BTC Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-48-000-111344547.html
-· BTC Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/prediction-bitcoin-worth-captured-25-190117723.html
-· PETR4 Petrobras (PETR4) fecha parceria de R$ 1,2 bilhão com gigante francesa e mira energia eólica (Suno Noticias) https://www.suno.com.br/noticias/petrobras-petr4-parceria-edf-eolica-bahia/
-· USDBRL Ouro fecha em alta com dólar fraco, mas acumula queda na semana (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/24/ouro-fecha-em-alta-com-dolar-fraco-mas-acumula-queda-na-semana.ghtml
-· LITE Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-could-35-180918451.html
-· AVGO Michael Burry Bets Big on Broadcom Stock After Rival Exit (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:48af0d40f094b:0-michael-burry-bets-big-on-broadcom-stock-after-rival-exit/
-· GOOGL Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0f93aff9f094b:0-dan-ives-sees-38-upside-for-alphabet-stock-on-ai-chip-growth/
-· TSLA Tesla Delivers First $29,990 Cybercab to Private Customer (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:a8f2c1c07094b:0-tesla-delivers-first-29-990-cybercab-to-private-customer/
-· GOOGL Dan Ives' Bold Google Stock Forecast Hinges on Two Bets (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html
-· MRVL Marvell's $6.1 Billion Data Center Business Fuels AI Growth (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:00ffcfe88094b:0-marvell-s-6-1-billion-data-center-business-fuels-ai-growth/
-· BTC Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge (Bloomberg) https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge
-· TSLA Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-first-cybercab-delivery-highlights-163148024.html
-· NVDA Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-top-162002162.html
-· NVDA Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:fb0d2e485094b:0-broadcom-s-ai-growth-accelerates-can-nvda-and-mrvl-slow-it/
-· MRVL Marvell (MRVL) Upgraded to Strong Buy: Here's Why (Yahoo Finance) https://au.finance.yahoo.com/news/marvell-mrvl-upgraded-strong-buy-160004201.html
-· INTC Intel Corp (INTC.F) | Stock Price & Latest News (Reuters) https://www.reuters.com/markets/companies/INTC.F/key-details/
-· AVGO Broadcom's Latest Upgrade Reveals an Overlooked Strength (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:bdfbde27d094b:0-broadcom-s-latest-upgrade-reveals-an-overlooked-strength/
-· BTC Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/robert-kiyosaki-predicted-250-000-164139684.html
-· BTC Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:b2ad6af2d094b:0-bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks/
-· NVDA Nvidia's 2026: A roller coaster of record highs and damaging lows (Yahoo Finance) https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html
-· BTC Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/buying-strategy-while-bitcoin-bleeds-155708426.html
-· TSLA Tesla's Cybercab: Myth Vs. Reasonable Estimates Of The Numbers (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4980214-teslas-cybercab-myth-vs-reasonable-estimates-of-the-numbers
-· TSLA Robinhood Plots a Tesla-Style Payout—How Many Billions the CEO Could Get (Barron's) https://www.barrons.com/articles/robinhood-stock-price-tesla-ceo-pay-8e18bd9a
-· NVDA Nvidia Made $94 Billion More Than Apple and Is Worth $1.6 Trillion Less (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-made-94-billion-more-153729050.html
-· GOOGL Alphabet: Heads I Win, Tails I Win (NASDAQ:GOOGL) (Seeking Alpha) https://seekingalpha.com/article/4980210-alphabet-heads-i-win-tails-i-win
-· NVDA I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/own-nvidia-alphabet-heres-buy-152402898.html
-· AVGO Broadcom: The $50 Billion Red Flag Doesn't Scare Me (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMikwFBVV95cUxQLTlFOExmYlNaV1FPMFo0TTE4dFJ5SlFJWE9Bd0s5RDdaaTBvY2pqbUFqVEhncXdGRVlyN21pX215TDFTQ0lMRjcwN1pGbUNMamlCcDdHbUx5Q3hYWEdJdUJPT19ObzdDd2lzSXdHdXRaSWM3S3JkVVlTSy12R0lvVFFkUUxVUUZnWTAwNUQwbFQ3NDg?oc=5
-· TSLA Tesla's Cybercab turns a $29,990 car into recurring revenue (Yahoo Finance) https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUJybnVFcExURUNRV3hjOG11Z3RzX0RRTU9mZ2Uxak93dy1LR3hpYlBTem80djJFcmtsMVJsY09IcmhlOWtnMnJlcXIyN3g5WTMyYmcyUWgtZjZDbjNXMEt5dVMwR2lIY0ZhZkNvWW11V3U1Mjg4VEUwYmJNYk9LTjlTNEk3SDlITmltSzFFUUtDZE80VjFheWZJWUktenUyV1dReGtn?oc=5
-· MU Micron, SanDisk and SK hynix Stocks Slide as China Chip War Threatens Memory Supply Chains (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1p2NWkxZVdpZG42cnVLZUFVQW9FYTM5RW1ZQzJCQ2dpelpqZ3ppS1kyVTBJTGlGWGdKbVM1bVZod2hhX0lMYTExeGtWel9hU2VuT3AtdEtLS1dqOC1iZG5FVmtCbEFUeFI2cERkYWc3ZEkzSkxLQVBZcER2N0lQYzJmMi15N0VDME4zY09hMEdiYnRyaEE?oc=5
-· AMD Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHJOWFFiblRZb1ppQWxIaEYtcDcwQ1MtWVlyV01NcU53TnhzRWxRYjBYdkhFSjM5YjFEQ1FnQjM4cFZJeDdzQTNTam1pVkJDbDBaYzRYNVVpQWtMc1NUVlp3MU5GMTVkSDliM2JaMUlaMElyeHZSYUVwa2dadTFtc2pnYXBCVHpGcU5WdEFSRi1aNS1VY3VQVG9B?oc=5
-· BTC Large Bitcoin Holders Are Buying Again. Will Wall Street Follow? (Yahoo Finance) https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2hZQ00yRXoyTG5Jc1BEVVI2NF9GZXViZ1V3a2tpR0lOcFRDUExjY0VCVnhIcUZvMndha0w2cnJWTHJmYzAwUkxXbHBLb2IxUmxVSXhPRnktaGVGWUJwODJkTnNwaURrRTJkN2N2aGpQa1dndDdsUHdfYmtwZlBKUmNmYjlwcFhQZFFiQVdKMkVOX1BPUUNualJBSUtRWjVD?oc=5
 · NVDA Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/taiwan-worst-december-26-years-003133516.html
 · AVGO Broadcom CEO Hock Tan sells $17.2M in company stock (Investing.com) https://www.investing.com/news/insider-trading-news/broadcom-ceo-hock-tan-sells-172m-in-company-stock-93CH-5103373
 · BBDC4 CMN regulamenta medida que beneficia BB, Bradesco e outros bancos com créditos tributários gerados por inadimplência (O Globo) https://oglobo.globo.com/economia/noticia/2026/12/23/cmn-regulamenta-medida-que-beneficia-bb-bradesco-e-outros-bancos-com-creditos-tributarios-gerados-por-inadimplencia.ghtml
@@ -336,4 +295,40 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · TSLA Tesla delivers first Cybercab to private buyer (Yahoo Finance) https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html
 · USDBRL Dólar cai para R$ 5,64 após confirmação de equipe econômica (Agencia Brasil) https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica
 · COHR Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html
-· (+121 manchetes; lista completa em eventos/noticias.json)
+· NVDA Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html
+· TSLA Did Tesla Really Sell 75% of Its Bitcoin? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/did-tesla-really-sell-75-223903743.html
+· PETR4 Petrobras fecha acordo com EDF para construir usina eólica de R$ 1,2 bilhão na Bahia (O Globo) https://oglobo.globo.com/economia/negocios/noticia/2026/12/23/petrobras-fecha-acordo-com-edf-para-construir-usina-eolica-de-r-12-bilhao-na-bahia.ghtml
+· NVDA Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html
+· NVDA Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
+· NVDA Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-now-trades-15-times-210401178.html
+· MU Micron vs. NVIDIA: Which Is the Best AI Investment for 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/micron-vs-nvidia-best-ai-190500909.html
+· NVDA ‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/remain-long-term-bearish-company-185447659.html
+· GFS Globalfoundries Inc. R (76J.HA) Q2 FY2026 earnings call transcript (Yahoo Finance) https://finance.yahoo.com/quote/76J.HA/earnings/76J.HA-Q2-2026-earnings_call-635688.html
+· MU SA Asks: Is Micron a buy, sell or hold right now? (MU) (Seeking Alpha) https://seekingalpha.com/news/4686388-sa-asks-is-micron-a-buy-sell-or-hold-right-now
+· AVGO Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-broadcom-near-391-hock-173805094.html
+· USDBRL Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63% (g1) https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml
+· NVDA ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
+· PETR4 Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/autoproducao/petrobras-e-edf-fecham-parceria-de-r-12-bilhao-para-usina-eolica-na-bahia/
+· BRENT Petróleo cai 3% após Trump descartar ação militar imediata contra Irã (Money Times) https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/
+· NVDA Elon Musk's Massive Chip Spending Puts Nvidia in a Bind (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0050abf75094b:0-elon-musk-s-massive-chip-spending-puts-nvidia-in-a-bind/
+· NVDA Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution (Reuters) https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/
+· MU Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-micron-203502716.html
+· USDBRL Dólar firma queda a R$ 5,65 com anúncio de equipe de Trabuco antes do Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm
+· USDBRL Dólar fecha em queda de 0,13% após Lula anunciar ministros (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-de-013-apos-lula-anunciar-ministros/
+· NVDA Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e75755d63094b:0-trump-questions-the-chip-bill-but-nvidia-s-130-billion-forecast-already-excludes-china/
+· USDBRL Dólar fecha em queda no Brasil, apesar de avanço no exterior, com IPCA-15 e equipe econômica no radar (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-no-brasil-apesar-de-avanco-no-exterior-com-ipca-15-e-equipe-economica-no-radar
+· NVDA Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value (Yahoo Finance) https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html
+· USDBRL Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco (Money Times) https://www.moneytimes.com.br/dolar-23-12-26-lils/
+· TSLA Tesla delivers its first Cybercab to a private customer (TechCrunch) https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+· USDBRL Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar (InfoMoney) https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/
+· GOOGL Google Tackles a Hidden Threat to Its AI Ambitions (TradingView (Reuters)) https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9rMGhDcWM3NWdGUjZ0U1JiVUg3SVp3Y1V5cWV5VnZzMWR2SUd1c2RKRkozN3dhajAxY2pEeFNmV2haenZEN2pFaWg4eG92OV9ZZS02dkZ3NWxaZ2U0eGxiR2ViVWlacHBRbEV0SF80NFZscXloUTJOZjV5cmpxY3kzV1Fmb3ZXaEcwZGlLb3dKaFN4R2x0UmVOaU5WaFd1bjZGMXUtZmlQT2pibjFn?oc=5
+· AVGO Broadcom: Downgrading To Hold Until I See A Clearer 2028 Picture (Seeking Alpha) https://seekingalpha.com/article/4979916-broadcom-downgrading-to-hold-until-i-see-a-clearer-2028-picture
+· USDBRL Ouro fecha em leve alta com inflação dos EUA e dólar no radar (Money Times) https://www.moneytimes.com.br/ouro-23-12-26-lils/
+· PETR4 PETR3: Petrobras assina contrato para FPSO de Albacora (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-contrato-fpso-albacora/
+· TSLA Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:1611db882094b:0-musk-claims-a-2-million-car-pace-tesla-built-1-76-million-over-four-quarters/
+· BTC Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 (Seeking Alpha) https://seekingalpha.com/news/4686397-bitcoin-slides-46-in-2026-and-is-on-pace-for-worst-year-since-2022
+· MU SA Asks: Is Micron a buy, sell or hold right now? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:9661fb340094b:0-sa-asks-is-micron-a-buy-sell-or-hold-right-now/
+· TSLA Tesla delivers first Cybercab to private individual (Yahoo Finance) https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html
+· NVDA Nvidia chips in enemy drone report could increase regulatory scrutiny: analysts (Seeking Alpha) https://seekingalpha.com/news/4686272-nvidia-chips-in-enemy-drone-report-could-increase-regulatory-scrutiny-analysts
+· MRVL Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security (Yahoo Finance) https://uk.finance.yahoo.com/news/marvell-technology-mrvl-receives-nist-160811660.html
+· (+85 manchetes; lista completa em eventos/noticias.json)
