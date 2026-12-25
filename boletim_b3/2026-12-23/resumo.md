@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 23/12/2026 (quarta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-24T17:55:33Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-25T06:56:04Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -74,6 +74,18 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 | INDG27 | 169.707,00 | +0,75% | 165.086 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
+
+## Posições em aberto por mercado (futuros)
+
+| Mercado | Contratos | Variação no pregão | Referencial (R$ mi) |
+|---|---:|---:|---:|
+| IND | 181.656 | +0,20% | 30.883 |
+| WIN | 1.031.294 | +2,46% | 35.004 |
+| WDO | 1.806.361 | +4,03% | 102.122 |
+| DOL | 1.063.497 | +3,10% | 300.740 |
+| DAP | 3.570.919 | +0,21% | 514.192 |
+| DDI | 4.832.451 | +0,80% | 1.281.209 |
+| DI1 | 44.348.246 | -0,44% | 3.671.848 |
 
 ## O livro em blocos
 
@@ -205,7 +217,6 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Lacunas e pendências
 
-- quadro de posições em aberto: atrasado
 - saldo de aluguel: ignorado
 - empréstimos do dia: ignorado
 - aluguel por corretora: ignorado

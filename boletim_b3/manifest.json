@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T17:54:50Z",
+ "gerado_em": "2026-12-25T06:55:19Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -58,8 +58,7 @@
    "faltam": [
     "InstrumentsConsolidated",
     "BTBLendingOpenPosition",
-    "BTBLoanBalance",
-    "AnalyticalFramework2"
+    "BTBLoanBalance"
    ],
    "boletim": "publicado",
    "sinais": 9,
@@ -92,7 +91,7 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 20
+   "segundos": 22
   }
  },
  "falhas": [],

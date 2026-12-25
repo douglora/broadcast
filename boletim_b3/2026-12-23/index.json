@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-23",
- "coletado_em": "2026-12-24T17:55:13Z",
+ "coletado_em": "2026-12-25T06:55:43Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -180,10 +180,10 @@
   },
   "AnalyticalFramework2": {
    "titulo": "Quadro analítico das posições em aberto",
-   "situacao": "atrasado",
-   "atualizado_em": "2026-12-24T08:05:41.533",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-24T23:40:32.377",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 470,
    "truncada": false
   },
   "SwapFlex": {
