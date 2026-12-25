@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 25/12 16h15
+NOTÍCIAS E FATOS · 25/12 20h49
 
-Pernas: noticias ok 8 novas (18 consultas; descartadas: 365 veículo fora da lista, 16 sem ativo, 0 teto); 4 falhas · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 480 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
@@ -85,7 +85,23 @@ Fonte: SEC EDGAR 2026-12-23
 id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (14)
+
+[ATENÇÃO] E05 · TSLA · GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO
+Yahoo Finance · 25/12 13h42 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - GM is up 13% this year while Tesla is down 13%, putting GM on track to beat Tesla two straight years for the first time.
+  – - Buybacks cut GM's share count to 849 million from 1.2 billion, helping revenue growth of just 3% become 22% adjusted EBIT growth.
+  – - Tesla's market value is about 20 times GM's despite similar trailing profits, with Tesla trading at 432 times earnings versus GM's 22.
+  – Four trading sessions remain in 2026.
+  – General Motors (NYSE:GM) is up 12.7% for the year at $91.67, and Tesla (NASDAQ:TSLA) is down 12.5% at $393.52.
+  – 31, GM will beat Tesla for a second straight calendar year.
+Link: https://finance.yahoo.com/markets/stocks/articles/gm-beat-tesla-stock-two-164246793.html
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: TSLA
+Como falar: 'saiu no Yahoo Finance: GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 25/12 13h42
+id: E05-TSLA-90548ba1b6-2026-12-25 · status: pendente
 
 [ATENÇÃO] E05 · BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?
 InfoMoney · 25/12 14h00 · fonte única · licença: resumo
@@ -101,7 +117,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BBAS3
 Como falar: 'saiu no InfoMoney: BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 25/12 14h00
-id: E05-BBAS3-ed51bdd380-2026-12-25 · status: pendente
+id: E05-BBAS3-ed51bdd380-2026-12-25 · status: expirado
 
 [ATENÇÃO] E05 · MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index ETF (159545.SZ)
 Yahoo Finance · 25/12 10h51 · fonte única · licença: resumo
@@ -112,7 +128,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: MCHI
 Como falar: 'saiu no Yahoo Finance: E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 25/12 10h51
-id: E05-MCHI-90285f9bc4-2026-12-25 · status: pendente
+id: E05-MCHI-90285f9bc4-2026-12-25 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
 Suno Noticias · 25/12 10h00 · fonte única · licença: resumo
@@ -128,7 +144,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: PETR4
 Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 25/12 10h00
-id: E05-PETR4-f18e11f0e7-2026-12-25 · status: pendente
+id: E05-PETR4-f18e11f0e7-2026-12-25 · status: expirado
 
 [ATENÇÃO] E05 · PETR4 · Petrobras investirá R$ 30 mi em pesquisa de combustível sustentável
 Poder360 · 25/12 08h58 · fonte única · licença: resumo
@@ -269,8 +285,17 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (153)
+## OUTRAS NOTÍCIAS (só manchete) (162)
 
+· NVDA Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-move-next-202802282.html
+· NVDA 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html
+· KO 3 Reasons to Buy Coca-Cola Stock Before 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3-reasons-buy-coca-cola-200502664.html
+· PLTR Palantir Technologies Inc. (PLTR) Stock forecasts (Yahoo Finance) https://uk.finance.yahoo.com/research/reports/MS_0P0001KOSE_AnalystReport_1797901497000
+· NVDA $10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/10-000-amd-became-22-155738930.html
+· JPM JPMorgan Short Duration Bond A (OGLVX) Seasonal returns chart (Yahoo Finance) https://uk.finance.yahoo.com/quote/OGLVX/seasonality/
+· TSLA Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-2027-spacex-shot-dan-140733674.html
+· MRVL Bull of the Day: Marvell Technology (MRVL) (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html
+· JPM JPM Global Equity Premium Income Active UCITS ETF - USD (dist) (JEPG.L) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/JEPG.L/
 · BTC Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack (The Block) https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061
 · NVDA The Best 4 Stocks to Own for 2027 That Aren't Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/best-4-stocks-own-2027-180301832.html
 · BTC Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-lost-nearly-half-value-175352124.html
@@ -322,13 +347,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · NVDA Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution (Reuters) https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/
 · MU Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-micron-203502716.html
 · USDBRL Dólar firma queda a R$ 5,65 com anúncio de equipe de Trabuco antes do Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm
-· USDBRL Dólar fecha em queda de 0,13% após Lula anunciar ministros (Poder360) https://www.poder360.com.br/poder-economia/dolar-fecha-em-queda-de-013-apos-lula-anunciar-ministros/
-· NVDA Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e75755d63094b:0-trump-questions-the-chip-bill-but-nvidia-s-130-billion-forecast-already-excludes-china/
-· USDBRL Dólar fecha em queda no Brasil, apesar de avanço no exterior, com IPCA-15 e equipe econômica no radar (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-no-brasil-apesar-de-avanco-no-exterior-com-ipca-15-e-equipe-economica-no-radar
-· NVDA Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value (Yahoo Finance) https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html
-· USDBRL Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco (Money Times) https://www.moneytimes.com.br/dolar-23-12-26-lils/
-· TSLA Tesla delivers its first Cybercab to a private customer (TechCrunch) https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
-· USDBRL Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar (InfoMoney) https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/
-· GOOGL Google Tackles a Hidden Threat to Its AI Ambitions (TradingView (Reuters)) https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9rMGhDcWM3NWdGUjZ0U1JiVUg3SVp3Y1V5cWV5VnZzMWR2SUd1c2RKRkozN3dhajAxY2pEeFNmV2haenZEN2pFaWg4eG92OV9ZZS02dkZ3NWxaZ2U0eGxiR2ViVWlacHBRbEV0SF80NFZscXloUTJOZjV5cmpxY3kzV1Fmb3ZXaEcwZGlLb3dKaFN4R2x0UmVOaU5WaFd1bjZGMXUtZmlQT2pibjFn?oc=5
-· AVGO Broadcom: Downgrading To Hold Until I See A Clearer 2028 Picture (Seeking Alpha) https://seekingalpha.com/article/4979916-broadcom-downgrading-to-hold-until-i-see-a-clearer-2028-picture
-· (+93 manchetes; lista completa em eventos/noticias.json)
+· (+102 manchetes; lista completa em eventos/noticias.json)

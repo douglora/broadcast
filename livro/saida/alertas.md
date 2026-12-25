@@ -1,12 +1,4 @@
-ALERTAS · intradia
-
-(pendente de slot anterior) [CRÍTICO] C04 · IPCA+ 2029 volta abaixo de 7,00% real: 6,92% (-5 bps), base 23/12
-PU R$ 4.104,60; cada 10 bps move ~0,2% do PU
-Desde 2010, 51% dos dias tiveram taxa maior neste título
-Por que importa: juro real acima de 6-7% é o argumento central do assessor brasileiro para renda fixa; cada 0,50 pp muda o discurso
-Como falar: 'o juro real cedeu abaixo de 7,00%: quem comprou nos níveis maiores está marcando ganho'
-Fonte: Tesouro Transparente, base 23/12
-ids: C04-IPCA2029-baixo_7.0-2026-12-23
+ALERTAS · eventos
 
 (pendente de slot anterior) [ATENÇÃO] E05 · BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?
 InfoMoney · 25/12 14h00 · fonte única · licença: resumo
@@ -51,15 +43,33 @@ Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) vai pagar dividendos em 20
 Fonte: Suno Noticias 25/12 10h00
 ids: E05-PETR4-f18e11f0e7-2026-12-25
 
+[ATENÇÃO] E05 · TSLA · GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO
+Yahoo Finance · 25/12 13h42 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - GM is up 13% this year while Tesla is down 13%, putting GM on track to beat Tesla two straight years for the first time.
+  – - Buybacks cut GM's share count to 849 million from 1.2 billion, helping revenue growth of just 3% become 22% adjusted EBIT growth.
+  – - Tesla's market value is about 20 times GM's despite similar trailing profits, with Tesla trading at 432 times earnings versus GM's 22.
+  – Four trading sessions remain in 2026.
+  – General Motors (NYSE:GM) is up 12.7% for the year at $91.67, and Tesla (NASDAQ:TSLA) is down 12.5% at $393.52.
+  – 31, GM will beat Tesla for a second straight calendar year.
+Link: https://finance.yahoo.com/markets/stocks/articles/gm-beat-tesla-stock-two-164246793.html
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: TSLA
+Como falar: 'saiu no Yahoo Finance: GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 25/12 13h42
+Push: [ATENÇÃO] TSLA · GM Is About to Beat Tesla Stock Two Years in a Row fo · detalhe na sessão
+ids: E05-TSLA-90548ba1b6-2026-12-25
+
 Info (só linha no Fechamento):
-· E05 BTC · Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack
-· E05 NVDA · The Best 4 Stocks to Own for 2027 That Aren't Nvidia
-· E05 BTC · Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?
-· E05 TSLA · ‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week
-· E05 NVDA · SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027?
-· E05 JPM · JPMorgan Emerging Europe Middle East & Africa Securities Plc (1JR.SG) Seasonal returns chart
-· E05 GOOGL · Alphabet Inc. R (ABEC.DU) Q2 FY2026 earnings call transcript
-· E05 BABA · Alibaba Group Holding Limited (BABA) Stock forecasts
+· E05 NVDA · Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History
+· E05 NVDA · 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report
+· E05 KO · 3 Reasons to Buy Coca-Cola Stock Before 2027
+· E05 PLTR · Palantir Technologies Inc. (PLTR) Stock forecasts
+· E05 NVDA · $10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600
+· E05 JPM · JPMorgan Short Duration Bond A (OGLVX) Seasonal returns chart
+· E05 TSLA · Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math
+· E05 MRVL · Bull of the Day: Marvell Technology (MRVL)
+· E05 JPM · JPM Global Equity Premium Income Active UCITS ETF - USD (dist) (JEPG.L) stock price, news, quote and history
 · T01 CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 792,88 vs MM200 US$ 797,24 (-0,5%)
 
 Suprimidos pelo teto (viram linha do Fechamento): T01-CSPX-perda-2026-12-23 (teto de atenção)
@@ -67,9 +77,10 @@ Suprimidos pelo teto (viram linha do Fechamento): T01-CSPX-perda-2026-12-23 (tet
 Alertas do dia (todos, com status):
 · expirado  C04 IPCA2029 — IPCA+ 2029 volta abaixo de 7,00% real: 6,92% (-5 bps), base 23/12
 · expirado  C01 DI — A curva ABRIU: F30 8 pregões seguidos (-73 bps) (ajuste B3 23/12)
-· pendente  E05 BBAS3 — BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeir
-· pendente  E05 MCHI — MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low V
-· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
+· pendente  E05 TSLA — TSLA · GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Sin
+· expirado  E05 BBAS3 — BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeir
+· expirado  E05 MCHI — MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low V
+· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
 · expirado  C05 TESOURO — Pre 2029 FECHA 16 bps (PU +0,4%) · Pre 2032 FECHA 16 bps (PU +0,8%) (base 23/12)
 · expirado  C03 TESOURO — Prefixado em nível: Pre 2029 cruzou 13,50% (agora 13,39%)
 · expirado  C02 DI — Inclinação da curva DI: F35-F28 -22 bps em 5 pregões
@@ -90,4 +101,4 @@ Alertas do dia (todos, com status):
 · linha     T12 JPM — JPM: 6 altas seguidas (+6,4% acumulado) a US$ 308,99
 · linha     T12 CVX — CVX: 6 altas seguidas (+8,9% acumulado) a US$ 208,50
 · linha     F03 BRENT — Brent cai a US$ 90,65 (-3,5% no dia)
-· (+162 notícias só manchete, em noticias.md)
+· (+171 notícias só manchete, em noticias.md)
