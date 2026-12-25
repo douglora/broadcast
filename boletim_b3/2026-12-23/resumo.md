@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 23/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-25T06:56:04Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-25T17:56:05Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -190,7 +190,7 @@ Sem negócio neste pregão e sem taxa indicativa: CRA0240005O.
 | ENMTC6 (Energisa Mato Grosso - Distr) | IPCA+ 8,21% (ANBIMA indicativa de 23/12) | IPCA+ 8,22%, R$ 36,8 mi | +84 pb na duration |
 
 **Abriram taxa pela indicativa da ANBIMA:** BTEL13 +5,2 pb contra 22/12, para 16,56% pré (R$ 22,7 mi); PETR38 +4,2 pb contra 22/12, para IPCA+ 7,10% (R$ 4,4 mi); EPRL12 +4,1 pb contra 22/12, para IPCA+ 9,53% (R$ 48,3 mi); SUMI37 +3,7 pb contra 22/12, para IPCA+ 14,30% (R$ 4,2 mi); CSNP12 +2,9 pb contra 22/12, para IPCA+ 7,54% (R$ 3,7 mi).
-**Fecharam taxa pela indicativa da ANBIMA:** HVSP11 -12 pb contra 22/12, para IPCA+ 9,55% (R$ 13,1 mi); CEPEB3 -10,4 pb contra 22/12, para IPCA+ 7,72% (R$ 3,1 mi); EKTT11 -10 pb contra 22/12, para IPCA+ 7,84% (R$ 4,6 mi); ECOV16 -9,2 pb contra 22/12, para IPCA+ 8,06% (R$ 10,2 mi); PALFB6 -8,5 pb contra 22/12, para IPCA+ 7,63% (R$ 3,4 mi).
+**Fecharam taxa pela indicativa da ANBIMA:** HVSP11 -12 pb contra 22/12, para IPCA+ 9,55% (R$ 13,1 mi); CEPEB3 -10,4 pb contra 22/12, para IPCA+ 7,72% (R$ 3,1 mi); EKTT11 -10 pb contra 22/12, para IPCA+ 7,84% (R$ 4,6 mi); ECOV16 -9,2 pb contra 22/12, para IPCA+ 8,06% (R$ 10,2 mi); AXIA28 -8,5 pb contra 22/12, para IPCA+ 7,78% (R$ 5,1 mi).
 **Abriram taxa pelos negócios da B3:** CRA0240066J +98 pb contra 11/12, para IPCA+ 10,05% (R$ 4,3 mi); INEE11 +72 pb contra 21/12, para IPCA+ 9,61% (R$ 7,5 mi); CRA021001PQ +47 pb contra 22/12, para IPCA+ 14,87% (R$ 3,5 mi); DGDE11 +25 pb contra 07/12, para IPCA+ 8,82% (R$ 3,3 mi); 26H2819095 +2 pb contra 22/12, para CDI+ 0,70% (R$ 14,2 mi).
 **Fecharam taxa pelos negócios da B3:** 22B0006022 -516 pb contra 18/12, para IPCA+ 12,60% (R$ 10,2 mi); 21E0407810 -56 pb contra 17/11, para IPCA+ 9,14% (R$ 4,5 mi); CESE11 -20 pb contra 22/12, para IPCA+ 8,15% (R$ 7,5 mi); SPTE11 -18 pb contra 09/12, para IPCA+ 8,22% (R$ 15,2 mi); 19K1145372 -17 pb contra 22/12, para IPCA+ 7,48% (R$ 4,1 mi).
 **Prêmio alto:** TEPA11 a IPCA+ 35,49% (B3 negócios de 23/12), +2.842 pb no vencimento, R$ 8,7 mi; CRA021001PQ a IPCA+ 14,87% (B3 negócios de 23/12), +825 pb no vencimento, R$ 3,5 mi; SUMI17 a IPCA+ 14,68% (ANBIMA indicativa de 23/12), +759 pb na duration, R$ 17,0 mi; SUMI37 a IPCA+ 14,30% (ANBIMA indicativa de 23/12), +703 pb na duration, R$ 4,2 mi; 24K0003002 a CDI+ 6,30% (B3 negócios de 23/12), R$ 46,6 mi.
