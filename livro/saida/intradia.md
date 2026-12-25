@@ -8,7 +8,7 @@ Como falar: 'o juro real cedeu abaixo de 7,00%: quem comprou nos níveis maiores
 Fonte: Tesouro Transparente, base 23/12
 ids: C04-IPCA2029-baixo_7.0-2026-12-23
 
-[ATENÇÃO] E05 · BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?
+(pendente de slot anterior) [ATENÇÃO] E05 · BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?
 InfoMoney · 25/12 14h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Publicidade Quem investiu no Banco do Brasil (BBAS3) ao longo do ano de 2026 não teve motivos para comemorar, conforme mostra levantamento da Quantum.
@@ -22,10 +22,9 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BBAS3
 Como falar: 'saiu no InfoMoney: BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 25/12 14h00
-Push: intradia: 3 alertas de atenção — E05 BBAS3, E05 MCHI, E05 PETR4 · detalhe na sessão
 ids: E05-BBAS3-ed51bdd380-2026-12-25
 
-[ATENÇÃO] E05 · MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index ETF (159545.SZ)
+(pendente de slot anterior) [ATENÇÃO] E05 · MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index ETF (159545.SZ)
 Yahoo Finance · 25/12 10h51 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – 1 6 % ) :where(number-flow-svelte){line-height:1}number-flow-svelte > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} (+0.16%) At cl…
@@ -36,7 +35,7 @@ Como falar: 'saiu no Yahoo Finance: E Fund Management Co Ltd - Hang Seng HK Stoc
 Fonte: Yahoo Finance 25/12 10h51
 ids: E05-MCHI-90285f9bc4-2026-12-25
 
-[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
+(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
 Suno Noticias · 25/12 10h00 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Mercado Petrobras (PETR4) vai pagar dividendos em 2027?
@@ -53,29 +52,20 @@ Fonte: Suno Noticias 25/12 10h00
 ids: E05-PETR4-f18e11f0e7-2026-12-25
 
 Info (só linha no Fechamento):
-· E05 TSLA · Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY)
-· E05 MU · Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU)
-· E05 BTC · Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
-· E05 BTC · What Has Bitcoin Historically Done in the 30 Days After Christmas?
-· E05 SAPR4 · Sem água da Sanepar em Cascavel, moradora toma banho em lago público em pleno Natal
-· E05 AVGO · Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock (NASDAQ:AVGO)
-· E05 AVGO · The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash
-· E05 BTC · Russia’s largest bank opens bitcoin and ether trading to all clients
-· E05 BTC · We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas
-· E05 NVDA · Tech Tops 40% of the Market, Craig Johnson Says. That’s “Only Happened One Other Time.” Nvidia and Apple Should Worry
-· E05 ETH · Key facts: Ethereum Bitmine hits 5% supply; Sberbank starts ruble trade; ETFs draw $36.4 million
-· E05 NVDA · AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny
-· E05 BTC · BTC price news: Bitcoin zooms above $50,000 in Christmas rally
-· E05 JPM · JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan
-· E05 NVDA · Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power
-· E05 PETR4 · Petrobras investirá R$ 30 mi em pesquisa de combustível sustentável
-· E05 GOOGL · Key facts: Alphabet Cloud revenue rose; 2026 spending guidance set; Search revenue rose
+· E05 BTC · Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack
+· E05 NVDA · The Best 4 Stocks to Own for 2027 That Aren't Nvidia
+· E05 BTC · Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?
+· E05 TSLA · ‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week
+· E05 NVDA · SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027?
+· E05 JPM · JPMorgan Emerging Europe Middle East & Africa Securities Plc (1JR.SG) Seasonal returns chart
+· E05 GOOGL · Alphabet Inc. R (ABEC.DU) Q2 FY2026 earnings call transcript
+· E05 BABA · Alibaba Group Holding Limited (BABA) Stock forecasts
 · T01 CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 792,88 vs MM200 US$ 797,24 (-0,5%)
 
-Suprimidos pelo teto (viram linha do Fechamento): E05-PETR4-0c13f76290-2026-12-25 (teto de noticias), E05-GOOGL-da87beb680-2026-12-25 (teto de noticias), T01-CSPX-perda-2026-12-23 (teto de atenção)
+Suprimidos pelo teto (viram linha do Fechamento): T01-CSPX-perda-2026-12-23 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  C04 IPCA2029 — IPCA+ 2029 volta abaixo de 7,00% real: 6,92% (-5 bps), base 23/12
+· expirado  C04 IPCA2029 — IPCA+ 2029 volta abaixo de 7,00% real: 6,92% (-5 bps), base 23/12
 · expirado  C01 DI — A curva ABRIU: F30 8 pregões seguidos (-73 bps) (ajuste B3 23/12)
 · pendente  E05 BBAS3 — BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeir
 · pendente  E05 MCHI — MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low V
@@ -100,5 +90,5 @@ Alertas do dia (todos, com status):
 · linha     T12 JPM — JPM: 6 altas seguidas (+6,4% acumulado) a US$ 308,99
 · linha     T12 CVX — CVX: 6 altas seguidas (+8,9% acumulado) a US$ 208,50
 · linha     F03 BRENT — Brent cai a US$ 90,65 (-3,5% no dia)
-· (+154 notícias só manchete, em noticias.md)
+· (+162 notícias só manchete, em noticias.md)
 

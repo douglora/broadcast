@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 25/12 14h47
+NOTÍCIAS E FATOS · 25/12 16h15
 
-Pernas: noticias ok 20 novas (18 consultas; descartadas: 483 veículo fora da lista, 33 sem ativo, 27 teto) · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 8 novas (18 consultas; descartadas: 365 veículo fora da lista, 16 sem ativo, 0 teto); 4 falhas · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
 
@@ -269,8 +269,16 @@ Fonte: Yahoo Finance 22/12 21h30
 id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (145)
+## OUTRAS NOTÍCIAS (só manchete) (153)
 
+· BTC Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack (The Block) https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061
+· NVDA The Best 4 Stocks to Own for 2027 That Aren't Nvidia (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/best-4-stocks-own-2027-180301832.html
+· BTC Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-lost-nearly-half-value-175352124.html
+· TSLA ‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-fsd-mindblowing-says-elon-170717835.html
+· NVDA SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:1b9413291094b:0-sgov-etf-beat-bitcoin-nvidia-and-gold-in-2026-should-investors-buy-treasury-etfs-for-2027/
+· JPM JPMorgan Emerging Europe Middle East & Africa Securities Plc (1JR.SG) Seasonal returns chart (Yahoo Finance) https://uk.finance.yahoo.com/quote/1JR.SG/seasonality/
+· GOOGL Alphabet Inc. R (ABEC.DU) Q2 FY2026 earnings call transcript (Yahoo Finance) https://finance.yahoo.com/quote/ABEC.DU/earnings/ABEC.DU-Q2-2026-earnings_call-657320.html
+· BABA Alibaba Group Holding Limited (BABA) Stock forecasts (Yahoo Finance) https://uk.finance.yahoo.com/research/reports/MS_0P00013K81_AnalystReport_1797872245000
 · TSLA Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY) (Seeking Alpha) https://seekingalpha.com/news/4686607-catalyst-watch-santa-claus-rally-hopes-tesla-deliveries-and-ma-votes
 · MU Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU) (Seeking Alpha) https://seekingalpha.com/news/4686719-insider-trades-micron-broadcom-crowdstrike-among-notable-names
 · BTC Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:9ed6dc468094b:0-bitcoin-taps-50k-but-glassnode-warns-the-market-bottom-may-not-be-in/
@@ -323,12 +331,4 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · USDBRL Ouro fecha em leve alta em sessão de realização de lucros com PCE e dólar no radar (InfoMoney) https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/
 · GOOGL Google Tackles a Hidden Threat to Its AI Ambitions (TradingView (Reuters)) https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9rMGhDcWM3NWdGUjZ0U1JiVUg3SVp3Y1V5cWV5VnZzMWR2SUd1c2RKRkozN3dhajAxY2pEeFNmV2haenZEN2pFaWg4eG92OV9ZZS02dkZ3NWxaZ2U0eGxiR2ViVWlacHBRbEV0SF80NFZscXloUTJOZjV5cmpxY3kzV1Fmb3ZXaEcwZGlLb3dKaFN4R2x0UmVOaU5WaFd1bjZGMXUtZmlQT2pibjFn?oc=5
 · AVGO Broadcom: Downgrading To Hold Until I See A Clearer 2028 Picture (Seeking Alpha) https://seekingalpha.com/article/4979916-broadcom-downgrading-to-hold-until-i-see-a-clearer-2028-picture
-· USDBRL Ouro fecha em leve alta com inflação dos EUA e dólar no radar (Money Times) https://www.moneytimes.com.br/ouro-23-12-26-lils/
-· PETR4 PETR3: Petrobras assina contrato para FPSO de Albacora (Suno Noticias) https://www.suno.com.br/noticias/petr3-petrobras-contrato-fpso-albacora/
-· TSLA Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:1611db882094b:0-musk-claims-a-2-million-car-pace-tesla-built-1-76-million-over-four-quarters/
-· BTC Bitcoin slides 46% in 2026 and is on pace for the worst year since 2022 (Seeking Alpha) https://seekingalpha.com/news/4686397-bitcoin-slides-46-in-2026-and-is-on-pace-for-worst-year-since-2022
-· MU SA Asks: Is Micron a buy, sell or hold right now? (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:9661fb340094b:0-sa-asks-is-micron-a-buy-sell-or-hold-right-now/
-· TSLA Tesla delivers first Cybercab to private individual (Yahoo Finance) https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html
-· NVDA Nvidia chips in enemy drone report could increase regulatory scrutiny: analysts (Seeking Alpha) https://seekingalpha.com/news/4686272-nvidia-chips-in-enemy-drone-report-could-increase-regulatory-scrutiny-analysts
-· MRVL Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security (Yahoo Finance) https://uk.finance.yahoo.com/news/marvell-technology-mrvl-receives-nist-160811660.html
-· (+85 manchetes; lista completa em eventos/noticias.json)
+· (+93 manchetes; lista completa em eventos/noticias.json)
