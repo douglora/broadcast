@@ -1,4 +1,12 @@
-## Fechamento do livro · qua 23/12 · 22h13 de 24/12 BRT
+## Fechamento do livro · qua 23/12 · 22h03 de 25/12 BRT
+
+---
+
+### Correção do que já foi enviado
+
+- **CORREÇÃO tabela · BTC 24/12: saiu +3,0% a 48.413; o certo é +4,7% a 49.187**
+
+*O número entregue saiu de barra errada do Yahoo (contrato misturado, pregão faltando ou barra parcial); o certo vem da série já corrigida.*
 
 ---
 
@@ -23,13 +31,13 @@
 - **C02 · DI** Inclinação da curva DI: F35-F28 -22 bps em 5 pregões
 - **C06 · TESOURO** Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -20 bps na semana · implícita 2031/32 (descasado) -23 bps na semana
 
-*Mais 12 sinais de baixa prioridade em `alertas.md`.*
+*Mais 7 sinais de baixa prioridade em `alertas.md`.*
 
 ---
 
 ### Destaques do dia
 
-**Altas** KLBN4 +3,7% (fechou na máxima) · BTC +3,0% · RARA11 +2,0% (vol 1,4x) · DIRR3 +1,8% · BOTZ +1,8% (vol 0,5x)
+**Altas** KLBN4 +3,7% (fechou na máxima) · RARA11 +2,0% (vol 1,4x) · DIRR3 +1,8% · BOTZ +1,8% (vol 0,5x) · AXIA3 +1,5% (fechou na máxima)
 **Baixas** MRVL -2,4% (vol 0,3x) · SAPR4 -1,9% (vol 1,3x) · LITE -1,8% (vol 0,4x) · UGPA3 -1,7% (vol 0,4x) · COHR -1,7% (vol 0,4x)
 
 ---
@@ -39,7 +47,7 @@
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
 | **KLBN4** | +3,7% | investigar antes de comentar | sem causa no dado |
-| **MRVL** | -2,4% | descolou do setor (semicondutores (eua) -1,2% (mediana), SOX -0,9%; -1,2 p.p. da mediana); notícia a conferir (Yahoo Finance): Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security | notícia (conferir) |
+| **MRVL** | -2,4% | descolou do setor (semicondutores (eua) -1,2% (mediana), SOX -0,9%; -1,2 p.p. da mediana); investigar antes de comentar | sem causa no dado |
 | **RARA11** | +2,0% | investigar antes de comentar | sem causa no dado |
 
 *Grau: setorial = andou com a cesta; driver = acompanhou a commodity do par; documento = fato relevante ou 8-K do dia; sem causa no dado = investigar antes de comentar.*
@@ -113,7 +121,7 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | **AVGO** Broadcom | 398,38 | **-0,3** | +2,6 | +33 | +14 | +5,5 | +15 | +16 | +552 |
 | **MRVL** Marvell Technology | 160,61 | **-2,4** | -9,1 | +22 | -38 | -43 | +86 | +89 | +86 |
 | **INTC** Intel | 57,07 | **-1,6** | -2,6 | +4,1 | -55 | -57 | +58 | +55 | +20 |
-| **MU** Micron Technology | 760,19 | **-1,4** | -12 | +21 | -30 | -37 | +165 | +167 | +725 |
+| **MU** Micron Technology · data-com 28/12 | 760,19 | **-1,4** | -12 | +21 | -30 | -37 | +165 | +167 | +725 |
 | **TSM** Taiwan Semiconductor Manufacturing | 348,11 | **-0,5** | -2,5 | 0,0 | -23 | -20 | +18 | +16 | +212 |
 | **GFS** GlobalFoundries | 37,66 | **-1,0** | -6,4 | +3,7 | -20 | -56 | +6,1 | +8,6 | -39 |
 | **LITE** Lumentum Holdings | 632,33 | **-1,8** | -9,6 | +30 | -32 | -27 | +60 | +72 | +505 |
@@ -195,12 +203,12 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **USDBRL** Dolar/Real _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
 | **DXY** Indice Dolar DXY _(dia 23/12)_ | 106,37 | **+0,2** | -0,2 | +2,0 | +5,2 | +4,7 | +8,6 | +8,2 | +11 |
-| **BRENT** Petroleo Brent | 90,80 | **+0,2** | +1,3 | +2,3 | -15 | +21 | +46 | +49 | +18 |
-| **BTC** Bitcoin | 48.413 | **+3,0** | +8,1 | -19 | -43 | -19 | -45 | -45 | -4,7 |
-| **ETH** Ethereum | 1.537 | **+0,8** | +7,1 | -8,4 | -43 | -1,8 | -48 | -48 | -62 |
-| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 23/12)_ · mínima de 52 semanas | 88,89 | **-0,1** | -0,7 | -2,0 | -8,6 | -12 | -17 | -17 | -21 |
+| **BRENT** Petroleo Brent _(dia 24/12)_ | 90,80 | **+0,2** | +1,3 | +2,3 | -15 | +21 | +46 | +49 | +18 |
+| **BTC** Bitcoin | 49.386 | **+0,4** | +8,1 | -18 | -41 | -18 | -43 | -44 | -2,8 |
+| **ETH** Ethereum | 1.573 | **+0,8** | +3,8 | -7,0 | -42 | -0,2 | -46 | -47 | -61 |
+| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 24/12)_ · mínima de 52 semanas | 88,81 | **-0,1** | -0,9 | -2,1 | -8,6 | -12 | -17 | -17 | -21 |
 
-**Brent em reais:** a confirmar (dólar sem fechamento confirmado).
+**Brent em reais:** a confirmar (Brent e dólar sem fechamento confirmado).
 
 ---
 
@@ -208,11 +216,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 603 | +0,5 | +0,8 | -1,1 | 25/12 |
-| **Minerio de ferro Dalian** | 82 | -1,3 | -1,8 | -6,1 | 25/12 |
+| **Celulose fibra longa** | 604 | +0,5 | +0,8 | -1,1 | 25/12 |
+| **Minerio de ferro Dalian** | 83 | -1,3 | -1,8 | -6,1 | 25/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.554 a USD/CNY 6,68 = US$ 682/t com IVA
-- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 620 a USD/CNY 6,68 = US$ 93/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.550 a USD/CNY 6,67 = US$ 682/t com IVA
+- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 628 a USD/CNY 6,67 = US$ 94/t com IVA
 
 ---
 
@@ -253,14 +261,16 @@ Inflação implícita 2029 6,13% · 2032 5,96% · 2031/32 (descasado) 5,87% · F
 
 ---
 
-### Notícias e fatos · 12
+### Notícias e fatos · 13
 
-- **VALE3** VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026? (InfoMoney · 24/12) [abrir a fonte](https://www.infomoney.com.br/mercados/vale3-quanto-valeriam-r-10-mil-investidos-na-vale-em-janeiro-de-2026/)
+- **TSLA** GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO (Yahoo Finance · 25/12) [abrir a fonte](https://finance.yahoo.com/markets/stocks/articles/gm-beat-tesla-stock-two-164246793.html)
+  *Por que importa:* oferta de acoes ou divida altera a base acionaria ou a alavancagem
+- **BBAS3** BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026? (InfoMoney · 25/12) [abrir a fonte](https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/)
   *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
-- **ITUB4** Itaú deixa IPO da Avenue de lado e planeja assumir 100% da empresa em 5 anos, diz CEO da Avenue (Estadao · 24/12) [abrir a fonte](https://www.estadao.com.br/economia/entrevista-roberto-lee-avenue-itau/)
-  *Por que importa:* troca no comando reabre a discussao de estrategia e de alocacao de capital
-- **NVDA** Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative (Fortune · 24/12) [abrir a fonte](https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/)
-  *Por que importa:* mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+- **MCHI** E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index ETF (159545.SZ) (Yahoo Finance · 25/12) [abrir a fonte](https://ca.finance.yahoo.com/quote/159545.SZ/chart/)
+  *Por que importa:* provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+- **PETR4** Petrobras (PETR4) vai pagar dividendos em 2027? (Suno Noticias · 25/12) [abrir a fonte](https://www.suno.com.br/noticias/petrobras-petr4-dividendos-2027/)
+  *Por que importa:* provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
 - **AXIA3** Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a… (CVM · 23/12) [abrir a fonte](https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604549)
   *Por que importa:* fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
 - **CURY3** Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito (Money Times · 23/12) [abrir a fonte](https://www.moneytimes.com.br/cury-cury3-anuncia-r-120-milhoes-em-dividendos-veja-quem-tem-direito/)
@@ -288,6 +298,7 @@ Inflação implícita 2029 6,13% · 2032 5,96% · 2031/32 (descasado) 5,87% · F
 
 - **qui 24/12** 11:00 — Leilao do Tesouro: NTN-B
 - **seg 28/12** 08:25 — Relatorio Focus (BCB)
+- **seg 28/12** — ex-dividendo MU US$ 0,15 (último provento, Yahoo)
 - **ter 29/12** 11:00 — Leilao do Tesouro: LTN/NTN-F
 - **ter 29/12** — ex-dividendo BBDC4 R$ 0,02 (último provento, Yahoo)
 - **seg 04/01** — ex-dividendo ITUB4 R$ 0,02 (último provento, Yahoo)
@@ -297,11 +308,11 @@ Inflação implícita 2029 6,13% · 2032 5,96% · 2031/32 (descasado) 5,87% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 22h13 · DI ajuste D0 · Tesouro base 23/12 · UST CMT 24/12 · PTAX 24/12
-**Lacunas:** DXY sem barra de 24/12 (última 23/12); USDBRL: fechamento das 17h de 24/12 indisponível; a barra diária do Yahoo não confirma o dólar do dia; variação do dia a confirmar; DXY: barra de 24/12 é o início da sessão seguinte (última cotação 18:04 de Nova York); barra descartada, fica a de 23/12.
+**Relógios:** Yahoo 22h03 · DI ajuste D0 · Tesouro base 23/12 · UST CMT 24/12 · PTAX 24/12
+**Lacunas:** DXY sem barra de 25/12 (última 23/12); BRENT sem barra de 25/12 (última 24/12); USDBRL: fechamento das 17h de 25/12 indisponível; a barra diária do Yahoo não confirma o dólar do dia; variação do dia a confirmar; DXY: barra de 24/12 é o início da sessão seguinte (última cotação 18:04 de Nova York); barra descartada, fica a de 23/12.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
-Minério: proxy Dalian 620 CNY/t (2026-12-25).
-Celulose: proxy SHFE SP (fibra longa) 4.554 CNY/t; BHKP sem série diária.
+Minério: proxy Dalian 628 CNY/t (2026-12-25).
+Celulose: proxy SHFE SP (fibra longa) 4.550 CNY/t; BHKP sem série diária.
 **Fontes:** Yahoo Finance · B3 Boletim Diário · Tesouro Transparente · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*

@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 25/12 20h49
+NOTÍCIAS E FATOS · 25/12 22h03
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 480 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 477 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 0 novos de 13 (6 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (6)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
 [ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
 CVM · entregue 23/12/2026 19:03
@@ -20,72 +20,8 @@ Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Admi
 Fonte: CVM 23/12
 id: E03-AXIA3-1604549-2026-12-23 · status: expirado · íntegra disponível
 
-[INFO] E03 · ALUP4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 23/12/2026 18:49 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604468
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: ALUP4
-Como falar: 'a Alupar publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 23/12
-id: E03-ALUP4-1604468-2026-12-23 · status: linha
 
-[INFO] E03 · CURY3 · Aviso aos Acionistas: Outros avisos
-CVM · entregue 23/12/2026 18:19 · Outros avisos
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604451
-Por que importa: aviso aos acionistas traz provento, data-com ou evento societario que muda o fluxo ao acionista
-Ativos: CURY3
-Como falar: 'a Cury Construtora e Incorporadora publicou aviso aos acionistas sobre Outros avisos'
-Fonte: CVM 23/12
-id: E03-CURY3-1604451-2026-12-23 · status: linha
-
-[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 23/12/2026 18:01 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604434
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: PETR4
-Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 23/12
-id: E03-PETR4-1604434-2026-12-23 · status: linha
-
-[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 23/12/2026 09:52 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604231
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: PETR4
-Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 23/12
-id: E03-PETR4-1604231-2026-12-23 · status: linha
-
-[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 23/12/2026 09:28 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604225
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: PETR4
-Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 23/12
-id: E03-PETR4-1604225-2026-12-23 · status: linha
-
-
-## SEC (8-K, 6-K, 10-Q, 10-K) (1)
-
-[INFO] E04 · TSM · 6-K: 6-K
-SEC EDGAR · aceito 23/12 08h00 · 6-K
-Do documento:
-  – 6-K  1  tsm-monthend6kx20261223.htm  6-K  1934 Act Registration No. 1-14700   UNITED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C.
-  – The changes in the shareholdings of TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC:   Title Name Number of shares held as of Changes   10/31…
-  – Lu 299,891 304,891 5,000   Vice President Lipen Yuan 9,000 10,000 1,000   Note: Shareholdings include shares held by the related parties.
-  – The changes in the pledge of TSMC common shares by TSMC board of directors, executive officers and shareholders who own more than 10% of total outstanding common shares of TSMC: None.
-  – The acquisition and disposition of assets by TSMC and its subsidiaries: (1) Machinery equipment: NT$865 million of disposition.
-  – (2) Equity investment: US$15 million of acquisition.
-Link: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm
-Por que importa: 6-K e o relatorio de emissor estrangeiro: resultado, provento ou fato relevante do pais de origem
-Ativos: TSM
-Como falar: 'a TSM protocolou 6-K na SEC (6-K)'
-Fonte: SEC EDGAR 2026-12-23
-id: E04-TSM-26000884-2026-12-23 · status: linha · íntegra disponível
-
-
-## NOTÍCIAS COM MATERIALIDADE (14)
+## NOTÍCIAS COM MATERIALIDADE (13)
 
 [ATENÇÃO] E05 · TSLA · GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO
 Yahoo Finance · 25/12 13h42 · fonte única · licença: resumo
@@ -268,25 +204,15 @@ Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI rev
 Fonte: TradingView (Reuters) 23/12 07h00
 id: E05-AVGO-06d84a4d08-2026-12-23 · status: expirado
 
-[ATENÇÃO] E05 · TSLA · Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
-Yahoo Finance · 22/12 21h30 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – The family of an Illinois doctor who was decapitated in a 2025 collision with a tractor-trailer amended their complaint on Dec.
-  – 21 to include Tesla (NASDAQ: TSLA) — the maker of the victim's vehicle and the Autopilot system that they allege failed to save his life.
-  – Must Read - You can now become a landlord for $100 — thanks to this platform backed by Jeff Bezos (and no, you don't need to chase rent or fix leaky faucets) - Dave Ramsey warns nearly 50% of Americans are making 1 big…
-  – As a result, the "Tesla drove beneath the trailer at highway speed, shearing through the cabin and killing Dr. Imam instantly," according to the press release.
-  – "Tesla's Autopilot fairy tale killed Dr. Imam," Todd Poses, one of the family's legal representatives, said in the press release.
-  – The Imam family's lawsuit calls the claims "demonstrably untrue" and points to the March 2019 death of Tesla driver Jeremy Banner, which happened under "eerily similar circumstances."
-Link: https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: TSLA
-Como falar: 'saiu no Yahoo Finance: Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truc…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 22/12 21h30
-id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 
+## OUTRAS NOTÍCIAS (só manchete) (59)
 
-## OUTRAS NOTÍCIAS (só manchete) (162)
-
+· AVGO How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html
+· GOOGL Alphabet Inc. (GOOG) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/GOOG/
+· AMD Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-amd-near-480-export-174751086.html
+· PETR4 Imposto de exportação de petróleo é prorrogado: como afeta Petrobras, Brava e PRIO? (InfoMoney) https://www.infomoney.com.br/mercados/imposto-de-exportacao-de-petroleo-e-prorrogado-como-afeta-petrobras-brava-e-prio/?utm_source=prensaautomata&utm_medium=email&utm_campaign=prensa-2026-12-25&amp
+· JPM Key facts: Strategy sold shares; JPMorgan stake fell; 855,000 bitcoin about $22B below cost (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:445278f2caaf8:0-key-facts-strategy-sold-shares-jpmorgan-stake-fell-855-000-bitcoin-about-22b-below-cost/
+· GOOGL ALPHABET INC-A (GOOGL-USD.SW) Q2 FY2026 earnings call transcript (Yahoo Finance) https://finance.yahoo.com/quote/GOOGL-USD.SW/earnings/GOOGL-USD.SW-Q2-2026-earnings_call-657320.html
 · NVDA Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-move-next-202802282.html
 · NVDA 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html
 · KO 3 Reasons to Buy Coca-Cola Stock Before 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3-reasons-buy-coca-cola-200502664.html
@@ -340,11 +266,3 @@ id: E05-TSLA-2cd120f95c-2026-12-23 · status: linha
 · MU SA Asks: Is Micron a buy, sell or hold right now? (MU) (Seeking Alpha) https://seekingalpha.com/news/4686388-sa-asks-is-micron-a-buy-sell-or-hold-right-now
 · AVGO Hold Broadcom Near $391: Hock Tan’s $63B Financing Push — Trim Over $415, Reload at $345 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-broadcom-near-391-hock-173805094.html
 · USDBRL Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63% (g1) https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml
-· NVDA ‘Big Short’ Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:9907ace79094b:0-big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/
-· PETR4 Petrobras e EDF fecham acordo de R$ 1,2 bilhão para usina eólica na Bahia (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/autoproducao/petrobras-e-edf-fecham-parceria-de-r-12-bilhao-para-usina-eolica-na-bahia/
-· BRENT Petróleo cai 3% após Trump descartar ação militar imediata contra Irã (Money Times) https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/
-· NVDA Elon Musk's Massive Chip Spending Puts Nvidia in a Bind (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:0050abf75094b:0-elon-musk-s-massive-chip-spending-puts-nvidia-in-a-bind/
-· NVDA Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution (Reuters) https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/
-· MU Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-micron-203502716.html
-· USDBRL Dólar firma queda a R$ 5,65 com anúncio de equipe de Trabuco antes do Natal (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/23/dolar-e-bolsa-fechamento-23-de-dezembro-de-2026.ghtm
-· (+102 manchetes; lista completa em eventos/noticias.json)

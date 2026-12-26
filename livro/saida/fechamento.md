@@ -1,45 +1,48 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · qua 23/12 · 22h13 de 24/12 BRT
-Relógios: Yahoo 22h13 · DI ajuste D0 · Tesouro base
+FECHAMENTO DO LIVRO · qua 23/12 · 22h03 de 25/12 BRT
+Relógios: Yahoo 22h03 · DI ajuste D0 · Tesouro base
   23/12 · UST CMT 24/12 · PTAX 24/12
 
-ALERTAS DO DIA (30 · 2 críticos)
+ALERTAS DO DIA (26 · 2 críticos)
 [CRÍTICO] C04 IPCA+ 2029 volta abaixo de 7,00% real:
           6,92% (-5 bps), base 23/12
 [CRÍTICO] C01 A curva ABRIU: F30 8 pregões seguidos
           (-73 bps) (ajuste B3 23/12)
-[ATENÇÃO] E05 VALE3 · VALE3: quanto valeriam R$ 10
-          mil investidos na Vale em janeiro de 2026?
-[ATENÇÃO] E05 ITUB4 · Itaú deixa IPO da Avenue de
-          lado e planeja assumir 100% da empresa em
-          5 anos, diz CEO da Avenue
-[ATENÇÃO] E05 NVDA · Nvidia put its name behind $118
-          billion in guarantees for the AI boom. S&P
-          just cut its debt rating, outlook negative
+[ATENÇÃO] E05 TSLA · GM Is About to Beat Tesla Stock
+          Two Years in a Row for the First Time
+          Since Its 2010 IPO
+[ATENÇÃO] E05 BBAS3 · BBAS3: quanto renderam R$ 10
+          mil investidos no Banco do Brasil em
+          janeiro de 2026?
+[ATENÇÃO] E05 MCHI · E Fund Management Co Ltd - Hang
+          Seng HK Stock Connect High Dividend Low
+          Volatility Index ETF (159545.SZ)
+[ATENÇÃO] E05 PETR4 · Petrobras (PETR4) vai pagar
+          dividendos em 2027?
 [ATENÇÃO] C05 Pre 2029 FECHA 16 bps (PU +0,4%) · Pre
           2032 FECHA 16 bps (PU +0,8%) (base 23/12)
 [ATENÇÃO] C03 Prefixado em nível: Pre 2029 cruzou
           13,50% (agora 13,39%)
-[ATENÇÃO] C02 Inclinação da curva DI: F35-F28 -22
-          bps em 5 pregões
-(+22 em alertas.md)
+(+18 em alertas.md)
 
-ALTAS  KLBN4 +3,7% · BTC +3,0% · RARA11 +2,0% ·
-       DIRR3 +1,8% · BOTZ +1,8%
+ALTAS  KLBN4 +3,7% · RARA11 +2,0% · DIRR3 +1,8% ·
+       BOTZ +1,8% · AXIA3 +1,5%
 BAIXAS MRVL -2,4% · SAPR4 -1,9% · LITE -1,8% · UGPA3
        -1,7% · COHR -1,7%
 
-NOTÍCIAS E FATOS (12 com materialidade ·
+NOTÍCIAS E FATOS (13 com materialidade ·
   noticias.md)
-· VALE3 VALE3: quanto valeriam R$ 10 mil investidos
-  na Vale em janeiro de 2026? (InfoMoney)
-· ITUB4 Itaú deixa IPO da Avenue de lado e planeja
-  assumir 100% da empresa em 5 anos, diz CEO da
-  Avenue (Estadao)
-· NVDA Nvidia put its name behind $118 billion in
-  guarantees for the AI boom. S&P just cut its debt
-  rating, outlook negative (Fortune)
+· TSLA GM Is About to Beat Tesla Stock Two Years in
+  a Row for the First Time Since Its 2010 IPO (Yahoo
+  Finance)
+· BBAS3 BBAS3: quanto renderam R$ 10 mil investidos
+  no Banco do Brasil em janeiro de 2026? (InfoMoney)
+· MCHI E Fund Management Co Ltd - Hang Seng HK Stock
+  Connect High Dividend Low Volatility Index ETF
+  (159545.SZ) (Yahoo Finance)
+· PETR4 Petrobras (PETR4) vai pagar dividendos em
+  2027? (Suno Noticias)
 · AXIA3 Fato Relevante: O seu Conselho de
   Administração aprovou, o resgate de 44.526.144
   ações preferenciais classe “C” (“PNC”),
@@ -47,9 +50,7 @@ NOTÍCIAS E FATOS (12 com materialidade ·
   (CVM)
 · CURY3 Cury (CURY3) anuncia R$ 120 milhões em
   dividendos; veja quem tem direito (Money Times)
-· PETR4 Quanto renderam R$ 10 mil investidos na
-  Petrobras em janeiro de 2026? (InfoMoney)
-  (+6)
+  (+7)
 
 CURVAS · taxa (Δ bps)
 DI (D0, Δ dia·sem bps) F28 13,49 (-4·-14) F29 13,35
@@ -73,6 +74,8 @@ LEITURA DA MESA
 AGENDA
 qui 24/12 11:00 Leilao do Tesouro: NTN-B
 seg 28/12 08:25 Relatorio Focus (BCB)
+seg 28/12 ex-dividendo MU US$ 0,15 (último provento,
+    Yahoo)
 ter 29/12 11:00 Leilao do Tesouro: LTN/NTN-F
 ter 29/12 ex-dividendo BBDC4 R$ 0,02 (último
     provento, Yahoo)
@@ -81,13 +84,13 @@ seg 04/01 ex-dividendo ITUB4 R$ 0,02 (último
 qua 06/01 ex-dividendo JPM US$ 1,65 (último
     provento, Yahoo)
 
-LACUNAS: DXY sem barra de 24/12 (última 23/12);
-  USDBRL: fechamento das 17h de 24/12 indisponível;
-  a barra diária do Yahoo não confirma o dólar do
-  dia; variação do dia a confirmar; DXY: barra de
-  24/12 é o início da sessão seguinte (última
-  cotação 18:04 de Nova York); barra descartada,
-  fica a de 23/12.
+LACUNAS: DXY sem barra de 25/12 (última 23/12);
+  BRENT sem barra de 25/12 (última 24/12); USDBRL:
+  fechamento das 17h de 25/12 indisponível; a barra
+  diária do Yahoo não confirma o dólar do dia;
+  variação do dia a confirmar; DXY: barra de 24/12 é
+  o início da sessão seguinte (última cotação 18:04
+  de Nova York); barra descartada, fica a de 23/12.
 Fontes: Yahoo Finance · B3 Boletim Diário · Tesouro
   Transparente · Treasury.gov CMT · BCB
 ```
@@ -172,10 +175,10 @@ CURY3  Cury      26,75 +1,1 +1,3 +5,3  -20  -11  -11
 Macro
 USDBR* USD/BRL       -    -    -    -    -    -    -
 DXY*   DXY      106,37 +0,2 -0,2 +2,0 +4,7 +8,6 +8,2
-BRENT  Brent     90,80 +0,2 +1,3 +2,3  +21  +46  +49
-BTC    BTC      48.413 +3,0 +8,1  -19  -19  -45  -45
-ETH    ETH       1.537 +0,8 +7,1 -8,4 -1,8  -48  -48
-MINER* Minerio   88,89 -0,1 -0,7 -2,0  -12  -17  -17
+BRENT* Brent     90,80 +0,2 +1,3 +2,3  +21  +46  +49
+BTC    BTC      49.386 +0,4 +8,1  -18  -18  -43  -44
+ETH    ETH       1.573 +0,8 +3,8 -7,0 -0,2  -46  -47
+MINER* Minerio   88,81 -0,1 -0,9 -2,1  -12  -17  -17
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P
@@ -191,6 +194,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 620 CNY/t (2026-12-25).
-Celulose: proxy SHFE SP (fibra longa) 4.554 CNY/t;
+Minério: proxy Dalian 628 CNY/t (2026-12-25).
+Celulose: proxy SHFE SP (fibra longa) 4.550 CNY/t;
 BHKP sem série diária.
