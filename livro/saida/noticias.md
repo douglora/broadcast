@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 13h05
+NOTÍCIAS E FATOS · 28/12 14h05
 
-Pernas: noticias ok 8 novas (18 consultas; descartadas: 487 veículo fora da lista, 29 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 11 novas (18 consultas; descartadas: 465 veículo fora da lista, 27 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (7)
 
@@ -11,7 +11,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: CURY3
 Como falar: 'saiu no ADVFN: Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 28/12 09h40
-id: E05-CURY3-63562b0aa8-2026-12-28 · status: pendente
+id: E05-CURY3-63562b0aa8-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment
 TradingView (Reuters) · 28/12 08h00 · fonte única · licença: manchete
@@ -20,7 +20,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA · MRVL
 Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 28/12 08h00
-id: E05-NVDA-8f62374d73-2026-12-28 · status: pendente
+id: E05-NVDA-8f62374d73-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
 ADVFN · 28/12 09h25 · fonte única · licença: manchete
@@ -82,8 +82,19 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (53)
+## OUTRAS NOTÍCIAS (só manchete) (64)
 
+· TSLA Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents (Fortune) https://fortune.com/2026/12/28/byd-tesla-elon-musk-patents-chinese-car-ban/
+· MELI34 Aneel adia para maio simplificação de regras de migração para mercado livre (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/aneel-adia-para-maio-simplificacao-de-regras-de-migracao-para-mercado-livre/
+· COHR AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR? (Yahoo Finance) https://finance.yahoo.com/technology/articles/aaoi-rides-surging-data-center-152500345.html
+· NVDA US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:adb3cc3df094b:0-us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/
+· AVGO How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/investors-may-respond-broadcom-avgo-150925446.html
+· INTC Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/intel-ai-chip-2-million-142706181.html
+· BABA Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (Yahoo Finance) https://uk.finance.yahoo.com/news/microsoft-vs-alibaba-ai-cloud-142300812.html
+· KO PepsiCo vs. Coca-Cola: Which Giant Has the Competitive Edge? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:d97cc81c7094b:0-pepsico-vs-coca-cola-which-giant-has-the-competitive-edge/
+· NVDA NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-fell-nearly-24-2026-130414340.html
+· BABA SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) — Investors Who Suffer… (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/28/3427631/0/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-alibaba-group-holding-limited-nyse-baba-investors-who-suffered-losses-are-encouraged-to-contact-the-.html
+· GOOGL Alphabet Is Down 10% in 2026. Is It a Buy for 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alphabet-down-10-2026-buy-103502908.html
 · NVDA After Its CEO Reversal, Could NVIDIA Stock Swing Big? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ceo-reversal-could-nvidia-stock-154005431.html
 · DI Ataque a Cuba pode criar mais um entrave para queda da Selic em 2027; entenda (InfoMoney) https://www.infomoney.com.br/economia/ataque-eua-cuba-impacto-selic-2027/
 · BTC Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:979d348f0094b:0-bitcoin-s-low-risk-signal-is-back-last-time-btc-hit-87k-then-crashed-to-41k/
@@ -133,7 +144,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · GOOGL Fujitsu Limited Signs Google Cloud Deal, Targets Japan Platform by 2027 (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:6441a5ca35f9f:0-fujitsu-limited-signs-google-cloud-deal-targets-japan-platform-by-2027/
 · CVX Chevron Corporation (CVX.MX) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/CVX.MX/
 · USDBRL Dólar sobe globalmente após ataque dos EUA a Cuba impulsionar busca por refúgio (InfoMoney) https://www.infomoney.com.br/mercados/dolar-sobe-globalmente-apos-ataque-dos-eua-a-cuba-impulsionar-busca-por-refugio/
-· UST Treasury yields are slightly lower as traders return from holidays (CNBC) https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html
-· BRENT OPEC Monthly Oil Market Report, December 2026 (Seeking Alpha) https://seekingalpha.com/article/4980528-opec-monthly-oil-market-report-december-2026
-· DI Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1 (Estadao) https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3pGYmFRcXprdGMyWGpmUzE0bUlYZHJqSE50Mm1WVENQUmlmanliM0F2RHk3YmFaMVQzZTI4R0FZRzFuUU5MXzRNc2FmS1dsMG5nV3dGR0tYdkdhai1TNlZScEdDbGR0QjR2dXcta0QzZ2RVaDZaQ1JGY0dlSDBFTFpfbzJfMWpqaUpNbzkzNWNGcWZQdzJMWnN5b21jWTlQcjRyNzVpMGZqRHFxM3JYeUpuQlVYMW9YTmRsbnkxUlRZUm1QWmlIUnpIMEtOaFo2Z0VINXQ5VTFkT3VUbGZmbnZFN2rSAeoBQVVfeXFMTV83Ml9TemxOMC1ybWFwNlNYZnlVLTNYWG1icWlCeVcyVTgzTVhXMGI5U2xpdzZiTkdmOHhxTk5OU21JbE9UWHczNjVnQ1FYQ2JXRVIxbFJSSmVINEZ0RzdWZFJrbHh6YWQ2TkFEZHJublhzOWd6a0dPVEJaX25GLW5KNUtkY1hmYzV1MnhHeWNWdDB5NF9xcGgwRG0yc2QwTjdxVWQtN0NqbnU3ZkdWOUtvZndGd1ZWYTFFZEt0RjJnLWhlc1BORk0wV0pJMjMxTWpoMnJuWDYybmZGb3Zha1hXMUxjQmttV0V3?oc=5
-· USDBRL Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026 (Estadao) https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5
+· (+4 manchetes; lista completa em eventos/noticias.json)
