@@ -1,6 +1,23 @@
-NOTÍCIAS E FATOS · 28/12 18h30
+NOTÍCIAS E FATOS · 28/12 20h17
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 507 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 507 veículo fora da lista, 33 sem ativo, 7 teto) · cvm ok 1 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[ATENÇÃO] E03 · AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício social de 2027, de R$ 12 a R$ 14 bilhões para de R$ 13 a 15 bilhões.
+CVM · entregue 28/12/2026 19:19
+Do documento:
+  – A atualização será refletida na seção 3 do Formulário de Referência da Companhia, observados os prazos  previstos na regulamentação aplicável.
+  – As demais projeções da seção 3 permanecem inalteradas.
+  – The update will be reflected in section 3 of the Company’s Reference Form, within the deadlines set by  applicable regulations.
+  – The other projections in section 3 remain unchanged.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605068
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou fato relevante sobre Revisou sua projeção de investimentos para o exercício social de 2027…'
+Fonte: CVM 28/12
+id: E03-AXIA3-1605068-2026-12-28 · status: pendente · íntegra disponível
+
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -98,8 +115,22 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (104)
+## OUTRAS NOTÍCIAS (só manchete) (118)
 
+· BRENT Why Iraq Won't Leave OPEC in 2027 (OilPrice.com) https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html
+· USDBRL Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis; Magalu salta 12% (Exame) https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/
+· JPM JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html
+· GOOGL Weekly Recap: Fujitsu resells Google’s air-gapped cloud and sets post-quantum rollout (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:baedb4330229e:0-weekly-recap-fujitsu-resells-google-s-air-gapped-cloud-and-sets-post-quantum-rollout/
+· USDBRL Dólar sobe a R$ 5,6796 após ataque dos EUA a Cuba (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/dolar-sobe-a-r-56796-apos-ataque-dos-eua-a-cuba.htm
+· PETR4 Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-petrobras-ataque-eua-cuba/
+· ETH Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:438822f0d094b:0-ethereum-staking-takes-its-biggest-hit-since-may-did-eth-flood-binance/
+· USDBRL Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/
+· MU Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html
+· NVDA NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html
+· NOK Nokia Oyj (NOK) Latest Stock News & Headlines (Yahoo Finance) https://finance.yahoo.com/quote/NOK/news/
+· NVDA Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/forget-palantir-nvidia-comfort-systems-161202726.html
+· NVDA Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/cathie-wood-flagship-ark-fund-160319635.html
+· GOOGL Alphabet Inc. (GOOGL) Latest Press Releases & Corporate News (Yahoo Finance) https://finance.yahoo.com/quote/GOOGL/press-releases/
 · TSLA Tesla In 2027: Little Reason For Excitement After A Rocky 2026 (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026
 · AMD AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:7f29f8955094b:0-amd-s-17-billion-forecast-meets-new-chip-export-rules-on-january-1/
 · INTC Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:748d2bbdf094b:0-intel-s-data-center-sales-jumped-78-but-its-forecast-points-lower/
@@ -146,18 +177,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · NVDA US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:adb3cc3df094b:0-us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/
 · AVGO How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/investors-may-respond-broadcom-avgo-150925446.html
 · INTC Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/intel-ai-chip-2-million-142706181.html
-· BABA Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (Yahoo Finance) https://uk.finance.yahoo.com/news/microsoft-vs-alibaba-ai-cloud-142300812.html
-· KO PepsiCo vs. Coca-Cola: Which Giant Has the Competitive Edge? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:d97cc81c7094b:0-pepsico-vs-coca-cola-which-giant-has-the-competitive-edge/
-· NVDA NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-fell-nearly-24-2026-130414340.html
-· BABA SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) — Investors Who Suffer… (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/28/3427631/0/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-alibaba-group-holding-limited-nyse-baba-investors-who-suffered-losses-are-encouraged-to-contact-the-.html
-· GOOGL Alphabet Is Down 10% in 2026. Is It a Buy for 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alphabet-down-10-2026-buy-103502908.html
-· NVDA After Its CEO Reversal, Could NVIDIA Stock Swing Big? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ceo-reversal-could-nvidia-stock-154005431.html
-· DI Ataque a Cuba pode criar mais um entrave para queda da Selic em 2027; entenda (InfoMoney) https://www.infomoney.com.br/economia/ataque-eua-cuba-impacto-selic-2027/
-· BTC Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:979d348f0094b:0-bitcoin-s-low-risk-signal-is-back-last-time-btc-hit-87k-then-crashed-to-41k/
-· USDBRL Juros futuros operam em alta, alinhados ao dólar e aos Treasuries (UOL Economia) https://tnonline.uol.com.br/noticias/economia/juros-futuros-operam-em-alta-alinhados-ao-dolar-e-aos-treasuries-1185412
-· BTC Strive Says Between December 19, 2026 - December 24, 2026, Purchases 94 Bitcoin At Average Price Of $48,344 Per Bitcoin (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48301W:0-strive-says-between-december-19-2026-december-24-2026-purchases-94-bitcoin-at-average-price-of-48-344-per-bitcoin/
-· MRVL Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day (TradingView (Reuters)) https://www.tradingview.com/news/zacks:9e0c9c621094b:0-marvell-and-wingstop-have-been-highlighted-as-zacks-bull-and-bear-of-the-day/
-· USDBRL Dólar sobe a R$ 5,67 e Bolsa cai 0,44% após ataques dos EUA a Cuba (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-sobe-a-r-568-apos-ataques-dos-eua-a-cuba.ghtm
-· ETH Current price of Ethereum for December 28, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-28-2026/
-· BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/28/3427746/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
-· (+44 manchetes; lista completa em eventos/noticias.json)
+· (+58 manchetes; lista completa em eventos/noticias.json)

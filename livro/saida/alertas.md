@@ -11,21 +11,45 @@ Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contra
 Fonte: Tesouro Transparente base 28/12; BCB Focus · ajuste B3 28/12
 ids: C01-DI-fechou-2026-12-28, C06-TESOURO-implicita-2026-12-28
 
+[ATENÇÃO] E03 · AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício social de 2027, de R$ 12 a R$ 14 bilhões para de R$ 13 a 15 bilhões.
+CVM · entregue 28/12/2026 19:19
+Do documento:
+  – A atualização será refletida na seção 3 do Formulário de Referência da Companhia, observados os prazos  previstos na regulamentação aplicável.
+  – As demais projeções da seção 3 permanecem inalteradas.
+  – The update will be reflected in section 3 of the Company’s Reference Form, within the deadlines set by  applicable regulations.
+  – The other projections in section 3 remain unchanged.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605068
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: AXIA3
+Como falar: 'a Axia Energia publicou fato relevante sobre Revisou sua projeção de investimentos para o exercício social de 2027…'
+Fonte: CVM 28/12
+Push: [ATENÇÃO] AXIA3 · Fato Relevante · detalhe na sessão
+ids: E03-AXIA3-1605068-2026-12-28
+
 Info (só linha no Fechamento):
-· E05 TSLA · Tesla In 2027: Little Reason For Excitement After A Rocky 2026 (NASDAQ:TSLA)
-· E05 AMD · AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1
-· E05 INTC · Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower
-· E05 TSM · TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint
-· E05 BTC · Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
-· E05 AVGO · Is Broadcom Stock a Buy Right Now?
+· E05 BRENT · Why Iraq Won't Leave OPEC in 2027
+· E05 USDBRL · Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis; Magalu salta 12%
+· E05 JPM · JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?
+· E05 GOOGL · Weekly Recap: Fujitsu resells Google’s air-gapped cloud and sets post-quantum rollout
+· E05 USDBRL · Dólar sobe a R$ 5,6796 após ataque dos EUA a Cuba
+· E05 PETR4 · Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba
+· E05 ETH · Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance?
+· E05 USDBRL · Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba
+· E05 MU · Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why
+· E05 NVDA · NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally
+· E05 NOK · Nokia Oyj (NOK) Latest Stock News & Headlines
+· E05 NVDA · Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years
+· E05 NVDA · Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount
+· E05 GOOGL · Alphabet Inc. (GOOGL) Latest Press Releases & Corporate News
 · T10 AVGO no máximo de força relativa em 63 sessões contra SOX: +30% vs +6,9% em 20 sessões (+21% relativo)
 · T12 CVX: 8 altas seguidas (+11% acumulado) a US$ 213,22
 
 Suprimidos pelo teto (viram linha do Fechamento): T10-AVGO-máximo-2026-12-28 (teto de atenção), T12-CVX-altas_8-2026-12-28 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) (ajuste B3 28/12)
-· pendente  C06 TESOURO — Inflação implícita: implícita 2029 +213 bps acima do Focus · implícita 2032 cruz
+· expirado  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) (ajuste B3 28/12)
+· pendente  E03 AXIA3 — AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício s
+· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +213 bps acima do Focus · implícita 2032 cruz
 · linha     T10 AVGO — AVGO no máximo de força relativa em 63 sessões contra SOX: +30% vs +6,9% em 20 s
 · linha     T12 CVX — CVX: 8 altas seguidas (+11% acumulado) a US$ 213,22
 · linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
@@ -44,4 +68,4 @@ Alertas do dia (todos, com status):
 · linha     T12 MU — MU: 6 quedas seguidas (-13% acumulado) a US$ 746,26
 · linha     T12 PETR4 — PETR4: 6 altas seguidas (+10% acumulado) a R$ 41,62
 · linha     T12 MELI34 — MELI34: 6 altas seguidas (+6,5% acumulado) a R$ 71,83
-· (+106 notícias só manchete, em noticias.md)
+· (+120 notícias só manchete, em noticias.md)
