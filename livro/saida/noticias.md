@@ -1,8 +1,24 @@
-NOTÍCIAS E FATOS · 28/12 14h05
+NOTÍCIAS E FATOS · 28/12 15h05
 
-Pernas: noticias ok 11 novas (18 consultas; descartadas: 465 veículo fora da lista, 27 sem ativo, 0 teto); 2 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 7 novas (18 consultas; descartadas: 487 veículo fora da lista, 28 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
+Yahoo Finance · 28/12 11h33 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Coca-Cola (KO) turned $10,000 into roughly $42,500 over 15 years with dividends reinvested, as its payout climbed from $0.28 to $0.53 quarterly.
+  – - Coca-Cola's model base case lifts $10,000 to about $16,000 by 2031 on price alone, with a bear case near $11,400.
+  – - Coca-Cola beat third-quarter estimates and raised its 2026 outlook, with global unit case volume up 5% and Zero Sugar up 16%.
+  – Coca-Cola (NYSE:KO) changes hands at $94.07 per share, and the question in the headline has two halves.
+  – Looking back, there is a real 15-year record of what happened to $10,000 with every dividend reinvested.
+  – Looking ahead, our price model covers 1-year and 5-year horizons, so the forward numbers below stop at 2031.
+Link: https://finance.yahoo.com/markets/stocks/articles/10-000-coca-cola-look-143359001.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 11h33
+id: E05-KO-c9ddef3495-2026-12-28 · status: pendente
 
 [ATENÇÃO] E05 · CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento
 ADVFN · 28/12 09h40 · fonte única · licença: manchete
@@ -82,8 +98,14 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (64)
+## OUTRAS NOTÍCIAS (só manchete) (70)
 
+· MU Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4980633-micron-biggest-ai-windfall-may-come-from-conventional-dram
+· NVDA Nvidia may be a coiled spring. Here's how Mike Khouw is trading it (CNBC) https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html
+· TSLA Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/musk-tells-tesla-holders-believe-155546462.html
+· BABA Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:213fd3ba1094b:0-microsoft-vs-alibaba-which-ai-cloud-stock-has-an-edge-right-now/
+· AMD AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-125-2026-ai-140706876.html
+· BTC Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:0159cd2e7094b:0-bitcoin-price-below-48k-why-crypto-linked-stocks-are-facing-fresh-selling/
 · TSLA Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents (Fortune) https://fortune.com/2026/12/28/byd-tesla-elon-musk-patents-chinese-car-ban/
 · MELI34 Aneel adia para maio simplificação de regras de migração para mercado livre (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/aneel-adia-para-maio-simplificacao-de-regras-de-migracao-para-mercado-livre/
 · COHR AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR? (Yahoo Finance) https://finance.yahoo.com/technology/articles/aaoi-rides-surging-data-center-152500345.html
@@ -138,10 +160,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · USDBRL Ações globais recuam com preocupações sobre chips de IA; ataque dos EUA a Cuba impulsiona dólar (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/acoes-globais-recuam-com-preocupacoes-sobre-chips-de-ia-ataque-dos-eua-a-cuba-impulsiona-dolar.shtml
 · BRENT Dow Jones hoje recua enquanto tensão entre EUA e Cuba impulsiona petróleo (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-recua-enquanto-tensao-entre-eua-e-cuba-impulsiona-petroleo/
 · USDBRL Ouro cai para US$ 3.600 com dólar firme e expectativa de alta dos juros do Fed (ADVFN) https://br.advfn.com/jornal/2026/12/ouro-cai-dolar-firme-alta-juros-fed-ata-fomc
-· USDBRL Última semana do ano tem Boletim Focus e relatório da dívida; Ibovespa em dólar cai hoje (28) (Money Times) https://www.moneytimes.com.br/ultima-semana-do-ano-tem-boletim-focus-e-relatorio-da-divida-ibovespa-em-dolar-cai-hoje-28-rens/
-· USDBRL Dólar: seis fatores explicam a montanha-russa do câmbio em 2026 (Money Times) https://www.moneytimes.com.br/o-que-aconteceu-com-o-dolar-em-2026-seis-fatores-explicam-a-montanha-russa-do-cambio-lils/
-· GOOGL Fujitsu partners with Google Cloud on Google Distributed Cloud air-gapped and aims to support Japan's digital sovereignty by delivering a sovereign c… (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026-12-28:newsml_JCN112534:0-fujitsu-partners-with-google-cloud-on-google-distributed-cloud-air-gapped-and-aims-to-support-japan-s-digital-sovereignty-by-delivering-a-sovereign-cloud-platform-built-on-its-own-technologies/
-· GOOGL Fujitsu Limited Signs Google Cloud Deal, Targets Japan Platform by 2027 (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:6441a5ca35f9f:0-fujitsu-limited-signs-google-cloud-deal-targets-japan-platform-by-2027/
-· CVX Chevron Corporation (CVX.MX) Stock Price, News, Quote & History (Yahoo Finance) https://ca.finance.yahoo.com/quote/CVX.MX/
-· USDBRL Dólar sobe globalmente após ataque dos EUA a Cuba impulsionar busca por refúgio (InfoMoney) https://www.infomoney.com.br/mercados/dolar-sobe-globalmente-apos-ataque-dos-eua-a-cuba-impulsionar-busca-por-refugio/
-· (+4 manchetes; lista completa em eventos/noticias.json)
+· (+10 manchetes; lista completa em eventos/noticias.json)

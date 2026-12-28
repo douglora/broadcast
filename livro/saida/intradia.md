@@ -1,38 +1,33 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento
-ADVFN · 28/12 09h40 · fonte única · licença: manchete
-Link: https://br.advfn.com/jornal/2026/12/cury-aprova-r-120-milhoes-em-dividendos-veja-quem-tem-direito-e-quando-sera-o-pagamento
+[ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
+Yahoo Finance · 28/12 11h33 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Coca-Cola (KO) turned $10,000 into roughly $42,500 over 15 years with dividends reinvested, as its payout climbed from $0.28 to $0.53 quarterly.
+  – - Coca-Cola's model base case lifts $10,000 to about $16,000 by 2031 on price alone, with a bear case near $11,400.
+  – - Coca-Cola beat third-quarter estimates and raised its 2026 outlook, with global unit case volume up 5% and Zero Sugar up 16%.
+  – Coca-Cola (NYSE:KO) changes hands at $94.07 per share, and the question in the headline has two halves.
+  – Looking back, there is a real 15-year record of what happened to $10,000 with every dividend reinvested.
+  – Looking ahead, our price model covers 1-year and 5-year horizons, so the forward numbers below stop at 2031.
+Link: https://finance.yahoo.com/markets/stocks/articles/10-000-coca-cola-look-143359001.html
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CURY3
-Como falar: 'saiu no ADVFN: Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento; confirmar o número no texto antes de repassar'
-Fonte: ADVFN 28/12 09h40
-ids: E05-CURY3-63562b0aa8-2026-12-28
-
-(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment
-TradingView (Reuters) · 28/12 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:16665408898d2:0-weekly-recap-marvell-acquired-two-firms-and-received-nvidia-s-2-billion-investment/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA · MRVL
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 28/12 08h00
-ids: E05-NVDA-8f62374d73-2026-12-28
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 11h33
+Push: [ATENÇÃO] KO · What Would $10,000 in Coca-Cola Look Like After Reinves · detalhe na sessão
+ids: E05-KO-c9ddef3495-2026-12-28
 
 Info (só linha no Fechamento):
-· E05 TSLA · Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents
-· E05 MELI34 · Aneel adia para maio simplificação de regras de migração para mercado livre
-· E05 COHR · AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?
-· E05 NVDA · US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike
-· E05 AVGO · How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance
-· E05 INTC · Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters
+· E05 MU · Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU)
+· E05 NVDA · Nvidia may be a coiled spring. Here's how Mike Khouw is trading it
+· E05 TSLA · Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock
 · E05 BABA · Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now?
-· E05 KO · PepsiCo vs. Coca-Cola: Which Giant Has the Competitive Edge?
-· E05 NVDA · NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?
-· E05 BABA · SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) — Investors Who Suffer…
-· E05 GOOGL · Alphabet Is Down 10% in 2026. Is It a Buy for 2027?
+· E05 AMD · AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel
+· E05 BTC · Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 KO — KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend 
 · expirado  E05 CURY3 — CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando
 · expirado  E05 NVDA — NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion
 · expirado  E05 EQTL3 — EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja q
@@ -40,5 +35,5 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
 · expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
 · expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
-· (+65 notícias só manchete, em noticias.md)
+· (+71 notícias só manchete, em noticias.md)
 
