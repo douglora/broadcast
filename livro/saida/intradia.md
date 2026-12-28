@@ -1,6 +1,6 @@
 ALERTAS · intradia
 
-[ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
 Yahoo Finance · 28/12 11h33 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Quick Read - Coca-Cola (KO) turned $10,000 into roughly $42,500 over 15 years with dividends reinvested, as its payout climbed from $0.28 to $0.53 quarterly.
@@ -14,16 +14,19 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 28/12 11h33
-Push: [ATENÇÃO] KO · What Would $10,000 in Coca-Cola Look Like After Reinves · detalhe na sessão
 ids: E05-KO-c9ddef3495-2026-12-28
 
 Info (só linha no Fechamento):
-· E05 MU · Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU)
-· E05 NVDA · Nvidia may be a coiled spring. Here's how Mike Khouw is trading it
-· E05 TSLA · Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock
-· E05 BABA · Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now?
-· E05 AMD · AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel
-· E05 BTC · Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling
+· E05 SBSP3 · Demissões na Sabesp após privatização afetam qualidade da água
+· E05 USDBRL · Ouro fecha em queda com dólar fortalecido e expectativas de alta de juros nos EUA
+· E05 BTC · Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery?
+· E05 MU · Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom
+· E05 PETR4 · Ibovespa hoje reduz perdas com Petrobras, mas tensão entre EUA e Cuba mantém cautela; dólar sobe
+· E05 AMD · AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide
+· E05 COHR · PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?
+· E05 BAC · Bank Of America's $496B Bond Problem, Explained
+· E05 COHR · AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?
+· E05 USDBRL · Dólar se valoriza e futuros de ações caem após ataques dos EUA contra Cuba
 
 
 Alertas do dia (todos, com status):
@@ -35,5 +38,5 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
 · expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
 · expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
-· (+71 notícias só manchete, em noticias.md)
+· (+81 notícias só manchete, em noticias.md)
 

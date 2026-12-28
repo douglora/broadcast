@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 15h05
+NOTÍCIAS E FATOS · 28/12 16h05
 
-Pernas: noticias ok 7 novas (18 consultas; descartadas: 487 veículo fora da lista, 28 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 527 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -98,8 +98,18 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (70)
+## OUTRAS NOTÍCIAS (só manchete) (80)
 
+· SBSP3 Demissões na Sabesp após privatização afetam qualidade da água (Agencia Brasil) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua
+· USDBRL Ouro fecha em queda com dólar fortalecido e expectativas de alta de juros nos EUA (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/ouro-fecha-em-queda-com-dolar-fortalecido-e-expectativas-de-alta-de-juros-nos-eua.htm
+· BTC Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-mining-difficulty-fallen-14-183530015.html
+· MU Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:fa3a23d1d094b:0-nvidia-amd-and-micron-stocks-leads-chip-sell-off-as-u-s-export-curbs-loom/
+· PETR4 Ibovespa hoje reduz perdas com Petrobras, mas tensão entre EUA e Cuba mantém cautela; dólar sobe (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-reta-final-de-2026-de-olho-nos-primeiros-sinais-da-equipe-de-trabuco/
+· AMD AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-175337882.html
+· COHR PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html
+· BAC Bank Of America's $496B Bond Problem, Explained (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-americas-496b-bond-problem-162505115.html
+· COHR AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:470345c73094b:0-aaoi-rides-on-surging-data-center-demand-can-it-outpace-fn-cohr/
+· USDBRL Dólar se valoriza e futuros de ações caem após ataques dos EUA contra Cuba (Bloomberg Linea) https://www.bloomberglinea.com.br/mercados/dolar-se-valoriza-e-futuros-de-acoes-caem-apos-ataques-dos-eua-contra-cuba/
 · MU Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4980633-micron-biggest-ai-windfall-may-come-from-conventional-dram
 · NVDA Nvidia may be a coiled spring. Here's how Mike Khouw is trading it (CNBC) https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html
 · TSLA Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/musk-tells-tesla-holders-believe-155546462.html
@@ -150,14 +160,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · DI Na pesquisa Focus do BC, mediana das estimativas para a Selic no fim de 2027 segue em 12,75% (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/na-pesquisa-focus-do-bc-mediana-das-estimativas-para-a-selic-no-fim-de-2027-segue-em-1275.htm
 · TSM Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla (ARKK) (Seeking Alpha) https://seekingalpha.com/news/4686801-cathie-woods-weekly-trades-buys-9m-in-taiwan-semiconductor-trims-shopify-tesla
 · USDBRL Dólar sobe ante o real após EUA atacarem Cuba Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-o-real-apos-ataque-dos-eua-a-cuba-2161579
-· KLBN4 Klabin capta US$ 100 milhões com financiamento do J.P. Morgan e reforça gestão da dívida (ADVFN) https://br.advfn.com/jornal/2026/12/klabin-capta-us-100-milhoes-com-financiamento-do-j-p-morgan-e-reforca-gestao-da-divida
-· USDBRL Dólar abre em alta em meio a ataque dos EUA a Cuba (g1) https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml
-· PETR4 Momento B3: Alupar, Isa Energia, Petrobras, Prio e os principais destaques desta segunda-feira (28) (ADVFN) https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXFOckRoMEJfUjNfU1RkSE12WXREemJlVDdINERPV29CZ2prZm55UzlCNWd5Um9wdmdLblVHalJhWjB0ZWdpSkFnVmZTSGxyVHUzaF95UFpZb21GcV8zZVVvZzV4Rm1PNE1kRElqMDZCNHcxby03MWJUY0h1RlZ0YXJ1UzFCLUxSdGROU0lYNDlDT2hHV0pERG5UZlktLU1MdjdLTXM3cnR4ZXZWQWtqNWN6Qk5fMGdaR05USHZ2QkdoR2VBYTNmWQ?oc=5
-· BTC Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxQcF8tTzFHa1k2aWxiRTF4VTJ1NkdpRWhVWWlzZ3pIR21ua2pZRV81UGZGTDc1RGtaY0FBcVJaUXJhWVVjeW9nMlY2WS1sMzBVRXdqMDd3X2hDZjNoaXd1S0N1N2hZRFVGSC1lRTdIUUNKMXg1QmpkNUZkUEozSVIwdU01elplbnNOUHh4UHBYZkdFZGxGVXc?oc=5
-· MU Weekly Recap: Micron reports $63.61B Q1 revenue and repurchases $19B in shares (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUE1RQmUzTW9Ka1NQTUEyVXJzRXk3U1hrRE85OGU2YUZlSmtZODZMMDEzTkdaRXJsSm1famlXRkhkNVhBMWhWREN4ZXJwT0lUYXJ4ckwyNV9XWG5yRUd3U3hGSzgydkhHdURCUkl1QktEWkg3N3dKSzlqWjBxaGxJenhuZWl6c2dIbXdacVZTTmtVeC13ZHV2cC1iUGhMQ092RTJlWVZmWkkzNFVsUTR5a3FLQ0U3akdhLXpMak10UnBfRGMyWHRmQnBNc0s4d1Y3OUlv?oc=5
-· BRENT Como o ataque dos EUA a Cuba afeta dólar, bolsa e petróleo na última semana do ano (Exame) https://exame.com/invest/mercados/ataque-cuba-dolar-bolsas-b3/
-· DI Juros em 2027: o que a Selic pode indicar para comprar um apartamento (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/juros-em-2027-o-que-a-selic-pode-indicar-para-comprar-um-apartamento/
-· USDBRL Ações globais recuam com preocupações sobre chips de IA; ataque dos EUA a Cuba impulsiona dólar (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/acoes-globais-recuam-com-preocupacoes-sobre-chips-de-ia-ataque-dos-eua-a-cuba-impulsiona-dolar.shtml
-· BRENT Dow Jones hoje recua enquanto tensão entre EUA e Cuba impulsiona petróleo (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-recua-enquanto-tensao-entre-eua-e-cuba-impulsiona-petroleo/
-· USDBRL Ouro cai para US$ 3.600 com dólar firme e expectativa de alta dos juros do Fed (ADVFN) https://br.advfn.com/jornal/2026/12/ouro-cai-dolar-firme-alta-juros-fed-ata-fomc
-· (+10 manchetes; lista completa em eventos/noticias.json)
+· (+20 manchetes; lista completa em eventos/noticias.json)
