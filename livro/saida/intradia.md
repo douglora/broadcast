@@ -1,94 +1,88 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [CRÍTICO] C04 · IPCA+ 2029 volta abaixo de 7,00% real: 6,92% (-5 bps), base 23/12
-PU R$ 4.104,60; cada 10 bps move ~0,2% do PU
-Desde 2010, 51% dos dias tiveram taxa maior neste título
-Por que importa: juro real acima de 6-7% é o argumento central do assessor brasileiro para renda fixa; cada 0,50 pp muda o discurso
-Como falar: 'o juro real cedeu abaixo de 7,00%: quem comprou nos níveis maiores está marcando ganho'
-Fonte: Tesouro Transparente, base 23/12
-ids: C04-IPCA2029-baixo_7.0-2026-12-23
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?
-InfoMoney · 25/12 14h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Publicidade Quem investiu no Banco do Brasil (BBAS3) ao longo do ano de 2026 não teve motivos para comemorar, conforme mostra levantamento da Quantum.
-  – Quem aplicou R$ 10 mil nas ações no início do ano teria apenas R$ 7.073,66 em 18 de dezembro, considerando a variação dos papéis e os proventos.
-  – O resultado representa uma perda de R$ 2.926,34, equivalente a um retorno negativo de 29,26%.
-  – O Banco do Brasil já havia começado 2026 sob pressão.
-  – Depois de apresentar resultados robustos entre 2021 e 2024, a instituição passou a enfrentar dificuldades decorrentes da piora das condições financeiras de produtores rurais, com impactos sobre a inadimplência e a geraç…
-  – Naquele momento, a pontualidade dos pagamentos estava próxima de 75%, muito abaixo dos níveis históricos de 97% a 98%.
-Link: https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
+Barron's · 28/12 07h30 · fonte única · licença: manchete
+Link: https://www.barrons.com/articles/bitcoin-price-outlook-2027-401k-retirement-rule-85f47fa3
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BBAS3
-Como falar: 'saiu no InfoMoney: BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 25/12 14h00
-ids: E05-BBAS3-ed51bdd380-2026-12-25
+Ativos: BTC
+Como falar: 'saiu no Barron's: Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule; confirmar o número no texto antes de repassar'
+Fonte: Barron's 28/12 07h30
+ids: E05-BTC-9fad8f126b-2026-12-28
 
-(pendente de slot anterior) [ATENÇÃO] E05 · MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index ETF (159545.SZ)
-Yahoo Finance · 25/12 10h51 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – 1 6 % ) :where(number-flow-svelte){line-height:1}number-flow-svelte > span{font-kerning:none;display:inline-block;padding:calc(round(nearest, calc(var(--number-flow-mask-height, 0.25em) / 2), 1px) * 2) 0} (+0.16%) At cl…
-Link: https://ca.finance.yahoo.com/quote/159545.SZ/chart/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: MCHI
-Como falar: 'saiu no Yahoo Finance: E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low Volatility Index…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 25/12 10h51
-ids: E05-MCHI-90285f9bc4-2026-12-25
+(pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, raises outlook
+TradingView (Reuters) · 28/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:8cde6cafd400c:0-key-facts-palantir-faces-burry-s-bearish-bet-reports-record-results-raises-outlook/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PLTR
+Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir faces Burry's bearish bet; reports record results, raises outlook; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 28/12 05h00
+ids: E05-PLTR-44dea770af-2026-12-28
 
-(pendente de slot anterior) [ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
-Suno Noticias · 25/12 10h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Mercado Petrobras (PETR4) vai pagar dividendos em 2027?
-  – Para quem investe na Petrobras (PETR4), uma das maiores empresas do país, os dividendos da estatal devem seguir em volumes relevantes em 2027, de acordo com projeções de analistas do mercado.
-  – O Bank of America (BofA) projeta um retorno de 14,2% em dividendos para a estatal em 2027.
-  – Já a XP projeta que o fluxo de caixa livre para o acionista equivalha a 15,8% do valor de mercado da empresa no mesmo ano, indicador que mostra quanto sobra para remunerar os investidores.
-  – Com a campanha Eu Invisto, da Suno, você conhece em 15 minutos as ações e os fundos imobiliários recomendados pelos analistas, com o preço indicado de cada ativo.
-  – As duas casas reduziram o preço-alvo da ação depois de analisar o Plano de Negócios 2027-2031 da estatal, divulgado em 23 de novembro.
-Link: https://www.suno.com.br/noticias/petrobras-petr4-dividendos-2027/
+[ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
+ADVFN · 28/12 09h25 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/equatorial-aprova-r-98-9-milhoes-em-juros-sobre-capital-proprio-veja-quem-tem-direito
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
-Fonte: Suno Noticias 25/12 10h00
-ids: E05-PETR4-f18e11f0e7-2026-12-25
+Ativos: EQTL3
+Como falar: 'saiu no ADVFN: Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 28/12 09h25
+Push: intradia: 3 alertas de atenção — E05 EQTL3, E05 DI, E05 NVDA · detalhe na sessão
+ids: E05-EQTL3-c1d03988fb-2026-12-28
+
+[ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%
+InfoMoney · 28/12 09h25 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Considerando apenas as 92 estimativas atualizadas nos últimos cinco dias úteis, mais sensíveis a novidades, a mediana saiu de 5,22% para 5,23%.
+  – A estimativa intermediária do mercado para o IPCA de 2027 permaneceu em 5,38%.
+  – Levando em conta somente as 92 projeções atualizadas nos últimos cinco dias úteis, subiu de 5,41% para 5,43%.
+  – A mediana do Focus para a inflação de 2028 subiu de 4,07% para 4 10%.
+  – Para 2029, continuou em 4,00% pela sétima semana seguida.
+  – O Banco Central projeta alta de 5,5% para o IPCA em 2026 e 5,1% em 2027.
+Link: https://www.infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: DI
+Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 28/12 09h25
+ids: E05-DI-c595e36081-2026-12-28
+
+[ATENÇÃO] E05 · NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027
+Yahoo Finance · 28/12 07h20 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 The last several weeks have been particularly volatile for Nvidia (NASDAQ:NVDA).
+  – Between concerns around export controls, a delayed 10-Q filing, and questions over Nvidia's internal controls, investors have had plenty of reasons to be nervous.
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – Let's explore why Nvidia's recent sell-off represents a once-in-a-decade buying opportunity and how a $10,000 investment today could double your money by the end of 2027.
+  – According to GuruFocus, Nvidia's 10-year median forward price-to-earnings (P/E) multiple is roughly 35.6.
+  – Today, Nvidia trades at just 8.5 times projected fiscal 2028 earnings, nearly 76% below its long-term median.
+Link: https://finance.yahoo.com/markets/stocks/articles/once-decade-investment-opportunity-10-102002984.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Co…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 07h20
+ids: E05-NVDA-5dc16c5d77-2026-12-28
 
 Info (só linha no Fechamento):
-· E05 BTC · Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack
-· E05 NVDA · The Best 4 Stocks to Own for 2027 That Aren't Nvidia
-· E05 BTC · Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?
-· E05 TSLA · ‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week
-· E05 NVDA · SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027?
-· E05 JPM · JPMorgan Emerging Europe Middle East & Africa Securities Plc (1JR.SG) Seasonal returns chart
-· E05 GOOGL · Alphabet Inc. R (ABEC.DU) Q2 FY2026 earnings call transcript
-· E05 BABA · Alibaba Group Holding Limited (BABA) Stock forecasts
-· T01 CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 dias pela 2ª sessão: US$ 792,88 vs MM200 US$ 797,24 (-0,5%)
+· E05 MU · Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks
+· E05 USDBRL · Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba
+· E05 NVDA · Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade
+· E05 TESOURO · Tesouro Direto: taxas sobem na volta do Natal após ataque dos EUA a Cuba
+· E05 BTC · Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears
+· E05 VALE3 · Agenda de empresas: Vale renova contrato com MRS por 15 anos; CSN vende SWT
+· E05 TSLA · Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA)
+· E05 DI · Na pesquisa Focus do BC, mediana das estimativas para a Selic no fim de 2027 segue em 12,75%
+· E05 TSM · Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla (ARKK)
+· E05 USDBRL · Dólar sobe ante o real após EUA atacarem Cuba Por Reuters
+· E05 KLBN4 · Klabin capta US$ 100 milhões com financiamento do J.P. Morgan e reforça gestão da dívida
+· E05 USDBRL · Dólar abre em alta em meio a ataque dos EUA a Cuba
+· E05 PETR4 · Momento B3: Alupar, Isa Energia, Petrobras, Prio e os principais destaques desta segunda-feira (28)
+· E05 BTC · Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close
+· E05 MU · Weekly Recap: Micron reports $63.61B Q1 revenue and repurchases $19B in shares
 
-Suprimidos pelo teto (viram linha do Fechamento): T01-CSPX-perda-2026-12-23 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· expirado  C04 IPCA2029 — IPCA+ 2029 volta abaixo de 7,00% real: 6,92% (-5 bps), base 23/12
-· expirado  C01 DI — A curva ABRIU: F30 8 pregões seguidos (-73 bps) (ajuste B3 23/12)
-· pendente  E05 BBAS3 — BBAS3 · BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeir
-· pendente  E05 MCHI — MCHI · E Fund Management Co Ltd - Hang Seng HK Stock Connect High Dividend Low V
-· pendente  E05 PETR4 — PETR4 · Petrobras (PETR4) vai pagar dividendos em 2027?
-· expirado  C05 TESOURO — Pre 2029 FECHA 16 bps (PU +0,4%) · Pre 2032 FECHA 16 bps (PU +0,8%) (base 23/12)
-· expirado  C03 TESOURO — Prefixado em nível: Pre 2029 cruzou 13,50% (agora 13,39%)
-· expirado  C02 DI — Inclinação da curva DI: F35-F28 -22 bps em 5 pregões
-· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +211 bps acima do Focus · implícita 2032 -20 
-· linha     T01 CSPX — CSPX (iShares Core S&P 500 UCITS ETF USD (Acc)) fechou abaixo da média de 200 di
-· expirado  E03 AXIA3 — AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44
-· expirado  E05 CURY3 — CURY3 · Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito
-· expirado  E05 PETR4 — PETR4 · Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?
-· expirado  E05 AMD — AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI
-· expirado  E05 BBAS3 — BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
-· expirado  M01 MACRO — Agenda: PCE de novembro e PIB 3T26 (3a estimativa) (BEA) hoje às 10:30 (23/12)
-· expirado  E05 PETR4 — PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (
-· expirado  E05 PETR4 — PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
-· expirado  E05 AVGO — AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infring
-· linha     T01 IUAA — IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)) fechou abaixo da média de 2
-· linha     T02 SOXX — SOXX perdeu a MM50 pela 2ª sessão: US$ 143,13, já abaixo da MM200 (confirma tend
-· linha     T02 COHR — COHR perdeu a MM100 pela 2ª sessão: US$ 261,73, já abaixo da MM200 (confirma ten
-· linha     T12 JPM — JPM: 6 altas seguidas (+6,4% acumulado) a US$ 308,99
-· linha     T12 CVX — CVX: 6 altas seguidas (+8,9% acumulado) a US$ 208,50
-· linha     F03 BRENT — Brent cai a US$ 90,65 (-3,5% no dia)
-· (+162 notícias só manchete, em noticias.md)
+· pendente  E05 EQTL3 — EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja q
+· pendente  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75
+· pendente  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
+· pendente  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
+· pendente  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
+· (+31 notícias só manchete, em noticias.md)
 

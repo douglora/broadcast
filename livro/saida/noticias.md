@@ -1,27 +1,49 @@
-NOTÍCIAS E FATOS · 28/12 08h20
+NOTÍCIAS E FATOS · 28/12 10h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 515 veículo fora da lista, 35 sem ativo, 36 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 508 veículo fora da lista, 36 sem ativo, 12 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## NOTÍCIAS COM MATERIALIDADE (5)
 
-[ATENÇÃO] E03 · AXIA3 · Fato Relevante: O seu Conselho de Administração aprovou, o resgate de 44.526.144 ações preferenciais classe “C” (“PNC”), equivalente a R$ 2,2 bilhões e 100,00% das a…
-CVM · entregue 23/12/2026 19:03
-Do documento:
-  – Os principais termos e condições da operação são os seguintes:  • Data de corte da B3: 28 de dezembro de 2026.
-  – • Encerramento da negociação: a partir de 29 de dezembro de 2026, as ações PNC deixarão de ser  negociadas.
-  – • Valor total do resgate: R$ 2,2 bilhões.
-  – • Valor do resgate da ação PNC: R$ 49,97 por ação, correspondente a cotação de fechamento das  ações ordinárias de emissão da Companhia no pregão do dia 21 de dezembro de 2026.
-  – • Tratamento tributário para investidores não residentes: informações sobre o tratamento tributário  aplicável ao resgate, em especial para investidores não residentes (“INRs”), encontram-se detalhadas no  Aviso aos Aci…
-  – O período para  manifestação será de 4 a 6 de janeiro de 2027 inclusive.
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1604549
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: AXIA3
-Como falar: 'a Axia Energia publicou fato relevante sobre O seu Conselho de Administração aprovou, o resgate de 44.526.144 açõe…'
-Fonte: CVM 23/12
-id: E03-AXIA3-1604549-2026-12-23 · status: expirado · íntegra disponível
+[ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
+ADVFN · 28/12 09h25 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/equatorial-aprova-r-98-9-milhoes-em-juros-sobre-capital-proprio-veja-quem-tem-direito
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: EQTL3
+Como falar: 'saiu no ADVFN: Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 28/12 09h25
+id: E05-EQTL3-c1d03988fb-2026-12-28 · status: pendente
 
+[ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%
+InfoMoney · 28/12 09h25 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Considerando apenas as 92 estimativas atualizadas nos últimos cinco dias úteis, mais sensíveis a novidades, a mediana saiu de 5,22% para 5,23%.
+  – A estimativa intermediária do mercado para o IPCA de 2027 permaneceu em 5,38%.
+  – Levando em conta somente as 92 projeções atualizadas nos últimos cinco dias úteis, subiu de 5,41% para 5,43%.
+  – A mediana do Focus para a inflação de 2028 subiu de 4,07% para 4 10%.
+  – Para 2029, continuou em 4,00% pela sétima semana seguida.
+  – O Banco Central projeta alta de 5,5% para o IPCA em 2026 e 5,1% em 2027.
+Link: https://www.infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275/
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: DI
+Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 28/12 09h25
+id: E05-DI-c595e36081-2026-12-28 · status: pendente
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+[ATENÇÃO] E05 · NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027
+Yahoo Finance · 28/12 07h20 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 The last several weeks have been particularly volatile for Nvidia (NASDAQ:NVDA).
+  – Between concerns around export controls, a delayed 10-Q filing, and questions over Nvidia's internal controls, investors have had plenty of reasons to be nervous.
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – Let's explore why Nvidia's recent sell-off represents a once-in-a-decade buying opportunity and how a $10,000 investment today could double your money by the end of 2027.
+  – According to GuruFocus, Nvidia's 10-year median forward price-to-earnings (P/E) multiple is roughly 35.6.
+  – Today, Nvidia trades at just 8.5 times projected fiscal 2028 earnings, nearly 76% below its long-term median.
+Link: https://finance.yahoo.com/markets/stocks/articles/once-decade-investment-opportunity-10-102002984.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no Yahoo Finance: A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Co…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 07h20
+id: E05-NVDA-5dc16c5d77-2026-12-28 · status: pendente
 
 [ATENÇÃO] E05 · BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
 Barron's · 28/12 07h30 · fonte única · licença: manchete
@@ -41,106 +63,24 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir faces Burry's be
 Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: pendente
 
-[ATENÇÃO] E05 · CURY3 · Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito
-Money Times · 23/12 18h34 · fonte única · licença: integral
-Do texto:
-  – Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito A Cury (CURY3) anunciou nesta quarta-feira (23) a distribuição de R$ 120 milhões em dividendos intercalares, conforme decisão aprovada pelo consel…
-  – O montante corresponde a R$ 0,3922410869 por ação ordinária, desconsiderando os papéis mantidos em tesouraria.
-  – Terão direito aos dividendos os acionistas com posição na companhia em 30 de dezembro de 2026, considerada a data de corte para o recebimento dos proventos.
-  – A partir de 4 de janeiro de 2027, as ações da Cury passarão a ser negociadas na condição ex-dividendos.
-  – O pagamento será realizado em 14 de janeiro de 2027, em parcela única, sem atualização monetária ou incidência de juros entre a data da declaração e a efetiva distribuição.
-  – A Cury informou ainda que os R$ 120 milhões serão imputados aos dividendos mínimos obrigatórios referentes ao exercício social de 2026.
-Link: https://www.moneytimes.com.br/cury-cury3-anuncia-r-120-milhoes-em-dividendos-veja-quem-tem-direito/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CURY3
-Como falar: 'saiu no Money Times: Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito; confirmar o número no texto antes de repassar'
-Fonte: Money Times 23/12 18h34
-id: E05-CURY3-e5bea469b9-2026-12-23 · status: expirado · íntegra disponível
 
-[ATENÇÃO] E05 · PETR4 · Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?
-InfoMoney · 23/12 15h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Publicidade Quem começou 2026 com R$ 10 mil investidos em ações da Petrobras (PETR3; PETR4) teria acumulado ganhos expressivos até 18 de dezembro, segundo levantamento da Quantum elaborado para o InfoMoney.
-  – Considerando a valorização dos papéis e os proventos, o investimento nas ações ordinárias (PETR3) teria alcançado R$ 15.267,54, um retorno de 52,68%, enquanto a mesma aplicação nas preferenciais (PETR4) teria chegado a…
-  – Na prática, o investidor teria embolsado R$ 5.267,54 com PETR3 ou R$ 4.452,81 com PETR4, considerando o retorno total calculado pela Quantum.
-  – Em setembro, por exemplo, o UBS BB elevou seu preço-alvo para as ações da Petrobras de R$ 60 para R$ 62, reiterando recomendação de compra.
-  – Leia também: O que esperar da Petrobras (PETR3; PETR4) em 2027?
-  – Na ocasião, os analistas projetavam produção média de 2,73 milhões de barris por dia em 2026, acima da meta de 2,5 milhões de barris apresentada pela companhia.
-Link: https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PETR4
-Como falar: 'saiu no InfoMoney: Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 23/12 15h00
-id: E05-PETR4-49b1e0b201-2026-12-23 · status: expirado
+## OUTRAS NOTÍCIAS (só manchete) (30)
 
-[ATENÇÃO] E05 · AMD · Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027
-TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:ba3aeed016a56:0-weekly-recap-amd-faces-china-export-ban-proposal-and-expects-quarterly-ai-growth-in-2027/
-Por que importa: tarifa ou sancao muda margem e acesso a mercado
-Ativos: AMD
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: AMD faces China export ban proposal and expects quarterly AI growth in 2027; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 23/12 07h00
-id: E05-AMD-fb52cf1708-2026-12-23 · status: expirado
-
-[ATENÇÃO] E05 · BBAS3 · Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
-Suno Noticias · 23/12 10h00 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Mercado Banco do Brasil (BBAS3) vai pagar dividendos em 2027?
-  – Depois de um 2026 marcado por queda no lucro líquido e pela inadimplência em setores como o agronegócio, o Banco do Brasil (BBAS3) já anunciou aos acionistas o que esperar no próximo ano.
-  – Em fato relevante divulgado em 11 de novembro, junto com o balanço do terceiro trimestre, o Banco do Brasil comunicou ao mercado que vai distribuir menos lucro aos acionistas em 2026 e em 2027.
-  – O banco também deixará de pagar dividendos intermediários em 2027.
-  – Com a campanha Eu Invisto, da Suno, você conhece em 15 minutos as ações e os fundos imobiliários recomendados pelos analistas, com o preço indicado de cada ativo.
-  – O que muda nos dividendos do Banco do Brasil em 2026 e 2027 Em 2026: o chamado payout, que é a proporção do lucro líquido ajustado repassada aos investidores na forma de proventos, caiu de 30% para 25%.
-Link: https://www.suno.com.br/noticias/banco-do-brasil-bbas3-dividendos-2027-81227/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: BBAS3
-Como falar: 'saiu no Suno Noticias: Banco do Brasil (BBAS3) vai pagar dividendos em 2027?; confirmar o número no texto antes de repassar'
-Fonte: Suno Noticias 23/12 10h00
-id: E05-BBAS3-3ac0221787-2026-12-23 · status: expirado
-
-[ATENÇÃO] E05 · PETR4 · Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23)
-CNN Brasil · 23/12 10h02 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A Petrobras vai pagar R$ 15,6 bilhões em dividendos extras aos acionistas nesta quarta-feira (23), em parcela única.
-  – O montante equivale a R$ 1,21 por ação ordinária e preferencia em circulação.
-  – Terão direito ao pagamento os investidores que estiverem na base de acionistas da companhia na B3 em 7 de dezembro.
-  – A partir do dia 8, as ações foram negociadas ex-direitos, ou seja, quem comprar os papéis a partir dessa data não terá direito a essa distribuição.
-  – O montante será abatido da remuneração aos acionistas referente ao exercício de 2026 que será submetida à Assembleia Geral Ordinária de 2027.
-  – Para esse cálculo, o valor será corrigido pela taxa Selic entre a data do pagamento e o encerramento de 2026.
-Link: https://www.cnnbrasil.com.br/economia/money/mercado/petrobras-paga-r-156-bilhoes-em-dividendos-extras-nesta-quarta-feira-23/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no CNN Brasil: Petrobras paga R$ 15,6 bilhões em dividendos extras nesta quarta-feira (23); confirmar o número no texto antes de repassar'
-Fonte: CNN Brasil 23/12 10h02
-id: E05-PETR4-c2a9bc9f54-2026-12-23 · status: expirado
-
-[ATENÇÃO] E05 · PETR4 · Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira
-Suno Noticias · 23/12 09h55 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Os valores a serem pagos aos investidores são de R$ 1,2103 por ação em dividendos da Petrobras e de R$ 0,1711 por ação em dividendos por ação do Banco Banrisul.
-  – Junto com estas duas empresas, a Mitre (MTRE3) também distribuirá proventos hoje (23/12).
-  – Têm direito aos dividendos da a Petrobras os investidores com ações PETR4 no dia 7 de dezembro.
-  – Já para receber os dividendos da o Banco Banrisul, os acionistas tinham que deter papéis da empresa em 11 de dezembro.
-  – Já os juros sobre capital próprio têm 15% de imposto.
-Link: https://www.suno.com.br/noticias/a-petrobras-petr4-agenda-dividendos-23122026/
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: PETR4
-Como falar: 'saiu no Suno Noticias: Petrobras (PETR4) e Banrisul (BRSR6) pagam dividendos nesta quarta-feira; confirmar o número no texto antes de repassar'
-Fonte: Suno Noticias 23/12 09h55
-id: E05-PETR4-c1bfc9a4d7-2026-12-23 · status: expirado
-
-[ATENÇÃO] E05 · AVGO · Weekly Recap: Broadcom raises AI revenue outlook and faces patent infringement suit
-TradingView (Reuters) · 23/12 07h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:37093ec62f94d:0-weekly-recap-broadcom-raises-ai-revenue-outlook-and-faces-patent-infringement-suit/
-Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
-Ativos: AVGO
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Broadcom raises AI revenue outlook and faces patent infringement suit; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 23/12 07h00
-id: E05-AVGO-06d84a4d08-2026-12-23 · status: expirado
-
-
-## OUTRAS NOTÍCIAS (só manchete) (15)
-
+· MU Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks (Investing.com) https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533
+· USDBRL Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/
+· NVDA Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade (Seeking Alpha) https://seekingalpha.com/article/4980540-nvidia-trump-says-he-wont-sign-bill-but-10y-compliance-hurdle-forces-my-hand-to-downgrade
+· TESOURO Tesouro Direto: taxas sobem na volta do Natal após ataque dos EUA a Cuba (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/
+· BTC Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears (Barron's) https://www.barrons.com/articles/bitcoin-price-today-coinbase-crypto-stock-374a1eb6
+· VALE3 Agenda de empresas: Vale renova contrato com MRS por 15 anos; CSN vende SWT (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/28/agenda-de-empresas-vale-renova-contrato-com-mrs-por-15-anos-csn-vende-swt.ghtml
+· TSLA Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA) (Seeking Alpha) https://seekingalpha.com/news/4685941-tesla-deliveries-preview-europe-strength-puts-the-annual-record-in-sight
+· DI Na pesquisa Focus do BC, mediana das estimativas para a Selic no fim de 2027 segue em 12,75% (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/na-pesquisa-focus-do-bc-mediana-das-estimativas-para-a-selic-no-fim-de-2027-segue-em-1275.htm
+· TSM Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla (ARKK) (Seeking Alpha) https://seekingalpha.com/news/4686801-cathie-woods-weekly-trades-buys-9m-in-taiwan-semiconductor-trims-shopify-tesla
+· USDBRL Dólar sobe ante o real após EUA atacarem Cuba Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-o-real-apos-ataque-dos-eua-a-cuba-2161579
+· KLBN4 Klabin capta US$ 100 milhões com financiamento do J.P. Morgan e reforça gestão da dívida (ADVFN) https://br.advfn.com/jornal/2026/12/klabin-capta-us-100-milhoes-com-financiamento-do-j-p-morgan-e-reforca-gestao-da-divida
+· USDBRL Dólar abre em alta em meio a ataque dos EUA a Cuba (g1) https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml
+· PETR4 Momento B3: Alupar, Isa Energia, Petrobras, Prio e os principais destaques desta segunda-feira (28) (ADVFN) https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXFOckRoMEJfUjNfU1RkSE12WXREemJlVDdINERPV29CZ2prZm55UzlCNWd5Um9wdmdLblVHalJhWjB0ZWdpSkFnVmZTSGxyVHUzaF95UFpZb21GcV8zZVVvZzV4Rm1PNE1kRElqMDZCNHcxby03MWJUY0h1RlZ0YXJ1UzFCLUxSdGROU0lYNDlDT2hHV0pERG5UZlktLU1MdjdLTXM3cnR4ZXZWQWtqNWN6Qk5fMGdaR05USHZ2QkdoR2VBYTNmWQ?oc=5
+· BTC Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxQcF8tTzFHa1k2aWxiRTF4VTJ1NkdpRWhVWWlzZ3pIR21ua2pZRV81UGZGTDc1RGtaY0FBcVJaUXJhWVVjeW9nMlY2WS1sMzBVRXdqMDd3X2hDZjNoaXd1S0N1N2hZRFVGSC1lRTdIUUNKMXg1QmpkNUZkUEozSVIwdU01elplbnNOUHh4UHBYZkdFZGxGVXc?oc=5
+· MU Weekly Recap: Micron reports $63.61B Q1 revenue and repurchases $19B in shares (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUE1RQmUzTW9Ka1NQTUEyVXJzRXk3U1hrRE85OGU2YUZlSmtZODZMMDEzTkdaRXJsSm1famlXRkhkNVhBMWhWREN4ZXJwT0lUYXJ4ckwyNV9XWG5yRUd3U3hGSzgydkhHdURCUkl1QktEWkg3N3dKSzlqWjBxaGxJenhuZWl6c2dIbXdacVZTTmtVeC13ZHV2cC1iUGhMQ092RTJlWVZmWkkzNFVsUTR5a3FLQ0U3akdhLXpMak10UnBfRGMyWHRmQnBNc0s4d1Y3OUlv?oc=5
 · BRENT Como o ataque dos EUA a Cuba afeta dólar, bolsa e petróleo na última semana do ano (Exame) https://exame.com/invest/mercados/ataque-cuba-dolar-bolsas-b3/
 · DI Juros em 2027: o que a Selic pode indicar para comprar um apartamento (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/negocios/juros-em-2027-o-que-a-selic-pode-indicar-para-comprar-um-apartamento/
 · USDBRL Ações globais recuam com preocupações sobre chips de IA; ataque dos EUA a Cuba impulsiona dólar (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/acoes-globais-recuam-com-preocupacoes-sobre-chips-de-ia-ataque-dos-eua-a-cuba-impulsiona-dolar.shtml
