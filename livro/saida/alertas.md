@@ -17,20 +17,19 @@ Fonte: Yahoo Finance 28/12 11h33
 ids: E05-KO-c9ddef3495-2026-12-28
 
 Info (só linha no Fechamento):
-· E05 SBSP3 · Demissões na Sabesp após privatização afetam qualidade da água
-· E05 USDBRL · Ouro fecha em queda com dólar fortalecido e expectativas de alta de juros nos EUA
-· E05 BTC · Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery?
-· E05 MU · Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom
-· E05 PETR4 · Ibovespa hoje reduz perdas com Petrobras, mas tensão entre EUA e Cuba mantém cautela; dólar sobe
-· E05 AMD · AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide
+· E05 USDBRL · Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA
+· E05 USDBRL · Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA
+· E05 KO · PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
 · E05 COHR · PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?
-· E05 BAC · Bank Of America's $496B Bond Problem, Explained
-· E05 COHR · AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?
-· E05 USDBRL · Dólar se valoriza e futuros de ações caem após ataques dos EUA contra Cuba
+· E05 NVDA · Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?
+· E05 BTC · Current price of Bitcoin for December 28, 2026
+· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
 
+Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-28 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· pendente  E05 KO — KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend 
+· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 KO — KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend 
 · expirado  E05 CURY3 — CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando
 · expirado  E05 NVDA — NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion
 · expirado  E05 EQTL3 — EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja q
@@ -38,4 +37,4 @@ Alertas do dia (todos, com status):
 · expirado  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
 · expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
 · expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
-· (+81 notícias só manchete, em noticias.md)
+· (+87 notícias só manchete, em noticias.md)

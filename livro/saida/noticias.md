@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 16h05
+NOTÍCIAS E FATOS · 28/12 17h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 527 veículo fora da lista, 34 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 487 veículo fora da lista, 33 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -18,7 +18,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 28/12 11h33
-id: E05-KO-c9ddef3495-2026-12-28 · status: pendente
+id: E05-KO-c9ddef3495-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento
 ADVFN · 28/12 09h40 · fonte única · licença: manchete
@@ -98,8 +98,14 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (80)
+## OUTRAS NOTÍCIAS (só manchete) (86)
 
+· USDBRL Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/28/ouro-cai-com-fortalecimento-do-dolar-e-expectativa-de-juros-mais-altos-nos-eua.ghtml
+· USDBRL Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-119-com-dolar-forte-e-expectativas-de-alta-de-juros-nos-eua-davs/
+· KO PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/pepsico-downgraded-coca-cola-price-180341584.html
+· COHR PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:e60892a58094b:0-pltr-vs-cohr-which-ai-driven-tech-stock-is-a-better-buy/
+· NVDA Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:98c353783094b:0-cisco-s-networking-growth-accelerates-can-it-beat-anet-nvda/
+· BTC Current price of Bitcoin for December 28, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-28-2026/
 · SBSP3 Demissões na Sabesp após privatização afetam qualidade da água (Agencia Brasil) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua
 · USDBRL Ouro fecha em queda com dólar fortalecido e expectativas de alta de juros nos EUA (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/ouro-fecha-em-queda-com-dolar-fortalecido-e-expectativas-de-alta-de-juros-nos-eua.htm
 · BTC Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-mining-difficulty-fallen-14-183530015.html
@@ -154,10 +160,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · USDBRL Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/
 · NVDA Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade (Seeking Alpha) https://seekingalpha.com/article/4980540-nvidia-trump-says-he-wont-sign-bill-but-10y-compliance-hurdle-forces-my-hand-to-downgrade
 · TESOURO Tesouro Direto: taxas sobem na volta do Natal após ataque dos EUA a Cuba (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/
-· BTC Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears (Barron's) https://www.barrons.com/articles/bitcoin-price-today-coinbase-crypto-stock-374a1eb6
-· VALE3 Agenda de empresas: Vale renova contrato com MRS por 15 anos; CSN vende SWT (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/28/agenda-de-empresas-vale-renova-contrato-com-mrs-por-15-anos-csn-vende-swt.ghtml
-· TSLA Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA) (Seeking Alpha) https://seekingalpha.com/news/4685941-tesla-deliveries-preview-europe-strength-puts-the-annual-record-in-sight
-· DI Na pesquisa Focus do BC, mediana das estimativas para a Selic no fim de 2027 segue em 12,75% (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/na-pesquisa-focus-do-bc-mediana-das-estimativas-para-a-selic-no-fim-de-2027-segue-em-1275.htm
-· TSM Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla (ARKK) (Seeking Alpha) https://seekingalpha.com/news/4686801-cathie-woods-weekly-trades-buys-9m-in-taiwan-semiconductor-trims-shopify-tesla
-· USDBRL Dólar sobe ante o real após EUA atacarem Cuba Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-sobe-ante-o-real-apos-ataque-dos-eua-a-cuba-2161579
-· (+20 manchetes; lista completa em eventos/noticias.json)
+· (+26 manchetes; lista completa em eventos/noticias.json)
