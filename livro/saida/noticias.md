@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 17h05
+NOTÍCIAS E FATOS · 28/12 18h05
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 487 veículo fora da lista, 33 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 514 veículo fora da lista, 33 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -98,8 +98,20 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (86)
+## OUTRAS NOTÍCIAS (só manchete) (98)
 
+· PLTR Palantir Vs. Snowflake: The Machine Economy Is Coming And Palantir Is My Pick (Seeking Alpha) https://seekingalpha.com/article/4980671-palantir-vs-snowflake-the-machine-economy-is-coming-palantir-is-my-pick
+· USDBRL Dólar sobe com tensão entre Estados Unidos e Cuba e baixa liquidez no mercado de câmbio (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-sobe-com-tensao-entre-estados-unidos-e-cuba-e-baixa-liquidez-no-mercado-de-cambio
+· USDBRL Dólar sobe a R$ 5,6796 após ataque dos EUA contra Cuba (Money Times) https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/
+· NVDA Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4980664-nvidia-biggest-threat-when-customers-become-competitors-rating-upgrade
+· USDBRL Dólar sobe com cautela após ataques dos EUA a Cuba; Bolsa reduz queda (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-bolsa-ibovespa-fechamento-mercado-28-dezembro-2026.ghtm
+· USDBRL Dólar à vista fecha em alta de 0,56%, a R$5,6806 na venda (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/28/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda.htm
+· USDBRL Dólar fecha em alta ante real após EUA atacarem Cuba Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda-2161855
+· NVDA Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4980659-nvidia-what-576-gpus-could-reveal-about-the-future-of-the-ai-capex-cycle-upgrade
+· BTC Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency
+· GOOGL Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html
+· MCHI HANG SENG INDEX (^HSI) Charts, Data & News - Yahoo Finance (Yahoo Finance) https://ca.finance.yahoo.com/quote/%5EHSI/
+· BRENT Oil prices edge lower, shaking off U.S. strike on Cuba (CNBC) https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html
 · USDBRL Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/28/ouro-cai-com-fortalecimento-do-dolar-e-expectativa-de-juros-mais-altos-nos-eua.ghtml
 · USDBRL Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-119-com-dolar-forte-e-expectativas-de-alta-de-juros-nos-eua-davs/
 · KO PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/pepsico-downgraded-coca-cola-price-180341584.html
@@ -148,16 +160,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · NVDA Nvidia stock price in 2030: What a $1,000 investment could be worth (Yahoo Finance) https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html
 · ETH Ethereum Price Came Within 27 Cents of Erasing a $104 Rally (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:55b2572b0094b:0-ethereum-price-came-within-27-cents-of-erasing-a-104-rally/
 · MU Micron: This Is The Perfect Time To Sell (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4980573-micron-this-is-the-perfect-time-to-sell-downgrade
-· PETR4 Petrobras retoma presença em eólica em acordo com EDF (CanalEnergia) https://www.canalenergia.com.br/noticias/53363651/petrobras-retoma-presenca-em-eolica-em-acordo-com-edf
-· MU Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-traded-4-times-forward-133324444.html
-· DI Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml
-· USDBRL Dólar sobe e ações de mercados emergentes caem com ataque a Cuba e restrições a chips (Bloomberg Linea) https://www.bloomberglinea.com.br/mercados/dolar-sobe-e-acoes-de-mercados-emergentes-caem-com-ataque-a-cuba-e-restricoes-a-chips/
-· MMM 3M Rides on Robust Transportation and Electronics Unit: Will it Sustain? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3m-rides-robust-transportation-electronics-130600892.html
-· BTC Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:f9a9527eb094b:0-bitcoin-has-erased-6-years-of-price-gains-what-s-holding-it-back/
-· NVDA NVDA vs. AVGO: One AI Stock Could Outperform in 2027 (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW9OUk1JTmU1NUFRZ2FCS19Ea0I5aEw0aEc2eEpUcWZUQ0t3dXJrU1BDQzZ2ZDhyVUdsVXFmSm1hQ1UxQVNYSGg1QWI1NUtJVThqVkhrbVotSGF4TVp0bjNsMjUzVXJGdzFzTTNzeFFSVW9mYnNsWlkxVlF1MWJZUlFPQkVQWXlYOURxcGJna3dVd3ZyWDRIVF9XbllyZFJTWDdvS2tsa2Rwdw?oc=5
-· MRVL Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day (Yahoo Finance) https://news.google.com/rss/articles/CBMipwFBVV95cUxPR001bVN1anc2SXdkRXRWb2NHc1M3OHNKWDZUemlsODE4V0R2WkdQSGpjNEpQUzBRbUN0NUV0ME1nTWR3UnJlc2pmSmhldGdlZ3UzTU1IRWNyTWFOV1BFbVQ3UXZaQU5EeXFYdXBkLVNHcElXZHJvQnVNX0RLUGRhb0kybThtdlliMU5hZGFPaDBJbld3X24tZ0RFQVc2UXdGYmU4eHNtbw?oc=5
-· MU Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks (Investing.com) https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533
-· USDBRL Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/
-· NVDA Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade (Seeking Alpha) https://seekingalpha.com/article/4980540-nvidia-trump-says-he-wont-sign-bill-but-10y-compliance-hurdle-forces-my-hand-to-downgrade
-· TESOURO Tesouro Direto: taxas sobem na volta do Natal após ataque dos EUA a Cuba (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-28122026/
-· (+26 manchetes; lista completa em eventos/noticias.json)
+· (+38 manchetes; lista completa em eventos/noticias.json)
