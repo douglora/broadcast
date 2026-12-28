@@ -1,8 +1,26 @@
-NOTÍCIAS E FATOS · 28/12 10h05
+NOTÍCIAS E FATOS · 28/12 12h27
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 508 veículo fora da lista, 36 sem ativo, 12 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 512 veículo fora da lista, 33 sem ativo, 11 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento
+ADVFN · 28/12 09h40 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/cury-aprova-r-120-milhoes-em-dividendos-veja-quem-tem-direito-e-quando-sera-o-pagamento
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: CURY3
+Como falar: 'saiu no ADVFN: Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 28/12 09h40
+id: E05-CURY3-63562b0aa8-2026-12-28 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment
+TradingView (Reuters) · 28/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:16665408898d2:0-weekly-recap-marvell-acquired-two-firms-and-received-nvidia-s-2-billion-investment/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA · MRVL
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 28/12 08h00
+id: E05-NVDA-8f62374d73-2026-12-28 · status: pendente
 
 [ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
 ADVFN · 28/12 09h25 · fonte única · licença: manchete
@@ -52,7 +70,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no Barron's: Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule; confirmar o número no texto antes de repassar'
 Fonte: Barron's 28/12 07h30
-id: E05-BTC-9fad8f126b-2026-12-28 · status: pendente
+id: E05-BTC-9fad8f126b-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, raises outlook
 TradingView (Reuters) · 28/12 05h00 · fonte única · licença: manchete
@@ -61,11 +79,26 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: PLTR
 Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir faces Burry's bearish bet; reports record results, raises outlook; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 28/12 05h00
-id: E05-PLTR-44dea770af-2026-12-28 · status: pendente
+id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (30)
+## OUTRAS NOTÍCIAS (só manchete) (45)
 
+· BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/28/3427746/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
+· DI Em último Boletim Focus do ano, economistas projetam Selic em 12,75% em 2027 (Bloomberg Linea) https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/
+· BTC Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cuba-143750443.html
+· GOOGL Alphabet: My Top AI Hyperscaler Bet For 2027 (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4980581-alphabet-my-top-ai-hyperscaler-bet-for-2027
+· NVDA Nvidia stock price in 2030: What a $1,000 investment could be worth (Yahoo Finance) https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html
+· ETH Ethereum Price Came Within 27 Cents of Erasing a $104 Rally (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:55b2572b0094b:0-ethereum-price-came-within-27-cents-of-erasing-a-104-rally/
+· MU Micron: This Is The Perfect Time To Sell (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4980573-micron-this-is-the-perfect-time-to-sell-downgrade
+· PETR4 Petrobras retoma presença em eólica em acordo com EDF (CanalEnergia) https://www.canalenergia.com.br/noticias/53363651/petrobras-retoma-presenca-em-eolica-em-acordo-com-edf
+· MU Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-traded-4-times-forward-133324444.html
+· DI Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml
+· USDBRL Dólar sobe e ações de mercados emergentes caem com ataque a Cuba e restrições a chips (Bloomberg Linea) https://www.bloomberglinea.com.br/mercados/dolar-sobe-e-acoes-de-mercados-emergentes-caem-com-ataque-a-cuba-e-restricoes-a-chips/
+· MMM 3M Rides on Robust Transportation and Electronics Unit: Will it Sustain? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/3m-rides-robust-transportation-electronics-130600892.html
+· BTC Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:f9a9527eb094b:0-bitcoin-has-erased-6-years-of-price-gains-what-s-holding-it-back/
+· NVDA NVDA vs. AVGO: One AI Stock Could Outperform in 2027 (TradingView (Reuters)) https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW9OUk1JTmU1NUFRZ2FCS19Ea0I5aEw0aEc2eEpUcWZUQ0t3dXJrU1BDQzZ2ZDhyVUdsVXFmSm1hQ1UxQVNYSGg1QWI1NUtJVThqVkhrbVotSGF4TVp0bjNsMjUzVXJGdzFzTTNzeFFSVW9mYnNsWlkxVlF1MWJZUlFPQkVQWXlYOURxcGJna3dVd3ZyWDRIVF9XbllyZFJTWDdvS2tsa2Rwdw?oc=5
+· MRVL Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day (Yahoo Finance) https://news.google.com/rss/articles/CBMipwFBVV95cUxPR001bVN1anc2SXdkRXRWb2NHc1M3OHNKWDZUemlsODE4V0R2WkdQSGpjNEpQUzBRbUN0NUV0ME1nTWR3UnJlc2pmSmhldGdlZ3UzTU1IRWNyTWFOV1BFbVQ3UXZaQU5EeXFYdXBkLVNHcElXZHJvQnVNX0RLUGRhb0kybThtdlliMU5hZGFPaDBJbld3X24tZ0RFQVc2UXdGYmU4eHNtbw?oc=5
 · MU Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks (Investing.com) https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533
 · USDBRL Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/
 · NVDA Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade (Seeking Alpha) https://seekingalpha.com/article/4980540-nvidia-trump-says-he-wont-sign-bill-but-10y-compliance-hurdle-forces-my-hand-to-downgrade

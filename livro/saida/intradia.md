@@ -18,17 +18,16 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir faces Burry's be
 Fonte: TradingView (Reuters) 28/12 05h00
 ids: E05-PLTR-44dea770af-2026-12-28
 
-[ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
+(pendente de slot anterior) [ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
 ADVFN · 28/12 09h25 · fonte única · licença: manchete
 Link: https://br.advfn.com/jornal/2026/12/equatorial-aprova-r-98-9-milhoes-em-juros-sobre-capital-proprio-veja-quem-tem-direito
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
 Ativos: EQTL3
 Como falar: 'saiu no ADVFN: Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 28/12 09h25
-Push: intradia: 3 alertas de atenção — E05 EQTL3, E05 DI, E05 NVDA · detalhe na sessão
 ids: E05-EQTL3-c1d03988fb-2026-12-28
 
-[ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%
+(pendente de slot anterior) [ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%
 InfoMoney · 28/12 09h25 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Considerando apenas as 92 estimativas atualizadas nos últimos cinco dias úteis, mais sensíveis a novidades, a mediana saiu de 5,22% para 5,23%.
@@ -44,7 +43,7 @@ Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação pa
 Fonte: InfoMoney 28/12 09h25
 ids: E05-DI-c595e36081-2026-12-28
 
-[ATENÇÃO] E05 · NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027
 Yahoo Finance · 28/12 07h20 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 The last several weeks have been particularly volatile for Nvidia (NASDAQ:NVDA).
@@ -60,29 +59,50 @@ Como falar: 'saiu no Yahoo Finance: A Once-in-a-Decade Investment Opportunity: H
 Fonte: Yahoo Finance 28/12 07h20
 ids: E05-NVDA-5dc16c5d77-2026-12-28
 
+[ATENÇÃO] E05 · CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento
+ADVFN · 28/12 09h40 · fonte única · licença: manchete
+Link: https://br.advfn.com/jornal/2026/12/cury-aprova-r-120-milhoes-em-dividendos-veja-quem-tem-direito-e-quando-sera-o-pagamento
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: CURY3
+Como falar: 'saiu no ADVFN: Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento; confirmar o número no texto antes de repassar'
+Fonte: ADVFN 28/12 09h40
+Push: intradia: 2 alertas de atenção — E05 CURY3, E05 NVDA · detalhe na sessão
+ids: E05-CURY3-63562b0aa8-2026-12-28
+
+[ATENÇÃO] E05 · NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment
+TradingView (Reuters) · 28/12 08h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:16665408898d2:0-weekly-recap-marvell-acquired-two-firms-and-received-nvidia-s-2-billion-investment/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA · MRVL
+Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 28/12 08h00
+ids: E05-NVDA-8f62374d73-2026-12-28
+
 Info (só linha no Fechamento):
-· E05 MU · Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks
-· E05 USDBRL · Dólar sobe com cenário de maior cautela após ataque dos EUA contra Cuba
-· E05 NVDA · Nvidia: Trump Says He Won't Sign Bill, But 10Y Compliance Hurdle Forces My Hand To Downgrade
-· E05 TESOURO · Tesouro Direto: taxas sobem na volta do Natal após ataque dos EUA a Cuba
-· E05 BTC · Coinbase’s Christmas Hack Rekindles Bitcoin’s Security Fears
-· E05 VALE3 · Agenda de empresas: Vale renova contrato com MRS por 15 anos; CSN vende SWT
-· E05 TSLA · Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA)
-· E05 DI · Na pesquisa Focus do BC, mediana das estimativas para a Selic no fim de 2027 segue em 12,75%
-· E05 TSM · Cathie Wood's weekly trades: buys $9M in Taiwan Semiconductor, trims Shopify, Tesla (ARKK)
-· E05 USDBRL · Dólar sobe ante o real após EUA atacarem Cuba Por Reuters
-· E05 KLBN4 · Klabin capta US$ 100 milhões com financiamento do J.P. Morgan e reforça gestão da dívida
-· E05 USDBRL · Dólar abre em alta em meio a ataque dos EUA a Cuba
-· E05 PETR4 · Momento B3: Alupar, Isa Energia, Petrobras, Prio e os principais destaques desta segunda-feira (28)
-· E05 BTC · Bitcoin Fell Nearly 4% Last Time America Rescued the Yen, and That Level Is Close
-· E05 MU · Weekly Recap: Micron reports $63.61B Q1 revenue and repurchases $19B in shares
+· E05 BABA · BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law
+· E05 DI · Em último Boletim Focus do ano, economistas projetam Selic em 12,75% em 2027
+· E05 BTC · Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today
+· E05 GOOGL · Alphabet: My Top AI Hyperscaler Bet For 2027 (NASDAQ:GOOG)
+· E05 NVDA · Nvidia stock price in 2030: What a $1,000 investment could be worth
+· E05 ETH · Ethereum Price Came Within 27 Cents of Erasing a $104 Rally
+· E05 MU · Micron: This Is The Perfect Time To Sell (Rating Downgrade)
+· E05 PETR4 · Petrobras retoma presença em eólica em acordo com EDF
+· E05 MU · Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened
+· E05 DI · Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed
+· E05 USDBRL · Dólar sobe e ações de mercados emergentes caem com ataque a Cuba e restrições a chips
+· E05 MMM · 3M Rides on Robust Transportation and Electronics Unit: Will it Sustain?
+· E05 BTC · Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back?
+· E05 NVDA · NVDA vs. AVGO: One AI Stock Could Outperform in 2027
+· E05 MRVL · Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day
 
 
 Alertas do dia (todos, com status):
+· pendente  E05 CURY3 — CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando
+· pendente  E05 NVDA — NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion
 · pendente  E05 EQTL3 — EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja q
 · pendente  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75
 · pendente  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
-· pendente  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
-· pendente  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
-· (+31 notícias só manchete, em noticias.md)
+· expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
+· expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
+· (+46 notícias só manchete, em noticias.md)
 
