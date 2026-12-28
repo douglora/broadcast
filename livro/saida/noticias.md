@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 12h27
+NOTÍCIAS E FATOS · 28/12 13h05
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 512 veículo fora da lista, 33 sem ativo, 11 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 8 novas (18 consultas; descartadas: 487 veículo fora da lista, 29 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (7)
 
@@ -29,7 +29,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: EQTL3
 Como falar: 'saiu no ADVFN: Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 28/12 09h25
-id: E05-EQTL3-c1d03988fb-2026-12-28 · status: pendente
+id: E05-EQTL3-c1d03988fb-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%
 InfoMoney · 28/12 09h25 · fonte única · licença: resumo
@@ -45,7 +45,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: DI
 Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 28/12 09h25
-id: E05-DI-c595e36081-2026-12-28 · status: pendente
+id: E05-DI-c595e36081-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027
 Yahoo Finance · 28/12 07h20 · fonte única · licença: resumo
@@ -61,7 +61,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no Yahoo Finance: A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Co…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 28/12 07h20
-id: E05-NVDA-5dc16c5d77-2026-12-28 · status: pendente
+id: E05-NVDA-5dc16c5d77-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
 Barron's · 28/12 07h30 · fonte única · licença: manchete
@@ -82,8 +82,16 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (45)
+## OUTRAS NOTÍCIAS (só manchete) (53)
 
+· NVDA After Its CEO Reversal, Could NVIDIA Stock Swing Big? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/ceo-reversal-could-nvidia-stock-154005431.html
+· DI Ataque a Cuba pode criar mais um entrave para queda da Selic em 2027; entenda (InfoMoney) https://www.infomoney.com.br/economia/ataque-eua-cuba-impacto-selic-2027/
+· BTC Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:979d348f0094b:0-bitcoin-s-low-risk-signal-is-back-last-time-btc-hit-87k-then-crashed-to-41k/
+· USDBRL Juros futuros operam em alta, alinhados ao dólar e aos Treasuries (UOL Economia) https://tnonline.uol.com.br/noticias/economia/juros-futuros-operam-em-alta-alinhados-ao-dolar-e-aos-treasuries-1185412
+· BTC Strive Says Between December 19, 2026 - December 24, 2026, Purchases 94 Bitcoin At Average Price Of $48,344 Per Bitcoin (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48301W:0-strive-says-between-december-19-2026-december-24-2026-purchases-94-bitcoin-at-average-price-of-48-344-per-bitcoin/
+· MRVL Marvell and Wingstop have been highlighted as Zacks Bull and Bear of the Day (TradingView (Reuters)) https://www.tradingview.com/news/zacks:9e0c9c621094b:0-marvell-and-wingstop-have-been-highlighted-as-zacks-bull-and-bear-of-the-day/
+· USDBRL Dólar sobe a R$ 5,67 e Bolsa cai 0,44% após ataques dos EUA a Cuba (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-sobe-a-r-568-apos-ataques-dos-eua-a-cuba.ghtm
+· ETH Current price of Ethereum for December 28, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-28-2026/
 · BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/28/3427746/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
 · DI Em último Boletim Focus do ano, economistas projetam Selic em 12,75% em 2027 (Bloomberg Linea) https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/
 · BTC Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cuba-143750443.html
