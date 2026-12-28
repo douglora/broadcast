@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 18h05
+NOTÍCIAS E FATOS · 28/12 18h30
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 514 veículo fora da lista, 33 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 507 veículo fora da lista, 32 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (8)
 
@@ -98,8 +98,14 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (98)
+## OUTRAS NOTÍCIAS (só manchete) (104)
 
+· TSLA Tesla In 2027: Little Reason For Excitement After A Rocky 2026 (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026
+· AMD AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:7f29f8955094b:0-amd-s-17-billion-forecast-meets-new-chip-export-rules-on-january-1/
+· INTC Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:748d2bbdf094b:0-intel-s-data-center-sales-jumped-78-but-its-forecast-points-lower/
+· TSM TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dcce9828a094b:0-tsmc-needs-about-nt-546-billion-in-december-sales-to-reach-its-forecast-midpoint/
+· BTC Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:38f64de8f094b:0-gold-faces-worst-year-since-2013-bitcoin-braces-for-back-to-back-annual-losses/
+· AVGO Is Broadcom Stock a Buy Right Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-now-183502376.html
 · PLTR Palantir Vs. Snowflake: The Machine Economy Is Coming And Palantir Is My Pick (Seeking Alpha) https://seekingalpha.com/article/4980671-palantir-vs-snowflake-the-machine-economy-is-coming-palantir-is-my-pick
 · USDBRL Dólar sobe com tensão entre Estados Unidos e Cuba e baixa liquidez no mercado de câmbio (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-sobe-com-tensao-entre-estados-unidos-e-cuba-e-baixa-liquidez-no-mercado-de-cambio
 · USDBRL Dólar sobe a R$ 5,6796 após ataque dos EUA contra Cuba (Money Times) https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/
@@ -154,10 +160,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · USDBRL Dólar sobe a R$ 5,67 e Bolsa cai 0,44% após ataques dos EUA a Cuba (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-sobe-a-r-568-apos-ataques-dos-eua-a-cuba.ghtm
 · ETH Current price of Ethereum for December 28, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-28-2026/
 · BABA BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/28/3427746/0/en/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law.html
-· DI Em último Boletim Focus do ano, economistas projetam Selic em 12,75% em 2027 (Bloomberg Linea) https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/
-· BTC Bitcoin (BTC-USD) Today: Cuba Strike Drives the Cryptocurrency’s Price Lower Today (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cuba-143750443.html
-· GOOGL Alphabet: My Top AI Hyperscaler Bet For 2027 (NASDAQ:GOOG) (Seeking Alpha) https://seekingalpha.com/article/4980581-alphabet-my-top-ai-hyperscaler-bet-for-2027
-· NVDA Nvidia stock price in 2030: What a $1,000 investment could be worth (Yahoo Finance) https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html
-· ETH Ethereum Price Came Within 27 Cents of Erasing a $104 Rally (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:55b2572b0094b:0-ethereum-price-came-within-27-cents-of-erasing-a-104-rally/
-· MU Micron: This Is The Perfect Time To Sell (Rating Downgrade) (Seeking Alpha) https://seekingalpha.com/article/4980573-micron-this-is-the-perfect-time-to-sell-downgrade
-· (+38 manchetes; lista completa em eventos/noticias.json)
+· (+44 manchetes; lista completa em eventos/noticias.json)
