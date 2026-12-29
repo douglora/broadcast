@@ -1,41 +1,77 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
-Yahoo Finance · 28/12 11h33 · fonte única · licença: resumo
+(pendente de slot anterior) [ATENÇÃO] E05 · BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
+Yahoo Finance · 28/12 21h37 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - Coca-Cola (KO) turned $10,000 into roughly $42,500 over 15 years with dividends reinvested, as its payout climbed from $0.28 to $0.53 quarterly.
-  – - Coca-Cola's model base case lifts $10,000 to about $16,000 by 2031 on price alone, with a bear case near $11,400.
-  – - Coca-Cola beat third-quarter estimates and raised its 2026 outlook, with global unit case volume up 5% and Zero Sugar up 16%.
-  – Coca-Cola (NYSE:KO) changes hands at $94.07 per share, and the question in the headline has two halves.
-  – Looking back, there is a real 15-year record of what happened to $10,000 with every dividend reinvested.
-  – Looking ahead, our price model covers 1-year and 5-year horizons, so the forward numbers below stop at 2031.
-Link: https://finance.yahoo.com/markets/stocks/articles/10-000-coca-cola-look-143359001.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: KO
-Como falar: 'saiu no Yahoo Finance: What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 28/12 11h33
-ids: E05-KO-c9ddef3495-2026-12-28
+  – Quick Read - Buffett's $5 billion bet on Bank of America in 2011 grew to about $16 billion once Berkshire converted its warrants into 700 million shares.
+  – - Moynihan said the bank didn't need capital, and Buffett replied that it needed a vote of confidence, which lifted the stock 9% that day.
+  – Warren Buffett wanted to hand Bank of America $5 billion, and the bank's call center would not put him through.
+  – 2, the day after Buffett died at 96.
+  – Berkshire Hathaway then put $5 billion into Bank of America preferred shares paying 6% a year, or $300 million, plus the right to buy 700 million common shares at about $7.14 each.
+  – Six years later Berkshire used that right, and the shares were worth about $16.5 billion.
+Link: https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-bank-america-003710594.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BAC
+Como falar: 'saiu no Yahoo Finance: Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Did…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 21h37
+ids: E05-BAC-23f7f18eef-2026-12-29
+
+(pendente de slot anterior) [ATENÇÃO] E05 · AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+UOL Economia · 28/12 20h33 · fonte única · licença: manchete
+Link: https://www.bol.uol.com.br/economia/2026/12/28/axia-eleva-previsao-de-investimentos-para-ate-r-15-bilhoes-em-2027.amp.htm
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: AXIA3
+Como falar: 'saiu no UOL Economia: Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 28/12 20h33
+ids: E05-AXIA3-ff1c9beda8-2026-12-28
+
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 2026 as Investors Withdraw $7.4 Billion
+TradingView (Reuters) · 28/12 17h39 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/binance_news:0666e5d0f094b:0-u-s-spot-bitcoin-etfs-head-for-first-annual-net-outflow-after-selling-133-491-btc-in-2026-as-investors-withdraw-7-4-billion/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 202…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 28/12 17h39
+ids: E05-BTC-5224910143-2026-12-28
+
+[ATENÇÃO] E05 · CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
+Investing.com · 29/12 09h42 · fonte única · licença: manchete
+Link: https://www.investing.com/news/stock-market-news/xom-vs-cvx-2027-outlook-favors-chevron-on-valuation-and-yield-93CH-5105953
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: CVX
+Como falar: 'saiu no Investing.com: XOM vs CVX: 2027 outlook favors Chevron on valuation and yield; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 29/12 09h42
+Push: intradia: 2 alertas de atenção — E05 CVX, S01 SISTEMA · detalhe na sessão
+ids: E05-CVX-8733e8e084-2026-12-29
+
+[ATENÇÃO] S01 · coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
+Fonte: manifest do runner
+ids: S01-SISTEMA-intradia-2026-12-29
 
 Info (só linha no Fechamento):
-· E05 USDBRL · Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA
-· E05 USDBRL · Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA
-· E05 KO · PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears
-· E05 COHR · PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?
-· E05 NVDA · Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?
-· E05 BTC · Current price of Bitcoin for December 28, 2026
-· S01 coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
+· E05 TESOURO · Taxas do Tesouro Direto sobem após governo prever dívida pública maior
+· E05 USDBRL · Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco
+· E05 USDBRL · Dólar abre perto da estabilidade com investidores atentos ao cenário internacional
+· E05 USDBRL · Dólar tem leve alta em meio à crise entre EUA e Cuba
+· E05 USDBRL · Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba
+· E05 NVDA · NVIDIA Needs Renewed Data Center Growth Or Faster Chips
+· E05 MU · Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027?
+· E05 USDBRL · Dólar abre em queda de olho no cenário externo e nos dados de desemprego no Brasil
+· E05 BTC · Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers
+· E05 TSLA · Down 19%, should I buy Tesla stock in 2027?
+· E05 VALE3 · 'Vale Tudo' e Cuba: como novela inspirou economia cubana e nomes de restaurantes da ilha
+· E05 NVDA · Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose
+· E05 BTC · Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh
+· E05 NVDA · Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right
 
-Suprimidos pelo teto (viram linha do Fechamento): S01-SISTEMA-intradia-2026-12-28 (teto de atenção)
 
 Alertas do dia (todos, com status):
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 KO — KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend 
-· expirado  E05 CURY3 — CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando
-· expirado  E05 NVDA — NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion
-· expirado  E05 EQTL3 — EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja q
-· expirado  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75
-· expirado  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
-· expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
-· expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
-· (+87 notícias só manchete, em noticias.md)
+· pendente  E05 CVX — CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
+· pendente  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 BAC — BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee W
+· expirado  E05 AXIA3 — AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+· expirado  E05 BTC — BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133
+· (+44 notícias só manchete, em noticias.md)
 

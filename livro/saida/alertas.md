@@ -1,18 +1,4 @@
-ALERTAS · Manhã 08h30
-
-(pendente de slot anterior) [ATENÇÃO] E03 · AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício social de 2027, de R$ 12 a R$ 14 bilhões para de R$ 13 a 15 bilhões.
-CVM · entregue 28/12/2026 19:19
-Do documento:
-  – A atualização será refletida na seção 3 do Formulário de Referência da Companhia, observados os prazos  previstos na regulamentação aplicável.
-  – As demais projeções da seção 3 permanecem inalteradas.
-  – The update will be reflected in section 3 of the Company’s Reference Form, within the deadlines set by  applicable regulations.
-  – The other projections in section 3 remain unchanged.
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605068
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: AXIA3
-Como falar: 'a Axia Energia publicou fato relevante sobre Revisou sua projeção de investimentos para o exercício social de 2027…'
-Fonte: CVM 28/12
-ids: E03-AXIA3-1605068-2026-12-28
+ALERTAS · intradia
 
 (pendente de slot anterior) [ATENÇÃO] E05 · BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
 Yahoo Finance · 28/12 21h37 · fonte única · licença: resumo
@@ -48,45 +34,43 @@ Como falar: 'saiu no TradingView (Reuters): U.S. Spot Bitcoin ETFs Head for Firs
 Fonte: TradingView (Reuters) 28/12 17h39
 ids: E05-BTC-5224910143-2026-12-28
 
+[ATENÇÃO] E05 · CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
+Investing.com · 29/12 09h42 · fonte única · licença: manchete
+Link: https://www.investing.com/news/stock-market-news/xom-vs-cvx-2027-outlook-favors-chevron-on-valuation-and-yield-93CH-5105953
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: CVX
+Como falar: 'saiu no Investing.com: XOM vs CVX: 2027 outlook favors Chevron on valuation and yield; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 29/12 09h42
+Push: intradia: 2 alertas de atenção — E05 CVX, S01 SISTEMA · detalhe na sessão
+ids: E05-CVX-8733e8e084-2026-12-29
+
+[ATENÇÃO] S01 · coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram ipca_mes)
+O que fiz: entreguei as seções disponíveis; as pernas que falharam estão em LACUNAS.
+Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o que permite confiar no restante
+Fonte: manifest do runner
+ids: S01-SISTEMA-intradia-2026-12-29
+
 Info (só linha no Fechamento):
-· E05 AVGO · Broadcom: The Footnote Answered For The CEO (AVGO)
-· E05 BTC · Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade)
-· E05 GOOGL · Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now
-· E05 USDBRL · Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29)
-· E05 ITUB4 · Itaú (ITUB4) pode renovar máximas históricas em 2027? Veja análise
-· E05 BBAS3 · BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos
-· E05 KO · Coca-Cola: An Easy Stock To Own In 2027 (NYSE:KO)
-· E05 UST · Treasury yields rise as investors await Fed Minutes
-· E05 BRENT · Oil prices rise as Hormuz tanker attacks revive supply concerns
-· E05 PLTR · Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.
-· E05 BTC · Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows
-· E05 NVDA · Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang
-· E05 NVDA · Key facts: NVIDIA Trump lets law start; up to $44 billion at risk; Liang Xue leads testing
-· E05 NVDA · Key facts: CoreWeave revenue rises; Jane Street invests; announces OpenAI and Nvidia deals
-· E05 INTC · Key facts: Intel revenue rose 21%; sees Q4 sales $15-$16B, adjusted EPS $0.25, 38% gross margin
+· E05 TESOURO · Taxas do Tesouro Direto sobem após governo prever dívida pública maior
+· E05 USDBRL · Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco
+· E05 USDBRL · Dólar abre perto da estabilidade com investidores atentos ao cenário internacional
+· E05 USDBRL · Dólar tem leve alta em meio à crise entre EUA e Cuba
+· E05 USDBRL · Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba
+· E05 NVDA · NVIDIA Needs Renewed Data Center Growth Or Faster Chips
+· E05 MU · Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027?
+· E05 USDBRL · Dólar abre em queda de olho no cenário externo e nos dados de desemprego no Brasil
+· E05 BTC · Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers
+· E05 TSLA · Down 19%, should I buy Tesla stock in 2027?
+· E05 VALE3 · 'Vale Tudo' e Cuba: como novela inspirou economia cubana e nomes de restaurantes da ilha
+· E05 NVDA · Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose
+· E05 BTC · Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh
+· E05 NVDA · Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right
 
 
 Alertas do dia (todos, com status):
-· expirado  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) (ajuste B3 28/12)
-· pendente  E05 BAC — BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee W
-· pendente  E05 AXIA3 — AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
-· pendente  E05 BTC — BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133
-· expirado  E03 AXIA3 — AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício s
-· expirado  C06 TESOURO — Inflação implícita: implícita 2029 +213 bps acima do Focus · implícita 2032 cruz
-· linha     T10 AVGO — AVGO no máximo de força relativa em 63 sessões contra SOX: +30% vs +6,9% em 20 s
-· linha     T12 CVX — CVX: 8 altas seguidas (+11% acumulado) a US$ 213,22
-· linha     S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
-· expirado  E05 KO — KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend 
-· expirado  E05 CURY3 — CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando
-· expirado  E05 NVDA — NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion
-· expirado  E05 EQTL3 — EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja q
-· expirado  E05 DI — DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75
-· expirado  E05 NVDA — NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nv
-· expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
-· expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
-· linha     T01 SPY — SPY retomou a média de 200 dias pela 2ª sessão: US$ 738,64 vs MM200 US$ 733,25 (
-· linha     T02 CVX — CVX retomou a MM100 pela 2ª sessão: US$ 213,22, acima da MM200 (tendência longa 
-· linha     T02 UGPA3 — UGPA3 perdeu a MM50 pela 2ª sessão: R$ 31,96, ainda acima da MM200 (tendência lo
-· linha     T12 MU — MU: 6 quedas seguidas (-13% acumulado) a US$ 746,26
-· linha     T12 PETR4 — PETR4: 6 altas seguidas (+10% acumulado) a R$ 41,62
-· (+150 notícias só manchete, em noticias.md)
+· pendente  E05 CVX — CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
+· pendente  S01 SISTEMA — coleta do slot intradia saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltar
+· expirado  E05 BAC — BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee W
+· expirado  E05 AXIA3 — AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+· expirado  E05 BTC — BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133
+· (+44 notícias só manchete, em noticias.md)

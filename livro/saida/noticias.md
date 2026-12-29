@@ -1,25 +1,17 @@
-NOTÍCIAS E FATOS · 29/12 08h20
+NOTÍCIAS E FATOS · 29/12 10h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 512 veículo fora da lista, 27 sem ativo, 16 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 527 veículo fora da lista, 23 sem ativo, 8 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## NOTÍCIAS COM MATERIALIDADE (4)
 
-[ATENÇÃO] E03 · AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício social de 2027, de R$ 12 a R$ 14 bilhões para de R$ 13 a 15 bilhões.
-CVM · entregue 28/12/2026 19:19
-Do documento:
-  – A atualização será refletida na seção 3 do Formulário de Referência da Companhia, observados os prazos  previstos na regulamentação aplicável.
-  – As demais projeções da seção 3 permanecem inalteradas.
-  – The update will be reflected in section 3 of the Company’s Reference Form, within the deadlines set by  applicable regulations.
-  – The other projections in section 3 remain unchanged.
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605068
-Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
-Ativos: AXIA3
-Como falar: 'a Axia Energia publicou fato relevante sobre Revisou sua projeção de investimentos para o exercício social de 2027…'
-Fonte: CVM 28/12
-id: E03-AXIA3-1605068-2026-12-28 · status: expirado · íntegra disponível
-
-
-## NOTÍCIAS COM MATERIALIDADE (11)
+[ATENÇÃO] E05 · CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
+Investing.com · 29/12 09h42 · fonte única · licença: manchete
+Link: https://www.investing.com/news/stock-market-news/xom-vs-cvx-2027-outlook-favors-chevron-on-valuation-and-yield-93CH-5105953
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: CVX
+Como falar: 'saiu no Investing.com: XOM vs CVX: 2027 outlook favors Chevron on valuation and yield; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 29/12 09h42
+id: E05-CVX-8733e8e084-2026-12-29 · status: pendente
 
 [ATENÇÃO] E05 · BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
 Yahoo Finance · 28/12 21h37 · fonte única · licença: resumo
@@ -35,7 +27,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BAC
 Como falar: 'saiu no Yahoo Finance: Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Did…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 28/12 21h37
-id: E05-BAC-23f7f18eef-2026-12-29 · status: pendente
+id: E05-BAC-23f7f18eef-2026-12-29 · status: expirado
 
 [ATENÇÃO] E05 · AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
 UOL Economia · 28/12 20h33 · fonte única · licença: manchete
@@ -44,7 +36,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: AXIA3
 Como falar: 'saiu no UOL Economia: Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027; confirmar o número no texto antes de repassar'
 Fonte: UOL Economia 28/12 20h33
-id: E05-AXIA3-ff1c9beda8-2026-12-28 · status: pendente
+id: E05-AXIA3-ff1c9beda8-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 2026 as Investors Withdraw $7.4 Billion
 TradingView (Reuters) · 28/12 17h39 · fonte única · licença: manchete
@@ -53,104 +45,25 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 202…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 28/12 17h39
-id: E05-BTC-5224910143-2026-12-28 · status: pendente
-
-[ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
-Yahoo Finance · 28/12 11h33 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Quick Read - Coca-Cola (KO) turned $10,000 into roughly $42,500 over 15 years with dividends reinvested, as its payout climbed from $0.28 to $0.53 quarterly.
-  – - Coca-Cola's model base case lifts $10,000 to about $16,000 by 2031 on price alone, with a bear case near $11,400.
-  – - Coca-Cola beat third-quarter estimates and raised its 2026 outlook, with global unit case volume up 5% and Zero Sugar up 16%.
-  – Coca-Cola (NYSE:KO) changes hands at $94.07 per share, and the question in the headline has two halves.
-  – Looking back, there is a real 15-year record of what happened to $10,000 with every dividend reinvested.
-  – Looking ahead, our price model covers 1-year and 5-year horizons, so the forward numbers below stop at 2031.
-Link: https://finance.yahoo.com/markets/stocks/articles/10-000-coca-cola-look-143359001.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: KO
-Como falar: 'saiu no Yahoo Finance: What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 28/12 11h33
-id: E05-KO-c9ddef3495-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · CURY3 · Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento
-ADVFN · 28/12 09h40 · fonte única · licença: manchete
-Link: https://br.advfn.com/jornal/2026/12/cury-aprova-r-120-milhoes-em-dividendos-veja-quem-tem-direito-e-quando-sera-o-pagamento
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: CURY3
-Como falar: 'saiu no ADVFN: Cury aprova R$ 120 milhões em dividendos; veja quem tem direito e quando será o pagamento; confirmar o número no texto antes de repassar'
-Fonte: ADVFN 28/12 09h40
-id: E05-CURY3-63562b0aa8-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · NVDA · Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment
-TradingView (Reuters) · 28/12 08h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:16665408898d2:0-weekly-recap-marvell-acquired-two-firms-and-received-nvidia-s-2-billion-investment/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA · MRVL
-Como falar: 'saiu no TradingView (Reuters): Weekly Recap: Marvell acquired two firms and received Nvidia's $2 billion investment; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 28/12 08h00
-id: E05-NVDA-8f62374d73-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · EQTL3 · Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito
-ADVFN · 28/12 09h25 · fonte única · licença: manchete
-Link: https://br.advfn.com/jornal/2026/12/equatorial-aprova-r-98-9-milhoes-em-juros-sobre-capital-proprio-veja-quem-tem-direito
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: EQTL3
-Como falar: 'saiu no ADVFN: Equatorial aprova R$ 98,9 milhões em juros sobre capital próprio; veja quem tem direito; confirmar o número no texto antes de repassar'
-Fonte: ADVFN 28/12 09h25
-id: E05-EQTL3-c1d03988fb-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · DI · Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%
-InfoMoney · 28/12 09h25 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Considerando apenas as 92 estimativas atualizadas nos últimos cinco dias úteis, mais sensíveis a novidades, a mediana saiu de 5,22% para 5,23%.
-  – A estimativa intermediária do mercado para o IPCA de 2027 permaneceu em 5,38%.
-  – Levando em conta somente as 92 projeções atualizadas nos últimos cinco dias úteis, subiu de 5,41% para 5,43%.
-  – A mediana do Focus para a inflação de 2028 subiu de 4,07% para 4 10%.
-  – Para 2029, continuou em 4,00% pela sétima semana seguida.
-  – O Banco Central projeta alta de 5,5% para o IPCA em 2026 e 5,1% em 2027.
-Link: https://www.infomoney.com.br/economia/focus-mercado-eleva-projecao-de-inflacao-para-2026-e-mantem-selic-em-1275/
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: DI
-Como falar: 'saiu no InfoMoney: Focus: mercado eleva projeção de inflação para 2026 e mantém Selic em 12,75%; confirmar o número no texto antes de repassar'
-Fonte: InfoMoney 28/12 09h25
-id: E05-DI-c595e36081-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · NVDA · A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027
-Yahoo Finance · 28/12 07h20 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 The last several weeks have been particularly volatile for Nvidia (NASDAQ:NVDA).
-  – Between concerns around export controls, a delayed 10-Q filing, and questions over Nvidia's internal controls, investors have had plenty of reasons to be nervous.
-  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
-  – Let's explore why Nvidia's recent sell-off represents a once-in-a-decade buying opportunity and how a $10,000 investment today could double your money by the end of 2027.
-  – According to GuruFocus, Nvidia's 10-year median forward price-to-earnings (P/E) multiple is roughly 35.6.
-  – Today, Nvidia trades at just 8.5 times projected fiscal 2028 earnings, nearly 76% below its long-term median.
-Link: https://finance.yahoo.com/markets/stocks/articles/once-decade-investment-opportunity-10-102002984.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: NVDA
-Como falar: 'saiu no Yahoo Finance: A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Co…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 28/12 07h20
-id: E05-NVDA-5dc16c5d77-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
-Barron's · 28/12 07h30 · fonte única · licença: manchete
-Link: https://www.barrons.com/articles/bitcoin-price-outlook-2027-401k-retirement-rule-85f47fa3
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: BTC
-Como falar: 'saiu no Barron's: Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule; confirmar o número no texto antes de repassar'
-Fonte: Barron's 28/12 07h30
-id: E05-BTC-9fad8f126b-2026-12-28 · status: expirado
-
-[ATENÇÃO] E05 · PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, raises outlook
-TradingView (Reuters) · 28/12 05h00 · fonte única · licença: manchete
-Link: https://www.tradingview.com/news/tradingview:8cde6cafd400c:0-key-facts-palantir-faces-burry-s-bearish-bet-reports-record-results-raises-outlook/
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PLTR
-Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir faces Burry's bearish bet; reports record results, raises outlook; confirmar o número no texto antes de repassar'
-Fonte: TradingView (Reuters) 28/12 05h00
-id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
+id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (148)
+## OUTRAS NOTÍCIAS (só manchete) (44)
 
+· TESOURO Taxas do Tesouro Direto sobem após governo prever dívida pública maior (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-29122026/
+· USDBRL Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/dolar-abre-em-queda-mas-ganha-forca-e-sobe-com-geopolitica-e-fed-no-foco.htm
+· USDBRL Dólar abre perto da estabilidade com investidores atentos ao cenário internacional (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml
+· USDBRL Dólar tem leve alta em meio à crise entre EUA e Cuba (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm
+· USDBRL Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/
+· NVDA NVIDIA Needs Renewed Data Center Growth Or Faster Chips (Yahoo Finance) https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html
+· MU Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallied-136-2026-121723729.html
+· USDBRL Dólar abre em queda de olho no cenário externo e nos dados de desemprego no Brasil (g1) https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml
+· BTC Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b073ea7025aa0:0-key-facts-bitcoin-etf-outflows-sberbank-launched-btc-trading-gopax-partly-resumed-transfers/
+· TSLA Down 19%, should I buy Tesla stock in 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/down-19-buy-tesla-stock-115050823.html
+· VALE3 'Vale Tudo' e Cuba: como novela inspirou economia cubana e nomes de restaurantes da ilha (g1) https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/29/vale-tudo-e-cuba-como-novela-inspirou-economia-cubana-e-nomes-de-restaurantes-da-ilha.ghtml
+· NVDA Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-ai-guidance-gets-reined-115028441.html
+· BTC Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh (Investing.com) https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745
+· NVDA Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right (Yahoo Finance) https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWV1WVNua0RqSkdHdDgtTlg2RS1HMHZWLUVKZnhMT0VnN0hxcXp2NHFRR3lhX0JNb0Z4clowem4yVF9oTW5mRHRrTzNMYUlwZ1NlN0k5UlhoVnAzTXVDU1FfRDd6N2dsaFFtWUJvSWdEZXI3dGdzV1hZMHB0cVVKd2JBS09McnNNZW5udllxODIyUU15eURXbA?oc=5
 · AVGO Broadcom: The Footnote Answered For The CEO (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980780-broadcom-the-footnote-answered-for-the-ceo
 · BTC Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4980777-grayscale-bitcoin-mini-trust-crypto-winter-is-for-accumulating-rating-upgrade
 · GOOGL Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-vs-microsoft-heres-better-104302781.html
@@ -181,34 +94,3 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · TSLA Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up (Yahoo Finance) https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlYTWF6SzFWWmxUdC03Sl9iTWtvV2hRcVVXZTRMdHF2RWd6WVVrS0FlaUdxSWdORGhQaXdobDRZcXhSeFpwNHB2ZmFka2FQR0J6UnRWcHZoTnpzN0Zzbl9ieTA3dGtHNjFLQTM5ZTAyeHp2LUZhcHMxQWtxcnZnS3pVYVVXczdocnJwWA?oc=5
 · BTC Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite (Bloomberg) https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5
 · USDBRL Dólar sobe a R$ 5,68 após ataques dos EUA a Cuba; Bolsa fecha em leve alta (UOL Economia) https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHk0Y3VGR184blczUG9wcW5iV2IxYVNWc0gzN3VRemczYy1MUnplRnIzdWNxQWlTeUUzQ0tQQ25KUlZuTW9qUVk5Z3gxZGU2NU4tczV3SXZUOWkwNlV4YlV3cEYzNWwwQkdpMTFnYTQyUUJCZ2lkbjlXbkFESnhvUUJkZ0RPcG1uaXktTUZxaC02bmV4RXJDSjFTNHFUTldLS2Q3Rlk0bUs5VXlnSW5KS2hiU1pHcHpRTXdIanpRMF9wUUFo?oc=5
-· BRENT Why Iraq Won't Leave OPEC in 2027 (OilPrice.com) https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html
-· USDBRL Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis; Magalu salta 12% (Exame) https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/
-· JPM JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html
-· GOOGL Weekly Recap: Fujitsu resells Google’s air-gapped cloud and sets post-quantum rollout (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:baedb4330229e:0-weekly-recap-fujitsu-resells-google-s-air-gapped-cloud-and-sets-post-quantum-rollout/
-· USDBRL Dólar sobe a R$ 5,6796 após ataque dos EUA a Cuba (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/dolar-sobe-a-r-56796-apos-ataque-dos-eua-a-cuba.htm
-· PETR4 Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-petrobras-ataque-eua-cuba/
-· ETH Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance? (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:438822f0d094b:0-ethereum-staking-takes-its-biggest-hit-since-may-did-eth-flood-binance/
-· USDBRL Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-23122026-2/
-· MU Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html
-· NVDA NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-underweight-stance-detracts-193317022.html
-· NOK Nokia Oyj (NOK) Latest Stock News & Headlines (Yahoo Finance) https://finance.yahoo.com/quote/NOK/news/
-· NVDA Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/forget-palantir-nvidia-comfort-systems-161202726.html
-· NVDA Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/cathie-wood-flagship-ark-fund-160319635.html
-· GOOGL Alphabet Inc. (GOOGL) Latest Press Releases & Corporate News (Yahoo Finance) https://finance.yahoo.com/quote/GOOGL/press-releases/
-· TSLA Tesla In 2027: Little Reason For Excitement After A Rocky 2026 (NASDAQ:TSLA) (Seeking Alpha) https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026
-· AMD AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1 (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:7f29f8955094b:0-amd-s-17-billion-forecast-meets-new-chip-export-rules-on-january-1/
-· INTC Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:748d2bbdf094b:0-intel-s-data-center-sales-jumped-78-but-its-forecast-points-lower/
-· TSM TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:dcce9828a094b:0-tsmc-needs-about-nt-546-billion-in-december-sales-to-reach-its-forecast-midpoint/
-· BTC Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:38f64de8f094b:0-gold-faces-worst-year-since-2013-bitcoin-braces-for-back-to-back-annual-losses/
-· AVGO Is Broadcom Stock a Buy Right Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-now-183502376.html
-· PLTR Palantir Vs. Snowflake: The Machine Economy Is Coming And Palantir Is My Pick (Seeking Alpha) https://seekingalpha.com/article/4980671-palantir-vs-snowflake-the-machine-economy-is-coming-palantir-is-my-pick
-· USDBRL Dólar sobe com tensão entre Estados Unidos e Cuba e baixa liquidez no mercado de câmbio (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-sobe-com-tensao-entre-estados-unidos-e-cuba-e-baixa-liquidez-no-mercado-de-cambio
-· USDBRL Dólar sobe a R$ 5,6796 após ataque dos EUA contra Cuba (Money Times) https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/
-· NVDA Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4980664-nvidia-biggest-threat-when-customers-become-competitors-rating-upgrade
-· USDBRL Dólar sobe com cautela após ataques dos EUA a Cuba; Bolsa reduz queda (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/28/dolar-bolsa-ibovespa-fechamento-mercado-28-dezembro-2026.ghtm
-· USDBRL Dólar à vista fecha em alta de 0,56%, a R$5,6806 na venda (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/28/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda.htm
-· USDBRL Dólar fecha em alta ante real após EUA atacarem Cuba Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-alta-de-056-a-r56806-na-venda-2161855
-· NVDA Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4980659-nvidia-what-576-gpus-could-reveal-about-the-future-of-the-ai-capex-cycle-upgrade
-· BTC Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency
-· GOOGL Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html
-· (+88 manchetes; lista completa em eventos/noticias.json)
