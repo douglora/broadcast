@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 17h05
+NOTÍCIAS E FATOS · 29/12 17h41
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 509 veículo fora da lista, 25 sem ativo, 3 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 509 veículo fora da lista, 23 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -14,7 +14,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: BBAS3
 Como falar: 'a Banco do Brasil publicou fato relevante sobre Nesse ínterim, a atual presidente permanecerá no cargo até a investid…'
 Fonte: CVM 29/12
-id: E03-BBAS3-1605321-2026-12-29 · status: pendente · íntegra disponível
+id: E03-BBAS3-1605321-2026-12-29 · status: expirado · íntegra disponível
 
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
@@ -121,8 +121,18 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (122)
+## OUTRAS NOTÍCIAS (só manchete) (132)
 
+· USDBRL Dólar fecha em queda em sessão volátil, com investidores atentos ao cenário externo e aos indicadores econômicos (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-em-sessao-volatil-com-investidores-atentos-ao-cenario-externo-e-aos-indicadores-economicos/
+· USDBRL Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje (Money Times) https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/
+· BABA BABA SHAREHOLDER NOTICE: Alibaba Group Holding Investors (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/29/3428204/32716/en/baba-shareholder-notice-alibaba-group-holding-investors-with-substantial-losses-have-opportunity-to-lead-the-alibaba-class-action-lawsuit.html
+· BRENT Petróleo cai com dólar forte e apesar de ataques a petroleiros em Ormuz (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/29/petroleo-cai-com-dolar-forte-e-apesar-de-ataques-a-petroleiros-em-ormuz.ghtml
+· USDBRL Dólar à vista fecha em baixa de 0,07%, a R$5,6766 na venda (UOL Economia) https://economia.uol.com.br/noticias/reuters/2026/12/29/dolar-a-vista-fecha-em-baixa-de-007-a-r56766-na-venda.htm
+· USDBRL Dólar fecha perto da estabilidade ante o real Por Reuters (Investing.com) https://br.investing.com/news/forex-news/dolar-a-vista-fecha-em-baixa-de-007-a-r56766-na-venda-2162419
+· BTC Analyst sees Bitcoin hitting $80K in 2027 but there's a catch (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/analyst-sees-bitcoin-hitting-80k-200512831.html
+· SBSP3 Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia (Agencia Brasil) https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia
+· USDBRL Ouro fecha em queda de 1% com dólar forte e de olho na ata do Fed (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-de-olho-na-ata-do-fed-davs/
+· AXIA3 Momento B3: Axia Energia, Isa Energia, Totvs, Raízen e os principais destaques desta terça-feira (29) (ADVFN) https://br.advfn.com/jornal/2026/12/momento-b3-axia-energia-isa-energia-totvs-raizen-e-os-principais-destaques-desta-terca-feira-29
 · BRENT Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada (CNN Brasil) https://www.cnnbrasil.com.br/infra/campo-de-mero-mero-supera-800-mil-barris-de-petroleo-dia-e-ultrapassa-capacidade-projetada/
 · BBAS3 Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco (g1) https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml
 · BBAS3 Lula indica Rossano Maranhão para o comando do Banco do Brasil no lugar de Tarciana Medeiros (Exame) https://exame.com/brasil/lula-indica-rossano-maranhao-para-o-comando-do-banco-do-brasil-no-lugar-de-tarciana-medeiros/
@@ -173,14 +183,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · NVDA “$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/44-billion-nvidia-data-center-151248458.html
 · TSM TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4980844-tsmc-critical-ai-chip-maker-a-bargain-after-irrational-sell-off
 · UST Treasury yields jump to multi-week highs as haven demand fades, inflation worries (Investing.com) https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816
-· GOOGL Google Experienced Cyber Intrusion In Cloud Testing Gemini Models On Dec 24-25 (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48404F:0-google-experienced-cyber-intrusion-in-cloud-testing-gemini-models-on-dec-24-25/
-· NVDA CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/cbrs-cloud-business-fuels-revenue-141400836.html
-· TSLA Tesla door handles face broader NHTSA engineering analysis (TSLA) (Seeking Alpha) https://seekingalpha.com/news/4687171-tesla-door-handles-face-broader-nhtsa-engineering-analysis
-· MRVL Marvell Was One of 2026’s Biggest Winners. Our Bull Case Puts It at $340+ (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/marvell-one-2026-biggest-winners-133350788.html
-· NVDA Jim Cramer: Nvidia Is the Rare Stock Where “Everyone Has a Tax Loss.” That Selling Ends December 31st (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-nvidia-rare-stock-125040234.html
-· BABA ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/29/3428074/0/en/alibaba-group-holding-limited-baba-shareholder-alert-bernstein-liebhard-llp-reminds-alibaba-group-holding-limited-investors-of-upcoming-deadline.html
-· TSM Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 (Fortune) https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/
-· ETH Current price of Ethereum for Dec. 29, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-29-2026/
-· BBAS3 Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml
-· UST Treasury yields jump to multi-week highs as haven demand fades, inflation worries (Investing.com) https://in.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5774608
-· (+62 manchetes; lista completa em eventos/noticias.json)
+· (+72 manchetes; lista completa em eventos/noticias.json)
