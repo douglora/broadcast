@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 00h36
+NOTÍCIAS E FATOS · 29/12 08h20
 
-Pernas: noticias ok 18 novas (18 consultas; descartadas: 500 veículo fora da lista, 28 sem ativo, 10 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 512 veículo fora da lista, 27 sem ativo, 16 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -16,7 +16,7 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: AXIA3
 Como falar: 'a Axia Energia publicou fato relevante sobre Revisou sua projeção de investimentos para o exercício social de 2027…'
 Fonte: CVM 28/12
-id: E03-AXIA3-1605068-2026-12-28 · status: pendente · íntegra disponível
+id: E03-AXIA3-1605068-2026-12-28 · status: expirado · íntegra disponível
 
 
 ## NOTÍCIAS COM MATERIALIDADE (11)
@@ -149,8 +149,23 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (133)
+## OUTRAS NOTÍCIAS (só manchete) (148)
 
+· AVGO Broadcom: The Footnote Answered For The CEO (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980780-broadcom-the-footnote-answered-for-the-ceo
+· BTC Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4980777-grayscale-bitcoin-mini-trust-crypto-winter-is-for-accumulating-rating-upgrade
+· GOOGL Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-vs-microsoft-heres-better-104302781.html
+· USDBRL Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29) (Money Times) https://www.moneytimes.com.br/pnad-e-estatisticas-fiscais-do-banco-central-sao-destaque-do-dia-ibovespa-em-dolar-sobe-hoje-29-rens/
+· ITUB4 Itaú (ITUB4) pode renovar máximas históricas em 2027? Veja análise (InfoMoney) https://www.infomoney.com.br/mercados/itau-itub4-maximas-historicas-2027-analise-tecnica/
+· BBAS3 BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-banco-do-brasil-analise-tecnica-fundamentos-2027/
+· KO Coca-Cola: An Easy Stock To Own In 2027 (NYSE:KO) (Seeking Alpha) https://seekingalpha.com/article/4980765-coca-cola-an-easy-stock-to-own-in-2027
+· UST Treasury yields rise as investors await Fed Minutes (CNBC) https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html
+· BRENT Oil prices rise as Hormuz tanker attacks revive supply concerns (Reuters) https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/
+· PLTR Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-twelvefold-3-years-090102901.html
+· BTC Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:adf2fe2ac094b:0-bitcoin-etfs-extend-christmas-recovery-with-449m-in-3-day-inflows/
+· NVDA Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:610cc174b094b:0-michael-burry-says-ai-bubble-is-busted-questions-nvidia-s-reliance-on-jensen-huang/
+· NVDA Key facts: NVIDIA Trump lets law start; up to $44 billion at risk; Liang Xue leads testing (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:1f9b195e91c70:0-key-facts-nvidia-trump-lets-law-start-up-to-44-billion-at-risk-liang-xue-leads-testing/
+· NVDA Key facts: CoreWeave revenue rises; Jane Street invests; announces OpenAI and Nvidia deals (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:3758e249ee13e:0-key-facts-coreweave-revenue-rises-jane-street-invests-announces-openai-and-nvidia-deals/
+· INTC Key facts: Intel revenue rose 21%; sees Q4 sales $15-$16B, adjusted EPS $0.25, 38% gross margin (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:7f3f2f7543886:0-key-facts-intel-revenue-rose-21-sees-q4-sales-15-16b-adjusted-eps-0-25-38-gross-margin/
 · NVDA Analyst estimates up to 30% of Nvidia's revenue was China-related, sees 'some softness' in 2027 (CNBC) https://www.cnbc.com/video/2026/12/29/analyst-estimates-up-to-30percent-of-nvidias-revenue-was-china-related.html
 · BTC Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:389c30933094b:0-bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-price-move-glassnode-says/
 · EWY ASIA MARKET OPEN | Nikkei Reclaims 60,000, KOSPI and TAIEX Open Higher Despite US Chip Curbs (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:fb7e1775e094b:0-asia-market-open-nikkei-reclaims-60-000-kospi-and-taiex-open-higher-despite-us-chip-curbs/
@@ -196,19 +211,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · NVDA Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4980659-nvidia-what-576-gpus-could-reveal-about-the-future-of-the-ai-capex-cycle-upgrade
 · BTC Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-28/bitcoin-btc-50-000-china-chip-curbs-dent-appetite-cryptocurrency
 · GOOGL Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html
-· MCHI HANG SENG INDEX (^HSI) Charts, Data & News - Yahoo Finance (Yahoo Finance) https://ca.finance.yahoo.com/quote/%5EHSI/
-· BRENT Oil prices edge lower, shaking off U.S. strike on Cuba (CNBC) https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html
-· USDBRL Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/28/ouro-cai-com-fortalecimento-do-dolar-e-expectativa-de-juros-mais-altos-nos-eua.ghtml
-· USDBRL Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-119-com-dolar-forte-e-expectativas-de-alta-de-juros-nos-eua-davs/
-· KO PepsiCo Downgraded, Coca-Cola Price Target Raised As Freedom Broker Plays Down Weight-Loss Drug Fears (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/pepsico-downgraded-coca-cola-price-180341584.html
-· COHR PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:e60892a58094b:0-pltr-vs-cohr-which-ai-driven-tech-stock-is-a-better-buy/
-· NVDA Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:98c353783094b:0-cisco-s-networking-growth-accelerates-can-it-beat-anet-nvda/
-· BTC Current price of Bitcoin for December 28, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-28-2026/
-· SBSP3 Demissões na Sabesp após privatização afetam qualidade da água (Agencia Brasil) https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua
-· USDBRL Ouro fecha em queda com dólar fortalecido e expectativas de alta de juros nos EUA (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/ouro-fecha-em-queda-com-dolar-fortalecido-e-expectativas-de-alta-de-juros-nos-eua.htm
-· BTC Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-mining-difficulty-fallen-14-183530015.html
-· MU Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:fa3a23d1d094b:0-nvidia-amd-and-micron-stocks-leads-chip-sell-off-as-u-s-export-curbs-loom/
-· PETR4 Ibovespa hoje reduz perdas com Petrobras, mas tensão entre EUA e Cuba mantém cautela; dólar sobe (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-reta-final-de-2026-de-olho-nos-primeiros-sinais-da-equipe-de-trabuco/
-· AMD AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-175337882.html
-· COHR PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html
-· (+73 manchetes; lista completa em eventos/noticias.json)
+· (+88 manchetes; lista completa em eventos/noticias.json)
