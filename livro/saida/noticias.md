@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 17h41
+NOTÍCIAS E FATOS · 29/12 18h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 509 veículo fora da lista, 23 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 3 novas (18 consultas; descartadas: 509 veículo fora da lista, 25 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -41,7 +41,7 @@ Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavanca
 Ativos: SBSP3
 Como falar: 'saiu no InfoMoney: Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures; confirmar o número no texto antes de repassar'
 Fonte: InfoMoney 29/12 14h54
-id: E05-SBSP3-2bd51770e5-2026-12-29 · status: pendente
+id: E05-SBSP3-2bd51770e5-2026-12-29 · status: expirado
 
 [ATENÇÃO] E05 · AXIA3 · Axia (AXIA3) pode investir até R$ 15 bi em 2027; veja onde
 Suno Noticias · 29/12 10h00 · + UOL Economia · licença: resumo
@@ -57,7 +57,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AXIA3
 Como falar: 'saiu no Suno Noticias: Axia (AXIA3) pode investir até R$ 15 bi em 2027; veja onde; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 29/12 10h00
-id: E05-AXIA3-b035501c21-2026-12-29 · status: pendente
+id: E05-AXIA3-b035501c21-2026-12-29 · status: expirado
 
 [ATENÇÃO] E05 · AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
 UOL Economia · 28/12 20h33 · fonte única · licença: manchete
@@ -66,7 +66,7 @@ Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais
 Ativos: AXIA3
 Como falar: 'saiu no UOL Economia: Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027; confirmar o número no texto antes de repassar'
 Fonte: UOL Economia 28/12 20h33
-id: E05-AXIA3-841b8e9568-2026-12-28 · status: pendente
+id: E05-AXIA3-841b8e9568-2026-12-28 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps
 TradingView (Reuters) · 29/12 10h33 · fonte única · licença: manchete
@@ -121,8 +121,11 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (132)
+## OUTRAS NOTÍCIAS (só manchete) (135)
 
+· BABA Alibaba: Suffers AI Success As Quick Commerce Headwinds Lift - Contrarian Buy (NYSE:BABA) (Seeking Alpha) https://seekingalpha.com/article/4980888-alibaba-suffers-ai-success-as-quick-commerce-headwinds-lift-contrarian-buy
+· USDBRL Magalu despenca mais de 14% na contramão do Ibovespa; dólar fecha a R$ 5,68 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-reta-final-de-2026-sob-pressao-de-trump-e-temor-com-as-contas-publicas/
+· MU Sell Micron Above $850: Lock In Part of the Run If You Need Income, Otherwise Hold for the Next Cycle (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/sell-micron-above-850-lock-124130882.html
 · USDBRL Dólar fecha em queda em sessão volátil, com investidores atentos ao cenário externo e aos indicadores econômicos (ADVFN) https://br.advfn.com/jornal/2026/12/dolar-fecha-em-queda-em-sessao-volatil-com-investidores-atentos-ao-cenario-externo-e-aos-indicadores-economicos/
 · USDBRL Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje (Money Times) https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/
 · BABA BABA SHAREHOLDER NOTICE: Alibaba Group Holding Investors (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/29/3428204/32716/en/baba-shareholder-notice-alibaba-group-holding-investors-with-substantial-losses-have-opportunity-to-lead-the-alibaba-class-action-lawsuit.html
@@ -180,7 +183,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · PETR4 Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras (eixos) https://eixos.com.br/petroleo-e-gas/mercado-offshore/decima-plataforma-de-buzios-chega-ao-campo-do-pre-sal-diz-petrobras/
 · ETH Ethereum Could Pull Off a New Year’s Eve Breakout at Just $1,600 (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:013d79157094b:0-ethereum-could-pull-off-a-new-year-s-eve-breakout-at-just-1-600/
 · GOOGL Google System Breached by Hacker Who Stole Gemini AI Model Code (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code
-· NVDA “$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/44-billion-nvidia-data-center-151248458.html
-· TSM TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4980844-tsmc-critical-ai-chip-maker-a-bargain-after-irrational-sell-off
-· UST Treasury yields jump to multi-week highs as haven demand fades, inflation worries (Investing.com) https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816
-· (+72 manchetes; lista completa em eventos/noticias.json)
+· (+75 manchetes; lista completa em eventos/noticias.json)
