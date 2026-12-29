@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T07:38:58Z",
+ "gerado_em": "2026-12-29T11:51:10Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -32,7 +32,7 @@
    ],
    "boletim": "publicado",
    "sinais": 9,
-   "tabelas": 47,
+   "tabelas": 46,
    "arquivos": [
     "DerivativesOpenPosition",
     "TradeInformationConsolidated",
@@ -45,7 +45,7 @@
     "sem_cadastro": 0,
     "erros": 0,
     "ficaram_para_depois": 0,
-    "no_cache": 4273
+    "no_cache": 4274
    },
    "anbima": {
     "situacao": "publicado",
@@ -59,9 +59,10 @@
     }
    },
    "falhas": {
+    "BTBTrade": "tabela BTBTrade: HTTP 500",
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 77
+   "segundos": 459
   },
   "2026-12-28": {
    "completo": false,
@@ -69,9 +70,9 @@
     "InstrumentsConsolidated",
     "BTBLoanBalance"
    ],
-   "boletim": "publicando",
+   "boletim": "publicado",
    "sinais": 16,
-   "tabelas": 47,
+   "tabelas": 46,
    "arquivos": [
     "DerivativesOpenPosition",
     "TradeInformationConsolidated",
@@ -79,8 +80,8 @@
    ],
    "rf_cadastro": {
     "papeis_no_dia": 1544,
-    "consultados": 1,
-    "achados": 1,
+    "consultados": 0,
+    "achados": 0,
     "sem_cadastro": 0,
     "erros": 0,
     "ficaram_para_depois": 0,
@@ -98,9 +99,10 @@
     }
    },
    "falhas": {
+    "BTBTrade": "tabela BTBTrade: HTTP 500",
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 66
+   "segundos": 608
   }
  },
  "falhas": [],

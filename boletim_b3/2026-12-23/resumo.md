@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 23/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-29T07:40:15Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-29T11:58:50Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -219,7 +219,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 - saldo de aluguel: ignorado
 - empréstimos do dia: ignorado
-- aluguel por corretora: ignorado
+- aluguel por corretora: falhou: tabela BTBTrade: HTTP 500
 - DeadlineDepositSecurities: atrasado
 - cadastro de instrumentos: aguardando
 - RepurchaseDealings: ignorado
