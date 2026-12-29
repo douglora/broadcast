@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-23",
- "coletado_em": "2026-12-26T16:57:56Z",
+ "coletado_em": "2026-12-29T00:51:13Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -191,7 +191,7 @@
    "situacao": "atrasado",
    "atualizado_em": "2026-12-24T08:05:41.533",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 4,
    "truncada": false
   },
   "EletronicTerm": {
@@ -199,7 +199,7 @@
    "situacao": "ignorado",
    "atualizado_em": "2026-12-24T08:05:41.533",
    "sla": "3:00:00",
-   "linhas": 0,
+   "linhas": 1,
    "truncada": false
   },
   "OTCRegistrationWCCP": {
@@ -335,7 +335,7 @@
    "situacao": "ignorado",
    "atualizado_em": "2026-12-24T08:05:41.533",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 2959,
    "truncada": false
   },
   "BTBLoanBalance": {
@@ -343,7 +343,7 @@
    "situacao": "ignorado",
    "atualizado_em": "2026-12-24T08:05:41.533",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 4743,
    "truncada": false
   },
   "PreviaQuadrimestral": {
@@ -369,14 +369,6 @@
    "sla": "18:00:00",
    "linhas": 43087,
    "truncada": false
-  },
-  "BTBTrade": {
-   "titulo": "Negócios",
-   "situacao": "ignorado",
-   "atualizado_em": "2026-12-24T00:00:44.103",
-   "sla": "21:00:00",
-   "linhas": 63166,
-   "truncada": false
   }
  },
  "arquivos": {
@@ -400,6 +392,7 @@
   }
  },
  "falhas": {
+  "BTBTrade": "exportacao de BTBTrade: HTTP 500",
   "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
