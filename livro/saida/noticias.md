@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 13h05
+NOTÍCIAS E FATOS · 29/12 14h06
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 481 veículo fora da lista, 20 sem ativo, 1 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 0 novas (18 consultas; descartadas: 0 veículo fora da lista, 0 sem ativo, 0 teto); 18 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
