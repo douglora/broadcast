@@ -1,17 +1,6 @@
-ALERTAS · eventos
+ALERTAS · Fechamento 18h
 
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F30 8 pregões seguidos (-73 bps) (ajuste B3 28/12) / C06 Inflação implícita: implícita 2029 +213 bps acima do Focus · implícita 2032 cruzou 6,00% · implícita 2031/32 (descasado) +192 bps acima do Focus
-DI F28 13,47 (-2) · F29 13,34 (-1) · F30 13,47 (+0) · F32 13,66 (+0) · F35 13,79 (+1)
-Inclinação F35-F28 +32 bps (+3)
-Implícita 2029: 6,13% (-7 bps na semana) vs Focus IPCA 2029 4,00% (+213 bps)
-Implícita 2032: 6,05% (-8 bps na semana) vs Focus IPCA 2030 3,95% (+210 bps)
-Implícita 2031/32 (descasado): 5,87% (-15 bps na semana) vs Focus IPCA 2030 3,95% (+192 bps)
-Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
-Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
-Fonte: Tesouro Transparente base 28/12; BCB Focus · ajuste B3 28/12
-ids: C01-DI-fechou-2026-12-28, C06-TESOURO-implicita-2026-12-28
-
-[ATENÇÃO] E03 · AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício social de 2027, de R$ 12 a R$ 14 bilhões para de R$ 13 a 15 bilhões.
+(pendente de slot anterior) [ATENÇÃO] E03 · AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício social de 2027, de R$ 12 a R$ 14 bilhões para de R$ 13 a 15 bilhões.
 CVM · entregue 28/12/2026 19:19
 Do documento:
   – A atualização será refletida na seção 3 do Formulário de Referência da Companhia, observados os prazos  previstos na regulamentação aplicável.
@@ -23,24 +12,59 @@ Por que importa: fato relevante e o que a propria companhia julga capaz de mover
 Ativos: AXIA3
 Como falar: 'a Axia Energia publicou fato relevante sobre Revisou sua projeção de investimentos para o exercício social de 2027…'
 Fonte: CVM 28/12
-Push: [ATENÇÃO] AXIA3 · Fato Relevante · detalhe na sessão
 ids: E03-AXIA3-1605068-2026-12-28
 
+[ATENÇÃO] E05 · BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
+Yahoo Finance · 28/12 21h37 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Buffett's $5 billion bet on Bank of America in 2011 grew to about $16 billion once Berkshire converted its warrants into 700 million shares.
+  – - Moynihan said the bank didn't need capital, and Buffett replied that it needed a vote of confidence, which lifted the stock 9% that day.
+  – Warren Buffett wanted to hand Bank of America $5 billion, and the bank's call center would not put him through.
+  – 2, the day after Buffett died at 96.
+  – Berkshire Hathaway then put $5 billion into Bank of America preferred shares paying 6% a year, or $300 million, plus the right to buy 700 million common shares at about $7.14 each.
+  – Six years later Berkshire used that right, and the shares were worth about $16.5 billion.
+Link: https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-bank-america-003710594.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BAC
+Como falar: 'saiu no Yahoo Finance: Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Did…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 21h37
+Push: Fechamento 18h: 3 alertas de atenção — E05 BAC, E05 AXIA3, E05 BTC · detalhe na sessão
+ids: E05-BAC-23f7f18eef-2026-12-29
+
+[ATENÇÃO] E05 · AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+UOL Economia · 28/12 20h33 · fonte única · licença: manchete
+Link: https://www.bol.uol.com.br/economia/2026/12/28/axia-eleva-previsao-de-investimentos-para-ate-r-15-bilhoes-em-2027.amp.htm
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: AXIA3
+Como falar: 'saiu no UOL Economia: Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 28/12 20h33
+ids: E05-AXIA3-ff1c9beda8-2026-12-28
+
+[ATENÇÃO] E05 · BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 2026 as Investors Withdraw $7.4 Billion
+TradingView (Reuters) · 28/12 17h39 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/binance_news:0666e5d0f094b:0-u-s-spot-bitcoin-etfs-head-for-first-annual-net-outflow-after-selling-133-491-btc-in-2026-as-investors-withdraw-7-4-billion/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 202…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 28/12 17h39
+ids: E05-BTC-5224910143-2026-12-28
+
 Info (só linha no Fechamento):
-· E05 BRENT · Why Iraq Won't Leave OPEC in 2027
-· E05 USDBRL · Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis; Magalu salta 12%
-· E05 JPM · JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now?
-· E05 GOOGL · Weekly Recap: Fujitsu resells Google’s air-gapped cloud and sets post-quantum rollout
-· E05 USDBRL · Dólar sobe a R$ 5,6796 após ataque dos EUA a Cuba
-· E05 PETR4 · Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba
-· E05 ETH · Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance?
-· E05 USDBRL · Dólar hoje fecha em alta ante real, a R$ 5,68, após EUA atacarem Cuba
-· E05 MU · Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why
-· E05 NVDA · NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally
-· E05 NOK · Nokia Oyj (NOK) Latest Stock News & Headlines
-· E05 NVDA · Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years
-· E05 NVDA · Cathie Wood’s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount
-· E05 GOOGL · Alphabet Inc. (GOOGL) Latest Press Releases & Corporate News
+· E05 NVDA · Analyst estimates up to 30% of Nvidia's revenue was China-related, sees 'some softness' in 2027
+· E05 BTC · Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says
+· E05 EWY · ASIA MARKET OPEN | Nikkei Reclaims 60,000, KOSPI and TAIEX Open Higher Despite US Chip Curbs
+· E05 SMAL11 · Putnam U.S. Small Cap Growth Equity SMA Q3 2026 Commentary
+· E05 BABA · Alibaba: Betting On Home-Made Chips Amid U.S. Curbs, With FCF Breakeven Coming In CY2028
+· E05 BABA · Alibaba Group Holding (BABA) Shares Just Dropped, So What Is Driving Attention Now?
+· E05 USDBRL · Dólar sobe 0,57% e Bolsa avança 0,01% após ofensiva dos EUA em Cuba
+· E05 GOOGL · Key facts: Fujitsu to resell Google’s air-gapped cloud; sets phased post-quantum rollout
+· E05 TSLA · US judge closes Musk, Tesla fund created through SEC settlement
+· E05 BABA · Is New Class Action Altering The Investment Case For Alibaba Stock?
+· E05 KO · What Coca-Cola (KO) Holders Bought Into
+· E05 AMZN · Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will)
+· E05 TSLA · Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up
+· E05 BTC · Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite
+· E05 USDBRL · Dólar sobe a R$ 5,68 após ataques dos EUA a Cuba; Bolsa fecha em leve alta
 · T10 AVGO no máximo de força relativa em 63 sessões contra SOX: +30% vs +6,9% em 20 sessões (+21% relativo)
 · T12 CVX: 8 altas seguidas (+11% acumulado) a US$ 213,22
 
@@ -48,6 +72,9 @@ Suprimidos pelo teto (viram linha do Fechamento): T10-AVGO-máximo-2026-12-28 (t
 
 Alertas do dia (todos, com status):
 · expirado  C01 DI — A curva FECHOU: F30 8 pregões seguidos (-73 bps) (ajuste B3 28/12)
+· pendente  E05 BAC — BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee W
+· pendente  E05 AXIA3 — AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+· pendente  E05 BTC — BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133
 · pendente  E03 AXIA3 — AXIA3 · Fato Relevante: Revisou sua projeção de investimentos para o exercício s
 · expirado  C06 TESOURO — Inflação implícita: implícita 2029 +213 bps acima do Focus · implícita 2032 cruz
 · linha     T10 AVGO — AVGO no máximo de força relativa em 63 sessões contra SOX: +30% vs +6,9% em 20 s
@@ -62,10 +89,8 @@ Alertas do dia (todos, com status):
 · expirado  E05 BTC — BTC · Bitcoin’s 2027 Outlook Hinges in Part on a New 401(k) Rule
 · expirado  E05 PLTR — PLTR · Key facts: Palantir faces Burry's bearish bet; reports record results, ra
 · linha     T01 SPY — SPY retomou a média de 200 dias pela 2ª sessão: US$ 738,64 vs MM200 US$ 733,25 (
-· linha     T01 ALUP4 — ALUP4 fechou abaixo da média de 200 dias pela 2ª sessão: R$ 10,51 vs MM200 R$ 10
 · linha     T02 CVX — CVX retomou a MM100 pela 2ª sessão: US$ 213,22, acima da MM200 (tendência longa 
 · linha     T02 UGPA3 — UGPA3 perdeu a MM50 pela 2ª sessão: R$ 31,96, ainda acima da MM200 (tendência lo
 · linha     T12 MU — MU: 6 quedas seguidas (-13% acumulado) a US$ 746,26
 · linha     T12 PETR4 — PETR4: 6 altas seguidas (+10% acumulado) a R$ 41,62
-· linha     T12 MELI34 — MELI34: 6 altas seguidas (+6,5% acumulado) a R$ 71,83
-· (+120 notícias só manchete, em noticias.md)
+· (+135 notícias só manchete, em noticias.md)

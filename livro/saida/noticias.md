@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 28/12 20h17
+NOTÍCIAS E FATOS · 29/12 00h36
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 507 veículo fora da lista, 33 sem ativo, 7 teto) · cvm ok 1 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 18 novas (18 consultas; descartadas: 500 veículo fora da lista, 28 sem ativo, 10 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -19,7 +19,41 @@ Fonte: CVM 28/12
 id: E03-AXIA3-1605068-2026-12-28 · status: pendente · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
+Yahoo Finance · 28/12 21h37 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Quick Read - Buffett's $5 billion bet on Bank of America in 2011 grew to about $16 billion once Berkshire converted its warrants into 700 million shares.
+  – - Moynihan said the bank didn't need capital, and Buffett replied that it needed a vote of confidence, which lifted the stock 9% that day.
+  – Warren Buffett wanted to hand Bank of America $5 billion, and the bank's call center would not put him through.
+  – 2, the day after Buffett died at 96.
+  – Berkshire Hathaway then put $5 billion into Bank of America preferred shares paying 6% a year, or $300 million, plus the right to buy 700 million common shares at about $7.14 each.
+  – Six years later Berkshire used that right, and the shares were worth about $16.5 billion.
+Link: https://finance.yahoo.com/markets/stocks/articles/warren-buffett-called-bank-america-003710594.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BAC
+Como falar: 'saiu no Yahoo Finance: Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Did…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 28/12 21h37
+id: E05-BAC-23f7f18eef-2026-12-29 · status: pendente
+
+[ATENÇÃO] E05 · AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+UOL Economia · 28/12 20h33 · fonte única · licença: manchete
+Link: https://www.bol.uol.com.br/economia/2026/12/28/axia-eleva-previsao-de-investimentos-para-ate-r-15-bilhoes-em-2027.amp.htm
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: AXIA3
+Como falar: 'saiu no UOL Economia: Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 28/12 20h33
+id: E05-AXIA3-ff1c9beda8-2026-12-28 · status: pendente
+
+[ATENÇÃO] E05 · BTC · U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 2026 as Investors Withdraw $7.4 Billion
+TradingView (Reuters) · 28/12 17h39 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/binance_news:0666e5d0f094b:0-u-s-spot-bitcoin-etfs-head-for-first-annual-net-outflow-after-selling-133-491-btc-in-2026-as-investors-withdraw-7-4-billion/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no TradingView (Reuters): U.S. Spot Bitcoin ETFs Head for First Annual Net Outflow After Selling 133,491 BTC in 202…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 28/12 17h39
+id: E05-BTC-5224910143-2026-12-28 · status: pendente
 
 [ATENÇÃO] E05 · KO · What Would $10,000 in Coca-Cola Look Like After Reinvesting Every Dividend for 15 Years?
 Yahoo Finance · 28/12 11h33 · fonte única · licença: resumo
@@ -115,8 +149,23 @@ Fonte: TradingView (Reuters) 28/12 05h00
 id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (118)
+## OUTRAS NOTÍCIAS (só manchete) (133)
 
+· NVDA Analyst estimates up to 30% of Nvidia's revenue was China-related, sees 'some softness' in 2027 (CNBC) https://www.cnbc.com/video/2026/12/29/analyst-estimates-up-to-30percent-of-nvidias-revenue-was-china-related.html
+· BTC Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:389c30933094b:0-bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-price-move-glassnode-says/
+· EWY ASIA MARKET OPEN | Nikkei Reclaims 60,000, KOSPI and TAIEX Open Higher Despite US Chip Curbs (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:fb7e1775e094b:0-asia-market-open-nikkei-reclaims-60-000-kospi-and-taiex-open-higher-despite-us-chip-curbs/
+· SMAL11 Putnam U.S. Small Cap Growth Equity SMA Q3 2026 Commentary (Seeking Alpha) https://seekingalpha.com/article/4980704-putnam-us-small-cap-growth-equity-sma-q3-2026-commentary
+· BABA Alibaba: Betting On Home-Made Chips Amid U.S. Curbs, With FCF Breakeven Coming In CY2028 (Seeking Alpha) https://seekingalpha.com/article/4980695-alibaba-betting-on-home-made-chips-amid-us-curbs-with-fcf-breakeven-coming-in-cy2028
+· BABA Alibaba Group Holding (BABA) Shares Just Dropped, So What Is Driving Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-baba-shares-001154144.html
+· USDBRL Dólar sobe 0,57% e Bolsa avança 0,01% após ofensiva dos EUA em Cuba (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-057-e-bolsa-avanca-001-apos-ofensiva-dos-eua-em-cuba/
+· GOOGL Key facts: Fujitsu to resell Google’s air-gapped cloud; sets phased post-quantum rollout (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:f2861f922d9a4:0-key-facts-fujitsu-to-resell-google-s-air-gapped-cloud-sets-phased-post-quantum-rollout/
+· TSLA US judge closes Musk, Tesla fund created through SEC settlement (Reuters) https://www.reuters.com/legal/government/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-2026-12-28/
+· BABA Is New Class Action Altering The Investment Case For Alibaba Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html
+· KO What Coca-Cola (KO) Holders Bought Into (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-holders-bought-231222714.html
+· AMZN Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will) (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-services-losing-market-share-215201793.html
+· TSLA Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up (Yahoo Finance) https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlYTWF6SzFWWmxUdC03Sl9iTWtvV2hRcVVXZTRMdHF2RWd6WVVrS0FlaUdxSWdORGhQaXdobDRZcXhSeFpwNHB2ZmFka2FQR0J6UnRWcHZoTnpzN0Zzbl9ieTA3dGtHNjFLQTM5ZTAyeHp2LUZhcHMxQWtxcnZnS3pVYVVXczdocnJwWA?oc=5
+· BTC Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite (Bloomberg) https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5
+· USDBRL Dólar sobe a R$ 5,68 após ataques dos EUA a Cuba; Bolsa fecha em leve alta (UOL Economia) https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHk0Y3VGR184blczUG9wcW5iV2IxYVNWc0gzN3VRemczYy1MUnplRnIzdWNxQWlTeUUzQ0tQQ25KUlZuTW9qUVk5Z3gxZGU2NU4tczV3SXZUOWkwNlV4YlV3cEYzNWwwQkdpMTFnYTQyUUJCZ2lkbjlXbkFESnhvUUJkZ0RPcG1uaXktTUZxaC02bmV4RXJDSjFTNHFUTldLS2Q3Rlk0bUs5VXlnSW5KS2hiU1pHcHpRTXdIanpRMF9wUUFo?oc=5
 · BRENT Why Iraq Won't Leave OPEC in 2027 (OilPrice.com) https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html
 · USDBRL Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis; Magalu salta 12% (Exame) https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/
 · JPM JPMorgan Chase (JPM), What Is Behind The Fresh Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-behind-fresh-220459867.html
@@ -162,19 +211,4 @@ id: E05-PLTR-44dea770af-2026-12-28 · status: expirado
 · PETR4 Ibovespa hoje reduz perdas com Petrobras, mas tensão entre EUA e Cuba mantém cautela; dólar sobe (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-reta-final-de-2026-de-olho-nos-primeiros-sinais-da-equipe-de-trabuco/
 · AMD AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-175337882.html
 · COHR PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html
-· BAC Bank Of America's $496B Bond Problem, Explained (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-americas-496b-bond-problem-162505115.html
-· COHR AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:470345c73094b:0-aaoi-rides-on-surging-data-center-demand-can-it-outpace-fn-cohr/
-· USDBRL Dólar se valoriza e futuros de ações caem após ataques dos EUA contra Cuba (Bloomberg Linea) https://www.bloomberglinea.com.br/mercados/dolar-se-valoriza-e-futuros-de-acoes-caem-apos-ataques-dos-eua-contra-cuba/
-· MU Micron's Biggest AI Windfall May Come From Conventional DRAM (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4980633-micron-biggest-ai-windfall-may-come-from-conventional-dram
-· NVDA Nvidia may be a coiled spring. Here's how Mike Khouw is trading it (CNBC) https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html
-· TSLA Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/musk-tells-tesla-holders-believe-155546462.html
-· BABA Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:213fd3ba1094b:0-microsoft-vs-alibaba-which-ai-cloud-stock-has-an-edge-right-now/
-· AMD AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-stock-125-2026-ai-140706876.html
-· BTC Bitcoin Price Below $48K: Why Crypto-Linked Stocks Are Facing Fresh Selling (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:0159cd2e7094b:0-bitcoin-price-below-48k-why-crypto-linked-stocks-are-facing-fresh-selling/
-· TSLA Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents (Fortune) https://fortune.com/2026/12/28/byd-tesla-elon-musk-patents-chinese-car-ban/
-· MELI34 Aneel adia para maio simplificação de regras de migração para mercado livre (UOL Economia) https://megawhat.uol.com.br/destaques-do-diario/aneel-adia-para-maio-simplificacao-de-regras-de-migracao-para-mercado-livre/
-· COHR AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR? (Yahoo Finance) https://finance.yahoo.com/technology/articles/aaoi-rides-surging-data-center-152500345.html
-· NVDA US Stocks Fall In Morning Trade – NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:adb3cc3df094b:0-us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/
-· AVGO How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/investors-may-respond-broadcom-avgo-150925446.html
-· INTC Intel’s New AI Chip Has 2 Million China Orders—Here’s What Actually Matters (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/intel-ai-chip-2-million-142706181.html
-· (+58 manchetes; lista completa em eventos/noticias.json)
+· (+73 manchetes; lista completa em eventos/noticias.json)
