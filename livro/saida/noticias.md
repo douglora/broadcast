@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 16h05
+NOTÍCIAS E FATOS · 29/12 17h05
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 515 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 1 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 509 veículo fora da lista, 25 sem ativo, 3 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -29,7 +29,44 @@ Fonte: SEC EDGAR 2026-12-29
 id: E04-GOOGL-26000091-2026-12-29 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · SBSP3 · Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures
+InfoMoney · 29/12 14h54 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Apenas neste ano, a companhia registrou mais de R$ 25 bilhões em captações para seu plano de universalização dos serviços de água e esgoto no Estado de São Paulo, que prevê investimentos de R$ 70 bilhões até 2029.
+  – A primeira série, no valor de R$ 1,6 bilhão, tem remuneração de CDI mais 0,70% ao ano; a segunda, de R$ 1,5 bilhão, de CDI mais 0,85% ao ano; e a terceira, de R$ 1,9 bilhão, de CDI mais 1,10% ao ano.
+Link: https://www.infomoney.com.br/mercados/sabesp-sbsp3-conclui-emissao-de-r-5-bilhoes-em-debentures/
+Por que importa: oferta de acoes ou divida altera a base acionaria ou a alavancagem
+Ativos: SBSP3
+Como falar: 'saiu no InfoMoney: Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures; confirmar o número no texto antes de repassar'
+Fonte: InfoMoney 29/12 14h54
+id: E05-SBSP3-2bd51770e5-2026-12-29 · status: pendente
+
+[ATENÇÃO] E05 · AXIA3 · Axia (AXIA3) pode investir até R$ 15 bi em 2027; veja onde
+Suno Noticias · 29/12 10h00 · + UOL Economia · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Negócios Axia (AXIA3) pode investir até R$ 15 bi em 2027; veja onde A Axia (AXIA3), antiga Eletrobras, vai colocar mais dinheiro em seus projetos no ano que vem.
+  – A companhia elevou em R$ 1 bilhão a projeção de investimentos para 2027, que agora vai de R$ 13 bilhões a R$ 15 bilhões.
+  – A estimativa anterior, divulgada em fevereiro, era de R$ 12 bilhões a R$ 14 bilhões.
+  – A mudança foi comunicada em fato relevante na noite de segunda-feira (28).
+  – Assine agora e em 15 minutos você vê quais ações e fundos imobiliários os analistas da Suno recomendam, e a que preço comprar cada um.
+  – A Axia também reorganizou o cronograma de desembolsos entre 2026 e 2027 e reservou mais recursos para reforços e melhorias na rede que já opera.
+Link: https://www.suno.com.br/noticias/axia-axia3-projecao-investimentos-2027-transmissao/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AXIA3
+Como falar: 'saiu no Suno Noticias: Axia (AXIA3) pode investir até R$ 15 bi em 2027; veja onde; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 29/12 10h00
+id: E05-AXIA3-b035501c21-2026-12-29 · status: pendente
+
+[ATENÇÃO] E05 · AXIA3 · Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027
+UOL Economia · 28/12 20h33 · fonte única · licença: manchete
+Link: https://economia.uol.com.br/noticias/redacao/2026/12/28/axia-eleva-previsao-de-investimentos-para-ate-r-15-bilhoes-em-2027.ghtm
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: AXIA3
+Como falar: 'saiu no UOL Economia: Axia eleva previsão de investimentos para até R$ 15 bilhões em 2027; confirmar o número no texto antes de repassar'
+Fonte: UOL Economia 28/12 20h33
+id: E05-AXIA3-841b8e9568-2026-12-28 · status: pendente
 
 [ATENÇÃO] E05 · NVDA · Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps
 TradingView (Reuters) · 29/12 10h33 · fonte única · licença: manchete
@@ -84,8 +121,21 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (109)
+## OUTRAS NOTÍCIAS (só manchete) (122)
 
+· BRENT Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada (CNN Brasil) https://www.cnnbrasil.com.br/infra/campo-de-mero-mero-supera-800-mil-barris-de-petroleo-dia-e-ultrapassa-capacidade-projetada/
+· BBAS3 Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco (g1) https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml
+· BBAS3 Lula indica Rossano Maranhão para o comando do Banco do Brasil no lugar de Tarciana Medeiros (Exame) https://exame.com/brasil/lula-indica-rossano-maranhao-para-o-comando-do-banco-do-brasil-no-lugar-de-tarciana-medeiros/
+· USDBRL Ouro fecha em queda com dólar forte e na espera por ata do Fed (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/ouro-fecha-em-queda-com-dolar-forte-e-na-espera-por-ata-do-fed.htm
+· GOOGL Google says hacker stole code of two Gemini AI models in data breach (Reuters) https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/
+· NVDA Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html
+· NVDA Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-us-economy-then-180640467.html
+· BTC Bitcoin's 45% crash may be masking an even bigger threat to crypto (Yahoo Finance) https://finance.yahoo.com/markets/crypto/article/bitcoins-45-crash-may-be-masking-an-even-bigger-threat-to-crypto-180353214.html
+· GOOGL Google Finds ‘No Signs Of Model Tampering’ After Hacker Copies Code From 2 Gemini Models, Calls For ‘Collective Defense’ (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:d53df7be4094b:0-google-finds-no-signs-of-model-tampering-after-hacker-copies-code-from-2-gemini-models-calls-for-collective-defense/
+· BRENT Hormuz Tensions Keep Brent Above $90 Into Year-End (OilPrice.com) https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html
+· TSLA Tesla Is Still “Insanely Expensive” at 182x 2027 Earnings, per Gary Black. So Why Are Bears Turning Bullish? (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNaENqMGdSMlhBeGhyc25wZGwzR3VGMTZsckJTbF80dmZubW4tLVJLYldEYWNFT203WG92X3A1MExXbm1uc2gzQW9iM1RlVXNueTBUS1JaeXhEQVA5dUYyQTllUU1kUHRaSmhYcC1Yc2stTTYtbU1ueEpiTUhaSEdpMmswaUlBVWxnLTgyZG5NN0haRWlMUjhOSXZHbWZ5azY2Nmc?oc=5
+· ETH Current price of Ethereum for December 29, 2026 (Fortune) https://news.google.com/rss/articles/CBMiaEFVX3lxTE02bG00bEttdWcxZ2tPaTVmc1g5ZWw3Ymh2bGl0TktQSzBlTTlLeVRfdjFGQUI4UzhuTTFTN3lLaG5ZZ1FXVzF2cEVIWVlwLWp0QlhQaHMxT09oNDVNQUo4WnZpdXU3QXpr?oc=5
+· BTC Current price of Bitcoin for December 29, 2026 (Fortune) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVFRscm5LYzBnYllIU2FzaUIyN1ByUWlod25sVDFnSEUxNXRsZDg2Uk5rNmxORTdCSG4xT2VJNGk4UHlaaGVTZFBhZWVKY1JxVWJPZEJSTFh4SEE1cEtBcFM1SzFsV2M?oc=5
 · BBAS3 Lula troca CEO do Banco do Brasil (BBAS3): Rossano Maranhão terá missão indigesta; saiba o que está em jogo (Money Times) https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/
 · BBAS3 Banco do Brasil: o que muda com a chegada de Rossano Maranhão e os desafios que esperam o novo presidente do BB (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-o-que-muda-na-cupula-com-a-chegada-de-rossano-maranhao-e-os-desafios-que-esperam-o-novo-presidente-miql/
 · UST U.S. Stocks Slip as Treasury Yields Rise (The Wall Street Journal) https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904
@@ -133,17 +183,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · ETH Current price of Ethereum for Dec. 29, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-29-2026/
 · BBAS3 Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml
 · UST Treasury yields jump to multi-week highs as haven demand fades, inflation worries (Investing.com) https://in.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5774608
-· BTC Current price of Bitcoin for Dec. 29, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-29-2026/
-· MU Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/plot-twist-trump-pentagon-drops-135114414.html
-· CVX Trump’s Energy Secretary Sees Gas “Well Below $3 a Gallon.” That’s a Squeeze on Exxon and Chevron (Yahoo Finance) https://finance.yahoo.com/energy/articles/trump-energy-secretary-sees-gas-133724960.html
-· BTC Bitcoin Price Rebound Looks Strong, but History Puts the Real Rally Months Away (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-rebound-looks-strong-132718031.html
-· KO Coca-Cola Consolidated: Great Performance During AI Fears (NASDAQ:COKE) (Seeking Alpha) https://seekingalpha.com/article/4980808-coca-cola-consolidated-great-performance-during-ai-fears
-· BTC Bill Miller says Bitcoin's recent decline is not 'entirely rational' (TradingView (Reuters)) https://www.tradingview.com/news/invezz:89a649795094b:0-bill-miller-says-bitcoin-s-recent-decline-is-not-entirely-rational/
-· NVDA Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-could-hit-400-123501224.html
-· NVDA Trump's Chip Decision Exposes a Bigger Risk Than Nvidia (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:d65aa73be094b:0-trump-s-chip-decision-exposes-a-bigger-risk-than-nvidia/
-· JPM JPMorgan Chase Financial Company LLC Autocallable Contingent Interest Barrier Note ADGORXX (ADGORXX) (Yahoo Finance) https://uk.finance.yahoo.com/quote/ADGORXX/chart/
-· UST 10-year U.S. Treasury yield set for first year-end above 5% since 2001 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:0a837dd6a094b:0-10-year-u-s-treasury-yield-set-for-first-year-end-above-5-since-2001/
-· MU Micron's Next Downturn Could Be Its Biggest Valuation Catalyst (MU) (Seeking Alpha) https://seekingalpha.com/article/4980812-microns-next-downturn-could-be-its-biggest-valuation-catalyst
-· UST How weak U.S. Treasury auctions are leading global bond markets lower (MarketWatch) https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a
-· BTC 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This Morning (TradingView (Reuters)) https://www.tradingview.com/news/u_today:c432b0e17094b:0-7-billion-shib-and-300-000-in-xrp-drained-in-suspected-4-million-brasil-bitcoin-hack-main-crypto-news-this-morning/
-· (+49 manchetes; lista completa em eventos/noticias.json)
+· (+62 manchetes; lista completa em eventos/noticias.json)
