@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-23",
+ "pregao": "2026-12-28",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
@@ -7,13 +7,13 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-23T23:10:31.09",
+ "atualizado_em": "2026-12-28T23:12:12.59",
  "truncada": false,
  "linhas": [
-  ["XPETFUSTECH CI", "CI", 360, 33.12, 179352, 5940.138239999999, 6.966405867951665],
-  ["AXIA ENERGIAON      NM", "ON      NM", 61, 50.84, 250000, 12710, 9.710521583187901],
-  ["TESLA INC   DRN", "DRN", 62, 71.06, 310000, 22028.6, 12.041046763152998],
-  ["ITAUUNIBANCOPN      N1", "PN      N1", 61, 40.01, 326700, 13071.267, 12.689709604909952],
-  ["KLABIN S/A  UNT     N2", "UNT     N2", 16, 13.97, 600000, 8382, 23.305251799650968]
+  ["ISHARES BOVACI", "CI", 91, 168.89, 4996, 843.7744399999999, 0.27461956724881326],
+  ["VALE        ON      NM", "ON      NM", 91, 56.78, 20000, 1135.6, 1.0993577551994125],
+  ["PRIO        ON      NM", "ON      NM", 30, 58.9, 33500, 1973.15, 1.8414242399590157],
+  ["EQUATORIAL  ON      NM", "ON      NM", 30, 34.85, 58300, 2031.755, 3.2046278564062876],
+  ["AXIA ENERGIAON      NM", "ON      NM", 57, 50.58, 540000, 27313.2, 29.682659390384142]
  ]
 }

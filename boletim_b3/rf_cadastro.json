@@ -3858,6 +3858,7 @@
  "SBSPE9": {"incentivada": true, "indexador": "IPCA", "pct_indexador": null, "taxa": 5.3, "tipo": "DEB", "vencimento": "2031-12-15", "visto_em": "2026-09-01"},
  "SBSPF3": {"incentivada": true, "indexador": "IPCA", "pct_indexador": null, "taxa": 7.38, "tipo": "DEB", "vencimento": "2040-01-15", "visto_em": "2026-09-01"},
  "SBSPF9": {"incentivada": true, "indexador": "IPCA", "pct_indexador": null, "taxa": 5.44, "tipo": "DEB", "vencimento": "2036-12-15", "visto_em": "2026-09-01"},
+ "SBSPG3": {"incentivada": false, "indexador": "DI", "pct_indexador": 100, "taxa": 0.7, "tipo": "DEB", "vencimento": "2031-12-15", "visto_em": "2026-12-28"},
  "SBSPH6": {"incentivada": true, "indexador": "IPCA", "pct_indexador": null, "taxa": 9.28, "tipo": "DEB", "vencimento": "2030-08-15", "visto_em": "2026-11-26"},
  "SBSPI3": {"sem_cadastro": true, "tipo": "DEB", "visto_em": "2026-12-28"},
  "SBSPI8": {"incentivada": true, "indexador": "IPCA", "pct_indexador": null, "taxa": 6.29, "tipo": "DEB", "vencimento": "2036-02-15", "visto_em": "2026-09-01"},

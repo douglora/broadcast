@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-23",
+ "pregao": "2026-12-28",
  "nome": "IbovespaStockBiggestHighs",
  "titulo": "Ações do IBOVESPA - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA com os maiores percentuais de valorização em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-23T23:30:50.167",
+ "atualizado_em": "2026-12-28T23:32:03.407",
  "truncada": false,
  "linhas": [
-  ["DIRR3", "ON      NM", 9.38, 1.84],
-  ["MBRF3", "ON      NM", 18.49, 1.92],
-  ["MOTV3", "ON  EJ  NM", 15.86, 2.19],
-  ["TEND3", "ON      NM", 16.07, 2.22],
-  ["VAMO3", "ON      NM", 2.94, 2.43],
-  ["VIVA3", "ON      NM", 14.25, 2.44],
-  ["MGLU3", "ON      NM", 8.96, 3.22],
-  ["EMBJ3", "ON  EJ  NM", 115.47, 3.42],
-  ["POMO4", "PN  ED  N2", 3.11, 3.66],
-  ["KLBN11", "UNT     N2", 14.06, 3.84]
+  ["VBBR3", "ON      NM", 32.4, 0.93],
+  ["GOAU4", "PN      N1", 11.28, 1.07],
+  ["SANB11", "UNT", 27.3, 1.11],
+  ["PETR3", "ON  EDJ N2", 46.98, 1.35],
+  ["PETR4", "PN  EDJ N2", 41.63, 1.43],
+  ["BBSE3", "ON      NM", 36.85, 1.62],
+  ["BRAV3", "ON      NM", 10.93, 1.67],
+  ["PRIO3", "ON      NM", 58.63, 3.71],
+  ["CSNA3", "ON", 3.14, 5.72],
+  ["MGLU3", "ON      NM", 10.07, 12.38]
  ]
 }

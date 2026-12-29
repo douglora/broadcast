@@ -2,7 +2,7 @@
  "pregao": "2026-12-28",
  "situacao": "publicando",
  "errata": false,
- "atualizado_em": "2026-12-28T21:51:38.657",
+ "atualizado_em": "2026-12-29T04:31:40.363",
  "completo": {
   "arquivo": "",
   "pdf": ""
@@ -14,7 +14,7 @@
    "pai": null,
    "situacao": "publicando",
    "errata": false,
-   "atualizado_em": "2026-12-28T21:30:34.223",
+   "atualizado_em": "2026-12-29T03:23:38.137",
    "arquivo": "",
    "pdf": ""
   },
@@ -34,7 +34,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T21:31:41.177",
+   "atualizado_em": "2026-12-29T00:30:38.763",
    "arquivo": "BDI_02-1_20261228.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_02-1_20261228.pdf"
   },
@@ -44,7 +44,7 @@
    "pai": 20,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T21:55:38.81",
+   "atualizado_em": "2026-12-29T04:35:38.727",
    "arquivo": "BDI_02_20261228.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_02_20261228.pdf"
   },
@@ -52,11 +52,11 @@
    "id": 23,
    "nome": "Maiores oscilações",
    "pai": 20,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T18:50:46.663",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-28T23:35:38.013",
+   "arquivo": "BDI_02-3_20261228.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_02-3_20261228.pdf"
   },
   {
    "id": 31,
@@ -64,7 +64,7 @@
    "pai": 3,
    "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T21:12:55.5",
+   "atualizado_em": "2026-12-29T00:01:18.72",
    "arquivo": "BDI_03-1_20261228.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_03-1_20261228.pdf"
   },
@@ -72,9 +72,9 @@
    "id": 33,
    "nome": "Derivativos de balcão",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T00:00:38.01",
+   "atualizado_em": "2026-12-29T01:52:36.257",
    "arquivo": "",
    "pdf": ""
   },
@@ -82,29 +82,29 @@
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicando",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T21:51:38.657",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-29T03:51:48.77",
+   "arquivo": "BDI_03-4_20261228.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_03-4_20261228.pdf"
   },
   {
    "id": 41,
    "nome": "Clearing e depositária",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T00:00:42.907",
-   "arquivo": "",
-   "pdf": ""
+   "atualizado_em": "2026-12-29T01:45:40.58",
+   "arquivo": "BDI_04-1_20261228.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_04-1_20261228.pdf"
   },
   {
    "id": 42,
    "nome": "Empréstimos de ativos",
    "pai": 4,
-   "situacao": "publicado",
+   "situacao": "republicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T00:00:38.01",
+   "atualizado_em": "2026-12-29T01:30:39.443",
    "arquivo": "BDI_04-2_20261228.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_04-2_20261228.pdf"
   },
@@ -112,9 +112,9 @@
    "id": 43,
    "nome": "COE",
    "pai": 4,
-   "situacao": "publicando",
+   "situacao": "publicado",
    "errata": false,
-   "atualizado_em": "2026-12-28T00:00:38.01",
+   "atualizado_em": "2026-12-29T01:52:34.877",
    "arquivo": "",
    "pdf": ""
   }

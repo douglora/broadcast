@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-23",
- "coletado_em": "2026-12-29T00:51:13Z",
+ "coletado_em": "2026-12-29T07:38:59Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -369,6 +369,14 @@
    "sla": "18:00:00",
    "linhas": 43087,
    "truncada": false
+  },
+  "BTBTrade": {
+   "titulo": "Negócios",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-24T00:00:44.103",
+   "sla": "21:00:00",
+   "linhas": 63166,
+   "truncada": false
   }
  },
  "arquivos": {
@@ -392,7 +400,6 @@
   }
  },
  "falhas": {
-  "BTBTrade": "exportacao de BTBTrade: HTTP 500",
   "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
@@ -402,7 +409,7 @@
   "sem_cadastro": 0,
   "erros": 0,
   "ficaram_para_depois": 0,
-  "no_cache": 4262
+  "no_cache": 4273
  },
  "anbima": {
   "situacao": "publicado",
