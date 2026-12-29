@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 29/12 10h05
+NOTÍCIAS E FATOS · 29/12 11h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 527 veículo fora da lista, 23 sem ativo, 8 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 10 novas (18 consultas; descartadas: 516 veículo fora da lista, 25 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (4)
+## NOTÍCIAS COM MATERIALIDADE (5)
+
+[ATENÇÃO] E05 · NVDA · Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps
+TradingView (Reuters) · 29/12 10h33 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/gurufocus:72396b705094b:0-cathie-wood-bets-9-million-on-tech-stock-as-nvidia-slumps/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no TradingView (Reuters): Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 29/12 10h33
+id: E05-NVDA-b4e96a0364-2026-12-29 · status: pendente
 
 [ATENÇÃO] E05 · CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
 Investing.com · 29/12 09h42 · fonte única · licença: manchete
@@ -48,8 +57,17 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (44)
+## OUTRAS NOTÍCIAS (só manchete) (53)
 
+· UST 10-year U.S. Treasury yield set for first year-end above 5% since 2001 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:0a837dd6a094b:0-10-year-u-s-treasury-yield-set-for-first-year-end-above-5-since-2001/
+· MU Micron's Next Downturn Could Be Its Biggest Valuation Catalyst (MU) (Seeking Alpha) https://seekingalpha.com/article/4980812-microns-next-downturn-could-be-its-biggest-valuation-catalyst
+· UST How weak U.S. Treasury auctions are leading global bond markets lower (MarketWatch) https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a
+· BTC 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This Morning (TradingView (Reuters)) https://www.tradingview.com/news/u_today:c432b0e17094b:0-7-billion-shib-and-300-000-in-xrp-drained-in-suspected-4-million-brasil-bitcoin-hack-main-crypto-news-this-morning/
+· ITUB4 BMGB4 - Banco Bmg encerra exclusividade do Itaú e amplia espaço para consignado na rede help! (ADVFN) https://br.advfn.com/bolsa-de-valores/bovespa/bmg-pn-BMGB4/share-news/99977233/banco-bmg-encerra-exclusividade-do-itau-e-amplia-espaco-para-consignado-na-rede
+· USDBRL Tempo real: Ibovespa sobe de olho na 'inflação do aluguel' e dados do mercado de trabalho; dólar sobe (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/
+· BTC Bitcoin News Today: Bears Eye $35,000 While Bulls Need One Big Move (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:d23e26f71094b:0-bitcoin-news-today-bears-eye-35-000-while-bulls-need-one-big-move/
+· NVDA Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-delivers-101302220.html
+· COHR Coherent Corp. (COHR) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/COHR/
 · TESOURO Taxas do Tesouro Direto sobem após governo prever dívida pública maior (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-29122026/
 · USDBRL Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/dolar-abre-em-queda-mas-ganha-forca-e-sobe-com-geopolitica-e-fed-no-foco.htm
 · USDBRL Dólar abre perto da estabilidade com investidores atentos ao cenário internacional (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml
