@@ -1,6 +1,21 @@
-NOTÍCIAS E FATOS · 29/12 15h50
+NOTÍCIAS E FATOS · 29/12 16h05
 
-Pernas: noticias ok 9 novas (18 consultas; descartadas: 511 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 515 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 1 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[ATENÇÃO] E03 · BBAS3 · Fato Relevante: Nesse ínterim, a atual presidente permanecerá no cargo até a investidura do indicado.
+CVM · entregue 29/12/2026 15:54
+Do documento:
+  – Brasília (DF), 29 de dezembro de 2026.
+  – Brasília (DF), December 29th, 2026.
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605321
+Por que importa: fato relevante e o que a propria companhia julga capaz de mover o preco; ler o documento inteiro antes de comentar
+Ativos: BBAS3
+Como falar: 'a Banco do Brasil publicou fato relevante sobre Nesse ínterim, a atual presidente permanecerá no cargo até a investid…'
+Fonte: CVM 29/12
+id: E03-BBAS3-1605321-2026-12-29 · status: pendente · íntegra disponível
+
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -69,8 +84,14 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (103)
+## OUTRAS NOTÍCIAS (só manchete) (109)
 
+· BBAS3 Lula troca CEO do Banco do Brasil (BBAS3): Rossano Maranhão terá missão indigesta; saiba o que está em jogo (Money Times) https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/
+· BBAS3 Banco do Brasil: o que muda com a chegada de Rossano Maranhão e os desafios que esperam o novo presidente do BB (Seu Dinheiro) https://www.seudinheiro.com/2026/empresas/banco-do-brasil-o-que-muda-na-cupula-com-a-chegada-de-rossano-maranhao-e-os-desafios-que-esperam-o-novo-presidente-miql/
+· UST U.S. Stocks Slip as Treasury Yields Rise (The Wall Street Journal) https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904
+· MU NAND Prices Could Fall 8% Next Quarter: Why Micron Is Better Positioned Than Sandisk (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nand-prices-could-fall-8-164603167.html
+· BTC Before the bell: Cuba strike fails to derail Bitcoin ETF inflows (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bell-cuba-strike-fails-derail-162740111.html
+· BTC Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-190k-ethereum-8-200-134716793.html
 · USDBRL Ibovespa sobe com apoio de petroleiras e geopolítica em foco; dólar opera estável (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-29-dezembro-2026/
 · TSM TSMC: Upgrading To Buy After 38% P/E Compression (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4980913-tsmc-upgrading-to-buy-after-38-percent-pe-compression
 · PETR4 Campo de Mero, na Bacia de Santos, supera produção de 800 mil barris de óleo por dia, diz Petrobras (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/29/campo-de-mero-na-bacia-de-santos-supera-produo-de-800-mil-barris-de-leo-por-dia-diz-petrobras.ghtml
@@ -125,10 +146,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · MU Micron's Next Downturn Could Be Its Biggest Valuation Catalyst (MU) (Seeking Alpha) https://seekingalpha.com/article/4980812-microns-next-downturn-could-be-its-biggest-valuation-catalyst
 · UST How weak U.S. Treasury auctions are leading global bond markets lower (MarketWatch) https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a
 · BTC 7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This Morning (TradingView (Reuters)) https://www.tradingview.com/news/u_today:c432b0e17094b:0-7-billion-shib-and-300-000-in-xrp-drained-in-suspected-4-million-brasil-bitcoin-hack-main-crypto-news-this-morning/
-· ITUB4 BMGB4 - Banco Bmg encerra exclusividade do Itaú e amplia espaço para consignado na rede help! (ADVFN) https://br.advfn.com/bolsa-de-valores/bovespa/bmg-pn-BMGB4/share-news/99977233/banco-bmg-encerra-exclusividade-do-itau-e-amplia-espaco-para-consignado-na-rede
-· USDBRL Tempo real: Ibovespa sobe de olho na 'inflação do aluguel' e dados do mercado de trabalho; dólar sobe (Money Times) https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/
-· BTC Bitcoin News Today: Bears Eye $35,000 While Bulls Need One Big Move (TradingView (Reuters)) https://www.tradingview.com/news/coinpedia:d23e26f71094b:0-bitcoin-news-today-bears-eye-35-000-while-bulls-need-one-big-move/
-· NVDA Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-delivers-101302220.html
-· COHR Coherent Corp. (COHR) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/COHR/
-· TESOURO Taxas do Tesouro Direto sobem após governo prever dívida pública maior (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-29122026/
-· (+43 manchetes; lista completa em eventos/noticias.json)
+· (+49 manchetes; lista completa em eventos/noticias.json)
