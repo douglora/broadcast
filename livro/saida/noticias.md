@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 12h05
+NOTÍCIAS E FATOS · 29/12 13h05
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 523 veículo fora da lista, 22 sem ativo, 4 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 1 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 481 veículo fora da lista, 20 sem ativo, 1 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -23,7 +23,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no TradingView (Reuters): Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 29/12 10h33
-id: E05-NVDA-b4e96a0364-2026-12-29 · status: pendente
+id: E05-NVDA-b4e96a0364-2026-12-29 · status: expirado
 
 [ATENÇÃO] E05 · CVX · XOM vs CVX: 2027 outlook favors Chevron on valuation and yield
 Investing.com · 29/12 09h42 · fonte única · licença: manchete
@@ -69,8 +69,21 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (67)
+## OUTRAS NOTÍCIAS (só manchete) (80)
 
+· AVGO Broadcom's 2028 Earnings Power Is Still Being Underestimated (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980866-broadcom-2028-earnings-power-is-still-being-underestimated
+· MRVL Why Marvell's UALink Retreat Is Not Bad News (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-marvells-ualink-retreat-not-153503259.html
+· PETR4 Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras (eixos) https://eixos.com.br/petroleo-e-gas/mercado-offshore/decima-plataforma-de-buzios-chega-ao-campo-do-pre-sal-diz-petrobras/
+· ETH Ethereum Could Pull Off a New Year’s Eve Breakout at Just $1,600 (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:013d79157094b:0-ethereum-could-pull-off-a-new-year-s-eve-breakout-at-just-1-600/
+· GOOGL Google System Breached by Hacker Who Stole Gemini AI Model Code (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code
+· NVDA “$44 Billion of Nvidia Data Center Revenue” Is at Risk, per Jefferies. Is the Dip a Trap? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/44-billion-nvidia-data-center-151248458.html
+· TSM TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4980844-tsmc-critical-ai-chip-maker-a-bargain-after-irrational-sell-off
+· UST Treasury yields jump to multi-week highs as haven demand fades, inflation worries (Investing.com) https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816
+· GOOGL Google Experienced Cyber Intrusion In Cloud Testing Gemini Models On Dec 24-25 (TradingView (Reuters)) https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48404F:0-google-experienced-cyber-intrusion-in-cloud-testing-gemini-models-on-dec-24-25/
+· NVDA CBRS Cloud Business Fuels Revenue Growth: Can It Outpace INTC & NVDA? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/cbrs-cloud-business-fuels-revenue-141400836.html
+· TSLA Tesla door handles face broader NHTSA engineering analysis (TSLA) (Seeking Alpha) https://seekingalpha.com/news/4687171-tesla-door-handles-face-broader-nhtsa-engineering-analysis
+· MRVL Marvell Was One of 2026’s Biggest Winners. Our Bull Case Puts It at $340+ (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/marvell-one-2026-biggest-winners-133350788.html
+· NVDA Jim Cramer: Nvidia Is the Rare Stock Where “Everyone Has a Tax Loss.” That Selling Ends December 31st (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/jim-cramer-nvidia-rare-stock-125040234.html
 · BABA ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/29/3428074/0/en/alibaba-group-holding-limited-baba-shareholder-alert-bernstein-liebhard-llp-reminds-alibaba-group-holding-limited-investors-of-upcoming-deadline.html
 · TSM Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 (Fortune) https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/
 · ETH Current price of Ethereum for Dec. 29, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-29-2026/
@@ -118,17 +131,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · UST Treasury yields rise as investors await Fed Minutes (CNBC) https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html
 · BRENT Oil prices rise as Hormuz tanker attacks revive supply concerns (Reuters) https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/
 · PLTR Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-twelvefold-3-years-090102901.html
-· BTC Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:adf2fe2ac094b:0-bitcoin-etfs-extend-christmas-recovery-with-449m-in-3-day-inflows/
-· NVDA Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:610cc174b094b:0-michael-burry-says-ai-bubble-is-busted-questions-nvidia-s-reliance-on-jensen-huang/
-· NVDA Key facts: NVIDIA Trump lets law start; up to $44 billion at risk; Liang Xue leads testing (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:1f9b195e91c70:0-key-facts-nvidia-trump-lets-law-start-up-to-44-billion-at-risk-liang-xue-leads-testing/
-· NVDA Key facts: CoreWeave revenue rises; Jane Street invests; announces OpenAI and Nvidia deals (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:3758e249ee13e:0-key-facts-coreweave-revenue-rises-jane-street-invests-announces-openai-and-nvidia-deals/
-· INTC Key facts: Intel revenue rose 21%; sees Q4 sales $15-$16B, adjusted EPS $0.25, 38% gross margin (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:7f3f2f7543886:0-key-facts-intel-revenue-rose-21-sees-q4-sales-15-16b-adjusted-eps-0-25-38-gross-margin/
-· NVDA Analyst estimates up to 30% of Nvidia's revenue was China-related, sees 'some softness' in 2027 (CNBC) https://www.cnbc.com/video/2026/12/29/analyst-estimates-up-to-30percent-of-nvidias-revenue-was-china-related.html
-· BTC Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:389c30933094b:0-bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-price-move-glassnode-says/
-· EWY ASIA MARKET OPEN | Nikkei Reclaims 60,000, KOSPI and TAIEX Open Higher Despite US Chip Curbs (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:fb7e1775e094b:0-asia-market-open-nikkei-reclaims-60-000-kospi-and-taiex-open-higher-despite-us-chip-curbs/
-· SMAL11 Putnam U.S. Small Cap Growth Equity SMA Q3 2026 Commentary (Seeking Alpha) https://seekingalpha.com/article/4980704-putnam-us-small-cap-growth-equity-sma-q3-2026-commentary
-· BABA Alibaba: Betting On Home-Made Chips Amid U.S. Curbs, With FCF Breakeven Coming In CY2028 (Seeking Alpha) https://seekingalpha.com/article/4980695-alibaba-betting-on-home-made-chips-amid-us-curbs-with-fcf-breakeven-coming-in-cy2028
-· BABA Alibaba Group Holding (BABA) Shares Just Dropped, So What Is Driving Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-baba-shares-001154144.html
-· USDBRL Dólar sobe 0,57% e Bolsa avança 0,01% após ofensiva dos EUA em Cuba (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-057-e-bolsa-avanca-001-apos-ofensiva-dos-eua-em-cuba/
-· GOOGL Key facts: Fujitsu to resell Google’s air-gapped cloud; sets phased post-quantum rollout (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:f2861f922d9a4:0-key-facts-fujitsu-to-resell-google-s-air-gapped-cloud-sets-phased-post-quantum-rollout/
-· (+7 manchetes; lista completa em eventos/noticias.json)
+· (+20 manchetes; lista completa em eventos/noticias.json)
