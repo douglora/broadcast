@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 15h05
+NOTÍCIAS E FATOS · 29/12 15h50
 
-Pernas: noticias ok 14 novas (18 consultas; descartadas: 478 veículo fora da lista, 20 sem ativo, 18 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 9 novas (18 consultas; descartadas: 511 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -69,8 +69,17 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (94)
+## OUTRAS NOTÍCIAS (só manchete) (103)
 
+· USDBRL Ibovespa sobe com apoio de petroleiras e geopolítica em foco; dólar opera estável (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-29-dezembro-2026/
+· TSM TSMC: Upgrading To Buy After 38% P/E Compression (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4980913-tsmc-upgrading-to-buy-after-38-percent-pe-compression
+· PETR4 Campo de Mero, na Bacia de Santos, supera produção de 800 mil barris de óleo por dia, diz Petrobras (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/29/campo-de-mero-na-bacia-de-santos-supera-produo-de-800-mil-barris-de-leo-por-dia-diz-petrobras.ghtml
+· BTC We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/asked-chatgpt-whether-1-billion-181354663.html
+· NVDA Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026 (Yahoo Finance) https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html
+· BBAS3 Lula define mudança na presidência do Banco do Brasil e Rossano Maranhão deve assumir comando (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/lula-define-mudanca-na-presidencia-do-banco-do-brasil/
+· NVDA Is NVIDIA the Biggest Bargain in the Stock Market Right Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bargain-stock-market-153303750.html
+· GOOGL MSFT vs. GOOGL: Which Stock Could Make You More Money in 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:12081947a094b:0-msft-vs-googl-which-stock-could-make-you-more-money-in-2027/
+· BTC BTC news: Kazakhstan starts adding locally mined bitcoin to state crypto reserve (CoinDesk) https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve
 · ITSA4 CEO da Itaúsa, RH da Lacoste e chefe da WSL: novos membros do Conselho Administrativo do São Paulo (Estadao) https://www.estadao.com.br/esportes/futebol/ceo-da-itausa-rh-da-lacoste-e-chefe-da-wsl-novos-membros-do-conselho-administrativo-do-sao-paulo/
 · BRENT Brent Near $90, Russian Oil Below $50 as Discounts Hit Records (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html
 · PETR4 Produção de Mero supera 800 mil bpd, diz Petrobras (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N4840EN:0/
@@ -122,13 +131,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · NVDA Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-delivers-101302220.html
 · COHR Coherent Corp. (COHR) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/COHR/
 · TESOURO Taxas do Tesouro Direto sobem após governo prever dívida pública maior (InfoMoney) https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-29122026/
-· USDBRL Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/dolar-abre-em-queda-mas-ganha-forca-e-sobe-com-geopolitica-e-fed-no-foco.htm
-· USDBRL Dólar abre perto da estabilidade com investidores atentos ao cenário internacional (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml
-· USDBRL Dólar tem leve alta em meio à crise entre EUA e Cuba (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/29/dolar-sobe-a-r-568-em-meio-a-crise-entre-eua-e-cuba.ghtm
-· USDBRL Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/
-· NVDA NVIDIA Needs Renewed Data Center Growth Or Faster Chips (Yahoo Finance) https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html
-· MU Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallied-136-2026-121723729.html
-· USDBRL Dólar abre em queda de olho no cenário externo e nos dados de desemprego no Brasil (g1) https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml
-· BTC Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b073ea7025aa0:0-key-facts-bitcoin-etf-outflows-sberbank-launched-btc-trading-gopax-partly-resumed-transfers/
-· TSLA Down 19%, should I buy Tesla stock in 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/down-19-buy-tesla-stock-115050823.html
-· (+34 manchetes; lista completa em eventos/noticias.json)
+· (+43 manchetes; lista completa em eventos/noticias.json)
