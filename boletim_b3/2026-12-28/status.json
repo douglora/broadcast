@@ -33,8 +33,8 @@
    "nome": "Resumo de ações",
    "pai": 20,
    "situacao": "republicado",
-   "errata": false,
-   "atualizado_em": "2026-12-29T00:30:38.763",
+   "errata": true,
+   "atualizado_em": "2026-12-29T13:15:38.83",
    "arquivo": "BDI_02-1_20261228.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_02-1_20261228.pdf"
   },
@@ -42,11 +42,11 @@
    "id": 2,
    "nome": "Indicadores e informativos",
    "pai": 20,
-   "situacao": "republicado",
-   "errata": true,
-   "atualizado_em": "2026-12-29T08:52:41.793",
-   "arquivo": "BDI_02_20261228.pdf",
-   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-28/BDI_02_20261228.pdf"
+   "situacao": "publicado",
+   "errata": false,
+   "atualizado_em": "2026-12-29T10:54:22.673",
+   "arquivo": "",
+   "pdf": ""
   },
   {
    "id": 23,
@@ -82,9 +82,9 @@
    "id": 34,
    "nome": "Derivativos de bolsa",
    "pai": 3,
-   "situacao": "publicado",
-   "errata": true,
-   "atualizado_em": "2026-12-29T08:42:09.963",
+   "situacao": "republicado",
+   "errata": false,
+   "atualizado_em": "2026-12-29T10:44:12.933",
    "arquivo": "",
    "pdf": ""
   },
