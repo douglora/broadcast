@@ -1,6 +1,18 @@
-NOTÍCIAS E FATOS · 29/12 11h05
+NOTÍCIAS E FATOS · 29/12 12h05
 
-Pernas: noticias ok 10 novas (18 consultas; descartadas: 516 veículo fora da lista, 25 sem ativo, 0 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 523 veículo fora da lista, 22 sem ativo, 4 teto) · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 1 novos em 3 dias
+
+## SEC (8-K, 6-K, 10-Q, 10-K) (1)
+
+[INFO] E04 · GOOGL · 8-K: 1.05 item 1.05
+SEC EDGAR · aceito 29/12 11h24 · 8-K
+Link: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+Por que importa: documento da companhia na SEC
+Ativos: GOOGL
+Como falar: 'a GOOGL protocolou 8-K na SEC (1.05 item 1.05)'
+Fonte: SEC EDGAR 2026-12-29
+id: E04-GOOGL-26000091-2026-12-29 · status: linha · íntegra disponível
+
 
 ## NOTÍCIAS COM MATERIALIDADE (5)
 
@@ -20,7 +32,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: CVX
 Como falar: 'saiu no Investing.com: XOM vs CVX: 2027 outlook favors Chevron on valuation and yield; confirmar o número no texto antes de repassar'
 Fonte: Investing.com 29/12 09h42
-id: E05-CVX-8733e8e084-2026-12-29 · status: pendente
+id: E05-CVX-8733e8e084-2026-12-29 · status: expirado
 
 [ATENÇÃO] E05 · BAC · Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him
 Yahoo Finance · 28/12 21h37 · fonte única · licença: resumo
@@ -57,8 +69,22 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (53)
+## OUTRAS NOTÍCIAS (só manchete) (67)
 
+· BABA ALIBABA GROUP HOLDING LIMITED (BABA) SHAREHOLDER ALERT (GlobeNewswire) https://www.globenewswire.com/news-release/2026/12/29/3428074/0/en/alibaba-group-holding-limited-baba-shareholder-alert-bernstein-liebhard-llp-reminds-alibaba-group-holding-limited-investors-of-upcoming-deadline.html
+· TSM Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 (Fortune) https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/
+· ETH Current price of Ethereum for Dec. 29, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-29-2026/
+· BBAS3 Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos (Folha de S.Paulo) https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml
+· UST Treasury yields jump to multi-week highs as haven demand fades, inflation worries (Investing.com) https://in.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5774608
+· BTC Current price of Bitcoin for Dec. 29, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-29-2026/
+· MU Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/plot-twist-trump-pentagon-drops-135114414.html
+· CVX Trump’s Energy Secretary Sees Gas “Well Below $3 a Gallon.” That’s a Squeeze on Exxon and Chevron (Yahoo Finance) https://finance.yahoo.com/energy/articles/trump-energy-secretary-sees-gas-133724960.html
+· BTC Bitcoin Price Rebound Looks Strong, but History Puts the Real Rally Months Away (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-rebound-looks-strong-132718031.html
+· KO Coca-Cola Consolidated: Great Performance During AI Fears (NASDAQ:COKE) (Seeking Alpha) https://seekingalpha.com/article/4980808-coca-cola-consolidated-great-performance-during-ai-fears
+· BTC Bill Miller says Bitcoin's recent decline is not 'entirely rational' (TradingView (Reuters)) https://www.tradingview.com/news/invezz:89a649795094b:0-bill-miller-says-bitcoin-s-recent-decline-is-not-entirely-rational/
+· NVDA Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-could-hit-400-123501224.html
+· NVDA Trump's Chip Decision Exposes a Bigger Risk Than Nvidia (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:d65aa73be094b:0-trump-s-chip-decision-exposes-a-bigger-risk-than-nvidia/
+· JPM JPMorgan Chase Financial Company LLC Autocallable Contingent Interest Barrier Note ADGORXX (ADGORXX) (Yahoo Finance) https://uk.finance.yahoo.com/quote/ADGORXX/chart/
 · UST 10-year U.S. Treasury yield set for first year-end above 5% since 2001 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:0a837dd6a094b:0-10-year-u-s-treasury-yield-set-for-first-year-end-above-5-since-2001/
 · MU Micron's Next Downturn Could Be Its Biggest Valuation Catalyst (MU) (Seeking Alpha) https://seekingalpha.com/article/4980812-microns-next-downturn-could-be-its-biggest-valuation-catalyst
 · UST How weak U.S. Treasury auctions are leading global bond markets lower (MarketWatch) https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a
@@ -105,10 +131,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · BABA Alibaba Group Holding (BABA) Shares Just Dropped, So What Is Driving Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-baba-shares-001154144.html
 · USDBRL Dólar sobe 0,57% e Bolsa avança 0,01% após ofensiva dos EUA em Cuba (Poder360) https://www.poder360.com.br/poder-economia/dolar-sobe-057-e-bolsa-avanca-001-apos-ofensiva-dos-eua-em-cuba/
 · GOOGL Key facts: Fujitsu to resell Google’s air-gapped cloud; sets phased post-quantum rollout (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:f2861f922d9a4:0-key-facts-fujitsu-to-resell-google-s-air-gapped-cloud-sets-phased-post-quantum-rollout/
-· TSLA US judge closes Musk, Tesla fund created through SEC settlement (Reuters) https://www.reuters.com/legal/government/us-judge-closes-musk-tesla-fund-created-through-sec-settlement-2026-12-28/
-· BABA Is New Class Action Altering The Investment Case For Alibaba Stock? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html
-· KO What Coca-Cola (KO) Holders Bought Into (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-holders-bought-231222714.html
-· AMZN Amazon Web Services Is Losing Market Share, but This Expected Problem Hasn't Shown Up Yet (and Maybe It Never Will) (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-services-losing-market-share-215201793.html
-· TSLA Musk: “China Is Making a Lot of Smart Moves” on Solar. Tesla’s 100GW Factory Has to Catch Up (Yahoo Finance) https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXlYTWF6SzFWWmxUdC03Sl9iTWtvV2hRcVVXZTRMdHF2RWd6WVVrS0FlaUdxSWdORGhQaXdobDRZcXhSeFpwNHB2ZmFka2FQR0J6UnRWcHZoTnpzN0Zzbl9ieTA3dGtHNjFLQTM5ZTAyeHp2LUZhcHMxQWtxcnZnS3pVYVVXczdocnJwWA?oc=5
-· BTC Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite (Bloomberg) https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5
-· USDBRL Dólar sobe a R$ 5,68 após ataques dos EUA a Cuba; Bolsa fecha em leve alta (UOL Economia) https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHk0Y3VGR184blczUG9wcW5iV2IxYVNWc0gzN3VRemczYy1MUnplRnIzdWNxQWlTeUUzQ0tQQ25KUlZuTW9qUVk5Z3gxZGU2NU4tczV3SXZUOWkwNlV4YlV3cEYzNWwwQkdpMTFnYTQyUUJCZ2lkbjlXbkFESnhvUUJkZ0RPcG1uaXktTUZxaC02bmV4RXJDSjFTNHFUTldLS2Q3Rlk0bUs5VXlnSW5KS2hiU1pHcHpRTXdIanpRMF9wUUFo?oc=5
+· (+7 manchetes; lista completa em eventos/noticias.json)
