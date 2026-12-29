@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 14h06
+NOTÍCIAS E FATOS · 29/12 15h05
 
-Pernas: noticias ok 0 novas (18 consultas; descartadas: 0 veículo fora da lista, 0 sem ativo, 0 teto); 18 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 14 novas (18 consultas; descartadas: 478 veículo fora da lista, 20 sem ativo, 18 teto); 1 falhas · cvm ok 0 novos de 1 (1 cias casadas) · sec ok 0 novos em 3 dias
 
 ## SEC (8-K, 6-K, 10-Q, 10-K) (1)
 
@@ -69,8 +69,22 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (80)
+## OUTRAS NOTÍCIAS (só manchete) (94)
 
+· ITSA4 CEO da Itaúsa, RH da Lacoste e chefe da WSL: novos membros do Conselho Administrativo do São Paulo (Estadao) https://www.estadao.com.br/esportes/futebol/ceo-da-itausa-rh-da-lacoste-e-chefe-da-wsl-novos-membros-do-conselho-administrativo-do-sao-paulo/
+· BRENT Brent Near $90, Russian Oil Below $50 as Discounts Hit Records (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html
+· PETR4 Produção de Mero supera 800 mil bpd, diz Petrobras (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N4840EN:0/
+· BBAS3 Banco do Brasil lidera alta entre bancos após notícia sobre troca no comando (Exame) https://exame.com/invest/mercados/banco-do-brasil-lidera-alta-entre-bancos-apos-noticia-sobre-troca-no-comando/
+· PLTR Palantir's Market Cap Has Reached $500 Billion. Could It Hit $1 Trillion in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantirs-market-cap-reached-500-164301445.html
+· TSLA Former Ford CEO on Tesla delivering its first Cybercab to a private buyer: ‘An important milestone’ (CNBC) https://www.cnbc.com/video/2026/12/29/former-ford-ceo-on-tesla-delivering-its-first-cybercab-to-a-private-buyer.html
+· AMZN Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html
+· AMD AMD: A Broader AI Opportunity Makes The Pullback Attractive (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4980889-amd-a-broader-ai-opportunity-makes-the-pullback-attractive
+· ETH Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum (The Block) https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994
+· TSLA Jeff Bezos-backed Slate Auto starts building its $24,950 electric truck as Tesla's Cybertruck winds down (Fortune) https://fortune.com/2026/12/29/slate-auto-electric-truck-production-bezos-tesla-cybertruck/
+· MU Micron Technology, Inc. (GEM) Revenue Breakdown – EURONEXT:1MU (TradingView (Reuters)) https://www.tradingview.com/symbols/EURONEXT-1MU/financials-segments/
+· AMD Export Curbs To China Change The Bull Case For AMD Stock? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/export-curbs-china-change-bull-160714125.html
+· NVDA Nvidia: 4 Big Risks Looming Over 2027 (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4980878-nvidia-4-big-risks-looming-over-2027-rating-upgrade
+· BBAS3 Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência (g1) https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-acerta-troca-no-comando-do-banco-do-brasil-e-convida-rossano-maranhao-para-presidencia.ghtml
 · AVGO Broadcom's 2028 Earnings Power Is Still Being Underestimated (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980866-broadcom-2028-earnings-power-is-still-being-underestimated
 · MRVL Why Marvell's UALink Retreat Is Not Bad News (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-marvells-ualink-retreat-not-153503259.html
 · PETR4 Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras (eixos) https://eixos.com.br/petroleo-e-gas/mercado-offshore/decima-plataforma-de-buzios-chega-ao-campo-do-pre-sal-diz-petrobras/
@@ -117,18 +131,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · USDBRL Dólar abre em queda de olho no cenário externo e nos dados de desemprego no Brasil (g1) https://g1.globo.com/economia/noticia/2026/12/29/dolar-ibovespa.ghtml
 · BTC Key facts: Bitcoin ETF outflows; Sberbank launched BTC trading; GOPAX partly resumed transfers (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:b073ea7025aa0:0-key-facts-bitcoin-etf-outflows-sberbank-launched-btc-trading-gopax-partly-resumed-transfers/
 · TSLA Down 19%, should I buy Tesla stock in 2027? (Yahoo Finance) https://uk.finance.yahoo.com/news/down-19-buy-tesla-stock-115050823.html
-· VALE3 'Vale Tudo' e Cuba: como novela inspirou economia cubana e nomes de restaurantes da ilha (g1) https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/29/vale-tudo-e-cuba-como-novela-inspirou-economia-cubana-e-nomes-de-restaurantes-da-ilha.ghtml
-· NVDA Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-ai-guidance-gets-reined-115028441.html
-· BTC Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh (Investing.com) https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745
-· NVDA Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right (Yahoo Finance) https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWV1WVNua0RqSkdHdDgtTlg2RS1HMHZWLUVKZnhMT0VnN0hxcXp2NHFRR3lhX0JNb0Z4clowem4yVF9oTW5mRHRrTzNMYUlwZ1NlN0k5UlhoVnAzTXVDU1FfRDd6N2dsaFFtWUJvSWdEZXI3dGdzV1hZMHB0cVVKd2JBS09McnNNZW5udllxODIyUU15eURXbA?oc=5
-· AVGO Broadcom: The Footnote Answered For The CEO (AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980780-broadcom-the-footnote-answered-for-the-ceo
-· BTC Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4980777-grayscale-bitcoin-mini-trust-crypto-winter-is-for-accumulating-rating-upgrade
-· GOOGL Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/alphabet-vs-microsoft-heres-better-104302781.html
-· USDBRL Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29) (Money Times) https://www.moneytimes.com.br/pnad-e-estatisticas-fiscais-do-banco-central-sao-destaque-do-dia-ibovespa-em-dolar-sobe-hoje-29-rens/
-· ITUB4 Itaú (ITUB4) pode renovar máximas históricas em 2027? Veja análise (InfoMoney) https://www.infomoney.com.br/mercados/itau-itub4-maximas-historicas-2027-analise-tecnica/
-· BBAS3 BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos (InfoMoney) https://www.infomoney.com.br/mercados/bbas3-banco-do-brasil-analise-tecnica-fundamentos-2027/
-· KO Coca-Cola: An Easy Stock To Own In 2027 (NYSE:KO) (Seeking Alpha) https://seekingalpha.com/article/4980765-coca-cola-an-easy-stock-to-own-in-2027
-· UST Treasury yields rise as investors await Fed Minutes (CNBC) https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html
-· BRENT Oil prices rise as Hormuz tanker attacks revive supply concerns (Reuters) https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/
-· PLTR Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-twelvefold-3-years-090102901.html
-· (+20 manchetes; lista completa em eventos/noticias.json)
+· (+34 manchetes; lista completa em eventos/noticias.json)
