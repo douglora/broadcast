@@ -1,8 +1,29 @@
-NOTÍCIAS E FATOS · 30/12 17h08
+NOTÍCIAS E FATOS · 30/12 18h05
 
-Pernas: noticias ok 2 novas (18 consultas; descartadas: 525 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 12 novas (18 consultas; descartadas: 516 veículo fora da lista, 23 sem ativo, 0 teto) · cvm ok 1 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (7)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+
+[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 30/12/2026 18:08 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605832
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: PETR4
+Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 30/12
+id: E03-PETR4-1605832-2026-12-30 · status: linha
+
+
+## NOTÍCIAS COM MATERIALIDADE (8)
+
+[ATENÇÃO] E05 · TSM · What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?
+Yahoo Finance · 30/12 17h07 · fonte única · licença: manchete
+Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPaUg0Rko5TEVBZ25sT2VuOEdtRmFRQmZGb2MyeXlpZExRVHdzc1dPYlBuZF9HVmFxcU12clYzZHhTZ2xCTXl6bElFTTc2Z0dKblQ2WHlMOWgtRlFlS19RTHVQRHByMm9XUkxISWVYTGs0a0ZrZXh2OWJ4WGNIN3VXY0Z5TzRGZUs3b1Z0UF96MlBKeVlnTmtac2ZoT3oyUQ?oc=5
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: TSM
+Como falar: 'saiu no Yahoo Finance: What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Hig…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 30/12 17h07
+id: E05-TSM-68575511af-2026-12-30 · status: pendente
 
 [ATENÇÃO] E05 · KO · 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
 Yahoo Finance · 30/12 16h38 · fonte única · licença: resumo
@@ -18,7 +39,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Gro…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 30/12 16h38
-id: E05-KO-8720ca3875-2026-12-30 · status: pendente
+id: E05-KO-8720ca3875-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · NVDA · From AI Darling to ETF Liability? Nvidia’s 2027 Outlook Raises a Red Flag
 TradingView (Reuters) · 30/12 15h32 · fonte única · licença: manchete
@@ -27,7 +48,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: NVDA
 Como falar: 'saiu no TradingView (Reuters): From AI Darling to ETF Liability? Nvidia’s 2027 Outlook Raises a Red Flag; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/12 15h32
-id: E05-NVDA-41b7446c7b-2026-12-30 · status: pendente
+id: E05-NVDA-41b7446c7b-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · BBDC4 · Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas
 ADVFN · 30/12 09h39 · fonte única · licença: manchete
@@ -82,8 +103,19 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (76)
+## OUTRAS NOTÍCIAS (só manchete) (87)
 
+· USDBRL Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026 (Money Times) https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZ1Q09CYkVheko1Ykl5S0prWFZTT1o4UVBGdXZuR2J1N1l1Sjk3SGlicUhGVGN4NnE1Q1dKXzdHNEZZVk9RYzZnS2t3SEJKQndnSmxjc215M2lYTlluMWd4NDNKMG9ObGpDeHdEb0pkOW9qdHRRUTZ6VXpMR1BrR3RZQ055dFJqVzNGV2w0TWFSRlRCYXpLVzJrYnNMaWZxU04zZFJQZE5GRERBdmhCWFNHODFTQQ?oc=5
+· LITE Lumentum Holdings Inc. (LITE) Stock Forecasts (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHZWRkV5N1ktR08tME9IczdwUWpfTXFNUU9aT0FsMkxtUzVYRjNYbkVzOTAtRnV5RUtOMmVzeHB0SmV2cjRSMm9fZUFWNnI1NzF3OGhkMlprQjNzUk1JS1dWbFZ4c1ZMTkFCNDBaekNmcUVSOTVIXzFwTzlfWXp0WWE3M0FNaC1zMWhxRmtiaGdmaXc?oc=5
+· MU Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDFUWkwxWXNWS29tc0ZxSVdwalhxcThLWFQ0NXJxSm5KVVFsT3Y2dnp5SEFqX0JRRTJDSUV0RTl2UDRBUWxfczhOQy1PN09XZ1JYSEtqdjdQOUFxZGtRdFozamFORHJWUEJTUm4zbWdvV3BUZUU4dkRhUlZjTDdKNkFCSFp4aEo5clJ3eE9WTnFWbkRpYUFsbWFB?oc=5
+· PLTR Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says (MarketWatch) https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNGTWx2VkpWaGM2UllTcy1GQ0x4bGkwXzh1anJYeHBPaldHSHdFeTRaOXhSQjdLTHNaeE54WXh1QlNFdkdKTHNzQml3bllwdEp2dG1mbU9XU1Eza3NtT3lqMmZGQmw4VVRHYUJwVG8yOEVpRWVHMTc1OTcxeGlhUkpuTXdYdU95Rko4LVUxWFJzR19XcVdpZlN2c1JvbU84U1l5SlZwejFlbG1NVmdVRjJUREZMY1ZhN0o5Sm1NLUJPeDVQYUFJX1dxRFhFOGhGQ2c?oc=5
+· USDBRL Dólar sobe a R$5,7270 na última sessão do ano e acumula alta de 4,34% em 2026 Por Reuters (Investing.com) https://news.google.com/rss/articles/CBMiowFBVV95cUxNQURWWF9oN0dmeWdJZElvZ0RjUHhqYVFZNVRER2FHVUppNDRhRFZNQkdQYzhwS0dWdUx6S1VSbUNuYUdxSDN2dDFRNkk4UzRnU1hUMGstN3I3OWZDRm52eHdJRF91RmJuX3JCWFY5eGE1YWNkdUFvVkswYjZTenBEcXdmaHh0TW4tV3k0TXdLeE8zdjltcUVMOVVoNUJBdlltVXI4?oc=5
+· TESOURO Taxas do Tesouro Direto caem após Caged fraco; Fed indica mais altas de juros (InfoMoney) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHAybHJ3ZXdMYm83YnR3MDNsR0VHenRCOFFFOENNRmxsUUkwbGRlN2Q1WDE5ZWFwd292aWdSaDVVWlhtWHNvb2tma2g1LUUyOUc2VFJZa1RJRERMVDg4enlRWmtlb053azRUUnZRSk50Sk9jdlpUdm9jSUFFcDVwUGgwZ0NXT2ItamhQV1l4YUnSAZYBQVVfeXFMUF9TY1pBY2tMOWVabEsxdFNwYXdsZy1PcUotMU9mMGt3SmVjclFiRHE4UXUxQVVlR2hQZndpenB4cE1kWkFsQmM3blgxZDRvQnBnZ01EZG9tMFUxdjd6ekZHRGhlNGU4MTFwWUxHZ0RTVWVlR1pOUE5qVmgxV05xMUlheGJPbFZyLWN6ZV9iZm5MSWRseEJR?oc=5
+· USDBRL Dólar hoje recupera alta em dia de disputa pela Ptax (InfoMoney) https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5
+· AVGO Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUE0UUVZbE01OGVHOHl0RHNYTTZESjhNOXJzdWR4djNXRVhHRzFvMURYWGVLd0VuXzZ0YS1ydlRndWdJbElrZ0N1TW5lMm56a2tiLW1oS0cxLXZCZEUzNkg2a2x4bVZJRm1qY0Jmcjk3bkY4VTVaNjRFSGVyZTZuNjlYMnVmRkYxdFhBS2tUM25KWVdqRUZ4UTNuU00?oc=5
+· NVDA Prediction: Nvidia Will Be Worth This Much by Year-End 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxNVG93U3BVSDNMa2lBWHRVc1FEVHBUY2thalZaSGRJeTFxM3ZXMGhjSWd1R2dfTWYyc2s0ZDhMNmVDYXZhbHRuekZuU1JrVU1FWDh3dzNoVWdtM3R6ZGNlMnZ1VnhtbDR6eFRQTWtCQjZjSVVaTDQyS3FGNEk4blZZVDU0OHd6WTR0eF9MSzZ6YkhsOXRkZ1ZTNlNFc1lqZw?oc=5
+· USDBRL Dólar sobe 4,3% em 2026 e fecha a R$ 5,727; Bolsa opera em baixa (Folha de S.Paulo) https://news.google.com/rss/articles/CBMixgFBVV95cUxNblA4dlZ6RExFSmRlbUp1QjViandvdkR6VG5UYzVqb3lKRXNWWUZQSzZYTEg0RG00Y3lCdU5wU2ZjNEZLYXF0di1CczVwQ2hkTFkxZjlYdG9wRGRZWG9ucEMyeDlraWdZZlFFMHFkUHgxZUplQ01tT01QdHQ0Y0oydjdYWXdUNmNHcTktWEFIQml5ZmE5RXRGSkVFZDV1QjF1eWE0V3ZnOWw2Y1JCV0tzc3NfVFo4M2YtRzVOTWg3U05oalJoZEE?oc=5
+· UST Short-term Treasury yields inch lower as investors assess Fed minutes (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5
 · USDBRL Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4% (Exame) https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/
 · AMZN Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027
 · TSLA Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html
@@ -133,15 +165,4 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · USDBRL Dólar sobe no exterior e ronda máxima de 22 meses antes da ata do Fed; iene avança (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/dlar-sobe-no-exterior-e-ronda-mxima-de-22-meses-antes-da-ata-do-fed-iene-avana.ghtml
 · USDBRL Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/
 · USDBRL Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/dolar-a-vista-cai-e-real-se-destaca-de-olho-em-ata-do-fed-e-ptax-de-fim-de-mes.ghtml
-· USDBRL Dólar abre em queda no último pregão de 2026 (UOL Economia) https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/30/dolar-abre-em-queda-no-ultimo-pregao-de-2026.ghtm
-· BTC Bitcoin’s Road Back to $64,000 in 2027 Starts With a $54,500 Test (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:29cabeb9c094b:0-bitcoin-s-road-back-to-64-000-in-2027-starts-with-a-54-500-test/
-· AMD AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-123-while-intel-only-120635280.html
-· EQTL3 Equatorial recorre à Aneel para flexibilizar indicador da CEEE até 2031 (UOL Economia) https://megawhat.uol.com.br/distribuicao/equatorial-recorre-a-aneel-para-flexibilizar-indicador-da-ceee-ate-2031/
-· USDBRL Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba (g1) https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml
-· TSLA Tesla is on the cusp of record annual sales after 2 years of declines (Yahoo Finance) https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html
-· TSLA The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality. (MarketWatch) https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099
-· MU Wall Street Sees 81% Upside for Micron Despite 17% Slide (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:326ab862b094b:0-wall-street-sees-81-upside-for-micron-despite-17-slide/
-· MELI34 Mercado Livre fica mais cinco anos em galpão de FII na Bahia, mas aluguel cai (InfoMoney) https://www.infomoney.com.br/mercados/brco11-renova-contrato-mercado-livre-2031
-· TSM Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGQwWXhhYWhuVlNVU3RxV01FT2E1Wlp4bThhTmxBeU9jNlZzNm9UeTVneDRXRHpaTkNKU3pKMHpNSzJJZ0Y3TExBclhQRWRER0hLT3lpcnlZeVI4amtZWmlqUldpOEVFWV92ZC1sNnY4b0xpOHk5X2pDTm5HSW1LeHlNYkM5eWQ2NWVETnY4bXMzcjlpQ01TQ3d5SQ?oc=5
-· TSLA Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027 (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:02b59d2fc094b:0-tesla-s-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/
-· (+16 manchetes; lista completa em eventos/noticias.json)
+· (+27 manchetes; lista completa em eventos/noticias.json)
