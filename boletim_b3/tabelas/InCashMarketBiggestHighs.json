@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-28",
+ "pregao": "2026-12-29",
  "nome": "InCashMarketBiggestHighs",
  "titulo": "Mercado à vista - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores valorizações de ativos no mercado à vista, destacando as melhores performances."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-28T18:50:46.663",
+ "atualizado_em": "2026-12-29T18:50:46.13",
  "truncada": false,
  "linhas": [
-  ["PRIF11", "CI", 18.01, 11.72],
-  ["R2PD34", "DRN", 10.2, 11.84],
-  ["MGLU3", "ON      NM", 10.07, 12.38],
-  ["AZTE11", "BNS ORD", 0.07, 16.66],
-  ["GPRO34", "DRN", 5.19, 19.31],
-  ["SHLD39", "DRE", 54.94, 24.69],
-  ["STYI11", "CI", 699.98, 27.24],
-  ["ELAS11", "CI", 164.28, 36.9],
-  ["XRXB34", "DRN", 9.77, 44.74],
-  ["RCFA11", "CI", 0.49, 2350]
+  ["AROA11", "CI", 1.4, 13.82],
+  ["RAIZ44", "UNT/    N2", 20.53, 13.92],
+  ["XLPR11", "CI", 69.99, 14.36],
+  ["PRIF11", "CI", 23, 27.7],
+  ["PGMN1", "DIR ORD NM", 0.22, 37.5],
+  ["ASAI1", "DIR ORD NM", 3.19, 37.5],
+  ["GFSA12", "BNS ORD NM", 0.07, 40],
+  ["STYI11", "CI", 999.99, 42.85],
+  ["GARE12", "DIR", 0.03, 50],
+  ["ESUD11", "CI  EA", 100, 235.22]
  ]
 }
