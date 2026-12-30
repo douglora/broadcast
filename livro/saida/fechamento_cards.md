@@ -1,4 +1,4 @@
-## Fechamento do livro · ter 29/12 · 18h05 BRT
+## Fechamento do livro · ter 29/12 · 22h49 BRT
 
 ---
 
@@ -25,8 +25,8 @@
 
 ### Destaques do dia
 
-**Altas** UGPA3 +3,7% (vol 0,3x · fechou na máxima) · BBAS3 +2,3% · ALUP4 +2,3% (vol 1,9x · fechou na máxima) · QANT +2,2% (vol 0,3x) · MRVE3 +2,0%
-**Baixas** DIRR3 -5,7% · MU -4,5% (fechou na mínima) · GFS -2,7% (fechou na mínima) · BABA -1,9% (fechou na mínima) · SOXX -1,9% (vol 0,4x)
+**Altas** UGPA3 +3,9% · ALUP4 +2,6% · BBAS3 +2,5% · QANT +2,2% (vol 0,3x) · MRVE3 +2,0%
+**Baixas** DIRR3 -5,4% · MU -4,5% (fechou na mínima) · GFS -2,7% (fechou na mínima) · ETH -2,3% · BABA -1,9% (fechou na mínima)
 
 ---
 
@@ -34,12 +34,12 @@
 
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
-| **DIRR3** | -5,7% | descolou do setor (construtoras de baixa renda +1,3% (mediana), DI F30 -3 bps; -6,9 p.p. da mediana); investigar antes de comentar | sem causa no dado |
+| **DIRR3** | -5,4% | descolou do setor (construtoras de baixa renda +1,1% (mediana), DI F30 -3 bps; -6,5 p.p. da mediana); investigar antes de comentar | sem causa no dado |
 | **MU** | -4,5% | descolou do setor (semicondutores (eua) -1,5% (mediana), SOX -1,9%; -3,0 p.p. da mediana); notícia a conferir (Yahoo Finance): Sell Micron Above $850: Lock In Part of the Run If You Need Income, Otherwise Hold for the | notícia (conferir) |
-| **UGPA3** | +3,7% | contra o Brent (-1,3%); investigar antes de comentar | sem causa no dado |
+| **UGPA3** | +3,9% | investigar antes de comentar | sem causa no dado |
 | **GFS** | -2,7% | descolou do setor (semicondutores (eua) -1,5% (mediana), SOX -1,9%; -1,1 p.p. da mediana); investigar antes de comentar | sem causa no dado |
-| **BBAS3** | +2,3% | descolou do setor (bancos +0,5% (mediana), DI F28 -5 bps; 1,9 p.p. da mediana); Fato Relevante na CVM: Nesse ínterim, a atual presidente permanecerá no cargo até a investidu; notícia a conferir (g1): Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do ban | documento |
-| **ALUP4** | +2,3% | descolou do setor (energia e saneamento +1,0% (mediana), DI F35 -5 bps; 1,3 p.p. da mediana); investigar antes de comentar | sem causa no dado |
+| **ALUP4** | +2,6% | descolou do setor (energia e saneamento +1,0% (mediana), DI F35 -5 bps; 1,6 p.p. da mediana); investigar antes de comentar | sem causa no dado |
+| **BBAS3** | +2,5% | descolou do setor (bancos +0,3% (mediana), DI F28 -5 bps; 2,2 p.p. da mediana); Fato Relevante na CVM: Nesse ínterim, a atual presidente permanecerá no cargo até a investidu; notícia a conferir (Suno Noticias): Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% | documento |
 | **QANT** | +2,2% | investigar antes de comentar | sem causa no dado |
 
 *Grau: setorial = andou com a cesta; driver = acompanhou a commodity do par; documento = fato relevante ou 8-K do dia; sem causa no dado = investigar antes de comentar.*
@@ -50,9 +50,9 @@
 
 | Setor | mediana | subiram/caíram | quem destoou |
 |---|---:|---:|---|
-| Construtoras de baixa renda · DI F30 -3 bps | +1,3% | 3/2 | DIRR3 -5,7% |
-| Bancos · DI F28 -5 bps | +0,5% | 4/0 | BBAS3 +2,3% |
-| Energia e saneamento · DI F35 -5 bps | +1,0% | 4/1 | ALUP4 +2,3% |
+| Construtoras de baixa renda · DI F30 -3 bps | +1,1% | 3/2 | DIRR3 -5,4% |
+| Bancos · DI F28 -5 bps | +0,3% | 3/1 | BBAS3 +2,5% |
+| Energia e saneamento · DI F35 -5 bps | +1,0% | 4/0 | ALUP4 +2,6% |
 | Semicondutores (EUA) · SOX -1,9% | -1,5% | 0/8 | MU -4,5% |
 
 ---
@@ -167,25 +167,25 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **EQTL3** Equatorial Energia ON | 34,83 | **+1,0** | -0,3 | -8,9 | -12 | -10 | -8,7 | -9,0 | +75 |
-| **SAPR4** Sanepar PN | 6,55 | **+0,6** | -2,1 | -4,1 | +0,2 | -8,3 | -14 | -15 | +126 |
-| **KLBN4** Klabin PN | 2,83 | **+1,4** | +4,4 | -16 | -21 | -16 | -24 | -25 | -16 |
-| **ALUP4** Alupar PN | 10,61 | **+2,3** | -0,5 | -4,7 | +2,7 | +4,3 | +9,4 | +7,2 | +86 |
-| **ITUB4** Itau Unibanco PN · data-com 04/01 | 39,39 | **+0,1** | +1,4 | -7,8 | -6,8 | -6,4 | +3,3 | +2,7 | +189 |
-| **BBDC4** Bradesco PN · ex-dividendo hoje (R$ 0,02) | 14,00 | **+0,2** | +2,2 | -10 | -18 | -17 | -15 | -16 | +19 |
-| **PETR4** Petrobras PN | 42,18 | **+1,3** | +3,4 | +6,1 | -9,0 | +22 | +55 | +54 | +372 |
-| **VALE3** Vale ON | 54,83 | **-0,7** | -0,2 | -4,1 | -21 | -28 | -22 | -22 | +5,3 |
-| **MELI34** Mercado Livre BDR | 70,78 | **-1,0** | 0,0 | -0,5 | -5,9 | -3,2 | -24 | -23 | +12 |
-| **UGPA3** Ultrapar ON | 33,12 | **+3,7** | +2,6 | +2,0 | -11 | +35 | +69 | +69 | +189 |
-| **AXIA3** Axia Energia ON | 49,76 | **+1,3** | +1,3 | -1,8 | -9,2 | -8,5 | -0,3 | -1,7 | +74 |
-| **ITSA4** Itausa PN | 12,96 | **+0,8** | +2,0 | -7,9 | -8,3 | -2,8 | +15 | +14 | +166 |
-| **BBAS3** Banco do Brasil ON | 14,89 | **+2,3** | +2,7 | -12 | -32 | -25 | -30 | -30 | +46 |
-| **SBSP3** Sabesp ON | 27,50 | **0,0** | +0,4 | -8,2 | +4,5 | -4,6 | +7,5 | +6,7 | +311 |
-| **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice | 99,52 | **+1,2** | +0,7 | -9,3 | -9,2 | -7,8 | -11 | -11 | -12 |
-| **RARA11** Investo Terras Raras e Metais Estrategicos | 12,08 | **-0,9** | +1,5 | +8,0 | -20 | - | - | - | - |
-| **DIRR3** Direcional Engenharia ON | 8,79 | **-5,7** | -4,6 | -15 | -13 | -37 | -36 | -38 | +205 |
+| **EQTL3** Equatorial Energia ON | 34,84 | **+1,0** | -0,2 | -8,8 | -12 | -10 | -8,6 | -8,9 | +75 |
+| **SAPR4** Sanepar PN | 6,57 | **+0,9** | -1,8 | -3,8 | +0,5 | -8,0 | -13 | -15 | +127 |
+| **KLBN4** Klabin PN | 2,84 | **+1,8** | +4,8 | -15 | -21 | -15 | -24 | -24 | -16 |
+| **ALUP4** Alupar PN | 10,64 | **+2,6** | -0,2 | -4,4 | +3,0 | +4,6 | +9,7 | +7,5 | +86 |
+| **ITUB4** Itau Unibanco PN · data-com 04/01 | 39,32 | **-0,1** | +1,2 | -7,9 | -6,9 | -6,5 | +3,2 | +2,5 | +189 |
+| **BBDC4** Bradesco PN · data-com 05/01 | 14,02 | **+0,3** | +2,3 | -10 | -17 | -17 | -15 | -16 | +19 |
+| **PETR4** Petrobras PN | 42,11 | **+1,2** | +3,2 | +5,9 | -9,1 | +22 | +54 | +54 | +371 |
+| **VALE3** Vale ON | 54,84 | **-0,7** | -0,2 | -4,1 | -21 | -28 | -22 | -22 | +5,3 |
+| **MELI34** Mercado Livre BDR | 70,60 | **-1,3** | -0,3 | -0,8 | -6,2 | -3,5 | -24 | -23 | +12 |
+| **UGPA3** Ultrapar ON | 33,17 | **+3,9** | +2,8 | +2,2 | -11 | +35 | +69 | +69 | +189 |
+| **AXIA3** Axia Energia ON | 49,67 | **+1,1** | +1,2 | -2,0 | -9,4 | -8,7 | -0,5 | -1,9 | +73 |
+| **ITSA4** Itausa PN | 12,90 | **+0,3** | +1,6 | -8,3 | -8,7 | -3,2 | +14 | +13 | +165 |
+| **BBAS3** Banco do Brasil ON | 14,92 | **+2,5** | +2,9 | -12 | -32 | -25 | -30 | -30 | +47 |
+| **SBSP3** Sabesp ON | 27,51 | **0,0** | +0,4 | -8,1 | +4,5 | -4,6 | +7,6 | +6,8 | +311 |
+| **SMAL11** iShares BM&FBOVESPA Small Cap Fundo de Indice | 99,25 | **+0,9** | +0,4 | -9,5 | -9,5 | -8,1 | -11 | -12 | -12 |
+| **RARA11** Investo Terras Raras e Metais Estrategicos | 12,15 | **-0,3** | +2,1 | +8,6 | -20 | - | - | - | - |
+| **DIRR3** Direcional Engenharia ON | 8,82 | **-5,4** | -4,2 | -15 | -13 | -37 | -36 | -38 | +206 |
 | **MRVE3** MRV ON | 4,63 | **+2,0** | -0,6 | -22 | -14 | -12 | -40 | -41 | -60 |
-| **CURY3** Cury Construtora e Incorporadora ON · data-com 04/01 | 26,62 | **-0,2** | +0,6 | -9,9 | -5,2 | -21 | -8,9 | -11 | +500 |
+| **CURY3** Cury Construtora e Incorporadora ON · data-com 04/01 | 26,59 | **-0,3** | +0,5 | -10 | -5,3 | -21 | -9,0 | -11 | +499 |
 
 ---
 
@@ -194,13 +194,13 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **USDBRL** Dolar/Real | 5,6751 | **-0,1** | +0,4 | +2,9 | +8,9 | +9,5 | +2,4 | +3,6 | +1,9 |
-| **DXY** Indice Dolar DXY · máxima de 52 semanas | 106,79 | **+0,4** | +0,6 | +2,7 | +5,3 | +5,5 | +8,9 | +8,7 | +12 |
-| **BRENT** Petroleo Brent | 88,98 | **-1,3** | -5,2 | -2,0 | -13 | +22 | +44 | +46 | +14 |
-| **BTC** Bitcoin _(parcial)_ | 48.046 | **-1,9** | +0,1 | -20 | -43 | -18 | -45 | -45 | +1,5 |
-| **ETH** Ethereum _(parcial)_ | 1.537 | **-2,3** | -0,5 | -7,1 | -43 | -2,1 | -48 | -48 | -60 |
+| **DXY** Indice Dolar DXY _(dia 28/12)_ | 106,40 | **+0,3** | +0,2 | +2,3 | +5,1 | +5,2 | +8,5 | +8,3 | +11 |
+| **BRENT** Petroleo Brent _(dia 28/12)_ | 90,15 | **-0,7** | -0,5 | -0,8 | -14 | +23 | +49 | +48 | +16 |
+| **BTC** Bitcoin | 48.046 | **-1,9** | +0,1 | -20 | -43 | -18 | -45 | -45 | +1,5 |
+| **ETH** Ethereum | 1.537 | **-2,3** | -0,5 | -7,1 | -43 | -2,1 | -48 | -48 | -60 |
 | **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 28/12)_ · mínima de 52 semanas | 88,70 | **-0,1** | -0,5 | -2,2 | -8,5 | -12 | -17 | -17 | -21 |
 
-**Brent em reais:** R$ 504,97 por barril (29/12) · dia -1,4% · 1 mês +0,8% · no ano +52% (Brent do 1º vencimento × dólar).
+**Brent em reais:** a confirmar (Brent sem fechamento confirmado).
 
 ---
 
@@ -208,11 +208,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Referência | US$/t | dia | 1 sem | 1 mês | leitura |
 |---|---:|---:|---:|---:|---|
-| **Celulose fibra longa** | 591 | -0,6 | -1,2 | -6,1 | 29/12 |
-| **Minerio de ferro Dalian** | 81 | -1,1 | -1,6 | -8,6 | 29/12 |
+| **Celulose fibra longa** | 589 | -1,1 | -1,7 | -6,6 | 30/12 |
+| **Minerio de ferro Dalian** | 81 | -1,6 | -2,1 | -9,1 | 30/12 |
 
-- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.456 a USD/CNY 6,67 = US$ 668/t com IVA
-- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 608 a USD/CNY 6,67 = US$ 91/t com IVA
+- **Celulose fibra longa**: futuro SP da SHFE (fibra longa) em CNY/t, sem o IVA de 13%; nao e preco de lista NBSK · CNY/t 4.438 a USD/CNY 6,66 = US$ 666/t com IVA
+- **Minerio de ferro Dalian**: futuro da DCE em CNY/t, sem o IVA de 13%; o CFR 62% em US$ e a linha MINERIO · CNY/t 606 a USD/CNY 6,66 = US$ 91/t com IVA
 
 ---
 
@@ -249,7 +249,7 @@ Inflação implícita 2029 6,14% · 2032 6,06% · 2031/32 (descasado) 5,89% · F
 
 2s10s +22 bps (+3 no dia)
 
-**Regime** VIX 15,6 (+0,8%) · score de risco 0 de 6
+**Regime** VIX 15,6 (+0,8%) · score de risco 0 de 5
 
 ---
 
@@ -284,6 +284,7 @@ Inflação implícita 2029 6,14% · 2032 6,06% · 2031/32 (descasado) 5,89% · F
 - **seg 04/01** 08:25 — Relatorio Focus (BCB)
 - **seg 04/01** — ex-dividendo ITUB4 R$ 0,02 (último provento, Yahoo)
 - **seg 04/01** — ex-dividendo CURY3 R$ 0,39 (último provento, Yahoo)
+- **ter 05/01** — ex-dividendo BBDC4 R$ 0,02 (último provento, Yahoo)
 - **qua 06/01** — ex-dividendo JPM US$ 1,65 (último provento, Yahoo)
 - **sex 08/01** — ex-dividendo MRVL US$ 0,06 (último provento, Yahoo)
 
@@ -291,11 +292,11 @@ Inflação implícita 2029 6,14% · 2032 6,06% · 2031/32 (descasado) 5,89% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 18h05 · DI ajuste D0 · Tesouro base 29/12 · UST CMT D0 · PTAX 29/12
-**Lacunas:** nenhuma perna falhou.
+**Relógios:** Yahoo 22h49 · DI ajuste D0 · Tesouro base 29/12 · UST CMT D0 · PTAX 29/12
+**Lacunas:** DXY sem barra de 29/12 (última 28/12); BRENT sem barra de 29/12 (última 28/12); DXY: barra de 29/12 é o início da sessão seguinte (última cotação 20:40 de Nova York); barra descartada, fica a de 28/12; BRENT: barra de 29/12 é o início da sessão seguinte (última cotação 20:15 de Nova York); barra descartada, fica a de 28/12.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
-Minério: proxy Dalian 608 CNY/t (2026-12-29).
-Celulose: proxy SHFE SP (fibra longa) 4.456 CNY/t; BHKP sem série diária.
+Minério: proxy Dalian 606 CNY/t (2026-12-30).
+Celulose: proxy SHFE SP (fibra longa) 4.438 CNY/t; BHKP sem série diária.
 **Fontes:** Yahoo Finance · B3 Boletim Diário · site do Tesouro Direto · Treasury.gov CMT · BCB.
 *Uso interno da mesa. Organização e comparação de dados públicos, não é recomendação de investimento (Resolução CVM 178).*

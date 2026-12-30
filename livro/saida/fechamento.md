@@ -1,7 +1,7 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · ter 29/12 · 18h05 BRT
-Relógios: Yahoo 18h05 · DI ajuste D0 · Tesouro base
+FECHAMENTO DO LIVRO · ter 29/12 · 22h49 BRT
+Relógios: Yahoo 22h49 · DI ajuste D0 · Tesouro base
   29/12 · UST CMT D0 · PTAX 29/12
 
 ALERTAS DO DIA (17 · 2 críticos)
@@ -27,10 +27,10 @@ ALERTAS DO DIA (17 · 2 críticos)
           até a investidura do indicado.
 (+9 em alertas.md)
 
-ALTAS  UGPA3 +3,7% · BBAS3 +2,3% · ALUP4 +2,3% ·
+ALTAS  UGPA3 +3,9% · ALUP4 +2,6% · BBAS3 +2,5% ·
        QANT +2,2% · MRVE3 +2,0%
-BAIXAS DIRR3 -5,7% · MU -4,5% · GFS -2,7% · BABA
-       -1,9% · SOXX -1,9%
+BAIXAS DIRR3 -5,4% · MU -4,5% · GFS -2,7% · ETH
+       -2,3% · BABA -1,9%
 
 NOTÍCIAS E FATOS (9 com materialidade · noticias.md)
 · SBSP3 Sabesp (SBSP3) conclui emissão de R$ 5
@@ -62,7 +62,7 @@ TD (base 29/12, site do TD 18h00, Δ desde 28/12) Pre
     (descasado) 5,89% vs Focus IPCA 2027 5,38%
 UST (D0) 2y 4,85 (0) · 10y 5,07 (+3) · 30y 5,46 (+2)
     · 2s10s +22 (+3)
-Regime: VIX 15,6 (+0,8%) · score risco 0 de 6
+Regime: VIX 15,6 (+0,8%) · score risco 0 de 5
 
 LEITURA DA MESA
 <<LEITURA_DA_MESA>>
@@ -74,12 +74,21 @@ seg 04/01 ex-dividendo ITUB4 R$ 0,02 (último
     provento, Yahoo)
 seg 04/01 ex-dividendo CURY3 R$ 0,39 (último
     provento, Yahoo)
+ter 05/01 ex-dividendo BBDC4 R$ 0,02 (último
+    provento, Yahoo)
 qua 06/01 ex-dividendo JPM US$ 1,65 (último
     provento, Yahoo)
 sex 08/01 ex-dividendo MRVL US$ 0,06 (último
     provento, Yahoo)
 
-LACUNAS: nenhuma perna falhou.
+LACUNAS: DXY sem barra de 29/12 (última 28/12);
+  BRENT sem barra de 29/12 (última 28/12); DXY:
+  barra de 29/12 é o início da sessão seguinte
+  (última cotação 20:40 de Nova York); barra
+  descartada, fica a de 28/12; BRENT: barra de 29/12
+  é o início da sessão seguinte (última cotação
+  20:15 de Nova York); barra descartada, fica a de
+  28/12.
 Fontes: Yahoo Finance · B3 Boletim Diário · site do
   Tesouro Direto · Treasury.gov CMT · BCB
 ```
@@ -142,31 +151,31 @@ Hipótese (ETF país, a confirmar)
 EWY    Coreia   124,88 -0,1 +0,2 +3,9  -30  +43  +45
 MCHI   China     46,63 -0,6 -0,6 -1,5 -7,4  -21  -21
 BR (R$)
-EQTL3  Equatr    34,83 +1,0 -0,3 -8,9  -10 -8,7 -9,0
-SAPR4  Sanepar    6,55 +0,6 -2,1 -4,1 -8,3  -14  -15
-KLBN4  Klabin     2,83 +1,4 +4,4  -16  -16  -24  -25
-ALUP4  Alupar    10,61 +2,3 -0,5 -4,7 +4,3 +9,4 +7,2
-ITUB4  Itau      39,39 +0,1 +1,4 -7,8 -6,4 +3,3 +2,7
-BBDC4  Bradesc   14,00 +0,2 +2,2  -10  -17  -15  -16
-PETR4  Petro     42,18 +1,3 +3,4 +6,1  +22  +55  +54
-VALE3  Vale      54,83 -0,7 -0,2 -4,1  -28  -22  -22
-MELI34 MeLi      70,78 -1,0  0,0 -0,5 -3,2  -24  -23
-UGPA3  Ultra     33,12 +3,7 +2,6 +2,0  +35  +69  +69
-AXIA3  Axia      49,76 +1,3 +1,3 -1,8 -8,5 -0,3 -1,7
-ITSA4  Itausa    12,96 +0,8 +2,0 -7,9 -2,8  +15  +14
-BBAS3  BB        14,89 +2,3 +2,7  -12  -25  -30  -30
-SBSP3  Sabesp    27,50  0,0 +0,4 -8,2 -4,6 +7,5 +6,7
-SMAL11 SmallC    99,52 +1,2 +0,7 -9,3 -7,8  -11  -11
-RARA11 TerrasR   12,08 -0,9 +1,5 +8,0    -    -    -
-DIRR3  Direc      8,79 -5,7 -4,6  -15  -37  -36  -38
+EQTL3  Equatr    34,84 +1,0 -0,2 -8,8  -10 -8,6 -8,9
+SAPR4  Sanepar    6,57 +0,9 -1,8 -3,8 -8,0  -13  -15
+KLBN4  Klabin     2,84 +1,8 +4,8  -15  -15  -24  -24
+ALUP4  Alupar    10,64 +2,6 -0,2 -4,4 +4,6 +9,7 +7,5
+ITUB4  Itau      39,32 -0,1 +1,2 -7,9 -6,5 +3,2 +2,5
+BBDC4  Bradesc   14,02 +0,3 +2,3  -10  -17  -15  -16
+PETR4  Petro     42,11 +1,2 +3,2 +5,9  +22  +54  +54
+VALE3  Vale      54,84 -0,7 -0,2 -4,1  -28  -22  -22
+MELI34 MeLi      70,60 -1,3 -0,3 -0,8 -3,5  -24  -23
+UGPA3  Ultra     33,17 +3,9 +2,8 +2,2  +35  +69  +69
+AXIA3  Axia      49,67 +1,1 +1,2 -2,0 -8,7 -0,5 -1,9
+ITSA4  Itausa    12,90 +0,3 +1,6 -8,3 -3,2  +14  +13
+BBAS3  BB        14,92 +2,5 +2,9  -12  -25  -30  -30
+SBSP3  Sabesp    27,51  0,0 +0,4 -8,1 -4,6 +7,6 +6,8
+SMAL11 SmallC    99,25 +0,9 +0,4 -9,5 -8,1  -11  -12
+RARA11 TerrasR   12,15 -0,3 +2,1 +8,6    -    -    -
+DIRR3  Direc      8,82 -5,4 -4,2  -15  -37  -36  -38
 MRVE3  MRV        4,63 +2,0 -0,6  -22  -12  -40  -41
-CURY3  Cury      26,62 -0,2 +0,6 -9,9  -21 -8,9  -11
+CURY3  Cury      26,59 -0,3 +0,5  -10  -21 -9,0  -11
 Macro
 USDBRL USD/BRL  5,6751 -0,1 +0,4 +2,9 +9,5 +2,4 +3,6
-DXY    DXY      106,79 +0,4 +0,6 +2,7 +5,5 +8,9 +8,7
-BRENT  Brent     88,98 -1,3 -5,2 -2,0  +22  +44  +46
-BTC*   BTC      48.046 -1,9 +0,1  -20  -18  -45  -45
-ETH*   ETH       1.537 -2,3 -0,5 -7,1 -2,1  -48  -48
+DXY*   DXY      106,40 +0,3 +0,2 +2,3 +5,2 +8,5 +8,3
+BRENT* Brent     90,15 -0,7 -0,5 -0,8  +23  +49  +48
+BTC    BTC      48.046 -1,9 +0,1  -20  -18  -45  -45
+ETH    ETH       1.537 -2,3 -0,5 -7,1 -2,1  -48  -48
 MINER* Minerio   88,70 -0,1 -0,5 -2,2  -12  -17  -17
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
@@ -183,6 +192,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 608 CNY/t (2026-12-29).
-Celulose: proxy SHFE SP (fibra longa) 4.456 CNY/t;
+Minério: proxy Dalian 606 CNY/t (2026-12-30).
+Celulose: proxy SHFE SP (fibra longa) 4.438 CNY/t;
 BHKP sem série diária.

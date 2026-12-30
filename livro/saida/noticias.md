@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 18h05
+NOTÍCIAS E FATOS · 29/12 22h49
 
-Pernas: noticias ok 3 novas (18 consultas; descartadas: 509 veículo fora da lista, 25 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 13 novas (18 consultas; descartadas: 524 veículo fora da lista, 24 sem ativo, 21 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -121,8 +121,21 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (135)
+## OUTRAS NOTÍCIAS (só manchete) (148)
 
+· TSLA Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-q4-deliveries-forecast-rise-001757969.html
+· COHR Is Coherent (COHR) Trading At A Premium After AI Demand Swings? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-trading-premium-ai-001207590.html
+· ETH 21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/21shares-close-ethereum-solana-dogecoin-234800635.html
+· UST Gold Holds Decline as Treasury Yields Climb on Inflation Risk (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk
+· USDBRL Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado (Exame) https://exame.com/invest/mercados/ibovespa-hoje-29-12-2026/
+· BBAS3 Ibovespa sobe com Petrobras e Banco do Brasil (BBAS3); Magalu (MGLU3) despenca 19,76% (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-29-dezembro-alta-bb-magalu/
+· BBAS3 Lula nomeia Rossano Maranhão como CEO do Banco do Brasil em meio à crise de crédito rural (Investing.com) https://br.investing.com/news/stock-market-news/lula-nomeia-rossano-maranhao-como-ceo-do-banco-do-brasil-em-meio-a-crise-de-credito-rural-93CH-2162482
+· BBAS3 Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO (InfoMoney) https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/
+· SBSP3 Após três dias, Sabesp normaliza abastecimento de água na Baixada Santista (UOL Economia) https://www.bol.uol.com.br/noticias/2026/12/29/sabesp-boletim-atualizacao-falta-de-agua.amp.htm
+· BBAS3 Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos (Money Times) https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/
+· BBAS3 Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil (Estadao) https://www.estadao.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/
+· BBAS3 Lula indica novo presidente do Banco do Brasil (BBAS3); veja quem é (Suno Noticias) https://www.suno.com.br/noticias/banco-do-brasil-bbas3-novo-presidente-indicacao/
+· PETR4 Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido (InfoMoney) https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFpKQjJpYVZ3YnFrNE5QWlo0bGtPa1E3WVpTMGlfd1BHeEp2SVlhMHpEVmlKVDVGN193RW1sekJscnJ5Q2lIclRRTk12dThydzJ5ajdORVh2YkV4amhSLV9kbzZZOUM0QlJHcFdTV0FRbnRPQmVTTy04bmJJeFdnU3NQVGR4VEFWSTVHZEJXdksxX3Z2RzVib1FPN2lJdnBBQnlZaHFLUdIBrAFBVV95cUxQRUYwNTZjbk1kS1k1ZE1nZFFZOWU0WmRsaHF0WjZlUnNuZ2NUYzRfdFI5SUlOdkZ4ZUZKRG16TGJPc0FKbjFEMXZQSHdzVkRVS2N2QmpJd0RNV0dKNkYySHAtZHB1OHJYcmFYSlFMRU5WUnMybVN6T3hGdG9qRUE1eU0wUVFaWW12Rzk4U1JKcXlTSFl3cWx3aUpTRGVaUTRJaDgtNWFDcGdqUHhj?oc=5
 · BABA Alibaba: Suffers AI Success As Quick Commerce Headwinds Lift - Contrarian Buy (NYSE:BABA) (Seeking Alpha) https://seekingalpha.com/article/4980888-alibaba-suffers-ai-success-as-quick-commerce-headwinds-lift-contrarian-buy
 · USDBRL Magalu despenca mais de 14% na contramão do Ibovespa; dólar fecha a R$ 5,68 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-entra-na-reta-final-de-2026-sob-pressao-de-trump-e-temor-com-as-contas-publicas/
 · MU Sell Micron Above $850: Lock In Part of the Run If You Need Income, Otherwise Hold for the Next Cycle (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/sell-micron-above-850-lock-124130882.html
@@ -170,17 +183,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · BBAS3 Banco do Brasil lidera alta entre bancos após notícia sobre troca no comando (Exame) https://exame.com/invest/mercados/banco-do-brasil-lidera-alta-entre-bancos-apos-noticia-sobre-troca-no-comando/
 · PLTR Palantir's Market Cap Has Reached $500 Billion. Could It Hit $1 Trillion in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantirs-market-cap-reached-500-164301445.html
 · TSLA Former Ford CEO on Tesla delivering its first Cybercab to a private buyer: ‘An important milestone’ (CNBC) https://www.cnbc.com/video/2026/12/29/former-ford-ceo-on-tesla-delivering-its-first-cybercab-to-a-private-buyer.html
-· AMZN Amazon.com (AMZN): Top Holding Status Supported by Enterprise Cloud and Logistics Dominance (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html
-· AMD AMD: A Broader AI Opportunity Makes The Pullback Attractive (NASDAQ:AMD) (Seeking Alpha) https://seekingalpha.com/article/4980889-amd-a-broader-ai-opportunity-makes-the-pullback-attractive
-· ETH Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum (The Block) https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994
-· TSLA Jeff Bezos-backed Slate Auto starts building its $24,950 electric truck as Tesla's Cybertruck winds down (Fortune) https://fortune.com/2026/12/29/slate-auto-electric-truck-production-bezos-tesla-cybertruck/
-· MU Micron Technology, Inc. (GEM) Revenue Breakdown – EURONEXT:1MU (TradingView (Reuters)) https://www.tradingview.com/symbols/EURONEXT-1MU/financials-segments/
-· AMD Export Curbs To China Change The Bull Case For AMD Stock? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/export-curbs-china-change-bull-160714125.html
-· NVDA Nvidia: 4 Big Risks Looming Over 2027 (Rating Upgrade) (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4980878-nvidia-4-big-risks-looming-over-2027-rating-upgrade
-· BBAS3 Lula acerta troca no comando do Banco do Brasil e convida Rossano Maranhão para presidência (g1) https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-acerta-troca-no-comando-do-banco-do-brasil-e-convida-rossano-maranhao-para-presidencia.ghtml
-· AVGO Broadcom's 2028 Earnings Power Is Still Being Underestimated (NASDAQ:AVGO) (Seeking Alpha) https://seekingalpha.com/article/4980866-broadcom-2028-earnings-power-is-still-being-underestimated
-· MRVL Why Marvell's UALink Retreat Is Not Bad News (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/why-marvells-ualink-retreat-not-153503259.html
-· PETR4 Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras (eixos) https://eixos.com.br/petroleo-e-gas/mercado-offshore/decima-plataforma-de-buzios-chega-ao-campo-do-pre-sal-diz-petrobras/
-· ETH Ethereum Could Pull Off a New Year’s Eve Breakout at Just $1,600 (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:013d79157094b:0-ethereum-could-pull-off-a-new-year-s-eve-breakout-at-just-1-600/
-· GOOGL Google System Breached by Hacker Who Stole Gemini AI Model Code (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code
-· (+75 manchetes; lista completa em eventos/noticias.json)
+· (+88 manchetes; lista completa em eventos/noticias.json)
