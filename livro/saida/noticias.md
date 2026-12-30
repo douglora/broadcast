@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/12 12h05
+NOTÍCIAS E FATOS · 30/12 15h27
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 487 veículo fora da lista, 22 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 519 veículo fora da lista, 26 sem ativo, 21 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (5)
 
@@ -57,8 +57,23 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (44)
+## OUTRAS NOTÍCIAS (só manchete) (59)
 
+· BTC Blockchain & Bitcoin Strategy ETF declares semi-annual distribution of $0.3500 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:46b14dbc5094b:0-blockchain-bitcoin-strategy-etf-declares-semi-annual-distribution-of-0-3500/
+· INTC Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:822bb5f3e094b:0-intel-reportedly-eyes-acquiring-chip-startup-rosaiclabs-to-boost-cpu-sales/
+· NVDA Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-chip-slice-p-earnings-175100145.html
+· BTC Sentiment Washout For Bitcoin? (Seeking Alpha) https://seekingalpha.com/article/4981140-sentiment-washout-for-bitcoin
+· BTC Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/major-bitcoin-price-predictions-2026-170006367.html
+· CVX Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/company-specific-catalysts-drive-chevron-161847616.html
+· GOOGL CapEx per share of Alphabet Inc. Class C (GEM) – EURONEXT:1GOOG (TradingView (Reuters)) https://www.tradingview.com/symbols/EURONEXT-1GOOG/financials-statistics-and-ratios/capex-per-share/
+· BTC Bitcoin price tests $49K as markets brace for Fed minutes (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:c3dc341a3094b:0-bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes/
+· INTC Intel Is Trapped at $57 With China Orders Piling Up—Why 2027 Breaks the Lock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-trapped-57-china-orders-154720251.html
+· GOOGL ‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack (Fortune) https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/
+· MMM Can 3M Continue Its Strong Capital Returns to Shareholders? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:7f9c43889094b:0-can-3m-continue-its-strong-capital-returns-to-shareholders/
+· ETH Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details (The Block) https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042
+· BABA BABA Shareholder Alert: Investors With Losses May Seek to Lead the Class Action in ALIBABA GROUP HOLDING LIMITED Securities Lawsuit - Contact Levi &… (PR Newswire) https://www.prnewswire.com/news-releases/baba-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-alibaba-group-holding-limited-securities-lawsuit---contact-levi--korsinsky-302976033.html
+· BTC Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/viral-post-claims-satoshi-mined-150000956.html
+· JPM Jamie Dimon Blames America’s ‘Own Stupid Policies’ for Making Starter Homes Unaffordable (Yahoo Finance) https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-america-own-144736554.html
 · NVDA Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs (Seeking Alpha) https://seekingalpha.com/article/4981094-penguin-solutions-q1-preview-undervalued-nvidia-partner-with-strong-backlogs
 · NVDA Nvidia: Why I Just Doubled My Position Before 2027 (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4981093-nvidia-why-i-just-doubled-my-position-before-2027
 · PLTR Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-17-2026-otherworldly-quarter-135306223.html
