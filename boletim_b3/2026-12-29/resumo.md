@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 29/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-30T11:54:32Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-30T18:42:30Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -10,11 +10,11 @@ Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12
 **Novos hoje**
 
 - **Aluguel mudou.** PETR4: saldo alugado caiu 24,1% em um pregão, para 296,7 mi de ações, com o preço em +1,15% no dia. _(B3, BTBLendingOpenPosition, 29/12)_
-- **Crédito: taxa abriu.** CESE11 (Eneva, debênture incentivada): taxa média dos negócios da B3 abriu 76 pb contra 28/12, para IPCA+ 8,50%, em R$ 26,5 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
-- **Crédito: taxa abriu.** CRA022006HE (Riza Securitizadora, CRA): taxa média dos negócios da B3 abriu 40 pb contra 22/12, para IPCA+ 10,27%, em R$ 7,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
+- **Crédito: taxa abriu.** CESE11 (Eneva, debênture incentivada): taxa média dos negócios da B3 abriu 76 pb contra 28/12, para IPCA+ 8,50%, em R$ 26,5 mi. _(B3, Trade + InstrumentRegistration, 29/12)_
+- **Crédito: taxa abriu.** CRA022006HE (Riza Securitizadora, CRA): taxa média dos negócios da B3 abriu 40 pb contra 22/12, para IPCA+ 10,27%, em R$ 7,2 mi. _(B3, Trade + InstrumentRegistration, 29/12)_
 - **Crédito: prêmio alto.** CGEE13 (Companhia Estadual de Geracao de Ener…, debênture incentivada): taxa indicativa da ANBIMA de 29/12 a IPCA+ 16,78%, 948 pb acima do juro real de mercado na duration de 5,1 anos; na B3, negócios de 29/12 a IPCA+ 17,25% em R$ 10,0 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 29/12)_
-- **Crédito: prêmio alto.** VERO24 (Vero, debênture incentivada): negociada a IPCA+ 15,69%, 843 pb acima do juro real de mercado de prazo equivalente, em R$ 7,6 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
-- **Crédito: prêmio alto.** 25L4107389 (Opea Securitizadora, CRI): negociada a CDI+ 6,50%, em R$ 11,7 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
+- **Crédito: prêmio alto.** VERO24 (Vero, debênture incentivada): negociada a IPCA+ 15,69%, 843 pb acima do juro real de mercado de prazo equivalente, em R$ 7,6 mi. _(B3, Trade + InstrumentRegistration, 29/12)_
+- **Crédito: prêmio alto.** 25L4107389 (Opea Securitizadora, CRI): negociada a CDI+ 6,50%, em R$ 11,7 mi. _(B3, Trade + InstrumentRegistration, 29/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 45 mi líquidos de 23/12 a 24/12; no mês, até 24/12, saldo de -R$ 18.057 mi. _(B3, SharesInvesVolum, 24/12)_
 - **Posição em aberto.** Dólar Comercial - futuro: contratos em aberto subiram 22,0% em um pregão, para 1.297.586. _(B3, AnalyticalFramework2, 29/12)_
 - **Provento.** BBDC4: juros sobre capital próprio com prazo de depósito de títulos em 30/12. _(B3, DeadlineDepositSecurities, 29/12)_
@@ -191,15 +191,13 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 
 ## Renda fixa: debêntures incentivadas, CRI e CRA
 
-**Preliminar:** a B3 ajusta os negócios de balcão no dia seguinte; volumes e taxas dos negócios deste pregão ainda podem mudar.
-
 **De onde vem cada taxa:** debêntures pela taxa indicativa da ANBIMA de 29/12 (1.250 papéis), com os negócios da B3 de 29/12 ao lado; CRI e CRA só pelos negócios da B3.
 
 | Classe | Volume do dia | Taxa mediana | Sobre o juro real |
 |---|---:|---:|---:|
-| Debêntures incentivadas | R$ 2,4 bi | IPCA+ 7,91% | +69 pb |
-| CRI | R$ 1,3 bi | IPCA+ 8,60% e CDI+ 2,01% | +155 pb |
-| CRA | R$ 669,6 mi | IPCA+ 9,77% e CDI+ 3,36% | +251 pb |
+| Debêntures incentivadas | R$ 2,4 bi | IPCA+ 7,90% | +68 pb |
+| CRI | R$ 1,2 bi | IPCA+ 8,56% e CDI+ 2,01% | +120 pb |
+| CRA | R$ 668,1 mi | IPCA+ 9,57% e CDI+ 3,36% | +251 pb |
 
 Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 29/12) foi IPCA+ 7,86%.
 
@@ -213,12 +211,12 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 29/12) foi I
 | CRA025003UZ (Cooxupé (% do CDI, única série)) | 119,8% do CDI (B3 negócios de 29/12) | R$ 539,6 mil | - |
 | CRA024007K9 (Cooxupé (CDI+, única série)) | CDI+ 1,43% (B3 negócios de 29/12) | R$ 148,7 mil | - |
 | CRA0240099F (Vale do Tijuco (IPCA, única série)) | IPCA+ 11,59% (B3 negócios de 29/12) | R$ 131,7 mil | +425 pb no vencimento |
-| CRA025007KK (Eldorado Celulose (prefixado, única série)) | 15,30% pré (B3 negócios de 29/12) | R$ 357,3 mil | - |
+| CRA025007KK (Eldorado Celulose (prefixado, única série)) | 15,30% pré (B3 negócios de 29/12) | R$ 358,3 mil | - |
 | CERT11 | IPCA+ 8,50% (ANBIMA indicativa de 29/12) | IPCA+ 8,23%, R$ 3,2 mi | +171 pb na duration |
-| CRA020002H1 (BRF (IPCA, série a confirmar)) | IPCA+ 14,49% (B3 negócios de 29/12) | R$ 1,8 mi | +738 pb no vencimento |
+| CRA020002H1 (BRF (IPCA, série a confirmar)) | IPCA+ 14,53% (B3 negócios de 29/12) | R$ 1,8 mi | +741 pb no vencimento |
 | CRA0240005O (Cereal (IPCA, série a confirmar)) | IPCA+ 9,55% (B3 negócios de 29/12) | R$ 337,9 mil | +279 pb no vencimento |
 | CRA0220073P (Minerva (IPCA, série a confirmar)) | IPCA+ 15,44% (B3 negócios de 29/12) | R$ 1,1 mi | +856 pb no vencimento |
-| CRA025002S3 (Minerva (prefixado, série a confirmar)) | 19,26% pré (B3 negócios de 29/12) | R$ 612,6 mil | - |
+| CRA025002S3 (Minerva (prefixado, série a confirmar)) | 19,26% pré (B3 negócios de 29/12) | R$ 624,6 mil | - |
 | CRA02300G7D (Marfrig (prefixado, série a confirmar)) | 18,82% pré (B3 negócios de 29/12) | R$ 470,5 mil | - |
 | ERDVB4 (Ecorodovias Concessões (IPCA, série a confirmar)) | IPCA+ 9,37% (ANBIMA indicativa de 29/12) | IPCA+ 9,43%, R$ 7,6 mi | +207 pb na duration |
 
@@ -237,14 +235,14 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 29/12) foi I
 | VALEB1 (Vale S/A) | IPCA+ 6,93% (ANBIMA indicativa de 29/12) | IPCA+ 6,96%, R$ 92,1 mi | -31 pb na duration |
 | SBSPH6 (Cia Saneamento Basico Est. S) | IPCA+ 6,61% (B3 negócios de 29/12) | R$ 59,0 mi | -52 pb no vencimento |
 | CMGDB1 (Cemig Distribuicao S/A) | IPCA+ 7,90% (ANBIMA indicativa de 29/12) | IPCA+ 7,90%, R$ 47,7 mi | +55 pb na duration |
-| CHSF13 (Companhia Hidro Eletrica Do ) | IPCA+ 7,43% (ANBIMA indicativa de 29/12) | IPCA+ 7,45%, R$ 45,4 mi | +27 pb na duration |
+| CHSF13 (Companhia Hidro Eletrica Do ) | IPCA+ 7,43% (ANBIMA indicativa de 29/12) | IPCA+ 7,45%, R$ 44,6 mi | +27 pb na duration |
 | VLIM18 (Vli Multimodal S.A.) | IPCA+ 7,95% (ANBIMA indicativa de 29/12) | IPCA+ 7,96%, R$ 40,5 mi | +61 pb na duration |
 
 **Abriram taxa pela indicativa da ANBIMA:** NTEN11 +13,5 pb contra 28/12, para IPCA+ 11,60% (R$ 6,2 mi); CGOS28 +5,5 pb contra 28/12, para IPCA+ 8,35% (R$ 4,4 mi); CLCD27 +5,5 pb contra 28/12, para IPCA+ 7,66% (R$ 3,0 mi); TCII11 +4,7 pb contra 28/12, para IPCA+ 8,60% (R$ 6,3 mi); APRB18 +3,6 pb contra 28/12, para IPCA+ 8,26% (R$ 4,8 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** EGIEA5 -17,5 pb contra 28/12, para 13,77% pré (R$ 3,3 mi); IRJS14 -17 pb contra 28/12, para IPCA+ 13,34% (R$ 4,9 mi); ALAR14 -12,3 pb contra 28/12, para IPCA+ 11,25% (R$ 6,5 mi); CNRD12 -11,1 pb contra 28/12, para IPCA+ 9,43% (R$ 10,2 mi); HVSP11 -9,9 pb contra 28/12, para IPCA+ 9,52% (R$ 3,3 mi).
-**Abriram taxa pelos negócios da B3:** 22G1414303 +121 pb contra 17/12, para IPCA+ 11,23% (R$ 3,2 mi); 23L1737623 +109 pb contra 15/12, para IPCA+ 9,15% (R$ 3,4 mi); CESE11 +76 pb contra 28/12, para IPCA+ 8,50% (R$ 26,5 mi); CRA022006HE +40 pb contra 22/12, para IPCA+ 10,27% (R$ 7,2 mi); SOCS11 +37 pb contra 28/12, para IPCA+ 10,41% (R$ 3,4 mi).
-**Fecharam taxa pelos negócios da B3:** RISP12 -171 pb contra 22/12, para IPCA+ 21,64% (R$ 5,0 mi); 25K3757811 -152 pb contra 06/11, para CDI+ 4,50% (R$ 20,3 mi); 22H1522146 -138 pb contra 28/12, para CDI+ -0,33% (R$ 3,9 mi); 22F0675402 -126 pb contra 28/12, para CDI+ 0,44% (R$ 6,1 mi); 21H1078699 -69 pb contra 28/12, para IPCA+ 8,60% (R$ 9,5 mi).
-**Prêmio alto:** RISP12 a IPCA+ 21,64% (B3 negócios de 29/12), +1.430 pb no vencimento, R$ 5,0 mi; RIS424 a IPCA+ 16,88% (B3 negócios de 29/12), +971 pb no vencimento, R$ 4,2 mi; CGEE13 a IPCA+ 16,78% (ANBIMA indicativa de 29/12), +948 pb na duration, R$ 10,0 mi; VERO25 a IPCA+ 15,87% (B3 negócios de 29/12), +854 pb no vencimento, R$ 3,4 mi; CRA02600590 a CDI+ 8,54% (B3 negócios de 29/12), R$ 4,4 mi.
+**Abriram taxa pelos negócios da B3:** 22G1414303 +121 pb contra 17/12, para IPCA+ 11,23% (R$ 3,2 mi); 23L1737623 +109 pb contra 15/12, para IPCA+ 9,15% (R$ 3,4 mi); CESE11 +76 pb contra 28/12, para IPCA+ 8,50% (R$ 26,5 mi); CRA022006HE +40 pb contra 22/12, para IPCA+ 10,27% (R$ 7,2 mi); 23H0027402 +26 pb contra 17/12, para CDI+ 0,27% (R$ 3,8 mi).
+**Fecharam taxa pelos negócios da B3:** RISP12 -186 pb contra 22/12, para IPCA+ 21,49% (R$ 4,8 mi); 25K3757811 -152 pb contra 06/11, para CDI+ 4,50% (R$ 20,3 mi); 22H1522146 -138 pb contra 28/12, para CDI+ -0,33% (R$ 3,9 mi); 22F0675402 -126 pb contra 28/12, para CDI+ 0,44% (R$ 6,1 mi); 21H1078699 -70 pb contra 28/12, para IPCA+ 8,58% (R$ 9,5 mi).
+**Prêmio alto:** RISP12 a IPCA+ 21,49% (B3 negócios de 29/12), +1.415 pb no vencimento, R$ 4,8 mi; RIS424 a IPCA+ 16,87% (B3 negócios de 29/12), +971 pb no vencimento, R$ 4,2 mi; CGEE13 a IPCA+ 16,78% (ANBIMA indicativa de 29/12), +948 pb na duration, R$ 10,0 mi; VERO25 a IPCA+ 15,87% (B3 negócios de 29/12), +854 pb no vencimento, R$ 3,4 mi; CRA02600590 a CDI+ 8,54% (B3 negócios de 29/12), R$ 4,4 mi.
 
 Por classe, mediana das taxas de referência dos papéis. Taxa de referência: nas debêntures, a indicativa da ANBIMA quando há; nos demais papéis, a média dos negócios da B3 ponderada pelo volume. Juro real = DAP (cupom de IPCA) da mesma data: na duration do papel quando a taxa é a indicativa, no vencimento quando é a dos negócios (aproximação). Em CRI e CRA a B3 informa a securitizadora.
 

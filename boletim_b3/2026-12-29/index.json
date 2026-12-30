@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-29",
- "coletado_em": "2026-12-30T11:53:28Z",
+ "coletado_em": "2026-12-30T18:41:49Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-30T08:43:30.333",
+   "atualizado_em": "2026-12-30T10:53:13.487",
    "sla": "8:00:00",
    "linhas": 440,
    "truncada": false
@@ -365,9 +365,9 @@
   "Trade": {
    "titulo": "Negócio a negócio",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-29T19:56:19.503",
+   "atualizado_em": "2026-12-30T11:56:36.383",
    "sla": "18:00:00",
-   "linhas": 28531,
+   "linhas": 28767,
    "truncada": false
   },
   "BTBTrade": {
@@ -403,7 +403,7 @@
   "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
  },
  "rf_cadastro": {
-  "papeis_no_dia": 1617,
+  "papeis_no_dia": 1609,
   "consultados": 0,
   "achados": 0,
   "sem_cadastro": 0,
