@@ -47,39 +47,29 @@ Por que importa: silêncio é lido como 'está tudo bem'; declarar a falha é o 
 Fonte: manifest do runner
 ids: S01-SISTEMA-manha-2026-12-30
 
-[ATENÇÃO] E05 · BBDC4 · Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas
+(pendente de slot anterior) [ATENÇÃO] E05 · BBDC4 · Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas
 ADVFN · 30/12 09h39 · fonte única · licença: manchete
 Link: https://br.advfn.com/jornal/2026/12/bradesco-aprova-r-3-9-milhoes-em-jcp-complementares-para-acionistas
 Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
 Ativos: BBDC4
 Como falar: 'saiu no ADVFN: Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 30/12 09h39
-Push: [ATENÇÃO] BBDC4 · Bradesco aprova R$ 3,9 milhões em JCP complementares · detalhe na sessão
 ids: E05-BBDC4-2051075d5e-2026-12-30
 
 Info (só linha no Fechamento):
-· E05 ITUB4 · PETR4, ITUB4 e VALE3 podem pagar uma terceira renda aos seus acionistas em 2027; confira
-· E05 USDBRL · Dólar cai com Ptax, após abertura em alta com cenário fiscal e exterior
-· E05 USDBRL · Dólar sobe no exterior e ronda máxima de 22 meses antes da ata do Fed; iene avança
-· E05 USDBRL · Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax
-· E05 USDBRL · Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês
-· E05 USDBRL · Dólar abre em queda no último pregão de 2026
-· E05 BTC · Bitcoin’s Road Back to $64,000 in 2027 Starts With a $54,500 Test
-· E05 AMD · AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?
-· E05 EQTL3 · Equatorial recorre à Aneel para flexibilizar indicador da CEEE até 2031
-· E05 USDBRL · Dólar abre em alta de olho em ata do Fed e tensões entre EUA e Cuba
-· E05 TSLA · Tesla is on the cusp of record annual sales after 2 years of declines
-· E05 TSLA · The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.
-· E05 MU · Wall Street Sees 81% Upside for Micron Despite 17% Slide
-· E05 MELI34 · Mercado Livre fica mais cinco anos em galpão de FII na Bahia, mas aluguel cai
-· E05 TSM · Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC
+· E05 PETR4 · Ibovespa tenta fechar 2026 em alta apesar da Petrobras em queda; dólar sobe
+· E05 TSLA · Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock
+· E05 BTC · Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity
+· E05 BBAS3 · Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio
+· E05 ETH · Current price of Ethereum for Dec. 30, 2026
+· E05 NVDA · Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA)
 
 
 Alertas do dia (todos, com status):
 · pendente  E05 BBDC4 — BBDC4 · Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas
-· pendente  E05 ITUB4 — ITUB4 · Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; 
-· pendente  E05 PLTR — PLTR · Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry repo
-· pendente  E05 AMZN — AMZN · Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.
-· pendente  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram 
+· expirado  E05 ITUB4 — ITUB4 · Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; 
+· expirado  E05 PLTR — PLTR · Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry repo
+· expirado  E05 AMZN — AMZN · Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.
+· expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram 
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -3,2% na semana: 4.414 CNY/t (30/12)
-· (+36 notícias só manchete, em noticias.md)
+· (+42 notícias só manchete, em noticias.md)

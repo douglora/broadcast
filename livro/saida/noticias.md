@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/12 10h05
+NOTÍCIAS E FATOS · 30/12 11h05
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 428 veículo fora da lista, 15 sem ativo, 10 teto); 2 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 504 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (5)
 
@@ -27,7 +27,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: ITUB4
 Como falar: 'saiu no Suno Noticias: Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; veja; confirmar o número no texto antes de repassar'
 Fonte: Suno Noticias 30/12 07h52
-id: E05-ITUB4-76836cffbc-2026-12-30 · status: pendente
+id: E05-ITUB4-76836cffbc-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · PLTR · Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry reportedly bet against it
 TradingView (Reuters) · 30/12 05h00 · fonte única · licença: manchete
@@ -36,7 +36,7 @@ Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; 
 Ativos: PLTR
 Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry reportedly bet again…; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/12 05h00
-id: E05-PLTR-32c927170f-2026-12-30 · status: pendente
+id: E05-PLTR-32c927170f-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · AMZN · Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.4M
 TradingView (Reuters) · 30/12 05h00 · fonte única · licença: manchete
@@ -45,7 +45,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: AMZN
 Como falar: 'saiu no TradingView (Reuters): Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.4M; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 30/12 05h00
-id: E05-AMZN-f6548b0eac-2026-12-30 · status: pendente
+id: E05-AMZN-f6548b0eac-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · TSLA · Tesla stock gets Neutral rating reiterated by Baird amid 2027 outlook
 Investing.com · 30/12 04h48 · fonte única · licença: manchete
@@ -57,8 +57,14 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (32)
+## OUTRAS NOTÍCIAS (só manchete) (38)
 
+· PETR4 Ibovespa tenta fechar 2026 em alta apesar da Petrobras em queda; dólar sobe (Exame) https://exame.com/invest/mercados/ibovespa-hoje-30-12-2026/
+· TSLA Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock (Barron's) https://www.barrons.com/articles/tesla-stock-vehicle-deliveries-2026-94d9b8a5
+· BTC Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoins-first-back-back-134002681.html
+· BBAS3 Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio (ADVFN) https://br.advfn.com/jornal/2026/12/banco-do-brasil-troca-comando-crise-inadimplencia-agronegocio
+· ETH Current price of Ethereum for Dec. 30, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-30-2026/
+· NVDA Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4980974-nvidia-a-51-percent-drop-is-not-a-buy-signal
 · ITUB4 PETR4, ITUB4 e VALE3 podem pagar uma terceira renda aos seus acionistas em 2027; confira (Money Times) https://www.moneytimes.com.br/petr4-itub4-e-vale3-podem-pagar-uma-terceira-renda-aos-seus-acionistas-em-2027-confira-lbrdis636/
 · USDBRL Dólar cai com Ptax, após abertura em alta com cenário fiscal e exterior (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/30/dolar-cai-com-ptax-apos-abertura-em-alta-com-cenario-fiscal-e-exterior.htm
 · USDBRL Dólar sobe no exterior e ronda máxima de 22 meses antes da ata do Fed; iene avança (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/dlar-sobe-no-exterior-e-ronda-mxima-de-22-meses-antes-da-ata-do-fed-iene-avana.ghtml
