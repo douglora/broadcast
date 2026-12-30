@@ -1,8 +1,33 @@
-NOTÍCIAS E FATOS · 30/12 15h27
+NOTÍCIAS E FATOS · 30/12 17h05
 
-Pernas: noticias ok 15 novas (18 consultas; descartadas: 519 veículo fora da lista, 26 sem ativo, 21 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 522 veículo fora da lista, 21 sem ativo, 6 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
-## NOTÍCIAS COM MATERIALIDADE (5)
+## NOTÍCIAS COM MATERIALIDADE (7)
+
+[ATENÇÃO] E05 · KO · 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
+Yahoo Finance · 30/12 16h38 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Suppose you owned 100 shares of each of the two fastest dividend growers in Warren Buffett's final portfolio as CEO.
+  – In the third quarter of 2026, their combined dividends still fell short of the $53 you'd have collected from 100 shares of Buffett's longtime soft drink holding.
+  – The soft drink maker raised its payout by 26.19%, from 42 cents a share in July 2021 to 53 cents in July 2026.
+  – Buffett's company owned 400 million shares when he stepped down as CEO.
+  – At that share count, the extra 11 cents meant $44 million more in a single quarter.
+  – The quarterly payout on 100 shares rose by $105 for the stock at No. 4 and by just $25 for the winner.
+Link: https://finance.yahoo.com/markets/stocks/articles/5-stocks-warren-buffett-final-193812791.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Gro…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 30/12 16h38
+id: E05-KO-8720ca3875-2026-12-30 · status: pendente
+
+[ATENÇÃO] E05 · NVDA · From AI Darling to ETF Liability? Nvidia’s 2027 Outlook Raises a Red Flag
+TradingView (Reuters) · 30/12 15h32 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/benzinga:12c07cbd1094b:0-from-ai-darling-to-etf-liability-nvidia-s-2027-outlook-raises-a-red-flag/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: NVDA
+Como falar: 'saiu no TradingView (Reuters): From AI Darling to ETF Liability? Nvidia’s 2027 Outlook Raises a Red Flag; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/12 15h32
+id: E05-NVDA-41b7446c7b-2026-12-30 · status: pendente
 
 [ATENÇÃO] E05 · BBDC4 · Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas
 ADVFN · 30/12 09h39 · fonte única · licença: manchete
@@ -57,8 +82,23 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (59)
+## OUTRAS NOTÍCIAS (só manchete) (74)
 
+· TSLA Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html
+· BAC Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026 (CNBC) https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html
+· USDBRL Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18% (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-086-pressionado-por-dolar-forte-e-rendimentos-dos-treasuries-davs/
+· MRVL Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html
+· BAC The Final Frontier: Bank of America Says Buy These 2 Space Stocks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html
+· USDBRL Ouro cai com dólar forte e expectativa de juros mais altos nos EUA (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/ouro-cai-com-dolar-forte-e-expectativa-de-juros-mais-altos-nos-eua.ghtml
+· MRVL Lumentum (LITE) Hit $1,133.40 in October. Could Marvell’s Offer Match That Price? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-hit-1-133-190001634.html
+· BAC A Bank Of America Recovery Once Took 13 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-recovery-once-took-184505135.html
+· UST The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. (MarketWatch) https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4
+· USDBRL Ibovespa apresenta leve queda no último pregão de 2026 e dólar volta aos R$ 5,70 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-encerra-2026-sob-expectativa-de-novos-sinais-sobre-os-juros-dos-eua/
+· INTC Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-intel-57-even-warren-175502222.html
+· PLTR What Do Palantir's Contract Liabilities Reveal About Future Growth? (Yahoo Finance) https://sg.finance.yahoo.com/news/palantirs-contract-liabilities-reveal-future-175000693.html
+· MU Micron set for eighth consecutive session of losses as shares extend decline (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:485866c7f094b:0-micron-set-for-eighth-consecutive-session-of-losses-as-shares-extend-decline/
+· BTC Bitcoin price prediction 2027: Targets by Maple Finance, StanChart, Nexo, CoinShares (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeTJQa0pBdVpaNVhzTFd1SGVvYWNIcy1CMUZvZWZiRGh1SHYxRVlVMlp4Nm55SGVHaFVaN0wyOVdyX0tXdE1fTFNkZUdVcTg5NDRDcDNsOXVrOG41aGNSbDRUTXJ4RXM0TEZ5LXZWc2l4ZklkWWx5NVoyOFQ0WHI2TGhEM0xYUzdGRVctNng5NW8xUHNoLVk0X2lVaFR0U05pSW5DZzFMbEZuYmxUbFYwUENjZDd0Vm4yeE9VbzNWNElwdkxZbC1fc2k0WlhuTnpLejRV?oc=5
+· BTC Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHYwWUhmQ1paeVRPT1liZU43cnlqUXVJNFhkLWFOUVR6TDh0T0U3TEhPUS1uOVVDaXU0UHpxdDB5MDJfSEpGRDlVZ3gxN1dTTk9TT0diUWNjdzJ4cUlWNEF1WjFqOFFrQVNPR0dySnhvYTZzd0lYOUdNRWRwVnJ6MGRDclBQS1Q1aTM5WG1sNTJWZ1pRM2ZoSnFYa0pvNGFacC1LUWNUNTRYblQ2QW5IaWhuS3ZSaUxwc25TMWdBQk1CcHdkY3FMdHduTlItbkNtaVBlYQ?oc=5
 · BTC Blockchain & Bitcoin Strategy ETF declares semi-annual distribution of $0.3500 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:46b14dbc5094b:0-blockchain-bitcoin-strategy-etf-declares-semi-annual-distribution-of-0-3500/
 · INTC Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:822bb5f3e094b:0-intel-reportedly-eyes-acquiring-chip-startup-rosaiclabs-to-boost-cpu-sales/
 · NVDA Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-chip-slice-p-earnings-175100145.html
@@ -104,17 +144,4 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · TSLA Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027 (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:02b59d2fc094b:0-tesla-s-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/
 · TSLA Musk's Tesla set to end delivery slump as Europe gains offset China, US declines (Reuters) https://www.reuters.com/business/autos-transportation/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines-2026-12-30/
 · PETR4 Petrobras (PETR4) pode renovar recordes em 2027? O que dizem gráficos e fundamentos (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr4-2027-analise-tecnica-fundamentos/
-· USDBRL Dólar sobe e se mantém próximo da maior cotação em 22 meses antes da ata do Fed; iene se valoriza (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N4850B4:0/
-· USDBRL Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30) (Money Times) https://www.moneytimes.com.br/caged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens/
-· NVDA One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect (Fortune) https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/
-· BABA Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 (Barron's) https://www.barrons.com/articles/alibaba-tencent-byd-baidu-pdd-chinese-stocks-d73342e7
-· ETH Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:36d2f70cf094b:0-ethereum-could-reclaim-2-050-in-2027-even-with-a-million-more-coins/
-· BTC Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/analysts-see-bitcoin-100-000-090819477.html
-· AMD Key facts: AMD reports $13.4B revenue, guides about $17B; OpenAI warrant shares unvested (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:c5731484ff449:0-key-facts-amd-reports-13-4b-revenue-guides-about-17b-openai-warrant-shares-unvested/
-· AVGO Broadcom Is The One AI Stock That Can Buck The Trend (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkJpMUIzUGNzNGJoZldZMU1ieDlLbEV5N2ptakJ1UWZYMnowYmdyY1A2TjA1S2lGSlcyTHQ0MUY1cy1NRHAyZllUTUpsQVFWNXFyS01nZExHUVAwbkdsdHhpSjFQTnFrbmtETHBvVU9wSl9tY1RBczhlN0U2cEZkaGp1SkhCdXhZNGMyUWRpZ1JxbHlrdldvLQ?oc=5
-· UST Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5
-· BTC Bitcoin slips as Treasury yields top 5%, ETF outflows return (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTh3RW8wNUJiaU12OGtZRzlRdk9aUkJRLV9qY05rX0RSUlA0b0FlZXpkU0J2WEJTWDUxLUg1TUkwa3JQRFkyNC1KSi1QM1ZRODdXN2IxRnViZEgzWEw0Q0czdVQ4Y1RBWlpiSUtKOWgzNHBrOTRFNXVRYXZlUkpVNHB2dHJDcm8wZGZKMUZlbV90UGFxSFB2aldGRXlKUmM?oc=5
-· GOOGL Will Alphabet Reach a $5 Trillion Valuation in 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNWUIzSkdDaHNLbTZINnFEM085eUZkTi1rNWtKMC12VklweGlzZEZ5cnZfZTJpb2FReS13UGQyMnVzUW9qWUdaM2FRenY4ckNjTlRadUFIZThLdFg2Z1lMQmRDdnRqeUZ4bHZ1NlVsSEgyd3NXM1FkZzFIRWRrUy1fNk9JNHV4MGo2bFpMZGFFR1lua2NkMy1rVEVZQlFMbmJTYWc?oc=5
-· BTC BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (CoinDesk) https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXFneERIMUZoMWdBZlZuRVlWVWh5ZjlwQ2xHaHBYSmFCaUY3bjZTYUVheW5XNXh6UGdZRzJ6dlkyY01pWlBsSHA0aFRpcE92VnlvdzQ5MTBSMVFnNUF2RmZjTG5rZE9sMGNONnBOUVl3TGp5Q3p2c0RMdTZ2SEszczJEQ3Z5cl9kVWprbG5BdmRuNlgtdTNQajlScG1fajJHSFFnNERhUHNEU1pyQi1pU01BZmFXVVU4T1ZISkZn?oc=5
-· TSLA Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-q4-deliveries-forecast-rise-001757969.html
-· COHR Is Coherent (COHR) Trading At A Premium After AI Demand Swings? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-trading-premium-ai-001207590.html
+· (+14 manchetes; lista completa em eventos/noticias.json)
