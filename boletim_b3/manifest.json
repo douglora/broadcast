@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T07:12:07Z",
+ "gerado_em": "2026-12-30T11:51:16Z",
  "cliente_http": "curl_cffi",
  "livro": [
   "EQTL3",
@@ -60,14 +60,14 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 20
+   "segundos": 132
   },
   "2026-12-29": {
    "completo": false,
    "faltam": [
     "InstrumentsConsolidated"
    ],
-   "boletim": "publicando",
+   "boletim": "publicado",
    "sinais": 18,
    "tabelas": 47,
    "arquivos": [
@@ -98,7 +98,7 @@
    "falhas": {
     "InstrumentsConsolidated": "arquivo InstrumentsConsolidated: token HTTP 400"
    },
-   "segundos": 57
+   "segundos": 64
   }
  },
  "falhas": [],

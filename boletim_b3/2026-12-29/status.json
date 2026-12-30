@@ -1,22 +1,22 @@
 {
  "pregao": "2026-12-29",
- "situacao": "publicando",
- "errata": false,
- "atualizado_em": "2026-12-30T04:05:38.647",
+ "situacao": "publicado",
+ "errata": true,
+ "atualizado_em": "2026-12-30T07:55:38",
  "completo": {
-  "arquivo": "",
-  "pdf": ""
+  "arquivo": "BDI_00_20261229.pdf",
+  "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-29/BDI_00_20261229.pdf"
  },
  "cadernos": [
   {
    "id": 1,
    "nome": "Renda fixa",
    "pai": null,
-   "situacao": "publicando",
-   "errata": false,
-   "atualizado_em": "2026-12-30T02:42:52.483",
-   "arquivo": "",
-   "pdf": ""
+   "situacao": "republicado",
+   "errata": true,
+   "atualizado_em": "2026-12-30T08:05:41.497",
+   "arquivo": "BDI_01_20261229.pdf",
+   "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-29/BDI_01_20261229.pdf"
   },
   {
    "id": 20,
@@ -43,8 +43,8 @@
    "nome": "Indicadores e informativos",
    "pai": 20,
    "situacao": "republicado",
-   "errata": false,
-   "atualizado_em": "2026-12-30T04:05:38.647",
+   "errata": true,
+   "atualizado_em": "2026-12-30T08:45:40.117",
    "arquivo": "BDI_02_20261229.pdf",
    "pdf": "https://arquivos.b3.com.br/bdi/download/bdi/2026-12-29/BDI_02_20261229.pdf"
   },

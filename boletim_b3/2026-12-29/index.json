@@ -1,6 +1,6 @@
 {
  "pregao": "2026-12-29",
- "coletado_em": "2026-12-30T07:12:27Z",
+ "coletado_em": "2026-12-30T11:53:28Z",
  "tabelas": {
   "SharesInvesVolum": {
    "titulo": "Participação dos investidores",
@@ -21,7 +21,7 @@
   "EconomicIndicators": {
    "titulo": "Indicadores econômicos",
    "situacao": "republicado",
-   "atualizado_em": "2026-12-30T04:02:52.357",
+   "atualizado_em": "2026-12-30T08:43:30.333",
    "sla": "8:00:00",
    "linhas": 440,
    "truncada": false
@@ -300,24 +300,24 @@
   },
   "Stock": {
    "titulo": "Estoque",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-29T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-30T05:22:45.607",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 43,
    "truncada": false
   },
   "Register": {
    "titulo": "Registro",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-29T00:00:38.01",
+   "situacao": "publicado",
+   "atualizado_em": "2026-12-30T07:33:40.25",
    "sla": "8:00:00",
-   "linhas": 0,
+   "linhas": 18,
    "truncada": false
   },
   "RepurchaseDealings": {
    "titulo": "Negociações compromissadas",
-   "situacao": "aguardando",
-   "atualizado_em": "2026-12-29T00:00:38.01",
+   "situacao": "ignorado",
+   "atualizado_em": "2026-12-30T08:05:41.497",
    "sla": "8:00:00",
    "linhas": 0,
    "truncada": false

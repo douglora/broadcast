@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 29/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-30T07:13:23Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-30T11:54:32Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -168,7 +168,7 @@ Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vend
 | SMAL11 | 99,50 | -0,25% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 -0,32% contra REMX em reais +0,16% (lá fora -0,37%, câmbio +0,53%); desvio de -0,48%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 -0,32% contra REMX em reais +0,28% (lá fora -0,25%, câmbio +0,53%); desvio de -0,60%. Fechamentos em horários diferentes: é aproximação.
 
 ## Radar do mercado: aluguel
 
@@ -272,10 +272,10 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 - aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
-- Register: aguardando
-- RepurchaseDealings: aguardando
-- Stock: aguardando
+- RepurchaseDealings: ignorado
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 29/12 de MELI nas séries do livro.
+
+Boletim completo em PDF (B3): https://arquivos.b3.com.br/bdi/download/bdi/2026-12-29/BDI_00_20261229.pdf
