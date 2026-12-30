@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/12 17h05
+NOTÍCIAS E FATOS · 30/12 17h08
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 522 veículo fora da lista, 21 sem ativo, 6 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 2 novas (18 consultas; descartadas: 525 veículo fora da lista, 21 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (7)
 
@@ -82,8 +82,10 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (74)
+## OUTRAS NOTÍCIAS (só manchete) (76)
 
+· USDBRL Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4% (Exame) https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/
+· AMZN Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027
 · TSLA Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html
 · BAC Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026 (CNBC) https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html
 · USDBRL Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18% (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-086-pressionado-por-dolar-forte-e-rendimentos-dos-treasuries-davs/
@@ -142,6 +144,4 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · MELI34 Mercado Livre fica mais cinco anos em galpão de FII na Bahia, mas aluguel cai (InfoMoney) https://www.infomoney.com.br/mercados/brco11-renova-contrato-mercado-livre-2031
 · TSM Taiwan’s Chip Export Orders Rose Over 100%, and Piper Sandler Warns of “Double-Ordering.” That’s a Risk for TSMC (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGQwWXhhYWhuVlNVU3RxV01FT2E1Wlp4bThhTmxBeU9jNlZzNm9UeTVneDRXRHpaTkNKU3pKMHpNSzJJZ0Y3TExBclhQRWRER0hLT3lpcnlZeVI4amtZWmlqUldpOEVFWV92ZC1sNnY4b0xpOHk5X2pDTm5HSW1LeHlNYkM5eWQ2NWVETnY4bXMzcjlpQ01TQ3d5SQ?oc=5
 · TSLA Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027 (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:02b59d2fc094b:0-tesla-s-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/
-· TSLA Musk's Tesla set to end delivery slump as Europe gains offset China, US declines (Reuters) https://www.reuters.com/business/autos-transportation/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines-2026-12-30/
-· PETR4 Petrobras (PETR4) pode renovar recordes em 2027? O que dizem gráficos e fundamentos (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr4-2027-analise-tecnica-fundamentos/
-· (+14 manchetes; lista completa em eventos/noticias.json)
+· (+16 manchetes; lista completa em eventos/noticias.json)

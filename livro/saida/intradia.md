@@ -1,6 +1,6 @@
 ALERTAS · intradia
 
-[ATENÇÃO] E05 · KO · 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
 Yahoo Finance · 30/12 16h38 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Suppose you owned 100 shares of each of the two fastest dividend growers in Warren Buffett's final portfolio as CEO.
@@ -14,10 +14,9 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: KO
 Como falar: 'saiu no Yahoo Finance: 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Gro…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 30/12 16h38
-Push: intradia: 2 alertas de atenção — E05 KO, E05 NVDA · detalhe na sessão
 ids: E05-KO-8720ca3875-2026-12-30
 
-[ATENÇÃO] E05 · NVDA · From AI Darling to ETF Liability? Nvidia’s 2027 Outlook Raises a Red Flag
+(pendente de slot anterior) [ATENÇÃO] E05 · NVDA · From AI Darling to ETF Liability? Nvidia’s 2027 Outlook Raises a Red Flag
 TradingView (Reuters) · 30/12 15h32 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/benzinga:12c07cbd1094b:0-from-ai-darling-to-etf-liability-nvidia-s-2027-outlook-raises-a-red-flag/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
@@ -27,21 +26,8 @@ Fonte: TradingView (Reuters) 30/12 15h32
 ids: E05-NVDA-41b7446c7b-2026-12-30
 
 Info (só linha no Fechamento):
-· E05 TSLA · Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets
-· E05 BAC · Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026
-· E05 USDBRL · Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18%
-· E05 MRVL · Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer
-· E05 BAC · The Final Frontier: Bank of America Says Buy These 2 Space Stocks
-· E05 USDBRL · Ouro cai com dólar forte e expectativa de juros mais altos nos EUA
-· E05 MRVL · Lumentum (LITE) Hit $1,133.40 in October. Could Marvell’s Offer Match That Price?
-· E05 BAC · A Bank Of America Recovery Once Took 13 Years
-· E05 UST · The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.
-· E05 USDBRL · Ibovespa apresenta leve queda no último pregão de 2026 e dólar volta aos R$ 5,70
-· E05 INTC · Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position
-· E05 PLTR · What Do Palantir's Contract Liabilities Reveal About Future Growth?
-· E05 MU · Micron set for eighth consecutive session of losses as shares extend decline
-· E05 BTC · Bitcoin price prediction 2027: Targets by Maple Finance, StanChart, Nexo, CoinShares
-· E05 BTC · Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later
+· E05 USDBRL · Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4%
+· E05 AMZN · Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN)
 
 
 Alertas do dia (todos, com status):
@@ -54,5 +40,5 @@ Alertas do dia (todos, com status):
 · expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram 
 · linha     F01 USDBRL — Real cai: USD/BRL 5,7252 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -3,2% na semana: 4.414 CNY/t (30/12)
-· (+78 notícias só manchete, em noticias.md)
+· (+80 notícias só manchete, em noticias.md)
 
