@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 29/12 22h49
+NOTÍCIAS E FATOS · 30/12 08h33
 
-Pernas: noticias ok 13 novas (18 consultas; descartadas: 524 veículo fora da lista, 24 sem ativo, 21 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 19 novas (18 consultas; descartadas: 501 veículo fora da lista, 23 sem ativo, 28 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
@@ -29,7 +29,50 @@ Fonte: SEC EDGAR 2026-12-29
 id: E04-GOOGL-26000091-2026-12-29 · status: linha · íntegra disponível
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (12)
+
+[ATENÇÃO] E05 · ITUB4 · Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; veja
+Suno Noticias · 30/12 07h52 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Mercado Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; veja Esta quarta-feira (30) é o último dia para comprar ações de nove empresas e entrar na lista de quem vai receber dividendos ou juros so…
+  – A relação tem Itaú, B3, Vibra, Cury, Bmg, Sanepar, Equatorial, SLC Agrícola e Plano&Plano.
+  – Assine agora e em 15 minutos você vê quais ações e fundos imobiliários os analistas da Suno recomendam, e a que preço comprar cada um.
+  – Como a Bolsa não abre em 31 de dezembro e 1º de janeiro, as ações passam a ser negociadas sem o direito na segunda-feira (4).
+  – Quais dividendos têm prazo nesta quarta Vibra (VBBR3): R$ 0,8775 por ação em dividendos, em duas parcelas iguais, nos dias 15 de março e 15 de junho de 2027.
+  – Há ainda R$ 0,4655 em JCP, com pagamento em 15 de dezembro de 2027.
+Link: https://www.suno.com.br/noticias/dividendos-ultimo-dia-itau-b3-dezembro-2026/
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: ITUB4
+Como falar: 'saiu no Suno Noticias: Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; veja; confirmar o número no texto antes de repassar'
+Fonte: Suno Noticias 30/12 07h52
+id: E05-ITUB4-76836cffbc-2026-12-30 · status: pendente
+
+[ATENÇÃO] E05 · PLTR · Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry reportedly bet against it
+TradingView (Reuters) · 30/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:85184ad3d3132:0-key-facts-palantir-revenue-up-96-ark-sold-about-4-million-burry-reportedly-bet-against-it/
+Por que importa: resultado trimestral reprecifica lucro, dividendos e multiplo; comparar com o consenso antes de comentar
+Ativos: PLTR
+Como falar: 'saiu no TradingView (Reuters): Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry reportedly bet again…; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/12 05h00
+id: E05-PLTR-32c927170f-2026-12-30 · status: pendente
+
+[ATENÇÃO] E05 · AMZN · Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.4M
+TradingView (Reuters) · 30/12 05h00 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/tradingview:acb3286efa694:0-key-facts-amazon-guides-220b-2026-capex-leads-granny-shots-etf-at-82-4m/
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: AMZN
+Como falar: 'saiu no TradingView (Reuters): Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.4M; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 30/12 05h00
+id: E05-AMZN-f6548b0eac-2026-12-30 · status: pendente
+
+[ATENÇÃO] E05 · TSLA · Tesla stock gets Neutral rating reiterated by Baird amid 2027 outlook
+Investing.com · 30/12 04h48 · fonte única · licença: manchete
+Link: https://www.investing.com/news/analyst-ratings/tesla-stock-gets-neutral-rating-reiterated-by-baird-amid-2027-outlook-93CH-5107125
+Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
+Ativos: TSLA
+Como falar: 'saiu no Investing.com: Tesla stock gets Neutral rating reiterated by Baird amid 2027 outlook; confirmar o número no texto antes de repassar'
+Fonte: Investing.com 30/12 04h48
+id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 [ATENÇÃO] E05 · SBSP3 · Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures
 InfoMoney · 29/12 14h54 · fonte única · licença: resumo
@@ -121,8 +164,23 @@ Fonte: TradingView (Reuters) 28/12 17h39
 id: E05-BTC-5224910143-2026-12-28 · status: expirado
 
 
-## OUTRAS NOTÍCIAS (só manchete) (148)
+## OUTRAS NOTÍCIAS (só manchete) (163)
 
+· TSLA Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027 (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:02b59d2fc094b:0-tesla-s-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/
+· TSLA Musk's Tesla set to end delivery slump as Europe gains offset China, US declines (Reuters) https://www.reuters.com/business/autos-transportation/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines-2026-12-30/
+· PETR4 Petrobras (PETR4) pode renovar recordes em 2027? O que dizem gráficos e fundamentos (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-petr4-2027-analise-tecnica-fundamentos/
+· USDBRL Dólar sobe e se mantém próximo da maior cotação em 22 meses antes da ata do Fed; iene se valoriza (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L6N4850B4:0/
+· USDBRL Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30) (Money Times) https://www.moneytimes.com.br/caged-e-ata-do-federal-reserve-fecham-semana-antes-do-ano-novo-ibovespa-em-dolar-sobe-hoje-30-rens/
+· NVDA One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect (Fortune) https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/
+· BABA Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 (Barron's) https://www.barrons.com/articles/alibaba-tencent-byd-baidu-pdd-chinese-stocks-d73342e7
+· ETH Ethereum Could Reclaim $2,050 in 2027 Even With a Million More Coins (TradingView (Reuters)) https://www.tradingview.com/news/newsbtc:36d2f70cf094b:0-ethereum-could-reclaim-2-050-in-2027-even-with-a-million-more-coins/
+· BTC Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/analysts-see-bitcoin-100-000-090819477.html
+· AMD Key facts: AMD reports $13.4B revenue, guides about $17B; OpenAI warrant shares unvested (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:c5731484ff449:0-key-facts-amd-reports-13-4b-revenue-guides-about-17b-openai-warrant-shares-unvested/
+· AVGO Broadcom Is The One AI Stock That Can Buck The Trend (NASDAQ:AVGO) (Seeking Alpha) https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkJpMUIzUGNzNGJoZldZMU1ieDlLbEV5N2ptakJ1UWZYMnowYmdyY1A2TjA1S2lGSlcyTHQ0MUY1cy1NRHAyZllUTUpsQVFWNXFyS01nZExHUVAwbkdsdHhpSjFQTnFrbmtETHBvVU9wSl9tY1RBczhlN0U2cEZkaGp1SkhCdXhZNGMyUWRpZ1JxbHlrdldvLQ?oc=5
+· UST Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5
+· BTC Bitcoin slips as Treasury yields top 5%, ETF outflows return (Yahoo Finance) https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTh3RW8wNUJiaU12OGtZRzlRdk9aUkJRLV9qY05rX0RSUlA0b0FlZXpkU0J2WEJTWDUxLUg1TUkwa3JQRFkyNC1KSi1QM1ZRODdXN2IxRnViZEgzWEw0Q0czdVQ4Y1RBWlpiSUtKOWgzNHBrOTRFNXVRYXZlUkpVNHB2dHJDcm8wZGZKMUZlbV90UGFxSFB2aldGRXlKUmM?oc=5
+· GOOGL Will Alphabet Reach a $5 Trillion Valuation in 2027? (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxNWUIzSkdDaHNLbTZINnFEM085eUZkTi1rNWtKMC12VklweGlzZEZ5cnZfZTJpb2FReS13UGQyMnVzUW9qWUdaM2FRenY4ckNjTlRadUFIZThLdFg2Z1lMQmRDdnRqeUZ4bHZ1NlVsSEgyd3NXM1FkZzFIRWRrUy1fNk9JNHV4MGo2bFpMZGFFR1lua2NkMy1rVEVZQlFMbmJTYWc?oc=5
+· BTC BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (CoinDesk) https://news.google.com/rss/articles/CBMivgFBVV95cUxNZXFneERIMUZoMWdBZlZuRVlWVWh5ZjlwQ2xHaHBYSmFCaUY3bjZTYUVheW5XNXh6UGdZRzJ6dlkyY01pWlBsSHA0aFRpcE92VnlvdzQ5MTBSMVFnNUF2RmZjTG5rZE9sMGNONnBOUVl3TGp5Q3p2c0RMdTZ2SEszczJEQ3Z5cl9kVWprbG5BdmRuNlgtdTNQajlScG1fajJHSFFnNERhUHNEU1pyQi1pU01BZmFXVVU4T1ZISkZn?oc=5
 · TSLA Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/tesla-q4-deliveries-forecast-rise-001757969.html
 · COHR Is Coherent (COHR) Trading At A Premium After AI Demand Swings? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-trading-premium-ai-001207590.html
 · ETH 21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/21shares-close-ethereum-solana-dogecoin-234800635.html
@@ -168,19 +226,4 @@ id: E05-BTC-5224910143-2026-12-28 · status: expirado
 · MU NAND Prices Could Fall 8% Next Quarter: Why Micron Is Better Positioned Than Sandisk (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nand-prices-could-fall-8-164603167.html
 · BTC Before the bell: Cuba strike fails to derail Bitcoin ETF inflows (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bell-cuba-strike-fails-derail-162740111.html
 · BTC Bitcoin to $190K, Ethereum to $8,200 and XRP to $15.61? Analyst Who Warned of Crash Maps Next Bull Run (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-190k-ethereum-8-200-134716793.html
-· USDBRL Ibovespa sobe com apoio de petroleiras e geopolítica em foco; dólar opera estável (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-29-dezembro-2026/
-· TSM TSMC: Upgrading To Buy After 38% P/E Compression (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4980913-tsmc-upgrading-to-buy-after-38-percent-pe-compression
-· PETR4 Campo de Mero, na Bacia de Santos, supera produção de 800 mil barris de óleo por dia, diz Petrobras (Valor Economico) https://valor.globo.com/empresas/noticia/2026/12/29/campo-de-mero-na-bacia-de-santos-supera-produo-de-800-mil-barris-de-leo-por-dia-diz-petrobras.ghtml
-· BTC We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/asked-chatgpt-whether-1-billion-181354663.html
-· NVDA Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026 (Yahoo Finance) https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html
-· BBAS3 Lula define mudança na presidência do Banco do Brasil e Rossano Maranhão deve assumir comando (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/mercado/lula-define-mudanca-na-presidencia-do-banco-do-brasil/
-· NVDA Is NVIDIA the Biggest Bargain in the Stock Market Right Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bargain-stock-market-153303750.html
-· GOOGL MSFT vs. GOOGL: Which Stock Could Make You More Money in 2027? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:12081947a094b:0-msft-vs-googl-which-stock-could-make-you-more-money-in-2027/
-· BTC BTC news: Kazakhstan starts adding locally mined bitcoin to state crypto reserve (CoinDesk) https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve
-· ITSA4 CEO da Itaúsa, RH da Lacoste e chefe da WSL: novos membros do Conselho Administrativo do São Paulo (Estadao) https://www.estadao.com.br/esportes/futebol/ceo-da-itausa-rh-da-lacoste-e-chefe-da-wsl-novos-membros-do-conselho-administrativo-do-sao-paulo/
-· BRENT Brent Near $90, Russian Oil Below $50 as Discounts Hit Records (OilPrice.com) https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html
-· PETR4 Produção de Mero supera 800 mil bpd, diz Petrobras (TradingView (Reuters)) https://br.tradingview.com/news/reuters.com,2026:newsml_L1N4840EN:0/
-· BBAS3 Banco do Brasil lidera alta entre bancos após notícia sobre troca no comando (Exame) https://exame.com/invest/mercados/banco-do-brasil-lidera-alta-entre-bancos-apos-noticia-sobre-troca-no-comando/
-· PLTR Palantir's Market Cap Has Reached $500 Billion. Could It Hit $1 Trillion in 2027? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantirs-market-cap-reached-500-164301445.html
-· TSLA Former Ford CEO on Tesla delivering its first Cybercab to a private buyer: ‘An important milestone’ (CNBC) https://www.cnbc.com/video/2026/12/29/former-ford-ceo-on-tesla-delivering-its-first-cybercab-to-a-private-buyer.html
-· (+88 manchetes; lista completa em eventos/noticias.json)
+· (+103 manchetes; lista completa em eventos/noticias.json)
