@@ -1,19 +1,19 @@
 {
- "pregao": "2026-12-28",
+ "pregao": "2026-12-29",
  "nome": "Forward",
  "titulo": "Ações mais negociadas - a termo",
  "sla": "8:00:00",
  "paginas": 1,
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Term", "titulo": "Prazo"}, {"nome": "Closing", "titulo": ""}, {"nome": "TradQty", "titulo": ""}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) mil"}, {"nome": "Part", "titulo": "Participação (%)"}],
  "texto": ["Lista ações com maior volume de negociação em contratos a termo, destacando as mais ativas."],
- "situacao": "publicado",
- "atualizado_em": "2026-12-28T23:12:12.59",
+ "situacao": "republicado",
+ "atualizado_em": "2026-12-30T03:12:15.06",
  "truncada": false,
  "linhas": [
-  ["ISHARES BOVACI", "CI", 91, 168.89, 4996, 843.7744399999999, 0.27461956724881326],
-  ["VALE        ON      NM", "ON      NM", 91, 56.78, 20000, 1135.6, 1.0993577551994125],
-  ["PRIO        ON      NM", "ON      NM", 30, 58.9, 33500, 1973.15, 1.8414242399590157],
-  ["EQUATORIAL  ON      NM", "ON      NM", 30, 34.85, 58300, 2031.755, 3.2046278564062876],
-  ["AXIA ENERGIAON      NM", "ON      NM", 57, 50.58, 540000, 27313.2, 29.682659390384142]
+  ["FII TRX REALCI", "CI", 77, 48.68, 40000, 1947.2, 0.7220258311961368],
+  ["VALE        ON      NM", "ON      NM", 90, 56.61, 50000, 2830.5, 0.9025322889951708],
+  ["ITAUSA      PN      N1", "PN      N1", 30, 13.14, 189800, 2493.972, 3.426012569025669],
+  ["ITAUUNIBANCOPN      N1", "PN      N1", 62, 40.12, 600000, 24072, 10.830387467942055],
+  ["BRASIL      ON      NM", "ON      NM", 90, 15.44, 1020000, 15748.8, 18.411658695501487]
  ]
 }

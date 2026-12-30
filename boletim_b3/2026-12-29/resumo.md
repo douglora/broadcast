@@ -1,23 +1,35 @@
 # Boletim da B3: pregão de 29/12/2026 (terça)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-30T00:52:53Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-30T07:13:23Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (9)
+## Sinais do dia (18)
 
 **Novos hoje**
 
+- **Aluguel mudou.** PETR4: saldo alugado caiu 24,1% em um pregão, para 296,7 mi de ações, com o preço em +1,15% no dia. _(B3, BTBLendingOpenPosition, 29/12)_
 - **Crédito: taxa abriu.** CESE11 (Eneva, debênture incentivada): taxa média dos negócios da B3 abriu 76 pb contra 28/12, para IPCA+ 8,50%, em R$ 26,5 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
 - **Crédito: taxa abriu.** CRA022006HE (Riza Securitizadora, CRA): taxa média dos negócios da B3 abriu 40 pb contra 22/12, para IPCA+ 10,27%, em R$ 7,2 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
 - **Crédito: prêmio alto.** CGEE13 (Companhia Estadual de Geracao de Ener…, debênture incentivada): taxa indicativa da ANBIMA de 29/12 a IPCA+ 16,78%, 948 pb acima do juro real de mercado na duration de 5,1 anos; na B3, negócios de 29/12 a IPCA+ 17,25% em R$ 10,0 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 29/12)_
 - **Crédito: prêmio alto.** VERO24 (Vero, debênture incentivada): negociada a IPCA+ 15,69%, 843 pb acima do juro real de mercado de prazo equivalente, em R$ 7,6 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
 - **Crédito: prêmio alto.** 25L4107389 (Opea Securitizadora, CRI): negociada a CDI+ 6,50%, em R$ 11,7 mi. _(B3, Trade + InstrumentRegistration (preliminar), 29/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 45 mi líquidos de 23/12 a 24/12; no mês, até 24/12, saldo de -R$ 18.057 mi. _(B3, SharesInvesVolum, 24/12)_
+- **Posição em aberto.** Dólar Comercial - futuro: contratos em aberto subiram 22,0% em um pregão, para 1.297.586. _(B3, AnalyticalFramework2, 29/12)_
 - **Provento.** BBDC4: juros sobre capital próprio com prazo de depósito de títulos em 30/12. _(B3, DeadlineDepositSecurities, 29/12)_
 - **Provento.** DIRR3: dividendo com prazo de depósito de títulos em 30/12. _(B3, DeadlineDepositSecurities, 29/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), ITUB4 (4º); calls mais negociadas: PETRA447 (1º), PETRC475 (5º); puts mais negociadas: BBASN221 (1º), BBASN191 (2º), PETRM447 (5º). _(B3, tabelas de maiores oscilacoes, 29/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: UGPA3 (7º); maiores baixas do Ibovespa: VALE3 (5º), CURY3 (7º), BBDC4 (8º), ITUB4 (9º); mais negociadas à vista: PETR4 (1º), ITUB4 (4º); calls mais negociadas: PETRA447 (1º), PETRC475 (5º); puts mais negociadas: BBASN221 (1º), BBASN191 (2º), PETRM447 (5º). _(B3, tabelas de maiores oscilacoes, 29/12)_
+
+**Já vinham de pregões anteriores**
+
+- **Aluguel alto.** BBAS3: saldo alugado de 381,9 mi de ações, 13,4% da quantidade teórica do índice e 8,7 pregões de giro; taxa média do tomador de 0,27% ao ano. _(B3, BTBLendingOpenPosition, 29/12 · 2º pregão seguido)_
+- **Aluguel alto.** BBDC4: saldo alugado de 454,3 mi de ações, 8,9% da quantidade teórica do índice e 7,4 pregões de giro; taxa média do tomador de 0,64% ao ano. _(B3, BTBLendingOpenPosition, 29/12 · 2º pregão seguido)_
+- **Aluguel alto.** CURY3: saldo alugado de 24,5 mi de ações, 15,2% da quantidade teórica do índice e 6,3 pregões de giro; taxa média do tomador de 0,89% ao ano. _(B3, BTBLendingOpenPosition, 29/12 · 2º pregão seguido)_
+- **Aluguel alto.** DIRR3: saldo alugado de 65,4 mi de ações, 20,0% da quantidade teórica do índice e 5,6 pregões de giro; taxa média do tomador de 2,85% ao ano. _(B3, BTBLendingOpenPosition, 29/12 · 2º pregão seguido)_
+- **Aluguel alto.** MRVE3: saldo alugado de 74,6 mi de ações, 19,9% da quantidade teórica do índice e 5,2 pregões de giro; taxa média do tomador de 0,28% ao ano. _(B3, BTBLendingOpenPosition, 29/12 · 2º pregão seguido)_
+- **Aluguel alto.** PETR4: saldo alugado de 296,7 mi de ações, 6,7% da quantidade teórica do índice e 5,6 pregões de giro; taxa média do tomador de 0,22% ao ano. _(B3, BTBLendingOpenPosition, 29/12 · 2º pregão seguido)_
+- **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 29/12 · 19º pregão seguido)_
 
 ## Índices
 
@@ -59,18 +71,30 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,655% | +0,3 pb | - |
-| DI1F28 | 13,419% | -4,9 pb | - |
-| DI1F29 | 13,278% | -6,3 pb | - |
-| DI1F30 | 13,441% | -2,9 pb | - |
-| DI1F32 | 13,648% | -1,3 pb | - |
-| DI1F35 | 13,738% | -4,9 pb | - |
-| DAPQ32 | 7,340% | -4,5 pb | - |
-| DAPK35 | 7,330% | +1,0 pb | - |
-| DOLF27 | 5.677,31 | -0,02% | - |
-| INDG27 | 170.766,00 | +0,71% | - |
+| DI1F27 | 13,655% | +0,3 pb | 8.865.372 |
+| DI1F28 | 13,419% | -4,9 pb | 5.152.124 |
+| DI1F29 | 13,278% | -6,3 pb | 3.837.164 |
+| DI1F30 | 13,441% | -2,9 pb | 1.974.338 |
+| DI1F32 | 13,648% | -1,3 pb | 1.380.934 |
+| DI1F35 | 13,738% | -4,9 pb | 791.187 |
+| DAPQ32 | 7,340% | -4,5 pb | 394.949 |
+| DAPK35 | 7,330% | +1,0 pb | 465.365 |
+| DOLF27 | 5.677,31 | -0,02% | 721.147 |
+| INDG27 | 170.766,00 | +0,71% | 164.625 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
+
+## Posições em aberto por mercado (futuros)
+
+| Mercado | Contratos | Variação no pregão | Referencial (R$ mi) |
+|---|---:|---:|---:|
+| IND | 181.195 | -0,25% | 30.997 |
+| WIN | 1.048.323 | +1,65% | 35.804 |
+| WDO | 2.206.382 | +22,15% | 125.416 |
+| DOL | 1.297.586 | +22,01% | 369.390 |
+| DAP | 3.561.651 | -0,26% | 514.474 |
+| DDI | 4.807.435 | -0,52% | 1.281.455 |
+| DI1 | 44.510.037 | +0,36% | 3.694.245 |
 
 ## O livro em blocos
 
@@ -111,6 +135,32 @@ Juros no mesmo dia: DI1F27 +0,3 pb, DI1F28 -4,9 pb, DI1F29 -6,3 pb, DI1F30 -2,9 
 
 x média = volume do dia dividido pela média dos pregões anteriores no histórico (até 20).
 
+## Livro: aluguel de ações
+
+| Ativo | Saldo alugado em mi de ações (% do free float) | Variação no pregão | Taxa do tomador (ao ano) |
+|---|---:|---:|---:|
+| EQTL3 | 30,8 (2,5%) | -1,68% | 0,06% |
+| SAPR4 | 6,6 | -0,52% | 0,07% |
+| KLBN4 | 13,9 | +0,83% | 0,11% |
+| ALUP4 | 0,01 | +7,66% | 0,14% |
+| ITUB4 | 209,8 (3,9%) | -4,95% | 0,05% |
+| BBDC4 | 454,3 (8,9%) | -0,09% | 0,64% |
+| PETR4 | 296,7 (6,7%) | -24,09% | 0,22% |
+| VALE3 | 157,8 (4,3%) | -1,14% | 0,05% |
+| MELI34 | 4,5 | +2,43% | 0,28% |
+| UGPA3 | 31,4 (2,9%) | -2,14% | 0,16% |
+| AXIA3 | 44,4 (1,9%) | -9,00% | 0,04% |
+| ITSA4 | 75,1 (1,3%) | +0,18% | 0,02% |
+| BBAS3 | 381,9 (13,4%) | -1,80% | 0,27% |
+| SBSP3 | 88,8 (2,5%) | -3,18% | 0,14% |
+| SMAL11 | 17,5 | -1,69% | 1,32% |
+| RARA11 | 0,00 | +5,85% | 1,00% |
+| DIRR3 | 65,4 (20,0%) | +2,06% | 2,85% |
+| MRVE3 | 74,6 (19,9%) | -0,32% | 0,28% |
+| CURY3 | 24,5 (15,2%) | +1,52% | 0,89% |
+
+Aluguel de ações (BTC, o banco de títulos da B3): quem aluga normalmente vende a descoberto, então o saldo mede a aposta vendida. Free float aqui é a quantidade teórica da carteira de índice.
+
 ## ETFs do livro
 
 | ETF | Valor de referência da cota (IOPV) | Prêmio ou desconto | Cotas criadas no dia |
@@ -118,7 +168,24 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 99,50 | -0,25% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 -0,32% contra REMX em reais +0,28% (lá fora -0,37%, câmbio +0,66%); desvio de -0,60%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 -0,32% contra REMX em reais +0,16% (lá fora -0,37%, câmbio +0,53%); desvio de -0,48%. Fechamentos em horários diferentes: é aproximação.
+
+## Radar do mercado: aluguel
+
+| Mais alugadas | % das ações | Taxa | Preço em 5 pregões |
+|---|---:|---:|---:|
+| MOVI3 | 26,8% | 3,31% | -7,56% |
+| TTEN3 | 25,9% | 0,33% | +4,74% |
+| TAEE11 | 24,2% | 0,39% | +1,69% |
+| VULC3 | 23,7% | 0,38% | -1,27% |
+| PLPL3 | 23,5% | 2,11% | +1,64% |
+| RIAA3 | 22,6% | 1,23% | +0,77% |
+
+**Aluguel mais caro (taxa ao ano):** NATU3 32,41%, CSNA3 30,62%, CMIN3 30,60%, KEPL3 25,67%, BEEF3 25,54%, INTB3 18,25%.
+**Saldo alugado que mais subiu no pregão:** PRIO3 +43,2%, SANB11 +17,8%, CXSE3 +16,7%, BMGB4 +16,4%, ALPA4 +13,2%, BRSR6 +12,0%.
+**Saldo que mais caiu:** PETR4 -24,1%, CMIG4 -11,9%, MOVI3 -11,8%, AUAU3 -11,7%, POMO4 -10,6%, AXIA3 -9,0%.
+**Vendidos sob pressão (muito alugadas, preço subindo):** CSNA3 +15,5%, RECV3 +6,9%, BRAV3 +6,7%, SIMH3 +6,5%, BRSR6 +6,3%, BRBI11 +5,5%.
+**Aposta vendida crescendo (aluguel subindo, preço caindo):** CEAB3 -11,5%.
 
 **Volume fora do padrão no mercado:** RAIL3 7,1x (+1,28%), PRIO3 3,2x (+2,25%), DXCO3 2,2x (+1,20%).
 
@@ -188,6 +255,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (28/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
 - Comunicado (28/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
 - Comunicado (29/12): LEILÃO DE VENDA DE AÇÕES
+- 2ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (87 papéis, R$ 288,1 mi)
 
@@ -202,22 +270,12 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 
 ## Lacunas e pendências
 
-- quadro de posições em aberto: aguardando
-- saldo de aluguel: aguardando
-- empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
-- Custody: aguardando
-- DIover: aguardando
-- posições em aberto (opções e futuros): aguardando
-- Forward: aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
+- aluguel por corretora: ignorado
 - cadastro de instrumentos: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 28/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 29/12 de MELI nas séries do livro.
