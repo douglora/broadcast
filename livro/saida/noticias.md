@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/12 11h05
+NOTÍCIAS E FATOS · 30/12 12h05
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 504 veículo fora da lista, 20 sem ativo, 0 teto) · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 487 veículo fora da lista, 22 sem ativo, 0 teto); 1 falhas · cvm ok 0 novos de 2 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## NOTÍCIAS COM MATERIALIDADE (5)
 
@@ -11,7 +11,7 @@ Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir
 Ativos: BBDC4
 Como falar: 'saiu no ADVFN: Bradesco aprova R$ 3,9 milhões em JCP complementares para acionistas; confirmar o número no texto antes de repassar'
 Fonte: ADVFN 30/12 09h39
-id: E05-BBDC4-2051075d5e-2026-12-30 · status: pendente
+id: E05-BBDC4-2051075d5e-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · ITUB4 · Itaú (ITUB4), B3 (B3SA3) e mais 7: último dia para garantir dividendos; veja
 Suno Noticias · 30/12 07h52 · fonte única · licença: resumo
@@ -57,8 +57,14 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (38)
+## OUTRAS NOTÍCIAS (só manchete) (44)
 
+· NVDA Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs (Seeking Alpha) https://seekingalpha.com/article/4981094-penguin-solutions-q1-preview-undervalued-nvidia-partner-with-strong-backlogs
+· NVDA Nvidia: Why I Just Doubled My Position Before 2027 (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4981093-nvidia-why-i-just-doubled-my-position-before-2027
+· PLTR Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-17-2026-otherworldly-quarter-135306223.html
+· AVGO Are Computer and Technology Stocks Lagging Broadcom (AVGO) This Year? (Yahoo Finance) https://sg.finance.yahoo.com/news/computer-technology-stocks-lagging-broadcom-134002285.html
+· BTC Current price of Bitcoin for December 30, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-30-2026/
+· TSM TSMC: Beware The Cracks In Taiwan’s Silicon Shield (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4981055-tsmc-beware-the-cracks-in-taiwans-silicon-shield
 · PETR4 Ibovespa tenta fechar 2026 em alta apesar da Petrobras em queda; dólar sobe (Exame) https://exame.com/invest/mercados/ibovespa-hoje-30-12-2026/
 · TSLA Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock (Barron's) https://www.barrons.com/articles/tesla-stock-vehicle-deliveries-2026-94d9b8a5
 · BTC Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoins-first-back-back-134002681.html
