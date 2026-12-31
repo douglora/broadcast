@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 30/12/2026 (quarta)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-31T11:54:16Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-31T19:00:06Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -118,7 +118,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 99,75 | -0,25% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 +0,32% contra REMX em reais -0,32% (lá fora -0,25%, câmbio -0,07%); desvio de +0,64%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 +0,32% contra REMX em reais -0,28% (lá fora -0,21%, câmbio -0,07%); desvio de +0,60%. Fechamentos em horários diferentes: é aproximação.
 
 **Volume fora do padrão no mercado:** DESK3 3,3x (+0,09%), DXCO3 2,4x (-0,47%), BMGB4 2,1x (-1,63%).
 
