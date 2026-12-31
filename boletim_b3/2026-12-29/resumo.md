@@ -1,7 +1,7 @@
 # Boletim da B3: pregão de 29/12/2026 (terça)
 
 **Situação: PARCIAL.** Ainda sem: cadastro de instrumentos. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-31T07:17:14Z (UTC).
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-31T11:52:52Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
@@ -238,7 +238,7 @@ Nas incentivadas, a mediana pelos negócios do dia (B3 negócios de 29/12) foi I
 | CHSF13 (Companhia Hidro Eletrica Do ) | IPCA+ 7,43% (ANBIMA indicativa de 29/12) | IPCA+ 7,45%, R$ 44,6 mi | +27 pb na duration |
 | VLIM18 (Vli Multimodal S.A.) | IPCA+ 7,95% (ANBIMA indicativa de 29/12) | IPCA+ 7,96%, R$ 40,5 mi | +61 pb na duration |
 
-**Abriram taxa pela indicativa da ANBIMA:** NTEN11 +13,5 pb contra 28/12, para IPCA+ 11,60% (R$ 6,2 mi); CLCD27 +5,5 pb contra 28/12, para IPCA+ 7,66% (R$ 3,0 mi); CGOS28 +5,5 pb contra 28/12, para IPCA+ 8,35% (R$ 4,4 mi); TCII11 +4,7 pb contra 28/12, para IPCA+ 8,60% (R$ 6,3 mi); APRB18 +3,6 pb contra 28/12, para IPCA+ 8,26% (R$ 4,8 mi).
+**Abriram taxa pela indicativa da ANBIMA:** NTEN11 +13,5 pb contra 28/12, para IPCA+ 11,60% (R$ 6,2 mi); CGOS28 +5,5 pb contra 28/12, para IPCA+ 8,35% (R$ 4,4 mi); CLCD27 +5,5 pb contra 28/12, para IPCA+ 7,66% (R$ 3,0 mi); TCII11 +4,7 pb contra 28/12, para IPCA+ 8,60% (R$ 6,3 mi); APRB18 +3,6 pb contra 28/12, para IPCA+ 8,26% (R$ 4,8 mi).
 **Fecharam taxa pela indicativa da ANBIMA:** EGIEA5 -17,5 pb contra 28/12, para 13,77% pré (R$ 3,3 mi); IRJS14 -17 pb contra 28/12, para IPCA+ 13,34% (R$ 4,9 mi); ALAR14 -12,3 pb contra 28/12, para IPCA+ 11,25% (R$ 6,5 mi); CNRD12 -11,1 pb contra 28/12, para IPCA+ 9,43% (R$ 10,2 mi); HVSP11 -9,9 pb contra 28/12, para IPCA+ 9,52% (R$ 3,3 mi).
 **Abriram taxa pelos negócios da B3:** 22G1414303 +121 pb contra 17/12, para IPCA+ 11,23% (R$ 3,2 mi); 23L1737623 +109 pb contra 15/12, para IPCA+ 9,15% (R$ 3,4 mi); CESE11 +76 pb contra 28/12, para IPCA+ 8,50% (R$ 26,5 mi); CRA022006HE +40 pb contra 22/12, para IPCA+ 10,27% (R$ 7,2 mi); 23H0027402 +26 pb contra 17/12, para CDI+ 0,27% (R$ 3,8 mi).
 **Fecharam taxa pelos negócios da B3:** RISP12 -186 pb contra 22/12, para IPCA+ 21,49% (R$ 4,8 mi); 25K3757811 -152 pb contra 06/11, para CDI+ 4,50% (R$ 20,3 mi); 22H1522146 -138 pb contra 28/12, para CDI+ -0,33% (R$ 3,9 mi); 22F0675402 -126 pb contra 28/12, para CDI+ 0,44% (R$ 6,1 mi); 21H1078699 -70 pb contra 28/12, para IPCA+ 8,58% (R$ 9,5 mi).
