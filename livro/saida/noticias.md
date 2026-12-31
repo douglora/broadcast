@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 30/12 22h37
+NOTÍCIAS E FATOS · 31/12 15h47
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 472 veículo fora da lista, 26 sem ativo, 19 teto); 1 falhas · cvm ok 1 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 17 novas (18 consultas; descartadas: 539 veículo fora da lista, 24 sem ativo, 42 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,7 +23,38 @@ Fonte: CVM 30/12
 id: E03-PETR4-1605832-2026-12-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (9)
+## NOTÍCIAS COM MATERIALIDADE (11)
+
+[ATENÇÃO] E05 · BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.
+Yahoo Finance · 31/12 11h35 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Bitcoin (CRYPTO:BTC) sank to as low as $40,900 in early December amid concerns that AI and quantum computers could eventually crack its encryption.
+  – It has recovered a bit since then, trading at about $49,000 as of Dec.
+  – In a recent Schwab Network interview, he set a Bitcoin price target of $150,000 by the end of 2027, citing several potential growth catalysts for the cryptocurrency.
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – Why Zheng expects Bitcoin to hit $150,000 next year Zheng pointed out that Bitcoin has historically moved in four-year cycles.
+  – Its all-time high of $126,200 in October 2025 came about four years after the high of its previous bull cycle, which was nearly $69,000 in November 2021.
+Link: https://finance.yahoo.com/markets/crypto/articles/forget-ai-quantum-encryption-fears-143502429.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: BTC
+Como falar: 'saiu no Yahoo Finance: Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 31/12 11h35
+id: E05-BTC-f8724a4862-2026-12-31 · status: pendente
+
+[ATENÇÃO] E05 · KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years
+Yahoo Finance · 31/12 08h22 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
+  – Here's what we know: Over the past 10 years, KO shares have gained an average of 8.8% per year, while their quarterly payout has grown an average of 4.2% per year.
+  – Assuming history more or less repeats itself, starting with its current dividend yield of 2.25%, we have enough information to figure out what we want to know.
+  – In that scenario, you would have been paid a total of $2,950.78 in dividend income -- pocketing none of it -- with the final year's total receipts reaching $579.63.
+  – All told, the position would be worth nearly $41,700 with dividend reinvestment, with almost $4,000 of that ultimately coming from dividends rather than price appreciation.
+Link: https://finance.yahoo.com/markets/stocks/articles/invest-200-per-month-coca-112202161.html
+Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
+Ativos: KO
+Como falar: 'saiu no Yahoo Finance: If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate O…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 31/12 08h22
+id: E05-KO-3983422017-2026-12-31 · status: pendente
 
 [ATENÇÃO] E05 · JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027
 Yahoo Finance · 30/12 13h32 · fonte única · licença: resumo
@@ -46,7 +77,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: TSM
 Como falar: 'saiu no Yahoo Finance: What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Hig…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 30/12 17h07
-id: E05-TSM-68575511af-2026-12-30 · status: pendente
+id: E05-TSM-68575511af-2026-12-30 · status: expirado
 
 [ATENÇÃO] E05 · KO · 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
 Yahoo Finance · 30/12 16h38 · fonte única · licença: resumo
@@ -126,8 +157,23 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (102)
+## OUTRAS NOTÍCIAS (só manchete) (117)
 
+· NVDA Nvidia: The Center Of The AI Trade Going Into 2027 (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4981346-nvidia-the-centre-of-the-ai-trade-going-into-2027
+· UST US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0faa89938094b:0-us-weekly-treasury-wrap-iran-strike-jitters-lift-yields-to-six-week-high-with-dollar-at-multi-year-peak/
+· ETH Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It (The Block) https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979
+· BTC Bitcoin Reclaims $50,000 on Signs of Consensus on New Security (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security
+· PETR4 Petrobras (PETR4) recebe R$ 14,8 bilhões de uma vez; entenda de onde vem o dinheiro (Suno Noticias) https://www.suno.com.br/noticias/petrobras-petr4-subvencao-diesel-dezembro-2026/
+· NVDA Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html
+· BTC 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk) https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes
+· BTC Bitcoin jumps above $51,000, and ZEC and DASH steal the show (CoinDesk) https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show
+· AVGO Broadcom Inc. (AVGO) stock price, news, quote and history (Yahoo Finance) https://sg.finance.yahoo.com/quote/AVGO/
+· ETH Current price of Ethereum for December 31, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-31-2026/
+· MRVL Marvell (MRVL) Up 2.6% Since Last Earnings Report: Can It Continue? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-2-6-since-153004021.html
+· INTC Intel Corporation (INTC) stock price, news, quote and history (Yahoo Finance) https://sg.finance.yahoo.com/quote/INTC/
+· BTC Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) (Seeking Alpha) https://seekingalpha.com/news/4687835-odds-of-a-quantum-resistant-bitcoin-upgrade-rise-after-early-draft-proposals
+· BTC Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxOckc1Vi1ZUEt5eFltLUgwb3Voa3Z5MzV0V1R4a3UwSzhoYTZqZVZLa05aNkcxTmdjU05sVlpmV1J3UlRXNFRPcmcwdURnN1AxcTRKNW8yOGhkVWdzUW00ejNKeEVNNngwSUlEbkN3TndGbng5ZXVRN3ZfWm8xS3hrS2ZfbHZKdVUtTmpCTlVIRzMxcVFRZlM0WFYwSlhrMHp6RzlUdA?oc=5
+· META Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlVyaF9aZFhvSGdnMnhzQjh2V3h2OXdCN3dBT041R3BGLTFzTm5aZkpXd0hIOEZENkFtMnhyOWtMZ3dLaWpWSFktbHBtSWNIQTZWenVMa1NSbVUtZmEzdWEyb3k5dFdUaUxqb2JXdUdteU5YN0hzYlozb1BrQ0ZRTURyVENkQmdnVlgtWk1oX3BobTBoa3c?oc=5
 · TSM Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:3eccb779c0ec8:0-key-facts-tsmc-revenue-rose-63-5-ark-added-shares-plans-texas-plant/
 · MCHI Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags
 · TSLA Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:4f1ff72eb094b:0-longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/
@@ -173,19 +219,4 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · BTC Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHYwWUhmQ1paeVRPT1liZU43cnlqUXVJNFhkLWFOUVR6TDh0T0U3TEhPUS1uOVVDaXU0UHpxdDB5MDJfSEpGRDlVZ3gxN1dTTk9TT0diUWNjdzJ4cUlWNEF1WjFqOFFrQVNPR0dySnhvYTZzd0lYOUdNRWRwVnJ6MGRDclBQS1Q1aTM5WG1sNTJWZ1pRM2ZoSnFYa0pvNGFacC1LUWNUNTRYblQ2QW5IaWhuS3ZSaUxwc25TMWdBQk1CcHdkY3FMdHduTlItbkNtaVBlYQ?oc=5
 · BTC Blockchain & Bitcoin Strategy ETF declares semi-annual distribution of $0.3500 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:46b14dbc5094b:0-blockchain-bitcoin-strategy-etf-declares-semi-annual-distribution-of-0-3500/
 · INTC Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:822bb5f3e094b:0-intel-reportedly-eyes-acquiring-chip-startup-rosaiclabs-to-boost-cpu-sales/
-· NVDA Opinion: The Chip Slice of S&P Earnings “Is Overstated” as AI Data Centers Get Pushed Out. Nvidia Holders Should Brace (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/opinion-chip-slice-p-earnings-175100145.html
-· BTC Sentiment Washout For Bitcoin? (Seeking Alpha) https://seekingalpha.com/article/4981140-sentiment-washout-for-bitcoin
-· BTC Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/major-bitcoin-price-predictions-2026-170006367.html
-· CVX Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/company-specific-catalysts-drive-chevron-161847616.html
-· GOOGL CapEx per share of Alphabet Inc. Class C (GEM) – EURONEXT:1GOOG (TradingView (Reuters)) https://www.tradingview.com/symbols/EURONEXT-1GOOG/financials-statistics-and-ratios/capex-per-share/
-· BTC Bitcoin price tests $49K as markets brace for Fed minutes (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:c3dc341a3094b:0-bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes/
-· INTC Intel Is Trapped at $57 With China Orders Piling Up—Why 2027 Breaks the Lock (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-trapped-57-china-orders-154720251.html
-· GOOGL ‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack (Fortune) https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/
-· MMM Can 3M Continue Its Strong Capital Returns to Shareholders? (TradingView (Reuters)) https://www.tradingview.com/news/zacks:7f9c43889094b:0-can-3m-continue-its-strong-capital-returns-to-shareholders/
-· ETH Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details (The Block) https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042
-· BABA BABA Shareholder Alert: Investors With Losses May Seek to Lead the Class Action in ALIBABA GROUP HOLDING LIMITED Securities Lawsuit - Contact Levi &… (PR Newswire) https://www.prnewswire.com/news-releases/baba-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-alibaba-group-holding-limited-securities-lawsuit---contact-levi--korsinsky-302976033.html
-· BTC Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/viral-post-claims-satoshi-mined-150000956.html
-· JPM Jamie Dimon Blames America’s ‘Own Stupid Policies’ for Making Starter Homes Unaffordable (Yahoo Finance) https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-america-own-144736554.html
-· NVDA Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs (Seeking Alpha) https://seekingalpha.com/article/4981094-penguin-solutions-q1-preview-undervalued-nvidia-partner-with-strong-backlogs
-· NVDA Nvidia: Why I Just Doubled My Position Before 2027 (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4981093-nvidia-why-i-just-doubled-my-position-before-2027
-· (+42 manchetes; lista completa em eventos/noticias.json)
+· (+57 manchetes; lista completa em eventos/noticias.json)
