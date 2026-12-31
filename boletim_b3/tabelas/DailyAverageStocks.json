@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-29",
+ "pregao": "2026-12-30",
  "nome": "DailyAverageStocks",
  "titulo": "Ações",
  "sla": "20:00:00",
@@ -7,17 +7,17 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "TckrSymb"}, {"nome": "NmbrTradesDay", "titulo": "Número de negócios"}, {"nome": "VlmTradedDay", "titulo": "Volume (R$) milhões"}, {"nome": "ColOrder", "titulo": "Ordem"}],
  "texto": ["Médias diárias de negociação."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-29T20:50:37.397",
+ "atualizado_em": "2026-12-30T20:20:31.403",
  "truncada": false,
  "linhas": [
-  ["Dia", 2541989, 19414.31, 1],
-  ["Mês", 3782962, 28386.78, 2],
+  ["Dia", 2453414, 15817.37, 1],
+  ["Mês", 3716484, 27758.31, 2],
   ["Mês anterior", 4767769, 39163.63, 3],
-  ["Trimestre", 5014327, 43429.51, 4],
+  ["Trimestre", 4971645, 42969.31, 4],
   ["Trimestre anterior", 3514189, 28482.85, 5],
-  ["Semestre", 4227965, 35594.57, 6],
+  ["Semestre", 4213768, 35436.35, 6],
   ["Semestre anterior", 3918678, 34011.76, 7],
-  ["Ano", 4074579, 34809.6, 8],
+  ["Ano", 4068015, 34732.71, 8],
   ["Ano anterior", 3632277, 24082.08, 9]
  ]
 }

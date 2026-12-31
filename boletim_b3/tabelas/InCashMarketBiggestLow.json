@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-29",
+ "pregao": "2026-12-30",
  "nome": "InCashMarketBiggestLow",
  "titulo": "Mercado à vista - maiores baixas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "OscillationDesc", "titulo": "Oscilação (%)"}],
  "texto": ["Mostra as maiores desvalorizações de ativos no mercado à vista num período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-29T18:50:46.55",
+ "atualizado_em": "2026-12-30T18:50:47.08",
  "truncada": false,
  "linhas": [
-  ["AZEV3", "ON", 10.05, -27.17],
-  ["MGLU3", "ON      NM", 8.08, -19.76],
-  ["PSVM11", "TPR", 6.5, -19.25],
-  ["LPLP11", "CI", 185, -16.39],
-  ["GPRO34", "DRN", 4.39, -15.41],
-  ["HGAG11", "CI", 13, -13.33],
-  ["C1MG34", "DRN", 9.26, -11.47],
-  ["XRXB34", "DRN", 8.7, -10.95],
-  ["RECD11", "CI", 5, -10.87],
-  ["AZEV4", "PN", 0.61, -10.29]
+  ["GARE12", "DIR", 0.01, -66.66],
+  ["MAPT4", "PN", 2, -47.36],
+  ["AZUL97", "UNT     N2", 0.38, -15.55],
+  ["FNOR11", "CI *", 0.65, -14.47],
+  ["GFSA12", "BNS ORD NM", 0.06, -14.28],
+  ["B2YN34", "DRN", 30.87, -13.48],
+  ["PPLA11", "UNT", 39, -13.33],
+  ["ASAI1", "DIR ORD NM", 2.81, -11.91],
+  ["RBHY11", "CI", 42.3, -11.83],
+  ["BRKM6", "PNB     N1", 3.09, -11.71]
  ]
 }
