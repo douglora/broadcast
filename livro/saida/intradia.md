@@ -1,23 +1,5 @@
 ALERTAS · intradia
 
-(pendente de slot anterior) [CRÍTICO] CURVA · C01 A curva FECHOU: F30 10 pregões seguidos (-82 bps) (ajuste B3 30/12) / C05 Pre 2029 FECHA 27 bps (PU +0,6%) · Pre 2032 FECHA 18 bps (PU +0,9%) (base 30/12)
-DI F28 13,36 (-6) · F29 13,22 (-6) · F30 13,38 (-6) · F32 13,65 (-0) · F35 13,77 (+3)
-Inclinação F35-F28 +41 bps (+9)
-TD Pre 2029 13,22 (-27) PU +0,6% · IPCA+ 2032 7,30 (-12) PU +0,8% · IPCA+ 2040 7,28 (-8) PU +1,2% · IPCA+ 2050 7,16 (-9) PU +2,2% · Pre 2032 13,74 (-18) PU +0,9%
-Por que importa: delta em bps e inclinação são o que toda mesa de renda fixa reporta e o que explica a marcação do Tesouro ao cliente
-Como falar: 'a curva fechou: o prefixado valorizou na marcação; o cupom contratado não muda'
-Fonte: Tesouro Transparente, base 30/12 · ajuste B3 30/12
-ids: C01-DI-fechou-2026-12-30, C05-TESOURO-fechou-2026-12-30
-
-(pendente de slot anterior) [ATENÇÃO] E05 · TSM · What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?
-Yahoo Finance · 30/12 17h07 · fonte única · licença: manchete
-Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPaUg0Rko5TEVBZ25sT2VuOEdtRmFRQmZGb2MyeXlpZExRVHdzc1dPYlBuZF9HVmFxcU12clYzZHhTZ2xCTXl6bElFTTc2Z0dKblQ2WHlMOWgtRlFlS19RTHVQRHByMm9XUkxISWVYTGs0a0ZrZXh2OWJ4WGNIN3VXY0Z5TzRGZUs3b1Z0UF96MlBKeVlnTmtac2ZoT3oyUQ?oc=5
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: TSM
-Como falar: 'saiu no Yahoo Finance: What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Hig…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 30/12 17h07
-ids: E05-TSM-68575511af-2026-12-30
-
 (pendente de slot anterior) [ATENÇÃO] E05 · JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027
 Yahoo Finance · 30/12 13h32 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
@@ -32,7 +14,7 @@ Como falar: 'saiu no Yahoo Finance: J.P. Morgan Strategist Shares Financial Insi
 Fonte: Yahoo Finance 30/12 13h32
 ids: E05-JPM-0f64f83d51-2026-12-30
 
-[ATENÇÃO] E05 · BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.
 Yahoo Finance · 31/12 11h35 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Bitcoin (CRYPTO:BTC) sank to as low as $40,900 in early December amid concerns that AI and quantum computers could eventually crack its encryption.
@@ -46,10 +28,9 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no Yahoo Finance: Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $…; confirmar o número no texto antes de repassar'
 Fonte: Yahoo Finance 31/12 11h35
-Push: intradia: 2 alertas de atenção — E05 BTC, E05 KO · detalhe na sessão
 ids: E05-BTC-f8724a4862-2026-12-31
 
-[ATENÇÃO] E05 · KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years
+(pendente de slot anterior) [ATENÇÃO] E05 · KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years
 Yahoo Finance · 31/12 08h22 · fonte única · licença: resumo
 Trechos (licença resumo: reescrever, não colar):
   – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
@@ -65,21 +46,21 @@ Fonte: Yahoo Finance 31/12 08h22
 ids: E05-KO-3983422017-2026-12-31
 
 Info (só linha no Fechamento):
-· E05 NVDA · Nvidia: The Center Of The AI Trade Going Into 2027 (NASDAQ:NVDA)
-· E05 UST · US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak
-· E05 ETH · Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It
-· E05 BTC · Bitcoin Reclaims $50,000 on Signs of Consensus on New Security
-· E05 PETR4 · Petrobras (PETR4) recebe R$ 14,8 bilhões de uma vez; entenda de onde vem o dinheiro
-· E05 NVDA · Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands
-· E05 BTC · 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes
-· E05 BTC · Bitcoin jumps above $51,000, and ZEC and DASH steal the show
-· E05 AVGO · Broadcom Inc. (AVGO) stock price, news, quote and history
-· E05 ETH · Current price of Ethereum for December 31, 2026
-· E05 MRVL · Marvell (MRVL) Up 2.6% Since Last Earnings Report: Can It Continue?
-· E05 INTC · Intel Corporation (INTC) stock price, news, quote and history
-· E05 BTC · Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD)
-· E05 BTC · Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old
-· E05 META · Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges
+· E05 BTC · Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.
+· E05 NVDA · NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027
+· E05 BTC · CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments
+· E05 MU · Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)
+· E05 USDBRL · Dólar fecha 2026 em alta
+· E05 BTC · Can Bitcoin Hold Above $50,000 Going Into 2027?
+· E05 BTC · Bitcoin gets some year-end relief after a historically brutal 2026
+· E05 BTC · Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next
+· E05 BTC · Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027
+· E05 PLTR · Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?
+· E05 NVDA · Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.
+· E05 ETH · Ethereum Price Prediction: NSA Statement Could Help ETH Recapture $1.8K
+· E05 JPM · Dear JPMorgan Stock Fans, Mark Your Calendars for January 14
+· E05 BABA · This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties
+· E05 COHR · Coherent Corp. (COHR) Stock Forecasts
 · T03 ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª sessão; preço R$ 12,92, -4,2% da MM200, +14% em 12m
 · T03 BRENT formou death cross: MM50 US$ 95,45 cruzou abaixo da MM200 US$ 95,96 pela 2ª sessão; preço US$ 86,98, -9,4% da MM200, +40% em 12m
 · T12 MU: 8 quedas seguidas (-19% acumulado) a US$ 698,22
@@ -91,7 +72,7 @@ Alertas do dia (todos, com status):
 · expirado  C05 TESOURO — Pre 2029 FECHA 27 bps (PU +0,6%) · Pre 2032 FECHA 18 bps (PU +0,9%) (base 30/12)
 · pendente  E05 BTC — BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoi
 · pendente  E05 KO — KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Co
-· pendente  E05 JPM — JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook fo
+· expirado  E05 JPM — JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook fo
 · linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 4 de 5 séries (falt
 · linha     T03 ITSA4 — ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª 
 · linha     T03 BRENT — BRENT formou death cross: MM50 US$ 95,45 cruzou abaixo da MM200 US$ 95,96 pela 2
@@ -111,5 +92,5 @@ Alertas do dia (todos, com status):
 · linha     T12 IUAA — IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)): 6 quedas seguidas (-0,8% a
 · linha     F01 USDBRL — Real cai: USD/BRL 5,7252 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -3,2% na semana: 4.414 CNY/t (30/12)
-· (+123 notícias só manchete, em noticias.md)
+· (+138 notícias só manchete, em noticias.md)
 
