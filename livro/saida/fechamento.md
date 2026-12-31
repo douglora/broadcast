@@ -1,14 +1,20 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · qua 30/12 · 18h05 BRT
-Relógios: Yahoo 18h05 · DI ajuste D0 · Tesouro base
-  30/12 · UST CMT D0 · PTAX 30/12
+FECHAMENTO DO LIVRO · qua 30/12 · 22h37 BRT
+Relógios: Yahoo 22h37 · DI ajuste D0 · Tesouro base
+  30/12 · UST CMT D0
 
-ALERTAS DO DIA (20 · 2 críticos)
+ALERTAS DO DIA (22 · 2 críticos)
 [CRÍTICO] C01 A curva FECHOU: F30 10 pregões
           seguidos (-82 bps) (ajuste B3 30/12)
 [CRÍTICO] C05 Pre 2029 FECHA 27 bps (PU +0,6%) · Pre
           2032 FECHA 18 bps (PU +0,9%) (base 30/12)
+[ATENÇÃO] E05 JPM · J.P. Morgan Strategist Shares
+          Financial Insights and Investment Outlook
+          for 2027
+[ATENÇÃO] S01 coleta do slot fechamento saiu
+          incompleta: bcb: BCB devolveu 4 de 5
+          séries (faltaram ptax_venda)
 [ATENÇÃO] T03 ITSA4 formou death cross: MM50 R$
           13,39 cruzou abaixo da MM200 R$ 13,49 pela
           2ª sessão; preço R$ 12,92, -4,2% da MM200,
@@ -22,20 +28,17 @@ ALERTAS DO DIA (20 · 2 críticos)
 [ATENÇÃO] E05 TSM · What Is Taiwan Semiconductor
           Manufacturing (TSM) Signaling With $80
           Billion Capex And Higher Chip Prices?
-[ATENÇÃO] E05 KO · 5 Stocks From Warren Buffett’s
-          Final Portfolio as CEO That Beat Coca-Cola
-          on Dividend Growth
-[ATENÇÃO] E05 NVDA · From AI Darling to ETF
-          Liability? Nvidia’s 2027 Outlook Raises a
-          Red Flag
-(+12 em alertas.md)
+(+14 em alertas.md)
 
-ALTAS  PLTR +2,1% · MRVE3 +1,5% · IGV +1,0% · CURY3
-       +0,9% · USDBRL +0,9%
+ALTAS  PLTR +2,1% · MRVE3 +1,3% · ETH +1,2% · IGV
+       +1,0% · SAPR4 +0,9%
 BAIXAS BRENT -2,7% · NVDA -2,5% · META -2,3% · MU
        -2,0% · INTC -1,6%
 
-NOTÍCIAS E FATOS (7 com materialidade · noticias.md)
+NOTÍCIAS E FATOS (8 com materialidade · noticias.md)
+· JPM J.P. Morgan Strategist Shares Financial
+  Insights and Investment Outlook for 2027 (Yahoo
+  Finance)
 · TSM What Is Taiwan Semiconductor Manufacturing
   (TSM) Signaling With $80 Billion Capex And Higher
   Chip Prices? (Yahoo Finance)
@@ -49,10 +52,7 @@ NOTÍCIAS E FATOS (7 com materialidade · noticias.md)
   complementares para acionistas (ADVFN)
 · ITUB4 Itaú (ITUB4), B3 (B3SA3) e mais 7: último
   dia para garantir dividendos; veja (Suno Noticias)
-· PLTR Key facts: Palantir revenue up 96%; ARK sold
-  about $4 million; Burry reportedly bet against it
-  (TradingView (Reuters))
-  (+1)
+  (+2)
 
 CURVAS · taxa (Δ bps)
 DI (D0, Δ dia·sem bps) F28 13,36 (-6·-22) F29 13,22
@@ -68,7 +68,7 @@ TD (base 30/12, site do TD 18h00, Δ desde 29/12) Pre
     (descasado) 6,06% vs Focus IPCA 2027 5,38%
 UST (D0) 2y 4,83 (-2) · 10y 5,06 (-1) · 30y 5,47
     (+1) · 2s10s +23 (+1)
-Regime: VIX 16,8 (+8,1%) · score risco 0 de 6
+Regime: VIX 16,8 (+8,2%) · score risco 0 de 5
 
 LEITURA DA MESA
 <<LEITURA_DA_MESA>>
@@ -90,7 +90,11 @@ qua 06/01 ex-dividendo JPM US$ 1,65 (último
 sex 08/01 ex-dividendo MRVL US$ 0,06 (último
     provento, Yahoo)
 
-LACUNAS: nenhuma perna falhou.
+LACUNAS: DXY sem barra de 30/12 (última 29/12); DXY:
+  barra de 30/12 é o início da sessão seguinte
+  (última cotação 20:28 de Nova York); barra
+  descartada, fica a de 29/12; bcb: BCB devolveu 4
+  de 5 séries (faltaram ptax_venda).
 Fontes: Yahoo Finance · B3 Boletim Diário · site do
   Tesouro Direto · Treasury.gov CMT · BCB
 ```
@@ -153,31 +157,31 @@ Hipótese (ETF país, a confirmar)
 EWY    Coreia   123,80 -0,8 -2,8 -3,3  -25  +42  +44
 MCHI   China     46,88 +0,5 -0,9 -0,5 -7,8  -21  -20
 BR (R$)
-EQTL3  Equatr    34,73 -0,3 -0,7  -10 -9,8 -9,2 -9,2
-SAPR4  Sanepar    6,59 +0,3 +0,5 -4,4 -9,0  -15  -15
-KLBN4  Klabin     2,84  0,0 +1,1  -16  -16  -24  -24
+EQTL3  Equatr    34,72 -0,3 -0,7  -10 -9,8 -9,3 -9,3
+SAPR4  Sanepar    6,63 +0,9 +1,1 -3,8 -8,4  -14  -14
+KLBN4  Klabin     2,83 -0,4 +0,7  -16  -17  -25  -25
 ALUP4  Alupar    10,61 -0,3 +1,0 -5,1 +4,4 +7,2 +7,2
-ITUB4  Itau      39,40 +0,2 +0,4  -10 -7,0 +2,7 +2,7
-BBDC4  Bradesc   14,03 +0,1 +1,2  -10  -17  -16  -16
-PETR4  Petro     41,68 -1,0 +1,6 +5,6  +20  +52  +52
-VALE3  Vale      54,39 -0,8 -1,3 -5,6  -28  -22  -22
-MELI34 MeLi      69,91 -1,0 -2,1 -1,5 -7,0  -24  -24
-UGPA3  Ultra     33,01 -0,5 +4,1 +1,0  +35  +68  +68
-AXIA3  Axia      49,52 -0,3 -0,7 -2,8 -8,2 -2,2 -2,2
-ITSA4  Itausa    12,92 +0,2 +0,8  -10 -3,2  +14  +14
-BBAS3  BB        14,81 -0,7 +2,6  -11  -25  -31  -31
-SBSP3  Sabesp    27,57 +0,2  0,0 -8,6 -5,0 +7,0 +7,0
-SMAL11 SmallC    99,42 +0,2 +0,7  -11 -7,4  -12  -12
-RARA11 TerrasR   12,20 +0,4 +0,5 +7,0    -    -    -
-DIRR3  Direc      8,85 +0,3 -5,7  -13  -36  -37  -37
-MRVE3  MRV        4,70 +1,5 -0,6  -19 -9,1  -40  -40
-CURY3  Cury      26,83 +0,9 +0,3 -7,0  -20  -11  -11
+ITUB4  Itau      39,47 +0,4 +0,6 -9,9 -6,8 +2,9 +2,9
+BBDC4  Bradesc   14,01 -0,1 +1,1  -10  -17  -16  -16
+PETR4  Petro     41,80 -0,7 +1,9 +5,9  +21  +53  +53
+VALE3  Vale      54,06 -1,4 -1,9 -6,1  -29  -23  -23
+MELI34 MeLi      69,90 -1,0 -2,2 -1,5 -7,0  -24  -24
+UGPA3  Ultra     33,10 -0,2 +4,4 +1,3  +35  +68  +68
+AXIA3  Axia      49,40 -0,5 -0,9 -3,1 -8,5 -2,4 -2,4
+ITSA4  Itausa    12,94 +0,3 +0,9  -10 -3,1  +14  +14
+BBAS3  BB        14,82 -0,7 +2,6  -11  -25  -31  -31
+SBSP3  Sabesp    27,67 +0,6 +0,4 -8,3 -4,7 +7,4 +7,4
+SMAL11 SmallC    99,50 +0,3 +0,7  -10 -7,4  -12  -12
+RARA11 TerrasR   12,19 +0,3 +0,4 +6,9    -    -    -
+DIRR3  Direc      8,89 +0,8 -5,2  -13  -36  -37  -37
+MRVE3  MRV        4,69 +1,3 -0,8  -19 -9,3  -40  -40
+CURY3  Cury      26,76 +0,6  0,0 -7,3  -20  -11  -11
 Macro
 USDBRL USD/BRL  5,7252 +0,9 +1,4 +2,8  +11 +2,8 +4,5
-DXY    DXY      106,98 +0,2 +0,6 +2,5 +5,5 +8,9 +8,9
+DXY*   DXY      106,81 +0,4 +0,7 +2,7 +5,6 +8,9 +8,7
 BRENT  Brent     86,98 -2,7 -4,0 -3,8  +22  +40  +43
-BTC*   BTC      48.196 +0,3 +2,5  -19  -20  -45  -45
-ETH*   ETH       1.555 +1,2 +2,0 -6,5 -3,3  -48  -48
+BTC    BTC      48.196 +0,3 +2,5  -19  -20  -45  -45
+ETH    ETH       1.555 +1,2 +2,0 -6,5 -3,3  -48  -48
 MINER* Minerio   88,50 -0,2 -0,6 -2,4  -12  -17  -17
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
@@ -194,6 +198,6 @@ Caixa em dolar e o IB01. · IB01 iShares $ Treasury
 Bond 0-1yr UCITS ETF USD (Acc). Hipótese: EWY
 iShares MSCI South Korea ETF · MCHI iShares MSCI
 China ETF (ETFs dos EUA, a confirmar).
-Minério: proxy Dalian 602 CNY/t (2026-12-30).
-Celulose: proxy SHFE SP (fibra longa) 4.414 CNY/t;
+Minério: proxy Dalian 606 CNY/t (2026-12-31).
+Celulose: proxy SHFE SP (fibra longa) 4.430 CNY/t;
 BHKP sem série diária.

@@ -1,8 +1,17 @@
-NOTÍCIAS E FATOS · 30/12 18h05
+NOTÍCIAS E FATOS · 30/12 22h37
 
-Pernas: noticias ok 12 novas (18 consultas; descartadas: 516 veículo fora da lista, 23 sem ativo, 0 teto) · cvm ok 1 novos de 3 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 472 veículo fora da lista, 26 sem ativo, 19 teto); 1 falhas · cvm ok 1 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+
+[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
+CVM · entregue 30/12/2026 18:34 · Outros Comunicados Não Considerados Fatos Relevantes
+Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605921
+Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
+Ativos: PETR4
+Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
+Fonte: CVM 30/12
+id: E03-PETR4-1605921-2026-12-30 · status: linha
 
 [INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 30/12/2026 18:08 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -14,7 +23,21 @@ Fonte: CVM 30/12
 id: E03-PETR4-1605832-2026-12-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (8)
+## NOTÍCIAS COM MATERIALIDADE (9)
+
+[ATENÇÃO] E05 · JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027
+Yahoo Finance · 30/12 13h32 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Morgan Strategist Shares Financial Insights and Investment Outlook for 2027 As New Yorkers look ahead to 2027, building financial security and making informed money decisions are more important than ever.
+  – Morgan's 2027 Outlook, titled The Price of Progress.
+  – Copyright 2026 Nexstar Media, Inc. All rights reserved.
+  – This material may not be published, broadcast, rewritten, or redistributed.For the latest news, weather, sports, and streaming video, head to PIX11.
+Link: https://finance.yahoo.com/markets/articles/j-p-morgan-strategist-shares-163254422.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: JPM
+Como falar: 'saiu no Yahoo Finance: J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 30/12 13h32
+id: E05-JPM-0f64f83d51-2026-12-30 · status: pendente
 
 [ATENÇÃO] E05 · TSM · What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?
 Yahoo Finance · 30/12 17h07 · fonte única · licença: manchete
@@ -103,8 +126,23 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (87)
+## OUTRAS NOTÍCIAS (só manchete) (102)
 
+· TSM Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:3eccb779c0ec8:0-key-facts-tsmc-revenue-rose-63-5-ark-added-shares-plans-texas-plant/
+· MCHI Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags
+· TSLA Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:4f1ff72eb094b:0-longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/
+· PETR4 Braskem prorroga até março de 2027 acordo de crédito de R$ 2,35 bilhões com Petrobras (Money Times) https://www.moneytimes.com.br/braskem-prorroga-ate-marco-de-2027-acordo-de-credito-de-r-235-bilhoes-com-petrobras/
+· VALE3 Ibovespa cai no último pregão, mas fecha 2026 em alta de 4,33%; Vale (VALE3) tomba (Suno Noticias) https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/
+· TSLA Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:e3ca66597094b:0-roundhill-ceo-delivers-blunt-warning-to-tesla-stock-investors/
+· BTC How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/next-decade-halvings-affect-bitcoin-230648780.html
+· NVDA I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/im-calling-nvidia-very-different-225702168.html
+· INTC Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:738da5b9d094b:0-intel-eyes-new-cpu-bet-as-it-looks-to-strengthen-data-center-business/
+· PLTR Michael Burry Shorted Palantir Stock at $208. It Just Hit a One-Year High (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:23a382340094b:0-michael-burry-shorted-palantir-stock-at-208-it-just-hit-a-one-year-high/
+· PLTR Palantir Technologies (PLTR) Draws Fresh Short Interest, Is The AI Upside Already Priced In? (Yahoo Finance) https://au.finance.yahoo.com/news/palantir-technologies-pltr-draws-fresh-220737122.html
+· DI Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista (Money Times) https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/
+· ETH 'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets (The Block) https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064
+· NVDA Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:38ec057b4094b:0-cathie-wood-s-ark-raises-tsmc-stake-29-while-halving-nvidia/
+· USDBRL Dólar sobe após ata do Fed hawkish e pressiona o dólar canadense (Investing.com) https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmFIb3I0ckRkclBWYVZWTjJWUWY3THNDMUZKdWR6eTBnN3JBZVRJQWZyd2wyNk16SVhqT3dtQjFBRlNPT2pGVmxaOWk1SkUwTUo4Q0lBbXVHR0ZCbVY5Z25sQnBUVjRueVJtdXNXdzRJVXJSeTQ5bWd4SlRNYU5Gdll3Q3N2Tlpma3QxdXNrZUV4b1FYOS14YkJBenhtM3Q5TEUzcFFfNnliUklQcUVna0NVdw?oc=5
 · USDBRL Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026 (Money Times) https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZ1Q09CYkVheko1Ykl5S0prWFZTT1o4UVBGdXZuR2J1N1l1Sjk3SGlicUhGVGN4NnE1Q1dKXzdHNEZZVk9RYzZnS2t3SEJKQndnSmxjc215M2lYTlluMWd4NDNKMG9ObGpDeHdEb0pkOW9qdHRRUTZ6VXpMR1BrR3RZQ055dFJqVzNGV2w0TWFSRlRCYXpLVzJrYnNMaWZxU04zZFJQZE5GRERBdmhCWFNHODFTQQ?oc=5
 · LITE Lumentum Holdings Inc. (LITE) Stock Forecasts (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHZWRkV5N1ktR08tME9IczdwUWpfTXFNUU9aT0FsMkxtUzVYRjNYbkVzOTAtRnV5RUtOMmVzeHB0SmV2cjRSMm9fZUFWNnI1NzF3OGhkMlprQjNzUk1JS1dWbFZ4c1ZMTkFCNDBaekNmcUVSOTVIXzFwTzlfWXp0WWE3M0FNaC1zMWhxRmtiaGdmaXc?oc=5
 · MU Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDFUWkwxWXNWS29tc0ZxSVdwalhxcThLWFQ0NXJxSm5KVVFsT3Y2dnp5SEFqX0JRRTJDSUV0RTl2UDRBUWxfczhOQy1PN09XZ1JYSEtqdjdQOUFxZGtRdFozamFORHJWUEJTUm4zbWdvV3BUZUU4dkRhUlZjTDdKNkFCSFp4aEo5clJ3eE9WTnFWbkRpYUFsbWFB?oc=5
@@ -150,19 +188,4 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · JPM Jamie Dimon Blames America’s ‘Own Stupid Policies’ for Making Starter Homes Unaffordable (Yahoo Finance) https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-america-own-144736554.html
 · NVDA Penguin Solutions Q1 Preview: Undervalued Nvidia Partner With Strong Backlogs (Seeking Alpha) https://seekingalpha.com/article/4981094-penguin-solutions-q1-preview-undervalued-nvidia-partner-with-strong-backlogs
 · NVDA Nvidia: Why I Just Doubled My Position Before 2027 (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4981093-nvidia-why-i-just-doubled-my-position-before-2027
-· PLTR Palantir Is Up 17% in 2026 After an “Otherworldly” Quarter: Take Profits, or Buy More? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-17-2026-otherworldly-quarter-135306223.html
-· AVGO Are Computer and Technology Stocks Lagging Broadcom (AVGO) This Year? (Yahoo Finance) https://sg.finance.yahoo.com/news/computer-technology-stocks-lagging-broadcom-134002285.html
-· BTC Current price of Bitcoin for December 30, 2026 (Fortune) https://fortune.com/article/price-of-bitcoin-12-30-2026/
-· TSM TSMC: Beware The Cracks In Taiwan’s Silicon Shield (NYSE:TSM) (Seeking Alpha) https://seekingalpha.com/article/4981055-tsmc-beware-the-cracks-in-taiwans-silicon-shield
-· PETR4 Ibovespa tenta fechar 2026 em alta apesar da Petrobras em queda; dólar sobe (Exame) https://exame.com/invest/mercados/ibovespa-hoje-30-12-2026/
-· TSLA Tesla 2026 Deliveries Could Snap a 2-Year Decline. What It Means for Tesla Stock (Barron's) https://www.barrons.com/articles/tesla-stock-vehicle-deliveries-2026-94d9b8a5
-· BTC Why Bitcoin's First Back-to-Back Annual Losses Could Be a Buying Opportunity (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/why-bitcoins-first-back-back-134002681.html
-· BBAS3 Banco do Brasil troca comando em meio à crise de inadimplência no agronegócio (ADVFN) https://br.advfn.com/jornal/2026/12/banco-do-brasil-troca-comando-crise-inadimplencia-agronegocio
-· ETH Current price of Ethereum for Dec. 30, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-30-2026/
-· NVDA Nvidia: A 51% Drop Is Not A Buy Signal (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4980974-nvidia-a-51-percent-drop-is-not-a-buy-signal
-· ITUB4 PETR4, ITUB4 e VALE3 podem pagar uma terceira renda aos seus acionistas em 2027; confira (Money Times) https://www.moneytimes.com.br/petr4-itub4-e-vale3-podem-pagar-uma-terceira-renda-aos-seus-acionistas-em-2027-confira-lbrdis636/
-· USDBRL Dólar cai com Ptax, após abertura em alta com cenário fiscal e exterior (UOL Economia) https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/30/dolar-cai-com-ptax-apos-abertura-em-alta-com-cenario-fiscal-e-exterior.htm
-· USDBRL Dólar sobe no exterior e ronda máxima de 22 meses antes da ata do Fed; iene avança (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/dlar-sobe-no-exterior-e-ronda-mxima-de-22-meses-antes-da-ata-do-fed-iene-avana.ghtml
-· USDBRL Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax (InfoMoney) https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/
-· USDBRL Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/dolar-a-vista-cai-e-real-se-destaca-de-olho-em-ata-do-fed-e-ptax-de-fim-de-mes.ghtml
-· (+27 manchetes; lista completa em eventos/noticias.json)
+· (+42 manchetes; lista completa em eventos/noticias.json)
