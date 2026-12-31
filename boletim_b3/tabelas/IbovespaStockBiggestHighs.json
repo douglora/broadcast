@@ -1,5 +1,5 @@
 {
- "pregao": "2026-12-29",
+ "pregao": "2026-12-30",
  "nome": "IbovespaStockBiggestHighs",
  "titulo": "Ações do IBOVESPA - maiores altas",
  "sla": "8:00:00",
@@ -7,18 +7,18 @@
  "colunas": [{"nome": "TckrSymb", "titulo": "Ação"}, {"nome": "Cod", "titulo": "Código"}, {"nome": "Price", "titulo": "Preço (R$)"}, {"nome": "Oscillation", "titulo": "Oscilação (%)"}],
  "texto": ["Lista as ações do IBOVESPA com os maiores percentuais de valorização em um período."],
  "situacao": "publicado",
- "atualizado_em": "2026-12-29T23:30:39.93",
+ "atualizado_em": "2026-12-30T23:30:25.033",
  "truncada": false,
  "linhas": [
-  ["VAMO3", "ON  EJ  NM", 2.75, 2.69],
-  ["CMIN3", "ON      N2", 4.91, 2.71],
-  ["GOAU4", "PN      N1", 11.59, 2.74],
-  ["YDUQ3", "ON  ED  NM", 10.01, 2.87],
-  ["USIM5", "PNA     N1", 4.62, 2.89],
-  ["CSAN3", "ON      NM", 3.24, 3.84],
-  ["UGPA3", "ON      NM", 33.17, 3.85],
-  ["VBBR3", "ON      NM", 33.68, 3.95],
-  ["ASAI3", "ON  EJS NM", 10.28, 4.25],
-  ["HAPV3", "ON      NM", 5.25, 6.7]
+  ["TEND3", "ON      NM", 16.26, 0.99],
+  ["VAMO3", "ON  EJ  NM", 2.78, 1.09],
+  ["RDOR3", "ON  EJ  NM", 37.15, 1.14],
+  ["MRVE3", "ON  ATZ NM", 4.69, 1.29],
+  ["ENEV3", "ON      NM", 27.04, 1.42],
+  ["RAIL3", "ON      NM", 16.07, 1.64],
+  ["MGLU3", "ON      NM", 8.29, 2.59],
+  ["AZZA3", "ON      NM", 14.52, 2.97],
+  ["BEEF3", "ON      NM", 3.79, 4.69],
+  ["MBRF3", "ON      NM", 20.01, 7.92]
  ]
 }

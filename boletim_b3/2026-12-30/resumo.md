@@ -1,22 +1,23 @@
 # Boletim da B3: pregão de 30/12/2026 (quarta)
 
-**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, posições em aberto (opções e futuros), saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
-Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-31T00:53:03Z (UTC).
+**Situação: PARCIAL.** Ainda sem: cadastro de instrumentos, saldo de aluguel, empréstimos do dia, quadro de posições em aberto. A B3 publica esses blocos na madrugada seguinte ao pregão; a rodada da manhã completa.
+Fonte: B3, Boletim Diario do Mercado (arquivos.b3.com.br/bdi). Gerado em 2026-12-31T07:17:38Z (UTC).
 
 [[LEITURA_DA_MESA]]
 
-## Sinais do dia (5)
+## Sinais do dia (6)
 
 **Novos hoje**
 
 - **Crédito: prêmio alto.** 26B5378803 (Vert Companhia Securitizadora, CRI): negociada a CDI+ 8,80%, em R$ 46,0 mi. _(B3, Trade + InstrumentRegistration (preliminar), 30/12)_
 - **Crédito: prêmio alto.** SUMI37 (Giga Mais Fibra Telecomunicacoes, debênture incentivada): taxa indicativa da ANBIMA de 30/12 a IPCA+ 14,04%, 683 pb acima do juro real de mercado na duration de 4,7 anos; na B3, negócios de 30/12 a IPCA+ 13,14% em R$ 39,0 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 30/12)_
 - **Fluxo estrangeiro.** Estrangeiro vendeu R$ 533 mi líquidos em 28/12; no mês, até 28/12, saldo de -R$ 18.590 mi. _(B3, SharesInvesVolum, 28/12)_
-- **Listas do dia.** Do livro nas listas do boletim: mais negociadas à vista: PETR4 (1º), VALE3 (2º), ITUB4 (4º); puts mais negociadas: PETRM458 (4º), BBASM163 (5º). _(B3, tabelas de maiores oscilacoes, 30/12)_
+- **Listas do dia.** Do livro nas listas do boletim: maiores altas do Ibovespa: MRVE3 (4º); maiores baixas do Ibovespa: VALE3 (3º), PETR4 (7º), BBAS3 (9º); mais negociadas à vista: PETR4 (1º), VALE3 (2º), ITUB4 (4º); puts mais negociadas: PETRM458 (4º), BBASM163 (5º). _(B3, tabelas de maiores oscilacoes, 30/12)_
 
 **Já vinham de pregões anteriores**
 
 - **Crédito: prêmio alto.** CGEE13 (Companhia Estadual de Geracao de Ener…, debênture incentivada): taxa indicativa da ANBIMA de 30/12 a IPCA+ 16,92%, 967 pb acima do juro real de mercado na duration de 5,1 anos; na B3, negócios de 30/12 a IPCA+ 17,25% em R$ 9,0 mi. _(ANBIMA e B3, taxa indicativa de debêntures (ANBIMA) e DAP (B3), 30/12 · 2º pregão seguido)_
+- **Prévia de índice.** 2ª prévia do Ibovespa publicada: entram ninguém; saem ninguém. Nenhum ativo do livro entra ou sai. _(B3, Previa, 30/12 · 20º pregão seguido)_
 
 ## Índices
 
@@ -58,16 +59,16 @@ Saldo = compras menos vendas, somando todos os mercados da B3. A B3 divulga com 
 
 | Contrato | Ajuste | Variação | Contratos em aberto |
 |---|---:|---:|---:|
-| DI1F27 | 13,655% | +0,0 pb | - |
-| DI1F28 | 13,357% | -6,2 pb | - |
-| DI1F29 | 13,216% | -6,2 pb | - |
-| DI1F30 | 13,385% | -5,6 pb | - |
-| DI1F32 | 13,646% | -0,2 pb | - |
-| DI1F35 | 13,765% | +2,7 pb | - |
-| DAPK33 | 7,350% | +0,5 pb | - |
-| DAPQ30 | 7,095% | -4,0 pb | - |
-| DOLF27 | 5.676,80 | -0,01% | - |
-| INDG27 | 170.514,00 | -0,15% | - |
+| DI1F27 | 13,655% | +0,0 pb | 8.884.278 |
+| DI1F28 | 13,357% | -6,2 pb | 5.121.489 |
+| DI1F29 | 13,216% | -6,2 pb | 3.900.009 |
+| DI1F30 | 13,385% | -5,6 pb | 1.990.100 |
+| DI1F32 | 13,646% | -0,2 pb | 1.373.850 |
+| DI1F35 | 13,765% | +2,7 pb | 786.400 |
+| DAPK33 | 7,350% | +0,5 pb | 257.662 |
+| DAPQ30 | 7,095% | -4,0 pb | 477.302 |
+| DOLF27 | 5.676,80 | -0,01% | 722.967 |
+| INDG27 | 170.514,00 | -0,15% | 166.690 |
 
 DI1 = DI futuro (taxa prefixada); DAP = cupom de IPCA (juro real); DOL = dólar futuro; IND = Ibovespa futuro. pb = ponto-base (0,01 ponto percentual).
 
@@ -117,7 +118,7 @@ x média = volume do dia dividido pela média dos pregões anteriores no histór
 | SMAL11 | 99,75 | -0,25% | - |
 | RARA11 | - | - | - |
 
-- Paridade: RARA11 +0,32% contra REMX em reais +0,39% (lá fora -0,25%, câmbio +0,64%); desvio de -0,07%. Fechamentos em horários diferentes: é aproximação.
+- Paridade: RARA11 +0,32% contra REMX em reais -0,32% (lá fora -0,25%, câmbio -0,07%); desvio de +0,64%. Fechamentos em horários diferentes: é aproximação.
 
 **Volume fora do padrão no mercado:** DESK3 3,3x (+0,09%), DXCO3 2,4x (-0,47%), BMGB4 2,1x (-1,63%).
 
@@ -186,6 +187,7 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - Comunicado (28/12): LEILÃO DE VENDA DE ATIVOS  POR DETERMINAÇÃO JUDICIAL
 - Comunicado (29/12): LEILÃO DE VENDA DE AÇÕES
 - Comunicado (30/12): LEILÃO DE VENDA DE AÇÕES
+- 2ª prévia do Ibovespa: entram ninguém; saem ninguém
 
 ## Renda fixa na plataforma eletrônica (87 papéis, R$ 358,7 mi)
 
@@ -203,19 +205,13 @@ Por classe, mediana das taxas de referência dos papéis. Taxa de referência: n
 - quadro de posições em aberto: aguardando
 - saldo de aluguel: aguardando
 - empréstimos do dia: aguardando
-- aluguel por corretora: aguardando
-- Custody: aguardando
-- DIover: aguardando
+- aluguel por corretora: ignorado
 - DeadlineDepositSecurities: aguardando
-- posições em aberto (opções e futuros): aguardando
-- IbovespaStockBiggestHighs: aguardando
-- IbovespaStockBiggestLow: aguardando
 - cadastro de instrumentos: aguardando
 - Register: aguardando
 - RepurchaseDealings: aguardando
 - Stock: aguardando
 - Posição em aberto de derivativos por tipo de investidor (estrangeiro, institucional, pessoa física): não existe no Boletim Diário do Mercado; procurado nas 69 tabelas e no texto dos 11 cadernos em 30/09/2026.
 - Fluxo por tipo de investidor sai acumulado no mês e com dois pregões de atraso; o saldo de um dia é a diferença entre dois acumulados seguidos.
-- Carteira de índice: a B3 não publicou a tabela neste pregão; valem os pesos de 29/12.
 - RARA11: a B3 não publica valor de referência da cota (IOPV) para este ETF no boletim.
 - Paridade de MELI34: sem a barra de 30/12 de MELI nas séries do livro.
