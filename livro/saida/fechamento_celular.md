@@ -1,59 +1,59 @@
 ```
 VARIAÇÃO %       últ  dia   1s   1m  YTD
 UCITS (USD)
-VWRA   Mundo  182,40 -0,4 +0,3  0,0 +6,9
-CSPX   S&P500 795,37 -0,5 +0,3 +0,5 +7,7
-CNDX   Nasdaq  1.590 -0,7 -0,1 +2,6 +8,3
-VHYA   AltDiv 104,14 -0,2 +0,8 -0,5  +12
-WUTI   Utilit  70,36 -0,2 -0,1 +0,6 +6,3
-RBOT   Robot   18,44 +0,1 +0,8 -0,8  +13
-IUAA   RF EUA   5,68 -0,1 -0,1 -0,4 -1,3
-IB01   T-bill 123,26  0,0 +0,1 +0,4 +3,7
+VWRA   Mundo  181,52 -0,5 -1,0 -1,5 +6,4
+CSPX   S&P500 789,74 -0,7 -1,3 -1,3 +6,9
+CNDX   Nasdaq  1.577 -0,8 -1,9  0,0 +7,4
+VHYA   AltDiv 103,78 -0,3 -0,2 -1,5  +12
+WUTI   Utilit  69,79 -0,8 -1,2 -1,0 +5,5
+RBOT   Robot   18,33 -0,7 -1,0 -3,4  +12
+IUAA   RF EUA   5,65 -0,4 -0,5  0,0 -1,8
+IB01   T-bill 123,28  0,0 +0,1 +0,4 +3,7
 ETFs EUA (USD)
-SPY    S&P 50 729,74 -0,9 -0,6 -0,1 +8,2
-QQQ    Nasdaq 669,63 -0,8 -1,1 +1,9 +9,6
-SMH    Semis  437,14 -1,6 -3,2 -2,4  +22
-SOXX   SOXX   137,82 -1,5 -3,7 +0,1  +38
-XLK    Tech S 165,20 -0,7 -1,0 +2,2  +15
-VGT    Tech V 107,48 -0,6 -0,8 +1,4  +15
-IGV    Softwa 105,66 +1,0 +2,0 +7,0  0,0
-BOTZ   Roboti  30,89 -1,5 -1,4 -1,0  -15
+SPY    S&P 50 723,32 -0,9 -2,3 -1,8 +7,2
+QQQ    Nasdaq 662,78 -1,0 -2,7 -0,9 +8,4
+SMH    Semis  431,48 -1,3 -3,8 -7,4  +20
+SOXX   SOXX   135,68 -1,5 -4,3 -6,2  +36
+XLK    Tech S 163,23 -1,2 -2,6 -1,2  +14
+VGT    Tech V 106,20 -1,2 -2,5 -1,8  +13
+IGV    Softwa 104,82 -0,7 -0,1 +5,0 -0,8
+BOTZ   Roboti  30,82 -0,2 -3,3 -1,4  -15
 Temáticos: quântica e metais (USD)
-QNTM   Quantu  24,78 +0,1 +0,6 +8,8 -1,2
-QANT   Quantu   5,00 -0,2 +0,3 +3,2 -1,1
-WQTM   Quantu  31,27 -0,9 -1,2 +9,6 +4,4
-WQTMUS Quantu  26,28 +0,3 -0,2  +11 +2,4
-QTUM   Quantu 126,00 -0,4 -1,5 +2,0  +16
-REMX   Terras  47,22 -0,3 -0,7 +5,2  -35
+QNTM   Quantu  24,55 -0,9 -1,2 +3,6 -2,2
+QANT   Quantu   4,97 -0,5 -0,9 +0,6 -1,6
+WQTM   Quantu  31,11 -0,5 -2,0 +5,1 +3,9
+WQTMU* Quantu      -    -    -    -    -
+QTUM   Quantu 124,40 -1,3 -3,3 -2,2  +14
+REMX   Terras  48,45 +2,6 +2,5 +3,2  -33
 EUA · Semicondutores e óptica
-NVDA   Nvidia 136,67 -2,5 -2,9  -10  -26
-AMD    AMD    473,05 -0,8 -3,0  +11 +121
-AVGO   Broadc 393,69 -1,1 -1,5  +22  +15
-MRVL   Marvel 157,96 -1,0 -4,0 +9,0  +86
-INTC   Intel   56,57 -1,6 -2,5 -4,4  +53
-MU     Micron 698,22 -2,0 -9,4 +1,1 +145
-TSM    TSMC   341,52 -0,3 -2,4 -6,2  +14
-GFS    Global  38,00  0,0 -0,1 -0,1 +9,6
-LITE   Lument 620,41 -1,0 -3,7  +13  +68
-COHR   Cohere 244,60 -1,5 -6,5 +0,8  +33
-NOK    Nokia    8,27 +0,3 -0,3 +4,5  +28
+NVDA   Nvidia 135,02 -1,2 -4,8  -14  -27
+AMD    AMD    465,98 -1,5 -3,1 +0,5 +118
+AVGO*  Broadc      -    -    -    -    -
+MRVL   Marvel 155,96 -1,3 -2,9 +1,5  +84
+INTC   Intel   55,44 -2,0 -2,9  -11  +50
+MU*    Micron      -    -    -    -    -
+TSM    TSMC   339,52 -0,5 -2,5  -10  +13
+GFS*   Global      -    -    -    -    -
+LITE*  Lument      -    -    -    -    -
+COHR*  Cohere      -    -    -    -    -
+NOK    Nokia    8,15 -1,3 -1,6 +0,1  +26
 EUA · Tecnologia e plataformas
-META   Meta   705,19 -2,3 -3,4  +11 +7,2
-GOOGL  Google 282,05 -1,2 -2,5 -4,4 -9,6
-AMZN   Amazon 271,84 -0,8 -0,5 +5,1  +18
-PLTR   Palant 212,92 +2,1 +2,4  +26  +20
-TSLA   Tesla  387,54 +0,9 -1,6 -6,3  -14
-BABA   Alibab  81,55 -0,2 -4,2 -7,4  -44
+META   Meta   701,18 -0,6 -4,8 +8,3 +6,6
+GOOGL  Google 280,84 -0,4 -4,1 -6,3  -10
+AMZN   Amazon 270,05 -0,7 -1,5 +2,9  +17
+PLTR   Palant 211,00 -0,9 +1,4  +17  +19
+TSLA   Tesla  390,89 +0,9 -0,7 -7,9  -13
+BABA   Alibab  82,22 +0,8 -3,6 -7,1  -43
 EUA · Bancos
-JPM    JPM    308,26 -0,9 -0,2 -4,4 -2,5
-BAC    BofA    46,66 -1,1 -0,5 -3,4  -13
+JPM    JPM    305,20 -1,0 -2,0 -5,8 -3,5
+BAC    BofA    46,45 -0,5 -2,1 -4,0  -14
 EUA · Consumo, energia e indústria
-KO     Coca    94,07 -0,7 +0,5 -1,4  +38
-CVX    Chevro 213,12 -0,9 +2,2 +0,5  +45
-MMM    3M     188,38 -1,2 +1,6 -0,9  +20
+KO     Coca    93,31 -0,9 -0,8 -0,7  +37
+CVX*   Chevro      -    -    -    -    -
+MMM    3M     185,86 -1,4 -0,6 -2,6  +18
 Hipótese (ETF país, a confirmar)
-EWY    Coreia 123,80 -0,8 -2,8 -3,3  +44
-MCHI   China   46,88 +0,5 -0,9 -0,5  -20
+EWY    Coreia 123,29 -0,4 -2,7 -6,5  +43
+MCHI   China   47,33 +1,0 -0,6 +0,5  -20
 BR (R$)
 EQTL3  Equatr  34,72 -0,3 -0,7  -10 -9,3
 SAPR4  Sanepa   6,63 +0,9 +1,1 -3,8  -14
@@ -75,12 +75,12 @@ DIRR3  Direc    8,89 +0,8 -5,2  -13  -37
 MRVE3  MRV      4,69 +1,3 -0,8  -19  -40
 CURY3  Cury    26,76 +0,6  0,0 -7,3  -11
 Macro
-USDBRL USD/BR 5,7252 +0,9 +1,4 +2,8 +4,5
-DXY*   DXY    106,81 +0,4 +0,7 +2,7 +8,7
-BRENT  Brent   86,98 -2,7 -4,0 -3,8  +43
-BTC    BTC    48.196 +0,3 +2,5  -19  -45
-ETH    ETH     1.555 +1,2 +2,0 -6,5  -48
-MINER* Mineri  88,50 -0,2 -0,6 -2,4  -17
+USDBR* USD/BR      -    -    -    -    -
+DXY*   DXY    107,00 +0,2 +0,6 +2,5 +8,9
+BRENT* Brent   86,98 -2,7 -4,0 -3,8  +43
+BTC    BTC    49.258 -1,4 +0,1  -17  -44
+ETH    ETH     1.586 -0,5 +1,7 -4,5  -47
+MINER* Mineri  88,30 -0,2 -0,7 -2,7  -18
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P

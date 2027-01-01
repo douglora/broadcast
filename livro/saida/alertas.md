@@ -1,18 +1,14 @@
-ALERTAS · intradia
+ALERTAS · Fechamento 18h
 
-(pendente de slot anterior) [ATENÇÃO] E05 · JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027
-Yahoo Finance · 30/12 13h32 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Morgan Strategist Shares Financial Insights and Investment Outlook for 2027 As New Yorkers look ahead to 2027, building financial security and making informed money decisions are more important than ever.
-  – Morgan's 2027 Outlook, titled The Price of Progress.
-  – Copyright 2026 Nexstar Media, Inc. All rights reserved.
-  – This material may not be published, broadcast, rewritten, or redistributed.For the latest news, weather, sports, and streaming video, head to PIX11.
-Link: https://finance.yahoo.com/markets/articles/j-p-morgan-strategist-shares-163254422.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: JPM
-Como falar: 'saiu no Yahoo Finance: J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 30/12 13h32
-ids: E05-JPM-0f64f83d51-2026-12-30
+[CRÍTICO] C07 · UST ABRIU: 2y +15 bps · 10y +15 bps · 30y +12 bps (31/12)
+2y 4,98 · 10y 5,21 · 30y 5,59 · 2s10s +23 bps
+Transmissão: IUAA (iShares US Aggregate Bond, duração ~6) ≈ -0,9%; pressiona múltiplo de CNDX/RBOT, fortalece DXY e pesa no real
+Por que importa: o 10 anos americano é a taxa de desconto do mundo; toda nota de estratégia global abre por ele
+Ativos: IUAA ↓ · CNDX ↓ · RBOT ↓ · USD/BRL ↑
+Como falar: 'o juro americano subiu: o bond em dólar marca para baixo e as ações de crescimento perdem múltiplo'
+Fonte: Treasury.gov CMT 31/12
+Push: [CRÍTICO] UST ABRIU · detalhe na sessão
+ids: C07-UST-abriu-2026-12-31
 
 (pendente de slot anterior) [ATENÇÃO] E05 · BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.
 Yahoo Finance · 31/12 11h35 · fonte única · licença: resumo
@@ -45,35 +41,69 @@ Como falar: 'saiu no Yahoo Finance: If You Invest $200 Per Month in Coca-Cola, H
 Fonte: Yahoo Finance 31/12 08h22
 ids: E05-KO-3983422017-2026-12-31
 
+[ATENÇÃO] E05 · PLTR · Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
+Yahoo Finance · 31/12 16h07 · fonte única · licença: resumo
+Trechos (licença resumo: reescrever, não colar):
+  – Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
+  – Shares of software company Palantir Technologies (NASDAQ:PLTR) climbed above $216 on Wednesday, hitting a record high.
+  – Palantir's earnings per share through the first nine months of 2026 nearly tripled from a year earlier.
+  – The stock, meanwhile, is up about 19% this year as of Wednesday afternoon.
+  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
+  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
+Link: https://finance.yahoo.com/markets/stocks/articles/palantir-stock-just-hit-record-190701761.html
+Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
+Ativos: PLTR
+Como falar: 'saiu no Yahoo Finance: Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easie…; confirmar o número no texto antes de repassar'
+Fonte: Yahoo Finance 31/12 16h07
+Push: Fechamento 18h: 2 alertas de atenção — E05 PLTR, E05 BABA · detalhe na sessão
+ids: E05-PLTR-da44334721-2026-12-31
+
+[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
+GlobeNewswire · 30/12 23h00 · + PR Newswire · licença: integral
+Link: https://www.globenewswire.com/news-release/2026/12/31/3428721/35454/en/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limi.html
+Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
+Ativos: BABA
+Como falar: 'saiu no GlobeNewswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
+Fonte: GlobeNewswire 30/12 23h00
+ids: E05-BABA-b62bb267c0-2026-12-31
+
 Info (só linha no Fechamento):
-· E05 BTC · Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.
-· E05 NVDA · NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027
-· E05 BTC · CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments
-· E05 MU · Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)
-· E05 USDBRL · Dólar fecha 2026 em alta
-· E05 BTC · Can Bitcoin Hold Above $50,000 Going Into 2027?
-· E05 BTC · Bitcoin gets some year-end relief after a historically brutal 2026
-· E05 BTC · Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next
-· E05 BTC · Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027
-· E05 PLTR · Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?
-· E05 NVDA · Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.
-· E05 ETH · Ethereum Price Prediction: NSA Statement Could Help ETH Recapture $1.8K
-· E05 JPM · Dear JPMorgan Stock Fans, Mark Your Calendars for January 14
-· E05 BABA · This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties
-· E05 COHR · Coherent Corp. (COHR) Stock Forecasts
+· T02 VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) perdeu a MM50 pela 2ª sessão: US$ 181,52, já abaixo da MM200 (confirma tendência de baixa)
+· T02 SPY perdeu a MM50 pela 2ª sessão: US$ 723,32, já abaixo da MM200 (confirma tendência de baixa)
+· T02 KO perdeu a MM50 pela 2ª sessão: US$ 93,31, ainda acima da MM200 (tendência longa preservada)
+· E05 ITUB4 · Grandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa
+· E05 UST · Wall Street Extends Losing Streak to Four Sessions as Oil and Copper Surge; Treasury Yields Jump
+· E05 BTC · Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back?
+· E05 BTC · Renda fixa lidera investimentos em 2026 e bitcoin fica em último
+· E05 CVX · Chevron (CVX) Gains As Market Dips: What You Should Know
+· E05 BTC · Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed
+· E05 NVDA · Nvidia closes 2026 down 28%, erases $1.3 trillion in value
+· E05 BTC · Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle
+· E05 AMD · AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027
+· E05 NVDA · Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.
+· E05 GOOGL · The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)
+· E05 NVDA · Wall Street veteran warns Anthropic stock investors about Nvidia
+· E05 INTC · Intel Corporation (INL.DE) stock price, news, quote and history
+· E05 NVDA · Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential
+· E05 AMD · Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating
+· T01 SPY fechou abaixo da média de 200 dias pela 2ª sessão: US$ 723,32 vs MM200 US$ 734,29 (-1,5%)
 · T03 ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª sessão; preço R$ 12,92, -4,2% da MM200, +14% em 12m
 · T03 BRENT formou death cross: MM50 US$ 95,45 cruzou abaixo da MM200 US$ 95,96 pela 2ª sessão; preço US$ 86,98, -9,4% da MM200, +40% em 12m
 · T12 MU: 8 quedas seguidas (-19% acumulado) a US$ 698,22
 
-Suprimidos pelo teto (viram linha do Fechamento): T03-ITSA4-death-2026-12-30 (teto de atenção), T03-BRENT-death-2026-12-30 (teto de atenção), T12-MU-quedas_8-2026-12-30 (teto de atenção)
+Suprimidos pelo teto (viram linha do Fechamento): T01-SPY-perda-2026-12-31 (teto de atenção), T03-ITSA4-death-2026-12-30 (teto de atenção), T03-BRENT-death-2026-12-30 (teto de atenção), T12-MU-quedas_8-2026-12-30 (teto de atenção)
 
 Alertas do dia (todos, com status):
+· pendente  C07 UST — UST ABRIU: 2y +15 bps · 10y +15 bps · 30y +12 bps (31/12)
 · expirado  C01 DI — A curva FECHOU: F30 10 pregões seguidos (-82 bps) (ajuste B3 30/12)
 · expirado  C05 TESOURO — Pre 2029 FECHA 27 bps (PU +0,6%) · Pre 2032 FECHA 18 bps (PU +0,9%) (base 30/12)
-· pendente  E05 BTC — BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoi
-· pendente  E05 KO — KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Co
+· linha     T01 SPY — SPY fechou abaixo da média de 200 dias pela 2ª sessão: US$ 723,32 vs MM200 US$ 7
+· pendente  E05 PLTR — PLTR · Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Th
+· pendente  E05 BABA — BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losse
+· expirado  E05 BTC — BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoi
+· expirado  E05 KO — KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Co
 · expirado  E05 JPM — JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook fo
-· linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: bcb: BCB devolveu 4 de 5 séries (falt
+· linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: 3 séries sem cotação do dia: DXY, BRE
 · linha     T03 ITSA4 — ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª 
 · linha     T03 BRENT — BRENT formou death cross: MM50 US$ 95,45 cruzou abaixo da MM200 US$ 95,96 pela 2
 · linha     T12 MU — MU: 8 quedas seguidas (-19% acumulado) a US$ 698,22
@@ -85,6 +115,9 @@ Alertas do dia (todos, com status):
 · expirado  E05 PLTR — PLTR · Key facts: Palantir revenue up 96%; ARK sold about $4 million; Burry repo
 · expirado  E05 AMZN — AMZN · Key facts: Amazon guides $220B 2026 capex; leads Granny Shots ETF at $82.
 · expirado  S01 SISTEMA — coleta do slot manha saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram 
+· linha     T02 VWRA — VWRA (Vanguard FTSE All-World UCITS ETF USD Accumulating) perdeu a MM50 pela 2ª 
+· linha     T02 SPY — SPY perdeu a MM50 pela 2ª sessão: US$ 723,32, já abaixo da MM200 (confirma tendê
+· linha     T02 KO — KO perdeu a MM50 pela 2ª sessão: US$ 93,31, ainda acima da MM200 (tendência long
 · linha     C06 TESOURO — Inflação implícita: implícita 2029 +212 bps acima do Focus · implícita 2032 +205
 · linha     T02 GOOGL — GOOGL perdeu a MM50 pela 2ª sessão: US$ 282,05, já abaixo da MM200 (confirma ten
 · linha     T02 MELI34 — MELI34 perdeu a MM50 pela 2ª sessão: R$ 69,91, já abaixo da MM200 (confirma tend
@@ -92,4 +125,4 @@ Alertas do dia (todos, com status):
 · linha     T12 IUAA — IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)): 6 quedas seguidas (-0,8% a
 · linha     F01 USDBRL — Real cai: USD/BRL 5,7252 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -3,2% na semana: 4.414 CNY/t (30/12)
-· (+138 notícias só manchete, em noticias.md)
+· (+153 notícias só manchete, em noticias.md)
