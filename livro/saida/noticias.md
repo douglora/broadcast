@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 31/12 22h51
+NOTÍCIAS E FATOS · 01/01 15h52
 
-Pernas: noticias ok 17 novas (18 consultas; descartadas: 500 veículo fora da lista, 27 sem ativo, 20 teto) · cvm ok 0 novos de 4 (3 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 16 novas (18 consultas; descartadas: 514 veículo fora da lista, 26 sem ativo, 24 teto) · cvm ok 0 novos de 3 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -23,63 +23,16 @@ Fonte: CVM 30/12
 id: E03-PETR4-1605832-2026-12-30 · status: linha
 
 
-## NOTÍCIAS COM MATERIALIDADE (13)
+## NOTÍCIAS COM MATERIALIDADE (10)
 
-[ATENÇÃO] E05 · PLTR · Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
-Yahoo Finance · 31/12 16h07 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
-  – Shares of software company Palantir Technologies (NASDAQ:PLTR) climbed above $216 on Wednesday, hitting a record high.
-  – Palantir's earnings per share through the first nine months of 2026 nearly tripled from a year earlier.
-  – The stock, meanwhile, is up about 19% this year as of Wednesday afternoon.
-  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
-  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
-Link: https://finance.yahoo.com/markets/stocks/articles/palantir-stock-just-hit-record-190701761.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PLTR
-Como falar: 'saiu no Yahoo Finance: Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easie…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 31/12 16h07
-id: E05-PLTR-da44334721-2026-12-31 · status: pendente
-
-[ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
-GlobeNewswire · 30/12 23h00 · + PR Newswire · licença: integral
-Link: https://www.globenewswire.com/news-release/2026/12/31/3428721/35454/en/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limi.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no GlobeNewswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
-Fonte: GlobeNewswire 30/12 23h00
-id: E05-BABA-b62bb267c0-2026-12-31 · status: pendente
-
-[ATENÇÃO] E05 · BTC · Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K.
-Yahoo Finance · 31/12 11h35 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Bitcoin (CRYPTO:BTC) sank to as low as $40,900 in early December amid concerns that AI and quantum computers could eventually crack its encryption.
-  – It has recovered a bit since then, trading at about $49,000 as of Dec.
-  – In a recent Schwab Network interview, he set a Bitcoin price target of $150,000 by the end of 2027, citing several potential growth catalysts for the cryptocurrency.
-  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
-  – Why Zheng expects Bitcoin to hit $150,000 next year Zheng pointed out that Bitcoin has historically moved in four-year cycles.
-  – Its all-time high of $126,200 in October 2025 came about four years after the high of its previous bull cycle, which was nearly $69,000 in November 2021.
-Link: https://finance.yahoo.com/markets/crypto/articles/forget-ai-quantum-encryption-fears-143502429.html
+[ATENÇÃO] E05 · BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+TradingView (Reuters) · 01/01 10h33 · fonte única · licença: manchete
+Link: https://www.tradingview.com/news/cointelegraph:f64151c24094b:0-us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: BTC
-Como falar: 'saiu no Yahoo Finance: Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 31/12 11h35
-id: E05-BTC-f8724a4862-2026-12-31 · status: expirado
-
-[ATENÇÃO] E05 · KO · If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years
-Yahoo Finance · 31/12 08h22 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Now it's flashing again, for an under-the-radar company less than 1/100th the size of the first stock it flagged.
-  – Here's what we know: Over the past 10 years, KO shares have gained an average of 8.8% per year, while their quarterly payout has grown an average of 4.2% per year.
-  – Assuming history more or less repeats itself, starting with its current dividend yield of 2.25%, we have enough information to figure out what we want to know.
-  – In that scenario, you would have been paid a total of $2,950.78 in dividend income -- pocketing none of it -- with the final year's total receipts reaching $579.63.
-  – All told, the position would be worth nearly $41,700 with dividend reinvestment, with almost $4,000 of that ultimately coming from dividends rather than price appreciation.
-Link: https://finance.yahoo.com/markets/stocks/articles/invest-200-per-month-coca-112202161.html
-Por que importa: provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
-Ativos: KO
-Como falar: 'saiu no Yahoo Finance: If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate O…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 31/12 08h22
-id: E05-KO-3983422017-2026-12-31 · status: expirado
+Como falar: 'saiu no TradingView (Reuters): US Bitcoin ETFs post first annual net outflows as investors pull $7.3B; confirmar o número no texto antes de repassar'
+Fonte: TradingView (Reuters) 01/01 10h33
+id: E05-BTC-c809c154d1-2027-01-01 · status: pendente
 
 [ATENÇÃO] E05 · JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027
 Yahoo Finance · 30/12 13h32 · fonte única · licença: resumo
@@ -182,53 +135,24 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (147)
+## OUTRAS NOTÍCIAS (só manchete) (118)
 
+· COHR Coherent (COHR) Dropped, So What Is Driving Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-dropped-driving-attention-180723413.html
+· BTC Has Buying Bitcoin on New Year’s Day Historically Paid Off? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/buying-bitcoin-day-historically-paid-172932098.html
+· NVDA AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html
+· PETR4 Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje (InfoMoney) https://www.infomoney.com.br/mercados/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje/
+· BTC Bitcoin Likely Bottomed, but Its 2027 Climb Faces Hurdles: CryptoQuant (TradingView (Reuters)) https://www.tradingview.com/news/benzinga:13592efb3094b:0-bitcoin-likely-bottomed-but-its-2027-climb-faces-hurdles-cryptoquant/
+· BTC Bitcoin Core 32.2 fixes multisig files older wallets could not open (TradingView (Reuters)) https://www.tradingview.com/news/99Bitcoins:74c1b1c47094b:0-bitcoin-core-32-2-fixes-multisig-files-older-wallets-could-not-open/
+· BTC Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (TradingView (Reuters)) https://www.tradingview.com/news/cointelegraph:68f529d92094b:0-bitcoin-mining-difficulty-posts-first-annual-decline-as-ai-reshapes-the-industry/
+· INTC Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/intel-ceo-admitted-cutting-edge-153554242.html
+· NVDA Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/nvidia-9-3-times-forward-143714218.html
+· PETR4 Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras (Money Times) https://www.moneytimes.com.br/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-mazv/
+· BBAS3 Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise (Estadao) https://www.estadao.com.br/em-alta/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/
+· AMZN Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amazon-only-hyperscaler-stock-beat-141237164.html
+· CVX Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors? (Yahoo Finance) https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html
+· PETR4 Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira (Estadao) https://www.estadao.com.br/economia/negocios/petrobras-reducao-preco-querosene-de-aviacao/
+· MU AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much (Yahoo Finance) https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWtnTGYtZ2JPM1d4YmJHX0w4aGpuLVUtbFBNa2RCZTJ3amtHWGN3TWgxLWMybTJvcEJfRzdCblZqNS1Mdk54cWFWdGlWVVdmSFlzOFh4WXRyNTE4SGQwUGgxRlh2M2E0dVNqUThxcXA4aXI5NFNhekZPeWlaT25fZmpCSXN4TUdLN3RlNWpuYWR3eE93dUow?oc=5
 · ITUB4 Grandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa (Estadao) https://www.estadao.com.br/economia/coluna-da-broad/grandes-bancos-perdem-valor-de-mercado-na-b3-em-2026-mas-itau-destoa/
-· UST Wall Street Extends Losing Streak to Four Sessions as Oil and Copper Surge; Treasury Yields Jump (TradingView (Reuters)) https://www.tradingview.com/news/binance_news:59e111e4a094b:0-wall-street-extends-losing-streak-to-four-sessions-as-oil-and-copper-surge-treasury-yields-jump/
-· BTC Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-erased-6-years-price-223005628.html
-· BTC Renda fixa lidera investimentos em 2026 e bitcoin fica em último (Poder360) https://www.poder360.com.br/poder-economia/renda-fixa-lidera-investimentos-em-2026-e-bitcoin-fica-em-ultimo/
-· CVX Chevron (CVX) Gains As Market Dips: What You Should Know (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/chevron-cvx-gains-market-dips-214504074.html
-· BTC Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:3fc4be00e094b:0-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-and-treasury-yields-climbed/
-· NVDA Nvidia closes 2026 down 28%, erases $1.3 trillion in value (Investing.com) https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100
-· BTC Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/claude-predicts-much-bitcoin-could-205645025.html
-· AMD AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html
-· NVDA Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. (MarketWatch) https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28
-· GOOGL The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade) (Seeking Alpha) https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade
-· NVDA Wall Street veteran warns Anthropic stock investors about Nvidia (Yahoo Finance) https://sg.finance.yahoo.com/news/wall-street-veteran-warns-anthropic-190300198.html
-· INTC Intel Corporation (INL.DE) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/INL.DE/
-· NVDA Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential (Yahoo Finance) https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUtJeWQ1V1N5bjVOQkgwVTR6UU1VRWU2Z3pMVzNZQms1c3RqekZJdllqMnIyNTF5MWJHUkprbldLTER5Rk5yTzVzQUMxTnUxZjY0MXRIMXdmclFsNVVsVVREb2Vjb1BKZkM2SDcyNGVWSEVodjBUa3JfSGZhQ0c4OHlTUC1WMUUzY1BRQ3VtRVRUMVVFa1NKX096SEoycXh3a0IxM3phODg4dw?oc=5
-· AMD Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkpWRFRibjhFRmd1OS1EeF9qcnBEa1BacGp6Q05pZ2hta0t4VmMzaHhlaGhEdkNsM0FTM0dqR3BkQUtWcDNaa3ZBLWpqOFVWT0NyVFRRZEJJTE9QYnZzNHpSdkxfckZuaFJsV0RCQVhnOXhuZEJ5cWlzNC1Cc0poRFI1bTJpUHRISzNudHhpQm5EQmw0T1E?oc=5
-· BTC Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas. (Barron's) https://www.barrons.com/articles/stocks-investing-bitcoin-gold-china-09a90429
-· NVDA NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027 (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/nvidia-d-wave-2-explosive-190500184.html
-· BTC CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments (The Block) https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106
-· MU Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU) (Seeking Alpha) https://seekingalpha.com/article/4981354-wall-street-fears-the-memory-cycle-but-micron-just-locked-in-172-billion
-· USDBRL Dólar fecha 2026 em alta (g1) https://g1.globo.com/jornal-hoje/video/dolar-fecha-2026-em-alta-15375264.ghtml
-· BTC Can Bitcoin Hold Above $50,000 Going Into 2027? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-hold-above-50-000-163815877.html
-· BTC Bitcoin gets some year-end relief after a historically brutal 2026 (Yahoo Finance) https://ca.finance.yahoo.com/news/bitcoin-gets-some-year-end-relief-after-a-historically-brutal-2026-162432554.html
-· BTC Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-cryptocurrency-151424784.html
-· BTC Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/two-record-streaks-sending-crucial-150401059.html
-· PLTR Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-doubled-june-144257884.html
-· NVDA Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher. (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/wall-street-thinks-nvidia-hit-142002798.html
-· ETH Ethereum Price Prediction: NSA Statement Could Help ETH Recapture $1.8K (Yahoo Finance) https://ca.finance.yahoo.com/news/ethereum-price-prediction-nsa-statement-140917562.html
-· JPM Dear JPMorgan Stock Fans, Mark Your Calendars for January 14 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/dear-jpmorgan-stock-fans-mark-140004278.html
-· BABA This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/week-e-commerce-alibaba-faces-123727066.html
-· COHR Coherent Corp. (COHR) Stock Forecasts (Yahoo Finance) https://ca.finance.yahoo.com/research/reports/ARGUS_3813_QuantitativeReport_1798588800000
-· NVDA Nvidia: The Center Of The AI Trade Going Into 2027 (NASDAQ:NVDA) (Seeking Alpha) https://seekingalpha.com/article/4981346-nvidia-the-centre-of-the-ai-trade-going-into-2027
-· UST US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:0faa89938094b:0-us-weekly-treasury-wrap-iran-strike-jitters-lift-yields-to-six-week-high-with-dollar-at-multi-year-peak/
-· ETH Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It (The Block) https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979
-· BTC Bitcoin Reclaims $50,000 on Signs of Consensus on New Security (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security
-· PETR4 Petrobras (PETR4) recebe R$ 14,8 bilhões de uma vez; entenda de onde vem o dinheiro (Suno Noticias) https://www.suno.com.br/noticias/petrobras-petr4-subvencao-diesel-dezembro-2026/
-· NVDA Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html
-· BTC 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes (CoinDesk) https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes
-· BTC Bitcoin jumps above $51,000, and ZEC and DASH steal the show (CoinDesk) https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show
-· AVGO Broadcom Inc. (AVGO) stock price, news, quote and history (Yahoo Finance) https://sg.finance.yahoo.com/quote/AVGO/
-· ETH Current price of Ethereum for December 31, 2026 (Fortune) https://fortune.com/article/price-of-ethereum-12-31-2026/
-· MRVL Marvell (MRVL) Up 2.6% Since Last Earnings Report: Can It Continue? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-2-6-since-153004021.html
-· INTC Intel Corporation (INTC) stock price, news, quote and history (Yahoo Finance) https://sg.finance.yahoo.com/quote/INTC/
-· BTC Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD) (Seeking Alpha) https://seekingalpha.com/news/4687835-odds-of-a-quantum-resistant-bitcoin-upgrade-rise-after-early-draft-proposals
-· BTC Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old (Yahoo Finance) https://news.google.com/rss/articles/CBMipAFBVV95cUxOckc1Vi1ZUEt5eFltLUgwb3Voa3Z5MzV0V1R4a3UwSzhoYTZqZVZLa05aNkcxTmdjU05sVlpmV1J3UlRXNFRPcmcwdURnN1AxcTRKNW8yOGhkVWdzUW00ejNKeEVNNngwSUlEbkN3TndGbng5ZXVRN3ZfWm8xS3hrS2ZfbHZKdVUtTmpCTlVIRzMxcVFRZlM0WFYwSlhrMHp6RzlUdA?oc=5
-· META Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges (Yahoo Finance) https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlVyaF9aZFhvSGdnMnhzQjh2V3h2OXdCN3dBT041R3BGLTFzTm5aZkpXd0hIOEZENkFtMnhyOWtMZ3dLaWpWSFktbHBtSWNIQTZWenVMa1NSbVUtZmEzdWEyb3k5dFdUaUxqb2JXdUdteU5YN0hzYlozb1BrQ0ZRTURyVENkQmdnVlgtWk1oX3BobTBoa3c?oc=5
 · TSM Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant (TradingView (Reuters)) https://www.tradingview.com/news/tradingview:3eccb779c0ec8:0-key-facts-tsmc-revenue-rose-63-5-ark-added-shares-plans-texas-plant/
 · MCHI Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags (Bloomberg) https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags
 · TSLA Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case (TradingView (Reuters)) https://www.tradingview.com/news/stocktwits:4f1ff72eb094b:0-longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/
@@ -244,4 +168,33 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · ETH 'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets (The Block) https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064
 · NVDA Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:38ec057b4094b:0-cathie-wood-s-ark-raises-tsmc-stake-29-while-halving-nvidia/
 · USDBRL Dólar sobe após ata do Fed hawkish e pressiona o dólar canadense (Investing.com) https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmFIb3I0ckRkclBWYVZWTjJWUWY3THNDMUZKdWR6eTBnN3JBZVRJQWZyd2wyNk16SVhqT3dtQjFBRlNPT2pGVmxaOWk1SkUwTUo4Q0lBbXVHR0ZCbVY5Z25sQnBUVjRueVJtdXNXdzRJVXJSeTQ5bWd4SlRNYU5Gdll3Q3N2Tlpma3QxdXNrZUV4b1FYOS14YkJBenhtM3Q5TEUzcFFfNnliUklQcUVna0NVdw?oc=5
-· (+87 manchetes; lista completa em eventos/noticias.json)
+· USDBRL Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026 (Money Times) https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZ1Q09CYkVheko1Ykl5S0prWFZTT1o4UVBGdXZuR2J1N1l1Sjk3SGlicUhGVGN4NnE1Q1dKXzdHNEZZVk9RYzZnS2t3SEJKQndnSmxjc215M2lYTlluMWd4NDNKMG9ObGpDeHdEb0pkOW9qdHRRUTZ6VXpMR1BrR3RZQ055dFJqVzNGV2w0TWFSRlRCYXpLVzJrYnNMaWZxU04zZFJQZE5GRERBdmhCWFNHODFTQQ?oc=5
+· LITE Lumentum Holdings Inc. (LITE) Stock Forecasts (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHZWRkV5N1ktR08tME9IczdwUWpfTXFNUU9aT0FsMkxtUzVYRjNYbkVzOTAtRnV5RUtOMmVzeHB0SmV2cjRSMm9fZUFWNnI1NzF3OGhkMlprQjNzUk1JS1dWbFZ4c1ZMTkFCNDBaekNmcUVSOTVIXzFwTzlfWXp0WWE3M0FNaC1zMWhxRmtiaGdmaXc?oc=5
+· MU Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDFUWkwxWXNWS29tc0ZxSVdwalhxcThLWFQ0NXJxSm5KVVFsT3Y2dnp5SEFqX0JRRTJDSUV0RTl2UDRBUWxfczhOQy1PN09XZ1JYSEtqdjdQOUFxZGtRdFozamFORHJWUEJTUm4zbWdvV3BUZUU4dkRhUlZjTDdKNkFCSFp4aEo5clJ3eE9WTnFWbkRpYUFsbWFB?oc=5
+· PLTR Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says (MarketWatch) https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNGTWx2VkpWaGM2UllTcy1GQ0x4bGkwXzh1anJYeHBPaldHSHdFeTRaOXhSQjdLTHNaeE54WXh1QlNFdkdKTHNzQml3bllwdEp2dG1mbU9XU1Eza3NtT3lqMmZGQmw4VVRHYUJwVG8yOEVpRWVHMTc1OTcxeGlhUkpuTXdYdU95Rko4LVUxWFJzR19XcVdpZlN2c1JvbU84U1l5SlZwejFlbG1NVmdVRjJUREZMY1ZhN0o5Sm1NLUJPeDVQYUFJX1dxRFhFOGhGQ2c?oc=5
+· USDBRL Dólar sobe a R$5,7270 na última sessão do ano e acumula alta de 4,34% em 2026 Por Reuters (Investing.com) https://news.google.com/rss/articles/CBMiowFBVV95cUxNQURWWF9oN0dmeWdJZElvZ0RjUHhqYVFZNVRER2FHVUppNDRhRFZNQkdQYzhwS0dWdUx6S1VSbUNuYUdxSDN2dDFRNkk4UzRnU1hUMGstN3I3OWZDRm52eHdJRF91RmJuX3JCWFY5eGE1YWNkdUFvVkswYjZTenBEcXdmaHh0TW4tV3k0TXdLeE8zdjltcUVMOVVoNUJBdlltVXI4?oc=5
+· TESOURO Taxas do Tesouro Direto caem após Caged fraco; Fed indica mais altas de juros (InfoMoney) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHAybHJ3ZXdMYm83YnR3MDNsR0VHenRCOFFFOENNRmxsUUkwbGRlN2Q1WDE5ZWFwd292aWdSaDVVWlhtWHNvb2tma2g1LUUyOUc2VFJZa1RJRERMVDg4enlRWmtlb053azRUUnZRSk50Sk9jdlpUdm9jSUFFcDVwUGgwZ0NXT2ItamhQV1l4YUnSAZYBQVVfeXFMUF9TY1pBY2tMOWVabEsxdFNwYXdsZy1PcUotMU9mMGt3SmVjclFiRHE4UXUxQVVlR2hQZndpenB4cE1kWkFsQmM3blgxZDRvQnBnZ01EZG9tMFUxdjd6ekZHRGhlNGU4MTFwWUxHZ0RTVWVlR1pOUE5qVmgxV05xMUlheGJPbFZyLWN6ZV9iZm5MSWRseEJR?oc=5
+· USDBRL Dólar hoje recupera alta em dia de disputa pela Ptax (InfoMoney) https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5
+· AVGO Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUE0UUVZbE01OGVHOHl0RHNYTTZESjhNOXJzdWR4djNXRVhHRzFvMURYWGVLd0VuXzZ0YS1ydlRndWdJbElrZ0N1TW5lMm56a2tiLW1oS0cxLXZCZEUzNkg2a2x4bVZJRm1qY0Jmcjk3bkY4VTVaNjRFSGVyZTZuNjlYMnVmRkYxdFhBS2tUM25KWVdqRUZ4UTNuU00?oc=5
+· NVDA Prediction: Nvidia Will Be Worth This Much by Year-End 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxNVG93U3BVSDNMa2lBWHRVc1FEVHBUY2thalZaSGRJeTFxM3ZXMGhjSWd1R2dfTWYyc2s0ZDhMNmVDYXZhbHRuekZuU1JrVU1FWDh3dzNoVWdtM3R6ZGNlMnZ1VnhtbDR6eFRQTWtCQjZjSVVaTDQyS3FGNEk4blZZVDU0OHd6WTR0eF9MSzZ6YkhsOXRkZ1ZTNlNFc1lqZw?oc=5
+· USDBRL Dólar sobe 4,3% em 2026 e fecha a R$ 5,727; Bolsa opera em baixa (Folha de S.Paulo) https://news.google.com/rss/articles/CBMixgFBVV95cUxNblA4dlZ6RExFSmRlbUp1QjViandvdkR6VG5UYzVqb3lKRXNWWUZQSzZYTEg0RG00Y3lCdU5wU2ZjNEZLYXF0di1CczVwQ2hkTFkxZjlYdG9wRGRZWG9ucEMyeDlraWdZZlFFMHFkUHgxZUplQ01tT01QdHQ0Y0oydjdYWXdUNmNHcTktWEFIQml5ZmE5RXRGSkVFZDV1QjF1eWE0V3ZnOWw2Y1JCV0tzc3NfVFo4M2YtRzVOTWg3U05oalJoZEE?oc=5
+· UST Short-term Treasury yields inch lower as investors assess Fed minutes (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5
+· USDBRL Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4% (Exame) https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/
+· AMZN Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027
+· TSLA Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html
+· BAC Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026 (CNBC) https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html
+· USDBRL Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18% (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-086-pressionado-por-dolar-forte-e-rendimentos-dos-treasuries-davs/
+· MRVL Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html
+· BAC The Final Frontier: Bank of America Says Buy These 2 Space Stocks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html
+· USDBRL Ouro cai com dólar forte e expectativa de juros mais altos nos EUA (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/ouro-cai-com-dolar-forte-e-expectativa-de-juros-mais-altos-nos-eua.ghtml
+· MRVL Lumentum (LITE) Hit $1,133.40 in October. Could Marvell’s Offer Match That Price? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-hit-1-133-190001634.html
+· BAC A Bank Of America Recovery Once Took 13 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-recovery-once-took-184505135.html
+· UST The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. (MarketWatch) https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4
+· USDBRL Ibovespa apresenta leve queda no último pregão de 2026 e dólar volta aos R$ 5,70 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-encerra-2026-sob-expectativa-de-novos-sinais-sobre-os-juros-dos-eua/
+· INTC Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-intel-57-even-warren-175502222.html
+· PLTR What Do Palantir's Contract Liabilities Reveal About Future Growth? (Yahoo Finance) https://sg.finance.yahoo.com/news/palantirs-contract-liabilities-reveal-future-175000693.html
+· MU Micron set for eighth consecutive session of losses as shares extend decline (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:485866c7f094b:0-micron-set-for-eighth-consecutive-session-of-losses-as-shares-extend-decline/
+· BTC Bitcoin price prediction 2027: Targets by Maple Finance, StanChart, Nexo, CoinShares (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeTJQa0pBdVpaNVhzTFd1SGVvYWNIcy1CMUZvZWZiRGh1SHYxRVlVMlp4Nm55SGVHaFVaN0wyOVdyX0tXdE1fTFNkZUdVcTg5NDRDcDNsOXVrOG41aGNSbDRUTXJ4RXM0TEZ5LXZWc2l4ZklkWWx5NVoyOFQ0WHI2TGhEM0xYUzdGRVctNng5NW8xUHNoLVk0X2lVaFR0U05pSW5DZzFMbEZuYmxUbFYwUENjZDd0Vm4yeE9VbzNWNElwdkxZbC1fc2k0WlhuTnpLejRV?oc=5
+· BTC Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHYwWUhmQ1paeVRPT1liZU43cnlqUXVJNFhkLWFOUVR6TDh0T0U3TEhPUS1uOVVDaXU0UHpxdDB5MDJfSEpGRDlVZ3gxN1dTTk9TT0diUWNjdzJ4cUlWNEF1WjFqOFFrQVNPR0dySnhvYTZzd0lYOUdNRWRwVnJ6MGRDclBQS1Q1aTM5WG1sNTJWZ1pRM2ZoSnFYa0pvNGFacC1LUWNUNTRYblQ2QW5IaWhuS3ZSaUxwc25TMWdBQk1CcHdkY3FMdHduTlItbkNtaVBlYQ?oc=5
+· BTC Blockchain & Bitcoin Strategy ETF declares semi-annual distribution of $0.3500 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:46b14dbc5094b:0-blockchain-bitcoin-strategy-etf-declares-semi-annual-distribution-of-0-3500/
+· (+58 manchetes; lista completa em eventos/noticias.json)
