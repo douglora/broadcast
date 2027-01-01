@@ -9,7 +9,7 @@ Como falar: 'o juro americano subiu: o bond em dólar marca para baixo e as aç�
 Fonte: Treasury.gov CMT 31/12
 ids: C07-UST-abriu-2026-12-31
 
-[CRÍTICO] F03 · Brent sobe a US$ 90,26 (+7,0% no dia) (parcial, intradia)
+(pendente de slot anterior) [CRÍTICO] F03 · Brent sobe a US$ 90,26 (+7,0% no dia) (parcial, intradia)
 PETR4 -0,7% no dia
 CVX +1,3% no dia
 UGPA3 -0,2% no dia
@@ -17,7 +17,6 @@ Por que importa: barril mais caro amplia receita em dólar das produtoras e pres
 Ativos: PETR4 ↑ · CVX ↑ · UGPA3 ↓
 Como falar: 'o petróleo subiu: bom para Petrobras e Chevron, ruim para inflação e para a Ultrapar'
 Fonte: ICE via Yahoo 31/12
-Push: [CRÍTICO] BRENT Brent sobe a US$ 90,26 (+7,0% no dia) (parcial, intradia) · detalhe na sessão
 ids: F03-BRENT-alta-2026-12-31
 
 (pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
@@ -45,32 +44,22 @@ Como falar: 'saiu no GlobeNewswire: Alibaba Group Shareholder Alert: ClaimsFiler
 Fonte: GlobeNewswire 30/12 23h00
 ids: E05-BABA-b62bb267c0-2026-12-31
 
-[ATENÇÃO] E05 · BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+(pendente de slot anterior) [ATENÇÃO] E05 · BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 TradingView (Reuters) · 01/01 10h33 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/cointelegraph:f64151c24094b:0-us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b/
 Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): US Bitcoin ETFs post first annual net outflows as investors pull $7.3B; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 01/01 10h33
-Push: [ATENÇÃO] BTC · US Bitcoin ETFs post first annual net outflows as inve · detalhe na sessão
 ids: E05-BTC-c809c154d1-2027-01-01
 
 Info (só linha no Fechamento):
-· E05 COHR · Coherent (COHR) Dropped, So What Is Driving Attention Now?
-· E05 BTC · Has Buying Bitcoin on New Year’s Day Historically Paid Off?
-· E05 NVDA · AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?
-· E05 PETR4 · Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje
-· E05 BTC · Bitcoin Likely Bottomed, but Its 2027 Climb Faces Hurdles: CryptoQuant
-· E05 BTC · Bitcoin Core 32.2 fixes multisig files older wallets could not open
-· E05 BTC · Bitcoin mining difficulty posts first annual decline as AI reshapes the industry
-· E05 INTC · Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML
-· E05 NVDA · Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest
-· E05 PETR4 · Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras
-· E05 BBAS3 · Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise
-· E05 AMZN · Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026
-· E05 CVX · Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?
-· E05 PETR4 · Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira
-· E05 MU · AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much
+· E05 META · What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
+· E05 MU · Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027
+· E05 PETR4 · Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras
+· E05 BTC · ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR
+· E05 AVGO · President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%
+· E05 UST · Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21%
 · T03 ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª sessão; preço R$ 12,92, -4,2% da MM200, +14% em 12m
 · T03 BRENT formou death cross: MM50 US$ 95,45 cruzou abaixo da MM200 US$ 95,96 pela 2ª sessão; preço US$ 86,98, -9,4% da MM200, +40% em 12m
 · T12 MU: 8 quedas seguidas (-19% acumulado) a US$ 698,22
@@ -101,4 +90,4 @@ Alertas do dia (todos, com status):
 · linha     T12 IUAA — IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)): 6 quedas seguidas (-0,8% a
 · linha     F01 USDBRL — Real cai: USD/BRL 5,7252 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -3,2% na semana: 4.414 CNY/t (30/12)
-· (+124 notícias só manchete, em noticias.md)
+· (+130 notícias só manchete, em noticias.md)

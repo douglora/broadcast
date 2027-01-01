@@ -1,6 +1,6 @@
-NOTÍCIAS E FATOS · 01/01 15h52
+NOTÍCIAS E FATOS · 01/01 17h45
 
-Pernas: noticias ok 16 novas (18 consultas; descartadas: 514 veículo fora da lista, 26 sem ativo, 24 teto) · cvm ok 0 novos de 3 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 6 novas (18 consultas; descartadas: 515 veículo fora da lista, 27 sem ativo, 0 teto) · cvm ok 0 novos de 3 (2 cias casadas) · sec ok 0 novos em 3 dias
 
 ## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
 
@@ -135,8 +135,14 @@ Fonte: Investing.com 30/12 04h48
 id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
 
-## OUTRAS NOTÍCIAS (só manchete) (118)
+## OUTRAS NOTÍCIAS (só manchete) (124)
 
+· META What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html
+· MU Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-surged-139-2026-ai-160744867.html
+· PETR4 Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/
+· BTC ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/buy-bitcoin-every-floor-says-150918108.html
+· AVGO President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60% (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/president-trumps-portfolio-sells-broadcom-101702684.html
+· UST Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21% (Seeking Alpha) https://seekingalpha.com/article/4981410-long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-percent-10-year-to-5-21-percent-makes-for-peculiar-setup-for-2027
 · COHR Coherent (COHR) Dropped, So What Is Driving Attention Now? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-dropped-driving-attention-180723413.html
 · BTC Has Buying Bitcoin on New Year’s Day Historically Paid Off? (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/buying-bitcoin-day-historically-paid-172932098.html
 · NVDA AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD? (Yahoo Finance) https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html
@@ -191,10 +197,4 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · BAC A Bank Of America Recovery Once Took 13 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-recovery-once-took-184505135.html
 · UST The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. (MarketWatch) https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4
 · USDBRL Ibovespa apresenta leve queda no último pregão de 2026 e dólar volta aos R$ 5,70 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-encerra-2026-sob-expectativa-de-novos-sinais-sobre-os-juros-dos-eua/
-· INTC Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/hold-intel-57-even-warren-175502222.html
-· PLTR What Do Palantir's Contract Liabilities Reveal About Future Growth? (Yahoo Finance) https://sg.finance.yahoo.com/news/palantirs-contract-liabilities-reveal-future-175000693.html
-· MU Micron set for eighth consecutive session of losses as shares extend decline (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:485866c7f094b:0-micron-set-for-eighth-consecutive-session-of-losses-as-shares-extend-decline/
-· BTC Bitcoin price prediction 2027: Targets by Maple Finance, StanChart, Nexo, CoinShares (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeTJQa0pBdVpaNVhzTFd1SGVvYWNIcy1CMUZvZWZiRGh1SHYxRVlVMlp4Nm55SGVHaFVaN0wyOVdyX0tXdE1fTFNkZUdVcTg5NDRDcDNsOXVrOG41aGNSbDRUTXJ4RXM0TEZ5LXZWc2l4ZklkWWx5NVoyOFQ0WHI2TGhEM0xYUzdGRVctNng5NW8xUHNoLVk0X2lVaFR0U05pSW5DZzFMbEZuYmxUbFYwUENjZDd0Vm4yeE9VbzNWNElwdkxZbC1fc2k0WlhuTnpLejRV?oc=5
-· BTC Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later (TradingView (Reuters)) https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHYwWUhmQ1paeVRPT1liZU43cnlqUXVJNFhkLWFOUVR6TDh0T0U3TEhPUS1uOVVDaXU0UHpxdDB5MDJfSEpGRDlVZ3gxN1dTTk9TT0diUWNjdzJ4cUlWNEF1WjFqOFFrQVNPR0dySnhvYTZzd0lYOUdNRWRwVnJ6MGRDclBQS1Q1aTM5WG1sNTJWZ1pRM2ZoSnFYa0pvNGFacC1LUWNUNTRYblQ2QW5IaWhuS3ZSaUxwc25TMWdBQk1CcHdkY3FMdHduTlItbkNtaVBlYQ?oc=5
-· BTC Blockchain & Bitcoin Strategy ETF declares semi-annual distribution of $0.3500 (TradingView (Reuters)) https://www.tradingview.com/news/seekingalpha:46b14dbc5094b:0-blockchain-bitcoin-strategy-etf-declares-semi-annual-distribution-of-0-3500/
-· (+58 manchetes; lista completa em eventos/noticias.json)
+· (+64 manchetes; lista completa em eventos/noticias.json)
