@@ -1,13 +1,4 @@
-## Fechamento do livro · qua 30/12 · 22h51 de 31/12 BRT
-
----
-
-### Correção do que já foi enviado
-
-- **CORREÇÃO tabela · BTC 30/12: saiu +0,3% a 48.196; o certo é +4,0% a 49.938**
-- **CORREÇÃO tabela · ETH 30/12: saiu +1,2% a 1.555; o certo é +3,8% a 1.595**
-
-*O número entregue saiu de barra errada do Yahoo (contrato misturado, pregão faltando ou barra parcial); o certo vem da série já corrigida.*
+## Fechamento do livro · qua 30/12 · 22h55 de 01/01 BRT
 
 ---
 
@@ -15,12 +6,7 @@
 
 ---
 
-### Alertas do dia · 4 (3 críticos)
-
-> **CRÍTICO · C07 · UST** — UST ABRIU: 2y +15 bps · 10y +15 bps · 30y +12 bps (31/12)
-> 2y 4,98 · 10y 5,21 · 30y 5,59 · 2s10s +23 bps
-> Transmissão: IUAA (iShares US Aggregate Bond, duração ~6) ≈ -0,9%; pressiona múltiplo de CNDX/RBOT, fortalece DXY e pesa no real
-> *Por que importa:* o 10 anos americano é a taxa de desconto do mundo; toda nota de estratégia global abre por ele
+### Alertas do dia · 3 (2 críticos)
 
 > **CRÍTICO · C01 · DI** — A curva FECHOU: F30 10 pregões seguidos (-82 bps) (ajuste B3 30/12)
 > DI F28 13,36 (-6) · F29 13,22 (-6) · F30 13,38 (-6) · F32 13,65 (-0) · F35 13,77 (+3)
@@ -33,14 +19,14 @@
 
 - **S01 · SISTEMA** coleta do slot manha saiu incompleta: bcb: BCB devolveu 4 de 5 séries (faltaram cdi_dia)
 
-*Mais 15 sinais de baixa prioridade em `alertas.md`.*
+*Mais 11 sinais de baixa prioridade em `alertas.md`.*
 
 ---
 
 ### Destaques do dia
 
-**Altas** REMX +2,6% · MRVE3 +1,3% (vol 0,5x) · MCHI +1,0% (vol 0,6x) · SAPR4 +0,9% (fechou na máxima) · TSLA +0,9% (vol 0,6x · fechou na máxima)
-**Baixas** INTC -2,0% (vol 0,4x) · SOXX -1,5% (vol 0,4x) · AMD -1,5% (vol 0,4x) · VALE3 -1,4% (fechou na mínima · mínima de 52 semanas) · MMM -1,4% (vol 0,3x)
+**Altas** REMX +2,4% (vol 1,4x) · MRVE3 +1,3% (vol 0,5x) · CVX +1,3% (vol 1,7x · fechou na máxima) · MCHI +1,0% · SAPR4 +0,9% (fechou na máxima)
+**Baixas** MU -2,6% · LITE -2,4% · WQTMUS -2,4% · COHR -2,1% (vol 0,5x) · INTC -1,9%
 
 ---
 
@@ -48,8 +34,11 @@
 
 | Ativo | dia | explicação | grau |
 |---|---:|---|---|
-| **REMX** | +2,6% | investigar antes de comentar | sem causa no dado |
-| **INTC** | -2,0% | andou com o setor: semicondutores (eua) -1,3% (mediana), SOX -1,6%; notícia a conferir (TradingView (Reuters)): Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business | setorial |
+| **MU** | -2,6% | descolou do setor (semicondutores (eua) -1,5% (mediana), SOX -1,6%; -1,1 p.p. da mediana); investigar antes de comentar | sem causa no dado |
+| **REMX** | +2,4% | investigar antes de comentar | sem causa no dado |
+| **LITE** | -2,4% | investigar antes de comentar | sem causa no dado |
+| **WQTMUS** | -2,4% | investigar antes de comentar | sem causa no dado |
+| **COHR** | -2,1% | investigar antes de comentar | sem causa no dado |
 
 *Grau: setorial = andou com a cesta; driver = acompanhou a commodity do par; documento = fato relevante ou 8-K do dia; sem causa no dado = investigar antes de comentar.*
 
@@ -62,7 +51,7 @@
 | Construtoras de baixa renda · DI F30 -6 bps | +0,8% | 4/1 | PLPL3 -0,9% |
 | Bancos · DI F28 -6 bps | +0,1% | 2/2 | ninguém (todos a menos de 1 p.p.) |
 | Energia e saneamento · DI F35 +3 bps | -0,3% | 2/3 | SAPR4 +0,9% |
-| Semicondutores (EUA) · SOX -1,6% | -1,3% | 0/5 | ninguém (todos a menos de 1 p.p.) |
+| Semicondutores (EUA) · SOX -1,6% | -1,5% | 0/8 | MU -2,6% |
 
 ---
 
@@ -87,14 +76,14 @@ Nomes completos: **VWRA** Vanguard FTSE All-World UCITS ETF USD Accumulating · 
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **SPY** SPDR S&P 500 ETF Trust | 723,32 | **-0,9** | -2,3 | -1,8 | -5,0 | -2,3 | +7,2 | +7,2 | +65 |
-| **QQQ** Invesco QQQ Trust | 662,78 | **-1,0** | -2,7 | -0,9 | -11 | -6,7 | +8,4 | +8,4 | +78 |
-| **SMH** VanEck Semiconductor ETF | 431,48 | **-1,3** | -3,8 | -7,4 | -30 | -27 | +20 | +20 | +190 |
-| **SOXX** iShares Semiconductor ETF | 135,68 | **-1,5** | -4,3 | -6,2 | -29 | -28 | +36 | +36 | +136 |
-| **XLK** Technology Select Sector SPDR Fund | 163,23 | **-1,2** | -2,6 | -1,2 | -17 | -9,4 | +14 | +14 | +102 |
-| **VGT** Vanguard Information Technology ETF | 106,20 | **-1,2** | -2,5 | -1,8 | -16 | -7,2 | +13 | +13 | +99 |
-| **IGV** iShares Expanded Tech-Software Sector ETF | 104,82 | **-0,7** | -0,1 | +5,0 | -3,2 | +12 | -0,8 | -0,8 | +43 |
-| **BOTZ** Global X Robotics & Artificial Intelligence ETF | 30,82 | **-0,2** | -3,3 | -1,4 | -13 | -18 | -15 | -15 | -9,4 |
+| **SPY** SPDR S&P 500 ETF Trust | 723,41 | **-0,8** | -2,3 | -1,8 | -5,0 | -2,3 | +7,3 | +7,3 | +65 |
+| **QQQ** Invesco QQQ Trust | 662,52 | **-1,1** | -2,7 | -0,9 | -11 | -6,8 | +8,4 | +8,4 | +78 |
+| **SMH** VanEck Semiconductor ETF | 431,04 | **-1,4** | -3,9 | -7,4 | -30 | -27 | +20 | +20 | +189 |
+| **SOXX** iShares Semiconductor ETF | 135,67 | **-1,6** | -4,3 | -6,2 | -29 | -28 | +36 | +36 | +136 |
+| **XLK** Technology Select Sector SPDR Fund | 162,99 | **-1,4** | -2,7 | -1,4 | -17 | -9,5 | +14 | +14 | +102 |
+| **VGT** Vanguard Information Technology ETF | 106,07 | **-1,3** | -2,6 | -1,9 | -16 | -7,3 | +13 | +13 | +99 |
+| **IGV** iShares Expanded Tech-Software Sector ETF | 104,72 | **-0,8** | -0,1 | +4,9 | -3,2 | +12 | -0,9 | -0,9 | +43 |
+| **BOTZ** Global X Robotics & Artificial Intelligence ETF | 30,86 | **-0,1** | -3,2 | -1,3 | -13 | -17 | -15 | -15 | -9,3 |
 
 ---
 
@@ -105,9 +94,9 @@ Nomes completos: **VWRA** Vanguard FTSE All-World UCITS ETF USD Accumulating · 
 | **QNTM** VanEck Quantum Computing | 24,55 | **-0,9** | -1,2 | +3,6 | -16 | -19 | -2,2 | -2,2 | - |
 | **QANT** iShares Quantum Computing | 4,97 | **-0,5** | -0,9 | +0,6 | -19 | -21 | -1,6 | -1,6 | - |
 | **WQTM** WisdomTree Quantum Computing | 31,11 | **-0,5** | -2,0 | +5,1 | -17 | -23 | +3,9 | +3,9 | - |
-| **WQTMUS** WisdomTree Quantum Computing Fund _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **QTUM** Defiance Quantum ETF | 124,40 | **-1,3** | -3,3 | -2,2 | -19 | -19 | +14 | +14 | +139 |
-| **REMX** VanEck Rare Earth & Strategic Metals ETF | 48,45 | **+2,6** | +2,5 | +3,2 | -21 | -43 | -33 | -33 | -53 |
+| **WQTMUS** WisdomTree Quantum Computing Fund | 25,67 | **-2,4** | -3,5 | +3,6 | -20 | -27 | 0,0 | 0,0 | - |
+| **QTUM** Defiance Quantum ETF | 124,41 | **-1,3** | -3,3 | -2,2 | -19 | -19 | +14 | +14 | +139 |
+| **REMX** VanEck Rare Earth & Strategic Metals ETF | 48,38 | **+2,4** | +2,3 | +3,1 | -21 | -43 | -33 | -33 | -53 |
 
 Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT** iShares Quantum Computing UCITS ETF USD (Acc) · **WQTM** WisdomTree Quantum Computing UCITS ETF USD (Acc).
 
@@ -117,17 +106,17 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **NVDA** NVIDIA | 135,02 | **-1,2** | -4,8 | -14 | -41 | -31 | -27 | -27 | +382 |
-| **AMD** Advanced Micro Devices | 465,98 | **-1,5** | -3,1 | +0,5 | -24 | -10 | +118 | +118 | +242 |
-| **AVGO** Broadcom _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **MRVL** Marvell Technology · data-com 08/01 | 155,96 | **-1,3** | -2,9 | +1,5 | -42 | -36 | +84 | +84 | +86 |
-| **INTC** Intel | 55,44 | **-2,0** | -2,9 | -11 | -54 | -54 | +50 | +50 | +11 |
-| **MU** Micron Technology _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **TSM** Taiwan Semiconductor Manufacturing | 339,52 | **-0,5** | -2,5 | -10 | -26 | -21 | +13 | +13 | +186 |
-| **GFS** GlobalFoundries _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **LITE** Lumentum Holdings _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **COHR** Coherent Corp _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **NOK** Nokia | 8,15 | **-1,3** | -1,6 | +0,1 | -21 | -32 | +26 | +26 | +48 |
+| **NVDA** NVIDIA | 134,85 | **-1,3** | -4,9 | -14 | -41 | -31 | -27 | -27 | +381 |
+| **AMD** Advanced Micro Devices | 466,37 | **-1,4** | -3,1 | +0,6 | -24 | -9,9 | +118 | +118 | +242 |
+| **AVGO** Broadcom | 386,85 | **-1,7** | -2,9 | +13 | +13 | +7,7 | +13 | +13 | +560 |
+| **MRVL** Marvell Technology · data-com 08/01 | 155,54 | **-1,5** | -3,2 | +1,2 | -42 | -37 | +83 | +83 | +85 |
+| **INTC** Intel | 55,52 | **-1,9** | -2,7 | -11 | -54 | -54 | +50 | +50 | +11 |
+| **MU** Micron Technology | 680,03 | **-2,6** | -11 | -7,0 | -38 | -30 | +138 | +138 | +628 |
+| **TSM** Taiwan Semiconductor Manufacturing | 339,09 | **-0,7** | -2,6 | -10 | -26 | -21 | +13 | +13 | +186 |
+| **GFS** GlobalFoundries | 37,54 | **-1,2** | -0,3 | -7,0 | -23 | -46 | +8,3 | +8,3 | -42 |
+| **LITE** Lumentum Holdings | 605,44 | **-2,4** | -4,3 | +4,3 | -42 | -17 | +64 | +64 | +478 |
+| **COHR** Coherent Corp | 239,46 | **-2,1** | -7,0 | -9,9 | -25 | -28 | +30 | +30 | +234 |
+| **NOK** Nokia | 8,16 | **-1,2** | -1,4 | +0,2 | -21 | -32 | +26 | +26 | +48 |
 
 ---
 
@@ -135,12 +124,12 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **META** Meta Platforms | 701,18 | **-0,6** | -4,8 | +8,3 | -3,3 | +20 | +6,6 | +6,6 | +113 |
-| **GOOGL** Alphabet | 280,84 | **-0,4** | -4,1 | -6,3 | -17 | -22 | -10 | -10 | +106 |
-| **AMZN** Amazon | 270,05 | **-0,7** | -1,5 | +2,9 | +8,8 | +11 | +17 | +17 | +65 |
-| **PLTR** Palantir Technologies | 211,00 | **-0,9** | +1,4 | +17 | +11 | +63 | +19 | +19 | +1.160 |
-| **TSLA** Tesla | 390,89 | **+0,9** | -0,7 | -7,9 | +10 | -0,7 | -13 | -13 | +10 |
-| **BABA** Alibaba Group | 82,22 | **+0,8** | -3,6 | -7,1 | -23 | -14 | -43 | -43 | -31 |
+| **META** Meta Platforms | 703,13 | **-0,3** | -4,6 | +8,6 | -3,1 | +21 | +6,9 | +6,9 | +114 |
+| **GOOGL** Alphabet | 281,25 | **-0,3** | -4,0 | -6,2 | -17 | -22 | -9,9 | -9,9 | +106 |
+| **AMZN** Amazon | 270,02 | **-0,7** | -1,5 | +2,9 | +8,8 | +11 | +17 | +17 | +65 |
+| **PLTR** Palantir Technologies | 210,54 | **-1,1** | +1,1 | +17 | +11 | +63 | +18 | +18 | +1.158 |
+| **TSLA** Tesla | 389,99 | **+0,6** | -0,9 | -8,1 | +10 | -0,9 | -13 | -13 | +9,9 |
+| **BABA** Alibaba Group | 82,19 | **+0,7** | -3,6 | -7,2 | -24 | -15 | -43 | -43 | -31 |
 
 ---
 
@@ -148,8 +137,8 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **JPM** JPMorgan Chase · data-com 06/01 | 305,20 | **-1,0** | -2,0 | -5,8 | -7,9 | -7,9 | -3,5 | -3,5 | +109 |
-| **BAC** Bank of America | 46,45 | **-0,5** | -2,1 | -4,0 | -13 | -20 | -14 | -14 | +9,3 |
+| **JPM** JPMorgan Chase · data-com 06/01 | 305,29 | **-1,0** | -2,0 | -5,8 | -7,9 | -7,9 | -3,4 | -3,4 | +109 |
+| **BAC** Bank of America | 46,49 | **-0,4** | -2,0 | -3,9 | -13 | -20 | -14 | -14 | +9,4 |
 
 ---
 
@@ -157,9 +146,9 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **KO** Coca-Cola | 93,31 | **-0,9** | -0,8 | -0,7 | +9,0 | +12 | +37 | +37 | +78 |
-| **CVX** Chevron _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **MMM** 3M | 185,86 | **-1,4** | -0,6 | -2,6 | +14 | +17 | +18 | +18 | +48 |
+| **KO** Coca-Cola | 93,24 | **-0,9** | -0,9 | -0,8 | +8,9 | +12 | +37 | +37 | +78 |
+| **CVX** Chevron | 215,87 | **+1,3** | +2,9 | +1,1 | +5,1 | +30 | +47 | +47 | +113 |
+| **MMM** 3M | 185,69 | **-1,5** | -0,7 | -2,7 | +14 | +17 | +18 | +18 | +48 |
 
 ---
 
@@ -167,7 +156,7 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **EWY** iShares MSCI South Korea ETF | 123,29 | **-0,4** | -2,7 | -6,5 | -25 | -23 | +43 | +43 | +100 |
+| **EWY** iShares MSCI South Korea ETF | 123,33 | **-0,3** | -2,7 | -6,5 | -25 | -23 | +43 | +43 | +101 |
 | **MCHI** iShares MSCI China ETF | 47,33 | **+1,0** | -0,6 | +0,5 | -8,0 | -5,8 | -20 | -20 | -13 |
 
 ---
@@ -203,11 +192,11 @@ Nomes completos: **QNTM** VanEck Quantum Computing UCITS ETF USD (Acc) · **QANT
 | Ativo | últ | dia | 1 sem | 1 mês | 3 m | 6 m | 1 ano | YTD | 5 anos |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | **USDBRL** Dolar/Real _(dado a confirmar)_ | a confirmar | a confirmar | - | - | - | - | - | - | - |
-| **DXY** Indice Dolar DXY _(dia 30/12)_ | 107,00 | **+0,2** | +0,6 | +2,5 | +5,5 | +5,5 | +8,9 | +8,9 | +12 |
-| **BRENT** Petroleo Brent _(dia 30/12)_ | 86,98 | **-2,7** | -4,0 | -3,8 | -16 | +22 | +40 | +43 | +12 |
-| **BTC** Bitcoin | 49.258 | **-1,4** | +0,1 | -17 | -42 | -20 | -44 | -44 | +14 |
-| **ETH** Ethereum | 1.586 | **-0,5** | +1,7 | -4,5 | -41 | -6,6 | -47 | -47 | -54 |
-| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 30/12)_ · mínima de 52 semanas | 88,30 | **-0,2** | -0,7 | -2,7 | -8,6 | -10 | -18 | -18 | -22 |
+| **DXY** Indice Dolar DXY _(dia 30/12)_ | 107,00 | **+0,2** | +0,6 | +2,5 | +5,5 | +5,5 | +8,9 | +8,9 | +11 |
+| **BRENT** Petroleo Brent _(dia 31/12)_ | 90,33 | **+7,1** | +2,4 | -4,7 | -12 | +26 | +48 | +48 | +10 |
+| **BTC** Bitcoin | 48.861 | **-0,9** | -2,0 | -17 | -42 | -22 | -45 | -0,9 | +13 |
+| **ETH** Ethereum | 1.605 | **+0,5** | +1,1 | -2,4 | -40 | -8,6 | -46 | +0,5 | -53 |
+| **MINERIO** Minerio de ferro 62% Fe CFR China _(D-1, 31/12)_ · mínima de 52 semanas | 88,11 | **-0,2** | -0,8 | -3,5 | -4,3 | -10 | -18 | -18 | -30 |
 
 **Brent em reais:** a confirmar (Brent e dólar sem fechamento confirmado).
 
@@ -262,16 +251,10 @@ Inflação implícita 2029 6,05% · 2032 6,00% · 2031/32 (descasado) 5,88% · F
 
 ---
 
-### Notícias e fatos · 12
+### Notícias e fatos · 9
 
-- **PLTR** Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead. (Yahoo Finance · 31/12) [abrir a fonte](https://finance.yahoo.com/markets/stocks/articles/palantir-stock-just-hit-record-190701761.html)
+- **BTC** US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (TradingView (Reuters) · 01/01) [abrir a fonte](https://www.tradingview.com/news/cointelegraph:f64151c24094b:0-us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b/)
   *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
-- **BABA** Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A… (GlobeNewswire · 31/12) [abrir a fonte](https://www.globenewswire.com/news-release/2026/12/31/3428721/35454/en/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limi.html)
-  *Por que importa:* contingencia muda o risco e pode virar provisao; olhar valor e prazo
-- **BTC** Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. (Yahoo Finance · 31/12) [abrir a fonte](https://finance.yahoo.com/markets/crypto/articles/forget-ai-quantum-encryption-fears-143502429.html)
-  *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
-- **KO** If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years (Yahoo Finance · 31/12) [abrir a fonte](https://finance.yahoo.com/markets/stocks/articles/invest-200-per-month-coca-112202161.html)
-  *Por que importa:* provento muda o fluxo de caixa ao acionista e o yield; conferir data-com e valor por acao
 - **JPM** J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027 (Yahoo Finance · 30/12) [abrir a fonte](https://finance.yahoo.com/markets/articles/j-p-morgan-strategist-shares-163254422.html)
   *Por que importa:* noticia material sobre um ativo do livro; ler o texto antes de comentar
 - **TSM** What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices? (Yahoo Finance · 30/12) [abrir a fonte](https://news.google.com/rss/articles/CBMingFBVV95cUxPaUg0Rko5TEVBZ25sT2VuOEdtRmFRQmZGb2MyeXlpZExRVHdzc1dPYlBuZF9HVmFxcU12clYzZHhTZ2xCTXl6bElFTTc2Z0dKblQ2WHlMOWgtRlFlS19RTHVQRHByMm9XUkxISWVYTGs0a0ZrZXh2OWJ4WGNIN3VXY0Z5TzRGZUs3b1Z0UF96MlBKeVlnTmtac2ZoT3oyUQ?oc=5)
@@ -309,8 +292,8 @@ Inflação implícita 2029 6,05% · 2032 6,00% · 2031/32 (descasado) 5,88% · F
 
 ### Como ler
 
-**Relógios:** Yahoo 22h51 · DI ajuste D0 · Tesouro base 30/12 · UST CMT 31/12 · PTAX 31/12
-**Lacunas:** DXY sem barra de 31/12 (última 30/12); BRENT sem barra de 31/12 (última 30/12); WQTMUS: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (25,77 contra 25,67, -0.39%); variação do dia a confirmar; AVGO: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (388,99 contra 386,85, -0.55%); variação do dia a confirmar; MU: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (682,98 contra 680,03, -0.43%); variação do dia a confirmar; GFS: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (37,41 contra 37,54, +0.35%); variação do dia a confirmar; LITE: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (610,00 contra 605,44, -0.75%); variação do dia a confirmar; COHR: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (240,74 contra 239,46, -0.53%); variação do dia a confirmar; CVX: barra de 31/12 não bate com a cotação do Yahoo às 16:03 (214,82 contra 215,87, +0.49%); variação do dia a confirmar; USDBRL: fechamento das 17h de 31/12 indisponível; a barra diária do Yahoo não confirma o dólar do dia; variação do dia a confirmar; DXY: barra de 31/12 é o início da sessão seguinte (última cotação 18:00 de Nova York); barra descartada, fica a de 30/12; BRENT: barra de 31/12 com volume 928 (mediana 22.265): não é o pregão inteiro; barra descartada, fica a de 30/12; alertas_segurados: alertas não emitidos por dado não confirmado: T08 LITE (LITE: barra de 31/12 não bate com a cotação do Yahoo às 16:00 (610,00 contra 605,44, -0.75%)).
+**Relógios:** Yahoo 22h55 · DI ajuste D0 · Tesouro base 30/12 · UST CMT 31/12 · PTAX 31/12
+**Lacunas:** DXY sem barra de 01/01 (última 30/12); BRENT sem barra de 01/01 (última 31/12); USDBRL: fechamento das 17h de 01/01 indisponível; a barra diária do Yahoo não confirma o dólar do dia; variação do dia a confirmar; DXY: barra de 31/12 é o início da sessão seguinte (última cotação 18:00 de Nova York); barra descartada, fica a de 30/12.
 **IUAA:** NAO e renda fixa ultracurta: cai ~6% a cada +100 bps na curva. Ler junto com UST 10y/30y. Caixa em dolar e o IB01.
 **Hipótese:** **EWY** iShares MSCI South Korea ETF · **MCHI** iShares MSCI China ETF — ETFs dos EUA, a confirmar.
 Minério: proxy Dalian 606 CNY/t (2026-12-31).

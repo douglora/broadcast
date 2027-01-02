@@ -1,13 +1,4 @@
-ALERTAS · intradia
-
-(pendente de slot anterior) [CRÍTICO] C07 · UST ABRIU: 2y +15 bps · 10y +15 bps · 30y +12 bps (31/12)
-2y 4,98 · 10y 5,21 · 30y 5,59 · 2s10s +23 bps
-Transmissão: IUAA (iShares US Aggregate Bond, duração ~6) ≈ -0,9%; pressiona múltiplo de CNDX/RBOT, fortalece DXY e pesa no real
-Por que importa: o 10 anos americano é a taxa de desconto do mundo; toda nota de estratégia global abre por ele
-Ativos: IUAA ↓ · CNDX ↓ · RBOT ↓ · USD/BRL ↑
-Como falar: 'o juro americano subiu: o bond em dólar marca para baixo e as ações de crescimento perdem múltiplo'
-Fonte: Treasury.gov CMT 31/12
-ids: C07-UST-abriu-2026-12-31
+ALERTAS · Fechamento 18h
 
 (pendente de slot anterior) [CRÍTICO] F03 · Brent sobe a US$ 90,26 (+7,0% no dia) (parcial, intradia)
 PETR4 -0,7% no dia
@@ -19,31 +10,6 @@ Como falar: 'o petróleo subiu: bom para Petrobras e Chevron, ruim para inflaç�
 Fonte: ICE via Yahoo 31/12
 ids: F03-BRENT-alta-2026-12-31
 
-(pendente de slot anterior) [ATENÇÃO] E05 · PLTR · Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
-Yahoo Finance · 31/12 16h07 · fonte única · licença: resumo
-Trechos (licença resumo: reescrever, não colar):
-  – Here's the Big Software Stock I Think Has an Easier 2027 Ahead.
-  – Shares of software company Palantir Technologies (NASDAQ:PLTR) climbed above $216 on Wednesday, hitting a record high.
-  – Palantir's earnings per share through the first nine months of 2026 nearly tripled from a year earlier.
-  – The stock, meanwhile, is up about 19% this year as of Wednesday afternoon.
-  – In 2009, a "Double Down" signal flashed for a little-known chipmaker called Nvidia.
-  – For the first time in years, that same "Total Conviction" signal is flashing for a company 1/100th the size of Nvidia.
-Link: https://finance.yahoo.com/markets/stocks/articles/palantir-stock-just-hit-record-190701761.html
-Por que importa: noticia material sobre um ativo do livro; ler o texto antes de comentar
-Ativos: PLTR
-Como falar: 'saiu no Yahoo Finance: Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easie…; confirmar o número no texto antes de repassar'
-Fonte: Yahoo Finance 31/12 16h07
-ids: E05-PLTR-da44334721-2026-12-31
-
-(pendente de slot anterior) [ATENÇÃO] E05 · BABA · Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit A…
-GlobeNewswire · 30/12 23h00 · + PR Newswire · licença: integral
-Link: https://www.globenewswire.com/news-release/2026/12/31/3428721/35454/en/alibaba-group-shareholder-alert-claimsfiler-reminds-investors-with-losses-in-excess-of-100-000-of-lead-plaintiff-deadline-in-class-action-lawsuit-against-alibaba-group-holding-limi.html
-Por que importa: contingencia muda o risco e pode virar provisao; olhar valor e prazo
-Ativos: BABA
-Como falar: 'saiu no GlobeNewswire: Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $…; confirmar o número no texto antes de repassar'
-Fonte: GlobeNewswire 30/12 23h00
-ids: E05-BABA-b62bb267c0-2026-12-31
-
 (pendente de slot anterior) [ATENÇÃO] E05 · BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 TradingView (Reuters) · 01/01 10h33 · fonte única · licença: manchete
 Link: https://www.tradingview.com/news/cointelegraph:f64151c24094b:0-us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b/
@@ -54,12 +20,21 @@ Fonte: TradingView (Reuters) 01/01 10h33
 ids: E05-BTC-c809c154d1-2027-01-01
 
 Info (só linha no Fechamento):
-· E05 META · What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?
-· E05 MU · Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027
-· E05 PETR4 · Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras
-· E05 BTC · ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR
-· E05 AVGO · President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%
-· E05 UST · Long-Term Treasury Yields Spike, 20-Year Treasury Yield To 5.62%, 10-Year To 5.21%
+· E05 BRENT · Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran
+· E05 BTC · Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã
+· E05 EQTL3 · RGE e CEEE Equatorial falam sobre prazos para reestabelecer energia elétrica
+· E05 BTC · Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000
+· E05 TSLA · Tesla Q4 Deliveries: What to Watch for Saturday’s Report
+· E05 BTC · Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts
+· E05 BTC · Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K
+· E05 AVGO · The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP
+· E05 NVDA · This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year
+· E05 TSM · Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying
+· E05 BTC · Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats
+· E05 AMD · AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher
+· E05 MU · Micron Technology, Inc. (MU) stock price, news, quote and history
+· E05 KO · ‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year S…
+· E05 BTC · IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF (ISSB) Seasonal Returns Chart - Yahoo Finance
 · T03 ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª sessão; preço R$ 12,92, -4,2% da MM200, +14% em 12m
 · T03 BRENT formou death cross: MM50 US$ 95,45 cruzou abaixo da MM200 US$ 95,96 pela 2ª sessão; preço US$ 86,98, -9,4% da MM200, +40% em 12m
 · T12 MU: 8 quedas seguidas (-19% acumulado) a US$ 698,22
@@ -69,7 +44,7 @@ Suprimidos pelo teto (viram linha do Fechamento): T03-ITSA4-death-2026-12-30 (te
 Alertas do dia (todos, com status):
 · expirado  C01 DI — A curva FECHOU: F30 10 pregões seguidos (-82 bps) (ajuste B3 30/12)
 · expirado  C05 TESOURO — Pre 2029 FECHA 27 bps (PU +0,6%) · Pre 2032 FECHA 18 bps (PU +0,9%) (base 30/12)
-· pendente  E05 BTC — BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
+· expirado  E05 BTC — BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 · expirado  E05 JPM — JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook fo
 · linha     S01 SISTEMA — coleta do slot fechamento saiu incompleta: 3 séries sem cotação do dia: DXY, BRE
 · linha     T03 ITSA4 — ITSA4 formou death cross: MM50 R$ 13,39 cruzou abaixo da MM200 R$ 13,49 pela 2ª 
@@ -90,4 +65,4 @@ Alertas do dia (todos, com status):
 · linha     T12 IUAA — IUAA (iShares US Aggregate Bond UCITS ETF USD (Acc)): 6 quedas seguidas (-0,8% a
 · linha     F01 USDBRL — Real cai: USD/BRL 5,7252 (cruzou R$ 5,70) (parcial, intradia)
 · linha     F05 BHKP — Celulose (proxy SHFE, fibra longa) -3,2% na semana: 4.414 CNY/t (30/12)
-· (+130 notícias só manchete, em noticias.md)
+· (+53 notícias só manchete, em noticias.md)

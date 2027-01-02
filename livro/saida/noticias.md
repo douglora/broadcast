@@ -1,8 +1,8 @@
-NOTÍCIAS E FATOS · 01/01 17h45
+NOTÍCIAS E FATOS · 01/01 22h55
 
-Pernas: noticias ok 6 novas (18 consultas; descartadas: 515 veículo fora da lista, 27 sem ativo, 0 teto) · cvm ok 0 novos de 3 (2 cias casadas) · sec ok 0 novos em 3 dias
+Pernas: noticias ok 15 novas (18 consultas; descartadas: 519 veículo fora da lista, 19 sem ativo, 0 teto) · cvm ok 0 novos de 0 (0 cias casadas) · sec ok 0 novos em 3 dias
 
-## FATOS RELEVANTES E COMUNICADOS (CVM) (2)
+## FATOS RELEVANTES E COMUNICADOS (CVM) (1)
 
 [INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
 CVM · entregue 30/12/2026 18:34 · Outros Comunicados Não Considerados Fatos Relevantes
@@ -13,17 +13,8 @@ Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados
 Fonte: CVM 30/12
 id: E03-PETR4-1605921-2026-12-30 · status: linha
 
-[INFO] E03 · PETR4 · Comunicado ao Mercado: Outros Comunicados Não Considerados Fatos Relevantes
-CVM · entregue 30/12/2026 18:08 · Outros Comunicados Não Considerados Fatos Relevantes
-Link: https://www.rad.cvm.gov.br/ENET/frmExibirArquivoIPEExterno.aspx?NumeroProtocoloEntrega=1605832
-Por que importa: comunicado ao mercado costuma responder a noticia ou a oficio; confirma ou nega o que circula
-Ativos: PETR4
-Como falar: 'a Petrobras publicou comunicado ao mercado sobre Outros Comunicados Não Considerados Fatos Relevantes'
-Fonte: CVM 30/12
-id: E03-PETR4-1605832-2026-12-30 · status: linha
 
-
-## NOTÍCIAS COM MATERIALIDADE (10)
+## NOTÍCIAS COM MATERIALIDADE (9)
 
 [ATENÇÃO] E05 · BTC · US Bitcoin ETFs post first annual net outflows as investors pull $7.3B
 TradingView (Reuters) · 01/01 10h33 · fonte única · licença: manchete
@@ -32,7 +23,7 @@ Por que importa: noticia material sobre um ativo do livro; ler o texto antes de 
 Ativos: BTC
 Como falar: 'saiu no TradingView (Reuters): US Bitcoin ETFs post first annual net outflows as investors pull $7.3B; confirmar o número no texto antes de repassar'
 Fonte: TradingView (Reuters) 01/01 10h33
-id: E05-BTC-c809c154d1-2027-01-01 · status: pendente
+id: E05-BTC-c809c154d1-2027-01-01 · status: expirado
 
 [ATENÇÃO] E05 · JPM · J.P. Morgan Strategist Shares Financial Insights and Investment Outlook for 2027
 Yahoo Finance · 30/12 13h32 · fonte única · licença: resumo
@@ -125,18 +116,24 @@ Como falar: 'saiu no TradingView (Reuters): Key facts: Amazon guides $220B 2026 
 Fonte: TradingView (Reuters) 30/12 05h00
 id: E05-AMZN-f6548b0eac-2026-12-30 · status: expirado
 
-[ATENÇÃO] E05 · TSLA · Tesla stock gets Neutral rating reiterated by Baird amid 2027 outlook
-Investing.com · 30/12 04h48 · fonte única · licença: manchete
-Link: https://www.investing.com/news/analyst-ratings/tesla-stock-gets-neutral-rating-reiterated-by-baird-amid-2027-outlook-93CH-5107125
-Por que importa: mudanca de recomendacao mexe no fluxo de curto prazo; pesa mais quando vem com revisao de lucro
-Ativos: TSLA
-Como falar: 'saiu no Investing.com: Tesla stock gets Neutral rating reiterated by Baird amid 2027 outlook; confirmar o número no texto antes de repassar'
-Fonte: Investing.com 30/12 04h48
-id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 
+## OUTRAS NOTÍCIAS (só manchete) (52)
 
-## OUTRAS NOTÍCIAS (só manchete) (124)
-
+· BRENT Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran (MarketWatch) https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67
+· BTC Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã (InfoMoney) https://www.infomoney.com.br/onde-investir/com-mercados-fechados-bitcoin-cai-5-apos-novos-ataques-ao-ira/
+· EQTL3 RGE e CEEE Equatorial falam sobre prazos para reestabelecer energia elétrica (g1) https://g1.globo.com/rs/rio-grande-do-sul/videos-rbs-noticias/video/rge-e-ceee-equatorial-falam-sobre-prazos-para-reestabelecer-energia-eletrica-15377784.ghtml
+· BTC Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000 (Yahoo Finance) https://finance.yahoo.com/markets/crypto/articles/elon-musk-grok-predicts-dogecoin-220208127.html
+· TSLA Tesla Q4 Deliveries: What to Watch for Saturday’s Report (Barron's) https://www.barrons.com/articles/tesla-stock-q4-deliveries-258dff36
+· BTC Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts (TradingView (Reuters)) https://www.tradingview.com/news/u_today:b27cbc707094b:0-bitcoin-to-finally-reach-250-000-in-2027-billionaire-draper-predicts/
+· BTC Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K (Yahoo Finance) https://sg.finance.yahoo.com/news/bitcoin-price-prediction-bullish-pattern-191719811.html
+· AVGO The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/chip-crash-spared-just-4-162738099.html
+· NVDA This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/1-power-stock-beaten-nvidia-155751588.html
+· TSM Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html
+· BTC Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats (Yahoo Finance) https://uk.finance.yahoo.com/news/bitcoin-forecast-2027-btc-comeback-153232019.html
+· AMD AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/amd-2027-bull-case-starts-124912180.html
+· MU Micron Technology, Inc. (MU) stock price, news, quote and history (Yahoo Finance) https://uk.finance.yahoo.com/quote/MU/
+· KO ‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year S… (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/talked-walked-warren-buffett-wrote-104300438.html
+· BTC IncomeSTKd 1x US Stocks & 1x Bitcoin Premium ETF (ISSB) Seasonal Returns Chart - Yahoo Finance (Yahoo Finance) https://ca.finance.yahoo.com/quote/ISSB/seasonality/
 · META What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html
 · MU Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/micron-surged-139-2026-ai-160744867.html
 · PETR4 Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras (CNN Brasil) https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras/
@@ -174,27 +171,3 @@ id: E05-TSLA-03b35c694b-2026-12-30 · status: linha
 · ETH 'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets (The Block) https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064
 · NVDA Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia (TradingView (Reuters)) https://www.tradingview.com/news/gurufocus:38ec057b4094b:0-cathie-wood-s-ark-raises-tsmc-stake-29-while-halving-nvidia/
 · USDBRL Dólar sobe após ata do Fed hawkish e pressiona o dólar canadense (Investing.com) https://news.google.com/rss/articles/CBMiswFBVV95cUxPUmFIb3I0ckRkclBWYVZWTjJWUWY3THNDMUZKdWR6eTBnN3JBZVRJQWZyd2wyNk16SVhqT3dtQjFBRlNPT2pGVmxaOWk1SkUwTUo4Q0lBbXVHR0ZCbVY5Z25sQnBUVjRueVJtdXNXdzRJVXJSeTQ5bWd4SlRNYU5Gdll3Q3N2Tlpma3QxdXNrZUV4b1FYOS14YkJBenhtM3Q5TEUzcFFfNnliUklQcUVna0NVdw?oc=5
-· USDBRL Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026 (Money Times) https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZ1Q09CYkVheko1Ykl5S0prWFZTT1o4UVBGdXZuR2J1N1l1Sjk3SGlicUhGVGN4NnE1Q1dKXzdHNEZZVk9RYzZnS2t3SEJKQndnSmxjc215M2lYTlluMWd4NDNKMG9ObGpDeHdEb0pkOW9qdHRRUTZ6VXpMR1BrR3RZQ055dFJqVzNGV2w0TWFSRlRCYXpLVzJrYnNMaWZxU04zZFJQZE5GRERBdmhCWFNHODFTQQ?oc=5
-· LITE Lumentum Holdings Inc. (LITE) Stock Forecasts (Yahoo Finance) https://news.google.com/rss/articles/CBMikwFBVV95cUxPdHZWRkV5N1ktR08tME9IczdwUWpfTXFNUU9aT0FsMkxtUzVYRjNYbkVzOTAtRnV5RUtOMmVzeHB0SmV2cjRSMm9fZUFWNnI1NzF3OGhkMlprQjNzUk1JS1dWbFZ4c1ZMTkFCNDBaekNmcUVSOTVIXzFwTzlfWXp0WWE3M0FNaC1zMWhxRmtiaGdmaXc?oc=5
-· MU Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced? (Yahoo Finance) https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDFUWkwxWXNWS29tc0ZxSVdwalhxcThLWFQ0NXJxSm5KVVFsT3Y2dnp5SEFqX0JRRTJDSUV0RTl2UDRBUWxfczhOQy1PN09XZ1JYSEtqdjdQOUFxZGtRdFozamFORHJWUEJTUm4zbWdvV3BUZUU4dkRhUlZjTDdKNkFCSFp4aEo5clJ3eE9WTnFWbkRpYUFsbWFB?oc=5
-· PLTR Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says (MarketWatch) https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODNGTWx2VkpWaGM2UllTcy1GQ0x4bGkwXzh1anJYeHBPaldHSHdFeTRaOXhSQjdLTHNaeE54WXh1QlNFdkdKTHNzQml3bllwdEp2dG1mbU9XU1Eza3NtT3lqMmZGQmw4VVRHYUJwVG8yOEVpRWVHMTc1OTcxeGlhUkpuTXdYdU95Rko4LVUxWFJzR19XcVdpZlN2c1JvbU84U1l5SlZwejFlbG1NVmdVRjJUREZMY1ZhN0o5Sm1NLUJPeDVQYUFJX1dxRFhFOGhGQ2c?oc=5
-· USDBRL Dólar sobe a R$5,7270 na última sessão do ano e acumula alta de 4,34% em 2026 Por Reuters (Investing.com) https://news.google.com/rss/articles/CBMiowFBVV95cUxNQURWWF9oN0dmeWdJZElvZ0RjUHhqYVFZNVRER2FHVUppNDRhRFZNQkdQYzhwS0dWdUx6S1VSbUNuYUdxSDN2dDFRNkk4UzRnU1hUMGstN3I3OWZDRm52eHdJRF91RmJuX3JCWFY5eGE1YWNkdUFvVkswYjZTenBEcXdmaHh0TW4tV3k0TXdLeE8zdjltcUVMOVVoNUJBdlltVXI4?oc=5
-· TESOURO Taxas do Tesouro Direto caem após Caged fraco; Fed indica mais altas de juros (InfoMoney) https://news.google.com/rss/articles/CBMikAFBVV95cUxNWHAybHJ3ZXdMYm83YnR3MDNsR0VHenRCOFFFOENNRmxsUUkwbGRlN2Q1WDE5ZWFwd292aWdSaDVVWlhtWHNvb2tma2g1LUUyOUc2VFJZa1RJRERMVDg4enlRWmtlb053azRUUnZRSk50Sk9jdlpUdm9jSUFFcDVwUGgwZ0NXT2ItamhQV1l4YUnSAZYBQVVfeXFMUF9TY1pBY2tMOWVabEsxdFNwYXdsZy1PcUotMU9mMGt3SmVjclFiRHE4UXUxQVVlR2hQZndpenB4cE1kWkFsQmM3blgxZDRvQnBnZ01EZG9tMFUxdjd6ekZHRGhlNGU4MTFwWUxHZ0RTVWVlR1pOUE5qVmgxV05xMUlheGJPbFZyLWN6ZV9iZm5MSWRseEJR?oc=5
-· USDBRL Dólar hoje recupera alta em dia de disputa pela Ptax (InfoMoney) https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5
-· AVGO Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction (Yahoo Finance) https://news.google.com/rss/articles/CBMinAFBVV95cUxQNUE0UUVZbE01OGVHOHl0RHNYTTZESjhNOXJzdWR4djNXRVhHRzFvMURYWGVLd0VuXzZ0YS1ydlRndWdJbElrZ0N1TW5lMm56a2tiLW1oS0cxLXZCZEUzNkg2a2x4bVZJRm1qY0Jmcjk3bkY4VTVaNjRFSGVyZTZuNjlYMnVmRkYxdFhBS2tUM25KWVdqRUZ4UTNuU00?oc=5
-· NVDA Prediction: Nvidia Will Be Worth This Much by Year-End 2027 (Yahoo Finance) https://news.google.com/rss/articles/CBMingFBVV95cUxNVG93U3BVSDNMa2lBWHRVc1FEVHBUY2thalZaSGRJeTFxM3ZXMGhjSWd1R2dfTWYyc2s0ZDhMNmVDYXZhbHRuekZuU1JrVU1FWDh3dzNoVWdtM3R6ZGNlMnZ1VnhtbDR6eFRQTWtCQjZjSVVaTDQyS3FGNEk4blZZVDU0OHd6WTR0eF9MSzZ6YkhsOXRkZ1ZTNlNFc1lqZw?oc=5
-· USDBRL Dólar sobe 4,3% em 2026 e fecha a R$ 5,727; Bolsa opera em baixa (Folha de S.Paulo) https://news.google.com/rss/articles/CBMixgFBVV95cUxNblA4dlZ6RExFSmRlbUp1QjViandvdkR6VG5UYzVqb3lKRXNWWUZQSzZYTEg0RG00Y3lCdU5wU2ZjNEZLYXF0di1CczVwQ2hkTFkxZjlYdG9wRGRZWG9ucEMyeDlraWdZZlFFMHFkUHgxZUplQ01tT01QdHQ0Y0oydjdYWXdUNmNHcTktWEFIQml5ZmE5RXRGSkVFZDV1QjF1eWE0V3ZnOWw2Y1JCV0tzc3NfVFo4M2YtRzVOTWg3U05oalJoZEE?oc=5
-· UST Short-term Treasury yields inch lower as investors assess Fed minutes (CNBC) https://news.google.com/rss/articles/CBMib0FVX3lxTE53X1pic05teW5ya0xiYlkzZzNjU1huSjBVX2c2RXdfOUtWaEpsaGFuRnJCUFRhTVZJWUtKTDRXVUZNREdnbk5PdzBDVDVubS02Wi1yRHpPckpGV0hXV3Nia01raG5qMktCYTVVZ3g4WdIBdEFVX3lxTFB0dkZycGdzWjhqQ09kdndzNV9nbnJLQTZ5MnlTNklPZURnaDVyNWhBYjcwTDVGWFZ1cGtidGlwaGo3NERfQmNhSFB5QnZieTRvVHNYLU1NS1RfOEQzX2ctdUdDb2JsSHhJM0xjeEIwTHRua2Zt?oc=5
-· USDBRL Dólar vai de R$ 4,89 a R$ 5,97 em 2026 e fecha ano com alta de 4,4% (Exame) https://exame.com/invest/mercados/dolar-vai-de-r-489-a-r-597-em-2026-e-fecha-ano-com-alta-de-44/
-· AMZN Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN) (Seeking Alpha) https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027
-· TSLA Elon Musk Says ‘Tesla Owners Are the Happiest’ After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-tesla-owners-195215196.html
-· BAC Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026 (CNBC) https://www.cnbc.com/2026/12/30/savita-subramanian-bank-of-america-sp-500-2026-forecast.html
-· USDBRL Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18% (Money Times) https://www.moneytimes.com.br/ouro-fecha-em-queda-de-086-pressionado-por-dolar-forte-e-rendimentos-dos-treasuries-davs/
-· MRVL Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html
-· BAC The Final Frontier: Bank of America Says Buy These 2 Space Stocks (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html
-· USDBRL Ouro cai com dólar forte e expectativa de juros mais altos nos EUA (Valor Economico) https://valor.globo.com/financas/noticia/2026/12/30/ouro-cai-com-dolar-forte-e-expectativa-de-juros-mais-altos-nos-eua.ghtml
-· MRVL Lumentum (LITE) Hit $1,133.40 in October. Could Marvell’s Offer Match That Price? (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-hit-1-133-190001634.html
-· BAC A Bank Of America Recovery Once Took 13 Years (Yahoo Finance) https://finance.yahoo.com/markets/stocks/articles/bank-america-recovery-once-took-184505135.html
-· UST The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. (MarketWatch) https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4
-· USDBRL Ibovespa apresenta leve queda no último pregão de 2026 e dólar volta aos R$ 5,70 (Estadao) https://www.estadao.com.br/einvestidor/cenarios-e-mercado/ibovespa-encerra-2026-sob-expectativa-de-novos-sinais-sobre-os-juros-dos-eua/
-· (+64 manchetes; lista completa em eventos/noticias.json)

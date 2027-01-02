@@ -1,62 +1,58 @@
 BLOCO A
 ```
-FECHAMENTO DO LIVRO · qua 30/12 · 22h51 de 31/12 BRT
-Relógios: Yahoo 22h51 · DI ajuste D0 · Tesouro base
+FECHAMENTO DO LIVRO · qua 30/12 · 22h55 de 01/01 BRT
+Relógios: Yahoo 22h55 · DI ajuste D0 · Tesouro base
   30/12 · UST CMT 31/12 · PTAX 31/12
 
-ALERTAS DO DIA (31 · 3 críticos)
-[CRÍTICO] C07 UST ABRIU: 2y +15 bps · 10y +15 bps ·
-          30y +12 bps (31/12)
+ALERTAS DO DIA (23 · 2 críticos)
 [CRÍTICO] C01 A curva FECHOU: F30 10 pregões
           seguidos (-82 bps) (ajuste B3 30/12)
 [CRÍTICO] C05 Pre 2029 FECHA 27 bps (PU +0,6%) · Pre
           2032 FECHA 18 bps (PU +0,9%) (base 30/12)
-[ATENÇÃO] T01 SPY fechou abaixo da média de 200 dias
-          pela 2ª sessão: US$ 723,32 vs MM200 US$
-          734,29 (-1,5%)
-[ATENÇÃO] E05 PLTR · Palantir Stock Just Hit a
-          Record High. Here's the Big Software Stock
-          I Think Has an Easier 2027 Ahead.
-[ATENÇÃO] E05 BABA · Alibaba Group Shareholder
-          Alert: ClaimsFiler Reminds Investors With
-          Losses In Excess Of $100,000 Of Lead
-          Plaintiff Deadline In Class Action Lawsuit
-          A…
-[ATENÇÃO] E05 BTC · Forget AI and Quantum Encryption
-          Fears. This Crypto Investor Thinks Bitcoin
-          Is Going to $150K.
-[ATENÇÃO] E05 KO · If You Invest $200 Per Month in
-          Coca-Cola, Here's the Dividend Income It
-          Could Generate Over 10 Years
-(+23 em alertas.md)
+[ATENÇÃO] E05 BTC · US Bitcoin ETFs post first
+          annual net outflows as investors pull
+          $7.3B
+[ATENÇÃO] E05 JPM · J.P. Morgan Strategist Shares
+          Financial Insights and Investment Outlook
+          for 2027
+[ATENÇÃO] S01 coleta do slot fechamento saiu
+          incompleta: 3 séries sem cotação do dia:
+          DXY, BRENT, KOSPI
+[ATENÇÃO] T03 ITSA4 formou death cross: MM50 R$
+          13,39 cruzou abaixo da MM200 R$ 13,49 pela
+          2ª sessão; preço R$ 12,92, -4,2% da MM200,
+          +14% em 12m
+[ATENÇÃO] T03 BRENT formou death cross: MM50 US$
+          95,45 cruzou abaixo da MM200 US$ 95,96
+          pela 2ª sessão; preço US$ 86,98, -9,4% da
+          MM200, +40% em 12m
+[ATENÇÃO] T12 MU: 8 quedas seguidas (-19% acumulado)
+          a US$ 698,22
+(+15 em alertas.md)
 
-ALTAS  REMX +2,6% · MRVE3 +1,3% · MCHI +1,0% · SAPR4
-       +0,9% · TSLA +0,9%
-BAIXAS INTC -2,0% · SOXX -1,5% · AMD -1,5% · VALE3
-       -1,4% · MMM -1,4%
+ALTAS  REMX +2,4% · MRVE3 +1,3% · CVX +1,3% · MCHI
+       +1,0% · SAPR4 +0,9%
+BAIXAS MU -2,6% · LITE -2,4% · WQTMUS -2,4% · COHR
+       -2,1% · INTC -1,9%
 
-NOTÍCIAS E FATOS (12 com materialidade ·
-  noticias.md)
-· PLTR Palantir Stock Just Hit a Record High. Here's
-  the Big Software Stock I Think Has an Easier 2027
-  Ahead. (Yahoo Finance)
-· BABA Alibaba Group Shareholder Alert: ClaimsFiler
-  Reminds Investors With Losses In Excess Of
-  $100,000 Of Lead Plaintiff Deadline In Class
-  Action Lawsuit A… (GlobeNewswire)
-· BTC Forget AI and Quantum Encryption Fears. This
-  Crypto Investor Thinks Bitcoin Is Going to $150K.
-  (Yahoo Finance)
-· KO If You Invest $200 Per Month in Coca-Cola,
-  Here's the Dividend Income It Could Generate Over
-  10 Years (Yahoo Finance)
+NOTÍCIAS E FATOS (9 com materialidade · noticias.md)
+· BTC US Bitcoin ETFs post first annual net outflows
+  as investors pull $7.3B (TradingView (Reuters))
 · JPM J.P. Morgan Strategist Shares Financial
   Insights and Investment Outlook for 2027 (Yahoo
   Finance)
 · TSM What Is Taiwan Semiconductor Manufacturing
   (TSM) Signaling With $80 Billion Capex And Higher
   Chip Prices? (Yahoo Finance)
-  (+6)
+· KO 5 Stocks From Warren Buffett’s Final Portfolio
+  as CEO That Beat Coca-Cola on Dividend Growth
+  (Yahoo Finance)
+· NVDA From AI Darling to ETF Liability? Nvidia’s
+  2027 Outlook Raises a Red Flag (TradingView
+  (Reuters))
+· BBDC4 Bradesco aprova R$ 3,9 milhões em JCP
+  complementares para acionistas (ADVFN)
+  (+3)
 
 CURVAS · taxa (Δ bps)
 DI (D0, Δ dia·sem bps) F28 13,36 (-6·-22) F29 13,22
@@ -94,37 +90,13 @@ qua 06/01 ex-dividendo JPM US$ 1,65 (último
 sex 08/01 ex-dividendo MRVL US$ 0,06 (último
     provento, Yahoo)
 
-LACUNAS: DXY sem barra de 31/12 (última 30/12);
-  BRENT sem barra de 31/12 (última 30/12); WQTMUS:
-  barra de 31/12 não bate com a cotação do Yahoo às
-  16:00 (25,77 contra 25,67, -0.39%); variação do
-  dia a confirmar; AVGO: barra de 31/12 não bate com
-  a cotação do Yahoo às 16:00 (388,99 contra 386,85,
-  -0.55%); variação do dia a confirmar; MU: barra de
-  31/12 não bate com a cotação do Yahoo às 16:00
-  (682,98 contra 680,03, -0.43%); variação do dia a
-  confirmar; GFS: barra de 31/12 não bate com a
-  cotação do Yahoo às 16:00 (37,41 contra 37,54,
-  +0.35%); variação do dia a confirmar; LITE: barra
-  de 31/12 não bate com a cotação do Yahoo às 16:00
-  (610,00 contra 605,44, -0.75%); variação do dia a
-  confirmar; COHR: barra de 31/12 não bate com a
-  cotação do Yahoo às 16:00 (240,74 contra 239,46,
-  -0.53%); variação do dia a confirmar; CVX: barra
-  de 31/12 não bate com a cotação do Yahoo às 16:03
-  (214,82 contra 215,87, +0.49%); variação do dia a
-  confirmar; USDBRL: fechamento das 17h de 31/12
-  indisponível; a barra diária do Yahoo não confirma
-  o dólar do dia; variação do dia a confirmar; DXY:
-  barra de 31/12 é o início da sessão seguinte
-  (última cotação 18:00 de Nova York); barra
-  descartada, fica a de 30/12; BRENT: barra de 31/12
-  com volume 928 (mediana 22.265): não é o pregão
-  inteiro; barra descartada, fica a de 30/12;
-  alertas_segurados: alertas não emitidos por dado
-  não confirmado: T08 LITE (LITE: barra de 31/12 não
-  bate com a cotação do Yahoo às 16:00 (610,00
-  contra 605,44, -0.75%)).
+LACUNAS: DXY sem barra de 01/01 (última 30/12);
+  BRENT sem barra de 01/01 (última 31/12); USDBRL:
+  fechamento das 17h de 01/01 indisponível; a barra
+  diária do Yahoo não confirma o dólar do dia;
+  variação do dia a confirmar; DXY: barra de 31/12 é
+  o início da sessão seguinte (última cotação 18:00
+  de Nova York); barra descartada, fica a de 30/12.
 Fontes: Yahoo Finance · B3 Boletim Diário · Tesouro
   Transparente · Treasury.gov CMT · BCB
 ```
@@ -142,49 +114,49 @@ RBOT   Robot     18,33 -0,7 -1,0 -3,4  -13  +12  +12
 IUAA   RF EUA     5,65 -0,4 -0,5  0,0 -2,0 -1,8 -1,8
 IB01   T-bill   123,28  0,0 +0,1 +0,4 +2,0 +3,7 +3,7
 ETFs EUA (USD)
-SPY    S&P 500  723,32 -0,9 -2,3 -1,8 -2,3 +7,2 +7,2
-QQQ    Nasdaq   662,78 -1,0 -2,7 -0,9 -6,7 +8,4 +8,4
-SMH    Semis    431,48 -1,3 -3,8 -7,4  -27  +20  +20
-SOXX   SOXX     135,68 -1,5 -4,3 -6,2  -28  +36  +36
-XLK    Tech SP  163,23 -1,2 -2,6 -1,2 -9,4  +14  +14
-VGT    Tech VG  106,20 -1,2 -2,5 -1,8 -7,2  +13  +13
-IGV    Softwar  104,82 -0,7 -0,1 +5,0  +12 -0,8 -0,8
-BOTZ   Robotic   30,82 -0,2 -3,3 -1,4  -18  -15  -15
+SPY    S&P 500  723,41 -0,8 -2,3 -1,8 -2,3 +7,3 +7,3
+QQQ    Nasdaq   662,52 -1,1 -2,7 -0,9 -6,8 +8,4 +8,4
+SMH    Semis    431,04 -1,4 -3,9 -7,4  -27  +20  +20
+SOXX   SOXX     135,67 -1,6 -4,3 -6,2  -28  +36  +36
+XLK    Tech SP  162,99 -1,4 -2,7 -1,4 -9,5  +14  +14
+VGT    Tech VG  106,07 -1,3 -2,6 -1,9 -7,3  +13  +13
+IGV    Softwar  104,72 -0,8 -0,1 +4,9  +12 -0,9 -0,9
+BOTZ   Robotic   30,86 -0,1 -3,2 -1,3  -17  -15  -15
 Temáticos: quântica e metais (USD)
 QNTM   Quantum   24,55 -0,9 -1,2 +3,6  -19 -2,2 -2,2
 QANT   Quantum    4,97 -0,5 -0,9 +0,6  -21 -1,6 -1,6
 WQTM   Quantum   31,11 -0,5 -2,0 +5,1  -23 +3,9 +3,9
-WQTMU* Quantum       -    -    -    -    -    -    -
-QTUM   Quantum  124,40 -1,3 -3,3 -2,2  -19  +14  +14
-REMX   TerrasR   48,45 +2,6 +2,5 +3,2  -43  -33  -33
+WQTMUS Quantum   25,67 -2,4 -3,5 +3,6  -27  0,0  0,0
+QTUM   Quantum  124,41 -1,3 -3,3 -2,2  -19  +14  +14
+REMX   TerrasR   48,38 +2,4 +2,3 +3,1  -43  -33  -33
 EUA · Semicondutores e óptica
-NVDA   Nvidia   135,02 -1,2 -4,8  -14  -31  -27  -27
-AMD    AMD      465,98 -1,5 -3,1 +0,5  -10 +118 +118
-AVGO*  Broadco       -    -    -    -    -    -    -
-MRVL   Marvell  155,96 -1,3 -2,9 +1,5  -36  +84  +84
-INTC   Intel     55,44 -2,0 -2,9  -11  -54  +50  +50
-MU*    Micron        -    -    -    -    -    -    -
-TSM    TSMC     339,52 -0,5 -2,5  -10  -21  +13  +13
-GFS*   GlobalF       -    -    -    -    -    -    -
-LITE*  Lumentu       -    -    -    -    -    -    -
-COHR*  Coheren       -    -    -    -    -    -    -
-NOK    Nokia      8,15 -1,3 -1,6 +0,1  -32  +26  +26
+NVDA   Nvidia   134,85 -1,3 -4,9  -14  -31  -27  -27
+AMD    AMD      466,37 -1,4 -3,1 +0,6 -9,9 +118 +118
+AVGO   Broadco  386,85 -1,7 -2,9  +13 +7,7  +13  +13
+MRVL   Marvell  155,54 -1,5 -3,2 +1,2  -37  +83  +83
+INTC   Intel     55,52 -1,9 -2,7  -11  -54  +50  +50
+MU     Micron   680,03 -2,6  -11 -7,0  -30 +138 +138
+TSM    TSMC     339,09 -0,7 -2,6  -10  -21  +13  +13
+GFS    GlobalF   37,54 -1,2 -0,3 -7,0  -46 +8,3 +8,3
+LITE   Lumentu  605,44 -2,4 -4,3 +4,3  -17  +64  +64
+COHR   Coheren  239,46 -2,1 -7,0 -9,9  -28  +30  +30
+NOK    Nokia      8,16 -1,2 -1,4 +0,2  -32  +26  +26
 EUA · Tecnologia e plataformas
-META   Meta     701,18 -0,6 -4,8 +8,3  +20 +6,6 +6,6
-GOOGL  Google   280,84 -0,4 -4,1 -6,3  -22  -10  -10
-AMZN   Amazon   270,05 -0,7 -1,5 +2,9  +11  +17  +17
-PLTR   Palanti  211,00 -0,9 +1,4  +17  +63  +19  +19
-TSLA   Tesla    390,89 +0,9 -0,7 -7,9 -0,7  -13  -13
-BABA   Alibaba   82,22 +0,8 -3,6 -7,1  -14  -43  -43
+META   Meta     703,13 -0,3 -4,6 +8,6  +21 +6,9 +6,9
+GOOGL  Google   281,25 -0,3 -4,0 -6,2  -22 -9,9 -9,9
+AMZN   Amazon   270,02 -0,7 -1,5 +2,9  +11  +17  +17
+PLTR   Palanti  210,54 -1,1 +1,1  +17  +63  +18  +18
+TSLA   Tesla    389,99 +0,6 -0,9 -8,1 -0,9  -13  -13
+BABA   Alibaba   82,19 +0,7 -3,6 -7,2  -15  -43  -43
 EUA · Bancos
-JPM    JPM      305,20 -1,0 -2,0 -5,8 -7,9 -3,5 -3,5
-BAC    BofA      46,45 -0,5 -2,1 -4,0  -20  -14  -14
+JPM    JPM      305,29 -1,0 -2,0 -5,8 -7,9 -3,4 -3,4
+BAC    BofA      46,49 -0,4 -2,0 -3,9  -20  -14  -14
 EUA · Consumo, energia e indústria
-KO     Coca      93,31 -0,9 -0,8 -0,7  +12  +37  +37
-CVX*   Chevron       -    -    -    -    -    -    -
-MMM    3M       185,86 -1,4 -0,6 -2,6  +17  +18  +18
+KO     Coca      93,24 -0,9 -0,9 -0,8  +12  +37  +37
+CVX    Chevron  215,87 +1,3 +2,9 +1,1  +30  +47  +47
+MMM    3M       185,69 -1,5 -0,7 -2,7  +17  +18  +18
 Hipótese (ETF país, a confirmar)
-EWY    Coreia   123,29 -0,4 -2,7 -6,5  -23  +43  +43
+EWY    Coreia   123,33 -0,3 -2,7 -6,5  -23  +43  +43
 MCHI   China     47,33 +1,0 -0,6 +0,5 -5,8  -20  -20
 BR (R$)
 EQTL3  Equatr    34,72 -0,3 -0,7  -10 -9,8 -9,3 -9,3
@@ -209,10 +181,10 @@ CURY3  Cury      26,76 +0,6  0,0 -7,3  -20  -11  -11
 Macro
 USDBR* USD/BRL       -    -    -    -    -    -    -
 DXY*   DXY      107,00 +0,2 +0,6 +2,5 +5,5 +8,9 +8,9
-BRENT* Brent     86,98 -2,7 -4,0 -3,8  +22  +40  +43
-BTC    BTC      49.258 -1,4 +0,1  -17  -20  -44  -44
-ETH    ETH       1.586 -0,5 +1,7 -4,5 -6,6  -47  -47
-MINER* Minerio   88,30 -0,2 -0,7 -2,7  -10  -18  -18
+BRENT* Brent     90,33 +7,1 +2,4 -4,7  +26  +48  +48
+BTC    BTC      48.861 -0,9 -2,0  -17  -22  -45 -0,9
+ETH    ETH       1.605 +0,5 +1,1 -2,4 -8,6  -46 +0,5
+MINER* Minerio   88,11 -0,2 -0,8 -3,5  -10  -18  -18
 ```
 UCITS por extenso: VWRA Vanguard FTSE All-World
 UCITS ETF USD Accumulating · CSPX iShares Core S&P
